@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-28T20:39:34.395040+01:00",
+"updated": "2026-11-28T22:40:10.327832+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-28T18:03:34.390420+01:00",
+"synced": "2026-11-28T22:40:10.327832+01:00",
 "pruned": "2026-11-28",
 "calls": {
 "2026-11-21": 93,
@@ -13,12 +13,24 @@
 "2026-11-25": 153,
 "2026-11-26": 171,
 "2026-11-27": 131,
-"2026-11-28": 103
+"2026-11-28": 107
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlDUm+xH0T4/VmAbqcVy4TEVsk1lXA",
+"snapshot": "AAAlDhT+xn2JeHYLOhB4DQZangV8KGiB",
 "playlist": [
+[
+"2026-11-28T22:36|untitled (halo)|default factory settings",
+"spotify:track:20gl7bOVP4b27R1zBPvIzy"
+],
+[
+"2026-11-28T22:31|Clinic|Model Citizen",
+"spotify:track:6hL99HgBPiVWLtnGfaCwtQ"
+],
+[
+"2026-11-28T22:22|Skepta, Project Pat|Cold Shower",
+"spotify:track:1hubnBM3qrUiqEr4PdpLqB"
+],
 [
 "2026-11-28T17:48|Sébastien Tellier|La Ritournelle",
 "spotify:track:40at1IRgEDeq0Jun0VNsz2"
@@ -3889,6 +3901,84 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-28T22:36|untitled (halo)|default factory settings",
+"t": "2026-11-28T22:36:00+01:00",
+"artist": "untitled (halo)",
+"title": "default factory settings"
+},
+{
+"id": "2026-11-28T22:31|Clinic|Model Citizen",
+"t": "2026-11-28T22:31:00+01:00",
+"artist": "Clinic",
+"title": "Model Citizen"
+},
+{
+"id": "2026-11-28T22:22|Skepta, Project Pat|Cold Shower",
+"t": "2026-11-28T22:22:00+01:00",
+"artist": "Skepta, Project Pat",
+"title": "Cold Shower"
+},
+{
+"id": "2026-11-28T22:07|Hot Chip, Beth Ditto|Me In Your Head",
+"t": "2026-11-28T22:07:00+01:00",
+"artist": "Hot Chip, Beth Ditto",
+"title": "Me In Your Head"
+},
+{
+"id": "2026-11-28T22:03|trentemøller, Anika|Johnny Boy",
+"t": "2026-11-28T22:03:00+01:00",
+"artist": "trentemøller, Anika",
+"title": "Johnny Boy"
+},
+{
+"id": "2026-11-28T21:55|GIFT|Every Step",
+"t": "2026-11-28T21:55:00+01:00",
+"artist": "GIFT",
+"title": "Every Step"
+},
+{
+"id": "2026-11-28T21:50|Opus Kink|Low Roader",
+"t": "2026-11-28T21:50:00+01:00",
+"artist": "Opus Kink",
+"title": "Low Roader"
+},
+{
+"id": "2026-11-28T21:43|Racing Mount Pleasant|Great Destroyer",
+"t": "2026-11-28T21:43:00+01:00",
+"artist": "Racing Mount Pleasant",
+"title": "Great Destroyer"
+},
+{
+"id": "2026-11-28T21:35|Spanish Horses|Hey Man (Hey Man!)",
+"t": "2026-11-28T21:35:00+01:00",
+"artist": "Spanish Horses",
+"title": "Hey Man (Hey Man!)"
+},
+{
+"id": "2026-11-28T21:33|Wavves x Say Anything|Still Alive",
+"t": "2026-11-28T21:33:00+01:00",
+"artist": "Wavves x Say Anything",
+"title": "Still Alive"
+},
+{
+"id": "2026-11-28T21:21|Jozef Van Wissem, Jim Jarmusch, Coutney Barnett|Never Like You Said",
+"t": "2026-11-28T21:21:00+01:00",
+"artist": "Jozef Van Wissem, Jim Jarmusch, Coutney Barnett",
+"title": "Never Like You Said"
+},
+{
+"id": "2026-11-28T21:13|U2|Silencio",
+"t": "2026-11-28T21:13:00+01:00",
+"artist": "U2",
+"title": "Silencio"
+},
+{
+"id": "2026-11-28T21:03|Le Bien|Lucy",
+"t": "2026-11-28T21:03:00+01:00",
+"artist": "Le Bien",
+"title": "Lucy"
+},
 {
 "id": "2026-11-28T17:48|Sébastien Tellier|La Ritournelle",
 "t": "2026-11-28T17:48:00+01:00",
