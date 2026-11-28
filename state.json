@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-28T22:52:10.328197+01:00",
+"updated": "2026-11-28T23:04:10.328520+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-28T22:40:10.327832+01:00",
+"synced": "2026-11-28T22:56:10.328324+01:00",
 "pruned": "2026-11-28",
 "calls": {
 "2026-11-21": 93,
@@ -13,12 +13,20 @@
 "2026-11-25": 153,
 "2026-11-26": 171,
 "2026-11-27": 131,
-"2026-11-28": 116
+"2026-11-28": 121
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlDhT+xn2JeHYLOhB4DQZangV8KGiB",
+"snapshot": "AAAlENuUlcbA9NrD41Z0TVMGAuNqPTiA",
 "playlist": [
+[
+"2026-11-28T22:51|Fontaines D.C.|Japan",
+"spotify:track:29USgREdEXy48zHm3OnhAZ"
+],
+[
+"2026-11-28T22:41|Grace Ives, Panda Bear|Stupid Bitches - Panda Bear Version",
+"spotify:track:4KELpaK3sQ5vEZX9nuK9lg"
+],
 [
 "2026-11-28T22:36|untitled (halo)|default factory settings",
 "spotify:track:20gl7bOVP4b27R1zBPvIzy"
@@ -30,6 +38,46 @@
 [
 "2026-11-28T22:22|Skepta, Project Pat|Cold Shower",
 "spotify:track:1hubnBM3qrUiqEr4PdpLqB"
+],
+[
+"2026-11-28T22:07|Hot Chip, Beth Ditto|Me In Your Head",
+"spotify:track:7vQXPJFTVl9co8Fxqeb4yq"
+],
+[
+"2026-11-28T22:03|trentemøller, Anika|Johnny Boy",
+"spotify:track:64na5IIs1DUKpM1xJ5OeCw"
+],
+[
+"2026-11-28T21:55|GIFT|Every Step",
+"spotify:track:2m9C5oIQBHymajtbZTofKM"
+],
+[
+"2026-11-28T21:50|Opus Kink|Low Roader",
+"spotify:track:6vpxOX9PjO0DSuaJFD5rlr"
+],
+[
+"2026-11-28T21:43|Racing Mount Pleasant|Great Destroyer",
+"spotify:track:37VSm7OkJYKnGszEqUQm6d"
+],
+[
+"2026-11-28T21:35|Spanish Horses|Hey Man (Hey Man!)",
+"spotify:track:3KFaUOeMBjKWGEKCkTdPZ1"
+],
+[
+"2026-11-28T21:33|Wavves x Say Anything|Still Alive",
+"spotify:track:6GGX927Zw4WU4W66XjELmD"
+],
+[
+"2026-11-28T21:21|Jozef Van Wissem, Jim Jarmusch, Coutney Barnett|Never Like You Said",
+"spotify:track:1Y3bQ4i9WQI4E7vlWTrCTs"
+],
+[
+"2026-11-28T21:13|U2|Silencio",
+"spotify:track:6eVoCbEtFjzfYeWJjkD3gP"
+],
+[
+"2026-11-28T21:03|Le Bien|Lucy",
+"spotify:track:1wTQi48fqa7OLJnq9F0wCa"
 ],
 [
 "2026-11-28T17:48|Sébastien Tellier|La Ritournelle",
@@ -3901,6 +3949,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-28T22:51|Fontaines D.C.|Japan",
+"t": "2026-11-28T22:51:00+01:00",
+"artist": "Fontaines D.C.",
+"title": "Japan"
+},
 {
 "id": "2026-11-28T22:41|Grace Ives, Panda Bear|Stupid Bitches - Panda Bear Version",
 "t": "2026-11-28T22:41:00+01:00",
