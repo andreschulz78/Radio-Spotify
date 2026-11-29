@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-29T06:32:17.058761+01:00",
+"updated": "2026-11-29T06:44:17.059141+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-29T06:20:17.058409+01:00",
+"synced": "2026-11-29T06:36:17.058920+01:00",
 "pruned": "2026-11-29",
 "calls": {
 "2026-11-22": 104,
@@ -13,12 +13,28 @@
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
-"2026-11-29": 8
+"2026-11-29": 9
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlHI2jUz6b0NLEGPbpGx8jC9fpFZ0P",
+"snapshot": "AAAlHZ09GoxkD3FdSHOAjWLzyXIHdjtK",
 "playlist": [
+[
+"2026-11-29T06:33|Yard Act|You're Gonna Need A Little Music",
+"spotify:track:43KS2LpjMVkvJdprLaoQxQ"
+],
+[
+"2026-11-29T06:29|Anderson .Paak|Celebrate",
+"spotify:track:1zlclNkERGFrCxznXOgkD3"
+],
+[
+"2026-11-29T06:26|Olivia Dean|Man I Need",
+"spotify:track:1qbmS6ep2hbBRaEZFpn7BX"
+],
+[
+"2026-11-29T06:21|R.E.M.|Losing My Religion",
+"spotify:track:6bCPryuQjsts5cEybA3Nb5"
+],
 [
 "2026-11-29T06:16|Donkey Kid|Goldmine",
 "spotify:track:69FHTmDAbvdCOlRqV49R3L"
@@ -3613,6 +3629,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T06:33|Yard Act|You're Gonna Need A Little Music",
+"t": "2026-11-29T06:33:00+01:00",
+"artist": "Yard Act",
+"title": "You're Gonna Need A Little Music"
+},
+{
+"id": "2026-11-29T06:29|Anderson .Paak|Celebrate",
+"t": "2026-11-29T06:29:00+01:00",
+"artist": "Anderson .Paak",
+"title": "Celebrate"
+},
 {
 "id": "2026-11-29T06:26|Olivia Dean|Man I Need",
 "t": "2026-11-29T06:26:00+01:00",
@@ -9066,18 +9094,6 @@
 "t": "2026-11-22T06:45:00+01:00",
 "artist": "Kenny Dope feat. Róisín Murphy",
 "title": "Born Under Punches (The Heat Goes On)"
-},
-{
-"id": "2026-11-22T06:40|Nichtseattle|Ich mit Brille",
-"t": "2026-11-22T06:40:00+01:00",
-"artist": "Nichtseattle",
-"title": "Ich mit Brille"
-},
-{
-"id": "2026-11-22T06:35|Beastie Boys feat. Santigold|Don't Play No Game That I Can't Win",
-"t": "2026-11-22T06:35:00+01:00",
-"artist": "Beastie Boys feat. Santigold",
-"title": "Don't Play No Game That I Can't Win"
 }
 ]
 }
