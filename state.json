@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-29T08:08:17.061717+01:00",
+"updated": "2026-11-29T08:20:17.062106+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-29T07:56:17.061339+01:00",
+"synced": "2026-11-29T08:12:17.061855+01:00",
 "pruned": "2026-11-29",
 "calls": {
 "2026-11-22": 104,
@@ -13,12 +13,20 @@
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
-"2026-11-29": 22
+"2026-11-29": 25
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlI3xgwe5cduLZ64/O+dOyeMRjkE/Y",
+"snapshot": "AAAlJRGiTvRbhZHJP/mup+BROvTiJGzv",
 "playlist": [
+[
+"2026-11-29T08:05|The Beach Boys|Wouldn't it be nice",
+"spotify:track:4IHc6SzGPnzSPuHVEPzpJc"
+],
+[
+"2026-11-29T07:56|Talk Talk|Dum Dum Girl",
+"spotify:track:4QeaktgSB7T5m9dap9gTDZ"
+],
 [
 "2026-11-29T07:52|The Allergies|Felony",
 "spotify:track:2vz6J5AmYo6Te8qWbUOQRD"
@@ -3588,10 +3596,6 @@
 "spotify:track:4hAYraVhSzgMTdvftCcqKo"
 ],
 [
-"2026-11-22T08:12|Jan Delay|Klar",
-"spotify:track:01y4v0GVDAFwj9hjxTMshg"
-],
-[
 "2026-11-22T08:04|Nightbus|Way Past Three",
 "spotify:track:3lWEr9ARqZA5K9v9BS26J2"
 ],
@@ -3689,6 +3693,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T08:08|Hot Chip|Random Violence (Radio Edit)",
+"t": "2026-11-29T08:08:00+01:00",
+"artist": "Hot Chip",
+"title": "Random Violence (Radio Edit)"
+},
+{
+"id": "2026-11-29T08:05|The Beach Boys|Wouldn't it be nice",
+"t": "2026-11-29T08:05:00+01:00",
+"artist": "The Beach Boys",
+"title": "Wouldn't it be nice"
+},
 {
 "id": "2026-11-29T07:56|Talk Talk|Dum Dum Girl",
 "t": "2026-11-29T07:56:00+01:00",
@@ -9148,18 +9164,6 @@
 "t": "2026-11-22T08:24:00+01:00",
 "artist": "Queen Ifrica",
 "title": "Four Women"
-},
-{
-"id": "2026-11-22T08:16|Sam Burton|I'm A Stranger",
-"t": "2026-11-22T08:16:00+01:00",
-"artist": "Sam Burton",
-"title": "I'm A Stranger"
-},
-{
-"id": "2026-11-22T08:12|Jan Delay|Klar",
-"t": "2026-11-22T08:12:00+01:00",
-"artist": "Jan Delay",
-"title": "Klar"
 }
 ]
 }
