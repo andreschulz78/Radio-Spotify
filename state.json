@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T07:56:17.061339+01:00",
+"updated": "2026-11-29T08:08:17.061717+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3689,6 +3689,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T07:56|Talk Talk|Dum Dum Girl",
+"t": "2026-11-29T07:56:00+01:00",
+"artist": "Talk Talk",
+"title": "Dum Dum Girl"
+},
 {
 "id": "2026-11-29T07:52|The Allergies|Felony",
 "t": "2026-11-29T07:52:00+01:00",
@@ -9154,12 +9160,6 @@
 "t": "2026-11-22T08:12:00+01:00",
 "artist": "Jan Delay",
 "title": "Klar"
-},
-{
-"id": "2026-11-22T08:04|Nightbus|Way Past Three",
-"t": "2026-11-22T08:04:00+01:00",
-"artist": "Nightbus",
-"title": "Way Past Three"
 }
 ]
 }
