@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-29T08:32:17.062495+01:00",
+"updated": "2026-11-29T08:44:17.062883+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-29T08:28:17.062368+01:00",
+"synced": "2026-11-29T08:44:17.062883+01:00",
 "pruned": "2026-11-29",
 "calls": {
 "2026-11-22": 104,
@@ -13,12 +13,20 @@
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
-"2026-11-29": 27
+"2026-11-29": 29
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlJyvpQhjUR6R6PQ7nmJUPVNJqNb/t",
+"snapshot": "AAAlKIENWuLS+WHSEAkOxaQJ0h9mLKsx",
 "playlist": [
+[
+"2026-11-29T08:32|Balu Brigada|Backseat (Edit)",
+"spotify:track:7yT4NJt5rgmVoMJMGPULcj"
+],
+[
+"2026-11-29T08:25|Youssou N'Dour & Neneh Cherry|7 Seconds",
+"spotify:track:4sv1iemiMkkZVTUbV16C8L"
+],
 [
 "2026-11-29T08:20|1-800 Girls feat. Art School Girlfriend|sometimes",
 "spotify:track:4akb3UnPEbDpUBc8JdQ5ED"
@@ -3697,6 +3705,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T08:32|Balu Brigada|Backseat (Edit)",
+"t": "2026-11-29T08:32:00+01:00",
+"artist": "Balu Brigada",
+"title": "Backseat (Edit)"
+},
 {
 "id": "2026-11-29T08:25|Youssou N'Dour & Neneh Cherry|7 Seconds",
 "t": "2026-11-29T08:25:00+01:00",
@@ -9150,18 +9164,6 @@
 "t": "2026-11-22T08:47:00+01:00",
 "artist": "SOFY",
 "title": "50/50"
-},
-{
-"id": "2026-11-22T08:43|The Specials|Ghost Town",
-"t": "2026-11-22T08:43:00+01:00",
-"artist": "The Specials",
-"title": "Ghost Town"
-},
-{
-"id": "2026-11-22T08:40|Joan As Police Woman|Holy City",
-"t": "2026-11-22T08:40:00+01:00",
-"artist": "Joan As Police Woman",
-"title": "Holy City"
 }
 ]
 }
