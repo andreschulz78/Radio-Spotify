@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T08:44:17.062883+01:00",
+"updated": "2026-11-29T08:56:17.063236+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
-"2026-11-29": 29
+"2026-11-29": 31
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3705,6 +3705,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T08:51|Jacob Bellens|Back To You",
+"t": "2026-11-29T08:51:00+01:00",
+"artist": "Jacob Bellens",
+"title": "Back To You"
+},
+{
+"id": "2026-11-29T08:48|The Drums feat. Mareux|It Didn't Matter",
+"t": "2026-11-29T08:48:00+01:00",
+"artist": "The Drums feat. Mareux",
+"title": "It Didn't Matter"
+},
+{
+"id": "2026-11-29T08:44|Kelela|the bridge (feat. PinkPantheress)",
+"t": "2026-11-29T08:44:00+01:00",
+"artist": "Kelela",
+"title": "the bridge (feat. PinkPantheress)"
+},
+{
+"id": "2026-11-29T08:41|Inxs|Mystify",
+"t": "2026-11-29T08:41:00+01:00",
+"artist": "Inxs",
+"title": "Mystify"
+},
 {
 "id": "2026-11-29T08:32|Balu Brigada|Backseat (Edit)",
 "t": "2026-11-29T08:32:00+01:00",
@@ -9152,18 +9176,6 @@
 "t": "2026-11-22T08:57:00+01:00",
 "artist": "Tracy Chapman",
 "title": "Fast Car"
-},
-{
-"id": "2026-11-22T08:52|Baxter Dury|Mr W4",
-"t": "2026-11-22T08:52:00+01:00",
-"artist": "Baxter Dury",
-"title": "Mr W4"
-},
-{
-"id": "2026-11-22T08:47|SOFY|50/50",
-"t": "2026-11-22T08:47:00+01:00",
-"artist": "SOFY",
-"title": "50/50"
 }
 ]
 }
