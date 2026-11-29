@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-29T06:56:17.059552+01:00",
+"updated": "2026-11-29T07:08:17.059893+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-29T06:52:17.059436+01:00",
+"synced": "2026-11-29T07:08:17.059893+01:00",
 "pruned": "2026-11-29",
 "calls": {
 "2026-11-22": 104,
@@ -13,12 +13,20 @@
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
-"2026-11-29": 10
+"2026-11-29": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlHtIcX7hPtpm/zWJaixnuk/Ou1p4c",
+"snapshot": "AAAlH/nSHafBoAIN8ECt7mYGMqpi5UyH",
 "playlist": [
+[
+"2026-11-29T06:56|Christan Löffler feat. Mohna|Haul",
+"spotify:track:3sAatKUX1OkCIAkopdMRTU"
+],
+[
+"2026-11-29T06:50|George Harrison|My Sweet Lord",
+"spotify:track:0KZodeWxqxd88F9wY1cqgs"
+],
 [
 "2026-11-29T06:46|Gotye feat. Kimbra|Somebody That I Used To Know",
 "spotify:track:0agQ9vIV7NP4dntGKLcCXO"
@@ -3641,6 +3649,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T06:56|Christan Löffler feat. Mohna|Haul",
+"t": "2026-11-29T06:56:00+01:00",
+"artist": "Christan Löffler feat. Mohna",
+"title": "Haul"
+},
 {
 "id": "2026-11-29T06:50|George Harrison|My Sweet Lord",
 "t": "2026-11-29T06:50:00+01:00",
@@ -9100,12 +9114,6 @@
 "t": "2026-11-22T07:12:00+01:00",
 "artist": "Keshavara",
 "title": "Oracular"
-},
-{
-"id": "2026-11-22T07:04|Will Butler|Anna",
-"t": "2026-11-22T07:04:00+01:00",
-"artist": "Will Butler",
-"title": "Anna"
 }
 ]
 }
