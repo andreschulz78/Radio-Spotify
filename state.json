@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-29T07:20:17.060230+01:00",
+"updated": "2026-11-29T07:32:17.060592+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-29T07:08:17.059893+01:00",
+"synced": "2026-11-29T07:24:17.060343+01:00",
 "pruned": "2026-11-29",
 "calls": {
 "2026-11-22": 104,
@@ -13,12 +13,24 @@
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
-"2026-11-29": 15
+"2026-11-29": 16
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlH/nSHafBoAIN8ECt7mYGMqpi5UyH",
+"snapshot": "AAAlIKngmOd85QkB2kVFzLdJ1iILMnjm",
 "playlist": [
+[
+"2026-11-29T07:15|Jordan Rakei|Enemies",
+"spotify:track:0X9GwAax0c0HPe3iIoDVW6"
+],
+[
+"2026-11-29T07:11|Bran Van 3000 feat. Curtis Mayfield|Astounded",
+"spotify:track:1sn72oC5S4h7TOBOrd7WNR"
+],
+[
+"2026-11-29T07:04|Getdown Services|Drifting Away",
+"spotify:track:57ocUXtADMZ2kiPYNv0M38"
+],
 [
 "2026-11-29T06:56|Christan Löffler feat. Mohna|Haul",
 "spotify:track:3sAatKUX1OkCIAkopdMRTU"
@@ -3649,6 +3661,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T07:25|Wallners|Movie Stars",
+"t": "2026-11-29T07:25:00+01:00",
+"artist": "Wallners",
+"title": "Movie Stars"
+},
+{
+"id": "2026-11-29T07:18|U2|Magnificent",
+"t": "2026-11-29T07:18:00+01:00",
+"artist": "U2",
+"title": "Magnificent"
+},
 {
 "id": "2026-11-29T07:15|Jordan Rakei|Enemies",
 "t": "2026-11-29T07:15:00+01:00",
@@ -9108,12 +9132,6 @@
 "t": "2026-11-22T07:35:00+01:00",
 "artist": "Radiohead",
 "title": "Creep"
-},
-{
-"id": "2026-11-22T07:26|The Drums feat. Mareux|It Didn't Matter",
-"t": "2026-11-22T07:26:00+01:00",
-"artist": "The Drums feat. Mareux",
-"title": "It Didn't Matter"
 }
 ]
 }
