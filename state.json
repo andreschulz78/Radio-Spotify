@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-29T09:56:17.065152+01:00",
+"updated": "2026-11-29T12:47:17.891275+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-29T09:48:17.064897+01:00",
+"synced": "2026-11-29T12:47:17.891275+01:00",
 "pruned": "2026-11-29",
 "calls": {
 "2026-11-22": 104,
@@ -13,12 +13,80 @@
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
-"2026-11-29": 40
+"2026-11-29": 44
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlLDf5yuUK5PVgS9G9U85gfROzBZgA",
+"snapshot": "AAAlLV21O6LJ7zcNk5vQk89AluYroMbt",
 "playlist": [
+[
+"2026-11-29T11:50|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
+],
+[
+"2026-11-29T11:46|The Temper Trap|Sweet Disposition",
+"spotify:track:6i1KqEQPnB3qoXUTWY6GeN"
+],
+[
+"2026-11-29T11:37|Matilda Mann|Just Because",
+"spotify:track:6h6WgFMpWYbqekmeaXuaRl"
+],
+[
+"2026-11-29T11:32|Jamie T|Tallahassee",
+"spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
+],
+[
+"2026-11-29T11:27|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
+"spotify:track:5l4Gq3UC0dHKSExIf5xD9N"
+],
+[
+"2026-11-29T11:15|54 Ultra|Tell Me",
+"spotify:track:6iXIvHGsLMJ89TuW1S9E3C"
+],
+[
+"2026-11-29T11:07|Jungle|The Wave",
+"spotify:track:6Ln44Up5lBxNgCsaLoXY6W"
+],
+[
+"2026-11-29T11:05|Rare Earth|Get Ready",
+"spotify:track:6pN3ra1mEPtjFsdCvDDHW3"
+],
+[
+"2026-11-29T10:52|Tom Misch|Slow Tonight",
+"spotify:track:7cpoZVJlz9euhcgUfQBMRL"
+],
+[
+"2026-11-29T10:50|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-11-29T10:41|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
+],
+[
+"2026-11-29T10:28|Blood Orange feat. Caroline Polachek, Lorde, and Mustafa|Mind Loaded (Edit)",
+"spotify:track:4gVsKMMK0f8dweHL7Vm9HC"
+],
+[
+"2026-11-29T10:25|Black Marble|Jim Carol New Year",
+"spotify:track:3UhXNJjt6Y0sNCEwwhoJnT"
+],
+[
+"2026-11-29T10:15|Bryan Ferry|Reason Or Rhyme (Babylon Berlin Version)",
+"spotify:track:5PoB7munnzbE1Bt5wEfFiu"
+],
+[
+"2026-11-29T10:08|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
+[
+"2026-11-29T10:05|Zaho de Sagazan|Modern Love",
+"spotify:track:61rputyFcUsC1ldct1OKRr"
+],
+[
+"2026-11-29T09:50|Jamiroquai|Shake It On",
+"spotify:track:4bL5GNTF2zw5WyEle7irMf"
+],
 [
 "2026-11-29T09:41|Nick Cave & The Bad Seeds|Wild God (Radio Edit)",
 "spotify:track:6d2JJCLcg02uteyuvFVmCq"
@@ -3745,6 +3813,126 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T11:56|Current Swell|Christmas Alone",
+"t": "2026-11-29T11:56:00+01:00",
+"artist": "Current Swell",
+"title": "Christmas Alone"
+},
+{
+"id": "2026-11-29T11:50|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"t": "2026-11-29T11:50:00+01:00",
+"artist": "Meshell Ndegeocello feat. Cat Power",
+"title": "Don’t You Want Me"
+},
+{
+"id": "2026-11-29T11:46|The Temper Trap|Sweet Disposition",
+"t": "2026-11-29T11:46:00+01:00",
+"artist": "The Temper Trap",
+"title": "Sweet Disposition"
+},
+{
+"id": "2026-11-29T11:37|Matilda Mann|Just Because",
+"t": "2026-11-29T11:37:00+01:00",
+"artist": "Matilda Mann",
+"title": "Just Because"
+},
+{
+"id": "2026-11-29T11:32|Jamie T|Tallahassee",
+"t": "2026-11-29T11:32:00+01:00",
+"artist": "Jamie T",
+"title": "Tallahassee"
+},
+{
+"id": "2026-11-29T11:27|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
+"t": "2026-11-29T11:27:00+01:00",
+"artist": "Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar",
+"title": "Orange County"
+},
+{
+"id": "2026-11-29T11:15|54 Ultra|Tell Me",
+"t": "2026-11-29T11:15:00+01:00",
+"artist": "54 Ultra",
+"title": "Tell Me"
+},
+{
+"id": "2026-11-29T11:07|Jungle|The Wave",
+"t": "2026-11-29T11:07:00+01:00",
+"artist": "Jungle",
+"title": "The Wave"
+},
+{
+"id": "2026-11-29T11:05|Rare Earth|Get Ready",
+"t": "2026-11-29T11:05:00+01:00",
+"artist": "Rare Earth",
+"title": "Get Ready"
+},
+{
+"id": "2026-11-29T10:56|Laura Marling|Wild Fire",
+"t": "2026-11-29T10:56:00+01:00",
+"artist": "Laura Marling",
+"title": "Wild Fire"
+},
+{
+"id": "2026-11-29T10:52|Tom Misch|Slow Tonight",
+"t": "2026-11-29T10:52:00+01:00",
+"artist": "Tom Misch",
+"title": "Slow Tonight"
+},
+{
+"id": "2026-11-29T10:50|Bonaparte|KiOSKO",
+"t": "2026-11-29T10:50:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
+{
+"id": "2026-11-29T10:41|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"t": "2026-11-29T10:41:00+01:00",
+"artist": "Sassy 009 feat. Blood Orange",
+"title": "Tell Me (Jam City Remix) (Edit)"
+},
+{
+"id": "2026-11-29T10:33|The Clash|The Magnificent Seven",
+"t": "2026-11-29T10:33:00+01:00",
+"artist": "The Clash",
+"title": "The Magnificent Seven"
+},
+{
+"id": "2026-11-29T10:28|Blood Orange feat. Caroline Polachek, Lorde, and Mustafa|Mind Loaded (Edit)",
+"t": "2026-11-29T10:28:00+01:00",
+"artist": "Blood Orange feat. Caroline Polachek, Lorde, and Mustafa",
+"title": "Mind Loaded (Edit)"
+},
+{
+"id": "2026-11-29T10:25|Black Marble|Jim Carol New Year",
+"t": "2026-11-29T10:25:00+01:00",
+"artist": "Black Marble",
+"title": "Jim Carol New Year"
+},
+{
+"id": "2026-11-29T10:15|Bryan Ferry|Reason Or Rhyme (Babylon Berlin Version)",
+"t": "2026-11-29T10:15:00+01:00",
+"artist": "Bryan Ferry",
+"title": "Reason Or Rhyme (Babylon Berlin Version)"
+},
+{
+"id": "2026-11-29T10:08|Ayele|Fractured (Radio Edit)",
+"t": "2026-11-29T10:08:00+01:00",
+"artist": "Ayele",
+"title": "Fractured (Radio Edit)"
+},
+{
+"id": "2026-11-29T10:05|Zaho de Sagazan|Modern Love",
+"t": "2026-11-29T10:05:00+01:00",
+"artist": "Zaho de Sagazan",
+"title": "Modern Love"
+},
+{
+"id": "2026-11-29T09:56|Element Of Crime|Am Ende denk ich immer nur an Dich",
+"t": "2026-11-29T09:56:00+01:00",
+"artist": "Element Of Crime",
+"title": "Am Ende denk ich immer nur an Dich"
+},
 {
 "id": "2026-11-29T09:50|Jamiroquai|Shake It On",
 "t": "2026-11-29T09:50:00+01:00",
@@ -9060,150 +9248,6 @@
 "t": "2026-11-22T12:51:00+01:00",
 "artist": "Meshell Ndegeocello feat. Cat Power",
 "title": "Don’t You Want Me"
-},
-{
-"id": "2026-11-22T12:40|The Shins|Dead Alive",
-"t": "2026-11-22T12:40:00+01:00",
-"artist": "The Shins",
-"title": "Dead Alive"
-},
-{
-"id": "2026-11-22T12:32|Chinese American Bear|Dance Dance Dance (Edit)",
-"t": "2026-11-22T12:32:00+01:00",
-"artist": "Chinese American Bear",
-"title": "Dance Dance Dance (Edit)"
-},
-{
-"id": "2026-11-22T12:23|Johnny Marr|Lightning People",
-"t": "2026-11-22T12:23:00+01:00",
-"artist": "Johnny Marr",
-"title": "Lightning People"
-},
-{
-"id": "2026-11-22T12:12|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-11-22T12:12:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
-},
-{
-"id": "2026-11-22T12:05|The Charlatans|The Only One I Know",
-"t": "2026-11-22T12:05:00+01:00",
-"artist": "The Charlatans",
-"title": "The Only One I Know"
-},
-{
-"id": "2026-11-22T11:56|Blur|Fool's Day",
-"t": "2026-11-22T11:56:00+01:00",
-"artist": "Blur",
-"title": "Fool's Day"
-},
-{
-"id": "2026-11-22T11:52|Natalie Bergmann|White Oak (Kosta G. Remix)",
-"t": "2026-11-22T11:52:00+01:00",
-"artist": "Natalie Bergmann",
-"title": "White Oak (Kosta G. Remix)"
-},
-{
-"id": "2026-11-22T11:49|Andrew Collberg|Hi Hopes (Edit)",
-"t": "2026-11-22T11:49:00+01:00",
-"artist": "Andrew Collberg",
-"title": "Hi Hopes (Edit)"
-},
-{
-"id": "2026-11-22T11:44|Faithless|Bombs",
-"t": "2026-11-22T11:44:00+01:00",
-"artist": "Faithless",
-"title": "Bombs"
-},
-{
-"id": "2026-11-22T11:35|Jamiroquai|Falling",
-"t": "2026-11-22T11:35:00+01:00",
-"artist": "Jamiroquai",
-"title": "Falling"
-},
-{
-"id": "2026-11-22T11:31|The Avalanches feat. Karen O|Blue Shadows",
-"t": "2026-11-22T11:31:00+01:00",
-"artist": "The Avalanches feat. Karen O",
-"title": "Blue Shadows"
-},
-{
-"id": "2026-11-22T11:25|Tindersticks|You'll Have To Scream Louder (Radio Edit)",
-"t": "2026-11-22T11:25:00+01:00",
-"artist": "Tindersticks",
-"title": "You'll Have To Scream Louder (Radio Edit)"
-},
-{
-"id": "2026-11-22T11:15|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
-"t": "2026-11-22T11:15:00+01:00",
-"artist": "INNENRÄUME",
-"title": "Zwischen den Spuren (Radio Edit)"
-},
-{
-"id": "2026-11-22T11:07|Ayele|Fractured (Radio Edit)",
-"t": "2026-11-22T11:07:00+01:00",
-"artist": "Ayele",
-"title": "Fractured (Radio Edit)"
-},
-{
-"id": "2026-11-22T11:04|The Notwist|Pilot",
-"t": "2026-11-22T11:04:00+01:00",
-"artist": "The Notwist",
-"title": "Pilot"
-},
-{
-"id": "2026-11-22T10:58|Everything But The Girl|Young and Dumb",
-"t": "2026-11-22T10:58:00+01:00",
-"artist": "Everything But The Girl",
-"title": "Young and Dumb"
-},
-{
-"id": "2026-11-22T10:55|Linka Moja|Men R Dogs",
-"t": "2026-11-22T10:55:00+01:00",
-"artist": "Linka Moja",
-"title": "Men R Dogs"
-},
-{
-"id": "2026-11-22T10:51|David Bowie|Everyone Says 'Hi'",
-"t": "2026-11-22T10:51:00+01:00",
-"artist": "David Bowie",
-"title": "Everyone Says 'Hi'"
-},
-{
-"id": "2026-11-22T10:42|Alice Boman|Don't Forget About Me",
-"t": "2026-11-22T10:42:00+01:00",
-"artist": "Alice Boman",
-"title": "Don't Forget About Me"
-},
-{
-"id": "2026-11-22T10:31|Tikhet|Burndowner",
-"t": "2026-11-22T10:31:00+01:00",
-"artist": "Tikhet",
-"title": "Burndowner"
-},
-{
-"id": "2026-11-22T10:26|Travis|Driftwood",
-"t": "2026-11-22T10:26:00+01:00",
-"artist": "Travis",
-"title": "Driftwood"
-},
-{
-"id": "2026-11-22T10:16|Jordan Rakei|Enemies",
-"t": "2026-11-22T10:16:00+01:00",
-"artist": "Jordan Rakei",
-"title": "Enemies"
-},
-{
-"id": "2026-11-22T10:08|Mia.|Tanz der Moleküle",
-"t": "2026-11-22T10:08:00+01:00",
-"artist": "Mia.",
-"title": "Tanz der Moleküle"
-},
-{
-"id": "2026-11-22T10:04|Boy Harsher|Fate",
-"t": "2026-11-22T10:04:00+01:00",
-"artist": "Boy Harsher",
-"title": "Fate"
 }
 ]
 }
