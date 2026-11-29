@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-29T08:20:17.062106+01:00",
+"updated": "2026-11-29T08:32:17.062495+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-29T08:12:17.061855+01:00",
+"synced": "2026-11-29T08:28:17.062368+01:00",
 "pruned": "2026-11-29",
 "calls": {
 "2026-11-22": 104,
@@ -13,12 +13,20 @@
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
-"2026-11-29": 25
+"2026-11-29": 27
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlJRGiTvRbhZHJP/mup+BROvTiJGzv",
+"snapshot": "AAAlJyvpQhjUR6R6PQ7nmJUPVNJqNb/t",
 "playlist": [
+[
+"2026-11-29T08:20|1-800 Girls feat. Art School Girlfriend|sometimes",
+"spotify:track:4akb3UnPEbDpUBc8JdQ5ED"
+],
+[
+"2026-11-29T08:08|Hot Chip|Random Violence (Radio Edit)",
+"spotify:track:0T3vTM8KUAwGMukdAhNVj2"
+],
 [
 "2026-11-29T08:05|The Beach Boys|Wouldn't it be nice",
 "spotify:track:4IHc6SzGPnzSPuHVEPzpJc"
@@ -3584,10 +3592,6 @@
 "spotify:track:7klqcPyFmka0E9aqTsul7t"
 ],
 [
-"2026-11-22T08:28|Subshine|Florence",
-"spotify:track:2gUOE7GClaojcXkIm07Smz"
-],
-[
 "2026-11-22T08:24|Queen Ifrica|Four Women",
 "spotify:track:0WuB6TSG14f1mlwxVoYKfn"
 ],
@@ -3693,6 +3697,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T08:25|Youssou N'Dour & Neneh Cherry|7 Seconds",
+"t": "2026-11-29T08:25:00+01:00",
+"artist": "Youssou N'Dour & Neneh Cherry",
+"title": "7 Seconds"
+},
+{
+"id": "2026-11-29T08:20|1-800 Girls feat. Art School Girlfriend|sometimes",
+"t": "2026-11-29T08:20:00+01:00",
+"artist": "1-800 Girls feat. Art School Girlfriend",
+"title": "sometimes"
+},
 {
 "id": "2026-11-29T08:08|Hot Chip|Random Violence (Radio Edit)",
 "t": "2026-11-29T08:08:00+01:00",
@@ -9146,24 +9162,6 @@
 "t": "2026-11-22T08:40:00+01:00",
 "artist": "Joan As Police Woman",
 "title": "Holy City"
-},
-{
-"id": "2026-11-22T08:32|Oliver Koletzki|Heart On Hold",
-"t": "2026-11-22T08:32:00+01:00",
-"artist": "Oliver Koletzki",
-"title": "Heart On Hold"
-},
-{
-"id": "2026-11-22T08:28|Subshine|Florence",
-"t": "2026-11-22T08:28:00+01:00",
-"artist": "Subshine",
-"title": "Florence"
-},
-{
-"id": "2026-11-22T08:24|Queen Ifrica|Four Women",
-"t": "2026-11-22T08:24:00+01:00",
-"artist": "Queen Ifrica",
-"title": "Four Women"
 }
 ]
 }
