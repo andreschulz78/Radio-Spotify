@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T13:47:17.893086+01:00",
+"updated": "2026-11-29T13:59:17.893436+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9212,12 +9212,6 @@
 "t": "2026-11-23T05:03:00+01:00",
 "artist": "Milan Ring",
 "title": "Leo"
-},
-{
-"id": "2026-11-22T13:52|Suzanne Vega|Witch",
-"t": "2026-11-22T13:52:00+01:00",
-"artist": "Suzanne Vega",
-"title": "Witch"
 }
 ]
 }
