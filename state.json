@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-29T06:44:17.059141+01:00",
+"updated": "2026-11-29T06:56:17.059552+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-29T06:36:17.058920+01:00",
+"synced": "2026-11-29T06:52:17.059436+01:00",
 "pruned": "2026-11-29",
 "calls": {
 "2026-11-22": 104,
@@ -13,12 +13,24 @@
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
-"2026-11-29": 9
+"2026-11-29": 10
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlHZ09GoxkD3FdSHOAjWLzyXIHdjtK",
+"snapshot": "AAAlHtIcX7hPtpm/zWJaixnuk/Ou1p4c",
 "playlist": [
+[
+"2026-11-29T06:46|Gotye feat. Kimbra|Somebody That I Used To Know",
+"spotify:track:0agQ9vIV7NP4dntGKLcCXO"
+],
+[
+"2026-11-29T06:41|UFOs|UFO (Radio Edit)",
+"spotify:track:7pA7CZIJUpcD5X0QpLlESx"
+],
+[
+"2026-11-29T06:38|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
+"spotify:track:6QTVocXJIT6QomBx2QuBBm"
+],
 [
 "2026-11-29T06:33|Yard Act|You're Gonna Need A Little Music",
 "spotify:track:43KS2LpjMVkvJdprLaoQxQ"
@@ -3629,6 +3641,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-29T06:50|George Harrison|My Sweet Lord",
+"t": "2026-11-29T06:50:00+01:00",
+"artist": "George Harrison",
+"title": "My Sweet Lord"
+},
+{
+"id": "2026-11-29T06:46|Gotye feat. Kimbra|Somebody That I Used To Know",
+"t": "2026-11-29T06:46:00+01:00",
+"artist": "Gotye feat. Kimbra",
+"title": "Somebody That I Used To Know"
+},
+{
+"id": "2026-11-29T06:41|UFOs|UFO (Radio Edit)",
+"t": "2026-11-29T06:41:00+01:00",
+"artist": "UFOs",
+"title": "UFO (Radio Edit)"
+},
+{
+"id": "2026-11-29T06:38|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
+"t": "2026-11-29T06:38:00+01:00",
+"artist": "Ane Brun feat. Röyksopp",
+"title": "Eat The Fruit (Radio Edit)"
+},
 {
 "id": "2026-11-29T06:33|Yard Act|You're Gonna Need A Little Music",
 "t": "2026-11-29T06:33:00+01:00",
@@ -9070,30 +9106,6 @@
 "t": "2026-11-22T07:04:00+01:00",
 "artist": "Will Butler",
 "title": "Anna"
-},
-{
-"id": "2026-11-22T06:56|Langoth|Grounding",
-"t": "2026-11-22T06:56:00+01:00",
-"artist": "Langoth",
-"title": "Grounding"
-},
-{
-"id": "2026-11-22T06:53|Alewya|Maktoub",
-"t": "2026-11-22T06:53:00+01:00",
-"artist": "Alewya",
-"title": "Maktoub"
-},
-{
-"id": "2026-11-22T06:49|Eskobar|On the ground",
-"t": "2026-11-22T06:49:00+01:00",
-"artist": "Eskobar",
-"title": "On the ground"
-},
-{
-"id": "2026-11-22T06:45|Kenny Dope feat. Róisín Murphy|Born Under Punches (The Heat Goes On)",
-"t": "2026-11-22T06:45:00+01:00",
-"artist": "Kenny Dope feat. Róisín Murphy",
-"title": "Born Under Punches (The Heat Goes On)"
 }
 ]
 }
