@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T18:35:52.953584+01:00",
+"updated": "2026-11-30T18:47:52.953987+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T18:31:52.953417+01:00",
+"synced": "2026-11-30T18:47:52.953987+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,24 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 131
+"2026-11-30": 134
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlemExlF3yUyAU9FxSo11U3OaMBs44",
+"snapshot": "AAAle4imGDwskAmVd75J+P/ecWaadEGA",
 "playlist": [
+[
+"2026-11-30T18:43|Uffie & Feadz|Pop The Glock",
+"spotify:track:6AAHR0dF3PJK0z2Iwfk184"
+],
+[
+"2026-11-30T18:37|Mk.gee|Alesis",
+"spotify:track:1fAaC0BVOACO5hmyiwIqAG"
+],
+[
+"2026-11-30T18:34|Deki Alem|Mr Man",
+"spotify:track:37zztHh0JkdPuOYGzkLYKo"
+],
 [
 "2026-11-30T18:25|Villagers|Mountain Out Of A Molehill",
 "spotify:track:6XiREk9KhKOGI2iRS6ltAb"
@@ -4065,6 +4077,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T18:43|Uffie & Feadz|Pop The Glock",
+"t": "2026-11-30T18:43:00+01:00",
+"artist": "Uffie & Feadz",
+"title": "Pop The Glock"
+},
+{
+"id": "2026-11-30T18:37|Mk.gee|Alesis",
+"t": "2026-11-30T18:37:00+01:00",
+"artist": "Mk.gee",
+"title": "Alesis"
+},
+{
+"id": "2026-11-30T18:34|Deki Alem|Mr Man",
+"t": "2026-11-30T18:34:00+01:00",
+"artist": "Deki Alem",
+"title": "Mr Man"
+},
 {
 "id": "2026-11-30T18:25|Villagers|Mountain Out Of A Molehill",
 "t": "2026-11-30T18:25:00+01:00",
@@ -9464,24 +9494,6 @@
 "t": "2026-11-23T18:49:00+01:00",
 "artist": "Benjamin Clementine",
 "title": "In Fact You Know You Gotto Go"
-},
-{
-"id": "2026-11-23T18:46|Nightcrawlers|Push The Feeling On",
-"t": "2026-11-23T18:46:00+01:00",
-"artist": "Nightcrawlers",
-"title": "Push The Feeling On"
-},
-{
-"id": "2026-11-23T18:42|Delays|Hey Girl",
-"t": "2026-11-23T18:42:00+01:00",
-"artist": "Delays",
-"title": "Hey Girl"
-},
-{
-"id": "2026-11-23T18:36|Kaeto|Distance",
-"t": "2026-11-23T18:36:00+01:00",
-"artist": "Kaeto",
-"title": "Distance"
 }
 ]
 }
