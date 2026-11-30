@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T18:23:52.953170+01:00",
+"updated": "2026-11-30T18:35:52.953584+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T18:15:52.952963+01:00",
+"synced": "2026-11-30T18:31:52.953417+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,24 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 129
+"2026-11-30": 131
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAleQI1qGJsgiJE3kJpxuw1nALjy7TG",
+"snapshot": "AAAlemExlF3yUyAU9FxSo11U3OaMBs44",
 "playlist": [
+[
+"2026-11-30T18:25|Villagers|Mountain Out Of A Molehill",
+"spotify:track:6XiREk9KhKOGI2iRS6ltAb"
+],
+[
+"2026-11-30T18:20|Jamie T|Tallahassee",
+"spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
+],
+[
+"2026-11-30T18:18|Junior Varsity|Bass Drum",
+"spotify:track:1OiErAa7qNhNubMkvfFpAZ"
+],
 [
 "2026-11-30T18:08|Kelela|the bridge (feat. PinkPantheress)",
 "spotify:track:4Og22Djtd18AVqNgijpLsX"
@@ -4053,6 +4065,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T18:25|Villagers|Mountain Out Of A Molehill",
+"t": "2026-11-30T18:25:00+01:00",
+"artist": "Villagers",
+"title": "Mountain Out Of A Molehill"
+},
+{
+"id": "2026-11-30T18:20|Jamie T|Tallahassee",
+"t": "2026-11-30T18:20:00+01:00",
+"artist": "Jamie T",
+"title": "Tallahassee"
+},
+{
+"id": "2026-11-30T18:18|Junior Varsity|Bass Drum",
+"t": "2026-11-30T18:18:00+01:00",
+"artist": "Junior Varsity",
+"title": "Bass Drum"
+},
 {
 "id": "2026-11-30T18:08|Kelela|the bridge (feat. PinkPantheress)",
 "t": "2026-11-30T18:08:00+01:00",
@@ -9452,18 +9482,6 @@
 "t": "2026-11-23T18:36:00+01:00",
 "artist": "Kaeto",
 "title": "Distance"
-},
-{
-"id": "2026-11-23T18:33|Christine And The Queens feat. Dam-Funk|Damn, dis-moi",
-"t": "2026-11-23T18:33:00+01:00",
-"artist": "Christine And The Queens feat. Dam-Funk",
-"title": "Damn, dis-moi"
-},
-{
-"id": "2026-11-23T18:26|Ásgeir|Against The Current",
-"t": "2026-11-23T18:26:00+01:00",
-"artist": "Ásgeir",
-"title": "Against The Current"
 }
 ]
 }
