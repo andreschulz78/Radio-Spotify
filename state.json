@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T13:35:52.943795+01:00",
+"updated": "2026-11-30T13:47:52.944145+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T13:27:52.943589+01:00",
+"synced": "2026-11-30T13:43:52.944045+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,28 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 76
+"2026-11-30": 81
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlXq02WtWLTCbWEofgDXDKilR5013A",
+"snapshot": "AAAlYmy8BTpD/eB7sRXNSojQ61gC1892",
 "playlist": [
+[
+"2026-11-30T13:35|Jack Johnson & Lee \"Scratch\" Perry|Traffic In The Sky (Lee Scratch Perry Dub)",
+"spotify:track:2WKV1J1ny7g0papXOVRBLR"
+],
+[
+"2026-11-30T13:32|Donkey Kid|Goldmine",
+"spotify:track:69FHTmDAbvdCOlRqV49R3L"
+],
+[
+"2026-11-30T13:27|Cupidon feat. Milaa|Feel It",
+"spotify:track:5qKEArG4jwMAYTAsuG4rpH"
+],
+[
+"2026-11-30T13:23|Lightning Seeds|Pure",
+"spotify:track:0a82sKc2ZEDcvvl8aekakp"
+],
 [
 "2026-11-30T13:19|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
 "spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
@@ -156,8 +172,16 @@
 "spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
 ],
 [
+"2026-11-30T10:19|Damien Jurado|Silver Timothy",
+"spotify:track:46iw6SS724kQx9ejQxzfqu"
+],
+[
 "2026-11-30T10:09|Planningtorock feat. Romy|The One",
 "spotify:track:5MkC4l5EgOeLTd0CNb7IJz"
+],
+[
+"2026-11-30T10:06|Cassia|Everyone, Outside",
+"spotify:track:1KQSnLBHhPamnUWItgANPC"
 ],
 [
 "2026-11-30T09:58|Bonobo|Shokoufeh",
@@ -202,6 +226,10 @@
 [
 "2026-11-30T08:52|EELS|Congratulations To Me",
 "spotify:track:0PsZbSqZk6s6bEw5Ff3xrS"
+],
+[
+"2026-11-30T08:48|Aretha Franklin|A Rose Is Still A Rose",
+"spotify:track:3pi27Gt4NetgWmEMFOCjBQ"
 ],
 [
 "2026-11-30T08:44|SOFY|50/50",
@@ -3849,6 +3877,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T13:42|Lola Young|Don't Hate Me",
+"t": "2026-11-30T13:42:00+01:00",
+"artist": "Lola Young",
+"title": "Don't Hate Me"
+},
+{
+"id": "2026-11-30T13:38|Hannah Jadagu|My Love",
+"t": "2026-11-30T13:38:00+01:00",
+"artist": "Hannah Jadagu",
+"title": "My Love"
+},
+{
+"id": "2026-11-30T13:35|Jack Johnson & Lee \"Scratch\" Perry|Traffic In The Sky (Lee Scratch Perry Dub)",
+"t": "2026-11-30T13:35:00+01:00",
+"artist": "Jack Johnson & Lee \"Scratch\" Perry",
+"title": "Traffic In The Sky (Lee Scratch Perry Dub)"
+},
 {
 "id": "2026-11-30T13:32|Donkey Kid|Goldmine",
 "t": "2026-11-30T13:32:00+01:00",
@@ -9242,18 +9288,6 @@
 "t": "2026-11-23T13:50:00+01:00",
 "artist": "Sylvan Esso",
 "title": "Right to Left"
-},
-{
-"id": "2026-11-23T13:45|Neneh Cherry|I've Got You Under My Skin",
-"t": "2026-11-23T13:45:00+01:00",
-"artist": "Neneh Cherry",
-"title": "I've Got You Under My Skin"
-},
-{
-"id": "2026-11-23T13:41|Boards Of Canada|Prophecy At 1420 MHz (Edit)",
-"t": "2026-11-23T13:41:00+01:00",
-"artist": "Boards Of Canada",
-"title": "Prophecy At 1420 MHz (Edit)"
 }
 ]
 }
