@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T07:21:57.394043+01:00",
+"updated": "2026-11-30T07:33:57.394348+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3629,6 +3629,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T07:25|Fantastic Negrito|The Duffler",
+"t": "2026-11-30T07:25:00+01:00",
+"artist": "Fantastic Negrito",
+"title": "The Duffler"
+},
 {
 "id": "2026-11-30T07:16|Fontaines D.C.|Marianne",
 "t": "2026-11-30T07:16:00+01:00",
@@ -9016,18 +9022,6 @@
 "t": "2026-11-23T07:48:00+01:00",
 "artist": "Meshell Ndegeocello feat. Cat Power",
 "title": "Don’t You Want Me"
-},
-{
-"id": "2026-11-23T07:33|Metronomy|Everything Goes My Way",
-"t": "2026-11-23T07:33:00+01:00",
-"artist": "Metronomy",
-"title": "Everything Goes My Way"
-},
-{
-"id": "2026-11-23T07:25|Eilis Frawley|Taken, Never Erased",
-"t": "2026-11-23T07:25:00+01:00",
-"artist": "Eilis Frawley",
-"title": "Taken, Never Erased"
 }
 ]
 }
