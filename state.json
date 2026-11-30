@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T15:11:52.946849+01:00",
+"updated": "2026-11-30T15:23:52.947210+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T15:03:52.946631+01:00",
+"synced": "2026-11-30T15:19:52.947119+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,24 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 95
+"2026-11-30": 99
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlaIJJ0Ir5pGjbe/FQ4lm+KSHjUNz4",
+"snapshot": "AAAlacJ6JXTp/GoaamCtddsf0W8jfggx",
 "playlist": [
+[
+"2026-11-30T15:10|54 Ultra|Tell Me",
+"spotify:track:6iXIvHGsLMJ89TuW1S9E3C"
+],
+[
+"2026-11-30T15:08|Paul Kalkbrenner & Stromae|Que Ce Soit Clair",
+"spotify:track:6eDKyG6jvCXaTyTdFOh9wA"
+],
+[
+"2026-11-30T15:05|Ramones|Blitzkrieg Bop",
+"spotify:track:5FyvvHru53KN5mczZuO9hg"
+],
 [
 "2026-11-30T14:56|Zoot Woman|Living In A Magazine",
 "spotify:track:76eVspj1aw8A1BCYWEgDLe"
@@ -3945,6 +3957,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T15:14|Paul Weller|Wild Wood",
+"t": "2026-11-30T15:14:00+01:00",
+"artist": "Paul Weller",
+"title": "Wild Wood"
+},
+{
+"id": "2026-11-30T15:10|54 Ultra|Tell Me",
+"t": "2026-11-30T15:10:00+01:00",
+"artist": "54 Ultra",
+"title": "Tell Me"
+},
+{
+"id": "2026-11-30T15:08|Paul Kalkbrenner & Stromae|Que Ce Soit Clair",
+"t": "2026-11-30T15:08:00+01:00",
+"artist": "Paul Kalkbrenner & Stromae",
+"title": "Que Ce Soit Clair"
+},
 {
 "id": "2026-11-30T15:05|Ramones|Blitzkrieg Bop",
 "t": "2026-11-30T15:05:00+01:00",
@@ -9344,18 +9374,6 @@
 "t": "2026-11-23T15:24:00+01:00",
 "artist": "Diplo feat. Elderbrook & Andhim",
 "title": "One By One (Sofia Kourtesis Remix)"
-},
-{
-"id": "2026-11-23T15:21|Cassia|lovedrunk",
-"t": "2026-11-23T15:21:00+01:00",
-"artist": "Cassia",
-"title": "lovedrunk"
-},
-{
-"id": "2026-11-23T15:17|DJ Koze|Spiralen (Radio Edit)",
-"t": "2026-11-23T15:17:00+01:00",
-"artist": "DJ Koze",
-"title": "Spiralen (Radio Edit)"
 }
 ]
 }
