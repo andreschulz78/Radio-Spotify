@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T07:33:57.394348+01:00",
+"updated": "2026-11-30T07:45:57.394692+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T07:21:57.394043+01:00",
+"synced": "2026-11-30T07:37:57.394457+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,16 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 29
+"2026-11-30": 31
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlTYKI4VTXYvA30U4MA+P0db3m5Qz6",
+"snapshot": "AAAlTrEVUj+ATssywgfwiE2GKn0wUCqp",
 "playlist": [
+[
+"2026-11-30T07:25|Fantastic Negrito|The Duffler",
+"spotify:track:6uAMmbcKykXTDODpYb8VR0"
+],
 [
 "2026-11-30T07:16|Fontaines D.C.|Marianne",
 "spotify:track:69rHKcrQpYGfToPThOV1UB"
@@ -3629,6 +3633,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T07:40|The Liminanas|Calentita",
+"t": "2026-11-30T07:40:00+01:00",
+"artist": "The Liminanas",
+"title": "Calentita"
+},
+{
+"id": "2026-11-30T07:35|Leon Bridges|Talk it over",
+"t": "2026-11-30T07:35:00+01:00",
+"artist": "Leon Bridges",
+"title": "Talk it over"
+},
 {
 "id": "2026-11-30T07:25|Fantastic Negrito|The Duffler",
 "t": "2026-11-30T07:25:00+01:00",
