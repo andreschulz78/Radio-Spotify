@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T06:21:57.392213+01:00",
+"updated": "2026-11-30T06:33:57.392546+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T06:17:57.392069+01:00",
+"synced": "2026-11-30T06:33:57.392546+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,24 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 16
+"2026-11-30": 19
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlRX5vU7rT7XDk2w06SiuVszW9jv/N",
+"snapshot": "AAAlRlbH0hpLNWKAn7IpGw0WWd7GvvIr",
 "playlist": [
+[
+"2026-11-30T06:25|Peki Momés|Ahşap Kutu",
+"spotify:track:0ldb6REGn8guDjkpA21tJx"
+],
+[
+"2026-11-30T06:18|Toots & The Maytals|Broadway Jungle",
+"spotify:track:3ctBUgpSkt6ea4xm5OqoAG"
+],
+[
+"2026-11-30T06:15|Alewya|Cairo FM",
+"spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
 [
 "2026-11-30T06:07|Serebii|Even In The Quiet",
 "spotify:track:5ZIYdecFkCGyT6Tbyk7rAq"
@@ -3593,6 +3605,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T06:25|Peki Momés|Ahşap Kutu",
+"t": "2026-11-30T06:25:00+01:00",
+"artist": "Peki Momés",
+"title": "Ahşap Kutu"
+},
+{
+"id": "2026-11-30T06:18|Toots & The Maytals|Broadway Jungle",
+"t": "2026-11-30T06:18:00+01:00",
+"artist": "Toots & The Maytals",
+"title": "Broadway Jungle"
+},
 {
 "id": "2026-11-30T06:15|Alewya|Cairo FM",
 "t": "2026-11-30T06:15:00+01:00",
@@ -8980,12 +9004,6 @@
 "t": "2026-11-23T06:34:00+01:00",
 "artist": "Tikhet",
 "title": "Burndowner"
-},
-{
-"id": "2026-11-23T06:24|Frokedal|Believe",
-"t": "2026-11-23T06:24:00+01:00",
-"artist": "Frokedal",
-"title": "Believe"
 }
 ]
 }
