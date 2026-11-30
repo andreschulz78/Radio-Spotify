@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T07:09:57.393663+01:00",
+"updated": "2026-11-30T07:21:57.394043+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T07:05:57.393525+01:00",
+"synced": "2026-11-30T07:21:57.394043+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,24 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 26
+"2026-11-30": 29
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlTC/aEmgvm9yOo5FsfikNSFRl1co4",
+"snapshot": "AAAlTYKI4VTXYvA30U4MA+P0db3m5Qz6",
 "playlist": [
+[
+"2026-11-30T07:16|Fontaines D.C.|Marianne",
+"spotify:track:69rHKcrQpYGfToPThOV1UB"
+],
+[
+"2026-11-30T07:12|Jungle Brothers|Because I Got It Like That",
+"spotify:track:0TkoVjZiFfpcthgGhNEqGu"
+],
+[
+"2026-11-30T07:06|Smidley feat. Lucy Dacus|Capstone",
+"spotify:track:0YosJMrYxYQP7mLXfFo0p1"
+],
 [
 "2026-11-30T06:55|Caribou|Odessa",
 "spotify:track:3iwH1DfB0Yq2uKhCv7SMxp"
@@ -3617,6 +3629,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T07:16|Fontaines D.C.|Marianne",
+"t": "2026-11-30T07:16:00+01:00",
+"artist": "Fontaines D.C.",
+"title": "Marianne"
+},
+{
+"id": "2026-11-30T07:12|Jungle Brothers|Because I Got It Like That",
+"t": "2026-11-30T07:12:00+01:00",
+"artist": "Jungle Brothers",
+"title": "Because I Got It Like That"
+},
+{
+"id": "2026-11-30T07:06|Smidley feat. Lucy Dacus|Capstone",
+"t": "2026-11-30T07:06:00+01:00",
+"artist": "Smidley feat. Lucy Dacus",
+"title": "Capstone"
+},
 {
 "id": "2026-11-30T06:55|Caribou|Odessa",
 "t": "2026-11-30T06:55:00+01:00",
@@ -8998,18 +9028,6 @@
 "t": "2026-11-23T07:25:00+01:00",
 "artist": "Eilis Frawley",
 "title": "Taken, Never Erased"
-},
-{
-"id": "2026-11-23T07:17|Fatboy Slim|Sunset (Bird Of Prey)",
-"t": "2026-11-23T07:17:00+01:00",
-"artist": "Fatboy Slim",
-"title": "Sunset (Bird Of Prey)"
-},
-{
-"id": "2026-11-23T07:14|Melanie De Biasio|Gold Junkies",
-"t": "2026-11-23T07:14:00+01:00",
-"artist": "Melanie De Biasio",
-"title": "Gold Junkies"
 }
 ]
 }
