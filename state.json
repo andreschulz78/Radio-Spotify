@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T14:23:52.945201+01:00",
+"updated": "2026-11-30T14:35:52.945574+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T14:15:52.944987+01:00",
+"synced": "2026-11-30T14:31:52.945452+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,28 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 86
+"2026-11-30": 88
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlZJAWkLdriY/n3+/UdYudME8fDjoS",
+"snapshot": "AAAlZQwIDAsESoZW1zq2H7jZt5+KCOuk",
 "playlist": [
+[
+"2026-11-30T14:25|Tom Jones & The Cardigans|Burning Down The House",
+"spotify:track:3v3EGRQ6bywgEaeBRYhpcN"
+],
+[
+"2026-11-30T14:21|Extra Credit|It's Over (Edit)",
+"spotify:track:1RLeNp25m5qaGCtF97p5r1"
+],
+[
+"2026-11-30T14:17|Boards Of Canada|Prophecy At 1420 MHz (Edit)",
+"spotify:track:4gYaI1S9Qug6B96E2HwxeN"
+],
+[
+"2026-11-30T14:14|Elke Brauweiler|Grün und Blau",
+"spotify:track:6vJF8IL8h21w31EgWgjKge"
+],
 [
 "2026-11-30T14:09|The Good, The Bad & The Queen|Herculean",
 "spotify:track:0zYtheRbGX9P8nlE7CH77b"
@@ -3905,6 +3921,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T14:31|Yard Act|Janey Said (Edit)",
+"t": "2026-11-30T14:31:00+01:00",
+"artist": "Yard Act",
+"title": "Janey Said (Edit)"
+},
+{
+"id": "2026-11-30T14:25|Tom Jones & The Cardigans|Burning Down The House",
+"t": "2026-11-30T14:25:00+01:00",
+"artist": "Tom Jones & The Cardigans",
+"title": "Burning Down The House"
+},
+{
+"id": "2026-11-30T14:21|Extra Credit|It's Over (Edit)",
+"t": "2026-11-30T14:21:00+01:00",
+"artist": "Extra Credit",
+"title": "It's Over (Edit)"
+},
 {
 "id": "2026-11-30T14:17|Boards Of Canada|Prophecy At 1420 MHz (Edit)",
 "t": "2026-11-30T14:17:00+01:00",
@@ -9298,24 +9332,6 @@
 "t": "2026-11-23T14:39:00+01:00",
 "artist": "The Flaming Lips",
 "title": "Flowers Of Neptune 6 (Edit)"
-},
-{
-"id": "2026-11-23T14:34|BICEP feat. SOARR|Air (Radio Edit)",
-"t": "2026-11-23T14:34:00+01:00",
-"artist": "BICEP feat. SOARR",
-"title": "Air (Radio Edit)"
-},
-{
-"id": "2026-11-23T14:30|Keshavara|Moondram Sevi",
-"t": "2026-11-23T14:30:00+01:00",
-"artist": "Keshavara",
-"title": "Moondram Sevi"
-},
-{
-"id": "2026-11-23T14:25|Black Marble|Jim Carol New Year",
-"t": "2026-11-23T14:25:00+01:00",
-"artist": "Black Marble",
-"title": "Jim Carol New Year"
 }
 ]
 }
