@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T16:35:52.949798+01:00",
+"updated": "2026-11-30T16:47:52.950137+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T16:23:52.949381+01:00",
+"synced": "2026-11-30T16:39:52.949873+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,16 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 106
+"2026-11-30": 110
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlbf+bFiXgt6qH5To7y4Z49L9qC1JC",
+"snapshot": "AAAlbsmjCri9RWihu6+onkFpmG5o/Lkj",
 "playlist": [
+[
+"2026-11-30T16:24|Poliça|Carlines",
+"spotify:track:3yuU8d8ckQ1SeLNSynIurJ"
+],
 [
 "2026-11-30T16:17|New Order|True Faith '94",
 "spotify:track:4fpxnJGDWFxjGvLJOqPPt8"
@@ -3993,6 +3997,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T16:41|Lauryn Hill feat. Bob Marley|Turn Your Lights Down Low",
+"t": "2026-11-30T16:41:00+01:00",
+"artist": "Lauryn Hill feat. Bob Marley",
+"title": "Turn Your Lights Down Low"
+},
+{
+"id": "2026-11-30T16:34|Keshavara|Tableau Vivant (Radio Edit)",
+"t": "2026-11-30T16:34:00+01:00",
+"artist": "Keshavara",
+"title": "Tableau Vivant (Radio Edit)"
+},
 {
 "id": "2026-11-30T16:24|Poliça|Carlines",
 "t": "2026-11-30T16:24:00+01:00",
@@ -9386,24 +9402,6 @@
 "t": "2026-11-23T16:50:00+01:00",
 "artist": "Natasha Bedingfield",
 "title": "These Words"
-},
-{
-"id": "2026-11-23T16:47|Jimi Tenor|Take Me Baby",
-"t": "2026-11-23T16:47:00+01:00",
-"artist": "Jimi Tenor",
-"title": "Take Me Baby"
-},
-{
-"id": "2026-11-23T16:44|Beck|It Ends Right Here",
-"t": "2026-11-23T16:44:00+01:00",
-"artist": "Beck",
-"title": "It Ends Right Here"
-},
-{
-"id": "2026-11-23T16:41|Leon Bridges|Talk it over",
-"t": "2026-11-23T16:41:00+01:00",
-"artist": "Leon Bridges",
-"title": "Talk it over"
 }
 ]
 }
