@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T14:59:52.946507+01:00",
+"updated": "2026-11-30T15:11:52.946849+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T14:47:52.945967+01:00",
+"synced": "2026-11-30T15:03:52.946631+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,24 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 91
+"2026-11-30": 95
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlZ2CMgy8Od4tlaL9CAjnSyzfjVU9z",
+"snapshot": "AAAlaIJJ0Ir5pGjbe/FQ4lm+KSHjUNz4",
 "playlist": [
+[
+"2026-11-30T14:56|Zoot Woman|Living In A Magazine",
+"spotify:track:76eVspj1aw8A1BCYWEgDLe"
+],
+[
+"2026-11-30T14:52|Gabriels|Glory",
+"spotify:track:6JtzwLMDhCexSBg10iPWyP"
+],
+[
+"2026-11-30T14:46|Apparat|Little Feet (Radio Edit)",
+"spotify:track:4urSQgCa5bJxrncJj6V68e"
+],
 [
 "2026-11-30T14:43|Metronomy feat. Biig Piig|405 (Radio Edit)",
 "spotify:track:1KjLbuPsJmYdZJt0CsyVAg"
@@ -3933,6 +3945,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T15:05|Ramones|Blitzkrieg Bop",
+"t": "2026-11-30T15:05:00+01:00",
+"artist": "Ramones",
+"title": "Blitzkrieg Bop"
+},
+{
+"id": "2026-11-30T14:56|Zoot Woman|Living In A Magazine",
+"t": "2026-11-30T14:56:00+01:00",
+"artist": "Zoot Woman",
+"title": "Living In A Magazine"
+},
 {
 "id": "2026-11-30T14:52|Gabriels|Glory",
 "t": "2026-11-30T14:52:00+01:00",
@@ -9332,18 +9356,6 @@
 "t": "2026-11-23T15:17:00+01:00",
 "artist": "DJ Koze",
 "title": "Spiralen (Radio Edit)"
-},
-{
-"id": "2026-11-23T15:08|Flora Hibberd|Bowling Ball",
-"t": "2026-11-23T15:08:00+01:00",
-"artist": "Flora Hibberd",
-"title": "Bowling Ball"
-},
-{
-"id": "2026-11-23T15:05|Niki & The Dove|Empires",
-"t": "2026-11-23T15:05:00+01:00",
-"artist": "Niki & The Dove",
-"title": "Empires"
 }
 ]
 }
