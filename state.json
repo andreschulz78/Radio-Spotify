@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T07:45:57.394692+01:00",
+"updated": "2026-11-30T07:57:57.395173+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T07:37:57.394457+01:00",
+"synced": "2026-11-30T07:53:57.395086+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,20 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 31
+"2026-11-30": 32
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlTrEVUj+ATssywgfwiE2GKn0wUCqp",
+"snapshot": "AAAlTxgQq3pzVeuhQCWFM88bBQUUmxtZ",
 "playlist": [
+[
+"2026-11-30T07:40|The Liminanas|Calentita",
+"spotify:track:0MYCrsAFlIGtVcfxlCEzah"
+],
+[
+"2026-11-30T07:35|Leon Bridges|Talk it over",
+"spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
+],
 [
 "2026-11-30T07:25|Fantastic Negrito|The Duffler",
 "spotify:track:6uAMmbcKykXTDODpYb8VR0"
@@ -3633,6 +3641,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T07:48|Neal Francis|Hide",
+"t": "2026-11-30T07:48:00+01:00",
+"artist": "Neal Francis",
+"title": "Hide"
+},
 {
 "id": "2026-11-30T07:40|The Liminanas|Calentita",
 "t": "2026-11-30T07:40:00+01:00",
@@ -9026,18 +9040,6 @@
 "t": "2026-11-23T08:05:00+01:00",
 "artist": "Smidley feat. Lucy Dacus",
 "title": "Capstone"
-},
-{
-"id": "2026-11-23T07:56|Death Cab For Cutie|Pep Talk",
-"t": "2026-11-23T07:56:00+01:00",
-"artist": "Death Cab For Cutie",
-"title": "Pep Talk"
-},
-{
-"id": "2026-11-23T07:48|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
-"t": "2026-11-23T07:48:00+01:00",
-"artist": "Meshell Ndegeocello feat. Cat Power",
-"title": "Don’t You Want Me"
 }
 ]
 }
