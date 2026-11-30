@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T13:23:52.943474+01:00",
+"updated": "2026-11-30T13:35:52.943795+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T13:11:52.943038+01:00",
+"synced": "2026-11-30T13:27:52.943589+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,24 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 59
+"2026-11-30": 76
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlVZ1MuCggCUXl2WwvZD06myifMXop",
+"snapshot": "AAAlXq02WtWLTCbWEofgDXDKilR5013A",
 "playlist": [
+[
+"2026-11-30T13:19|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
+],
+[
+"2026-11-30T13:15|Juliet|Avalon",
+"spotify:track:2QOgBEy2uReoZGQi9d9Hxv"
+],
+[
+"2026-11-30T13:08|Hot Chip|Random Violence (Radio Edit)",
+"spotify:track:0T3vTM8KUAwGMukdAhNVj2"
+],
 [
 "2026-11-30T13:05|Seeed|Hale-Bopp",
 "spotify:track:73gwUCEJBgLhLzM1WTMBv0"
@@ -48,6 +60,10 @@
 "spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
 ],
 [
+"2026-11-30T12:29|The Arcs|Keep On Dreaming",
+"spotify:track:7oeLY4eOWi6weLBqTWH0Rc"
+],
+[
 "2026-11-30T12:23|Cigarettes After Sex|Apocalypse",
 "spotify:track:7pXA1BKgq0tROI4aPBT9Dg"
 ],
@@ -60,12 +76,36 @@
 "spotify:track:0jWZDtZgmV2LZ2iW4c3yB7"
 ],
 [
+"2026-11-30T12:06|Django Django|Default",
+"spotify:track:4WgNKMqXe18q6vAjQUorNJ"
+],
+[
+"2026-11-30T11:58|The Sweet Serenades|Akhilia",
+"spotify:track:1oVvut3NHTMSdHSpRcmLgY"
+],
+[
 "2026-11-30T11:51|John Frusciante|Going Inside",
 "spotify:track:7vxlM6ouhpJy5WMEZqU7vV"
 ],
 [
+"2026-11-30T11:47|Ideal|Erschiessen",
+"spotify:track:1ejyfCkOIxYQQULMc3xOiU"
+],
+[
+"2026-11-30T11:41|Sylvan Paul|Cool Girls",
+"spotify:track:2WYe2DxrM8ZcPkoXKuwPdZ"
+],
+[
+"2026-11-30T11:35|Martin Kohlstedt|Gol (FM Belfast Rework)",
+"spotify:track:6seaVIyPW68x1ZbhNKwdWr"
+],
+[
 "2026-11-30T11:32|Keshavara|Oracular",
 "spotify:track:41sGSIiPi1QAYaL6nUWSDg"
+],
+[
+"2026-11-30T11:26|Joy Crookes feat. Jafaris|Early",
+"spotify:track:6AcFiVsHvDtat3rmHNK2Nf"
 ],
 [
 "2026-11-30T11:22|Interpol|Iron City",
@@ -74,6 +114,10 @@
 [
 "2026-11-30T11:18|BICEP feat. SOARR|Air (Radio Edit)",
 "spotify:track:2infXICqVSUM3bbGSOgFOY"
+],
+[
+"2026-11-30T11:14|Blondie|Atomic",
+"spotify:track:5QIbR39hAEDIOkr4ggh4xc"
 ],
 [
 "2026-11-30T11:08|Kutiman & Dekel|Hope",
@@ -88,12 +132,24 @@
 "spotify:track:317uzShQHVqZ3aEseBTolK"
 ],
 [
+"2026-11-30T10:55|Sinéad O'Connor|Mandinka",
+"spotify:track:4x4e63yL8r7tOFcZ0n6KHe"
+],
+[
 "2026-11-30T10:48|Natalie Bergmann|White Oak (Kosta G. Remix)",
 "spotify:track:18PftHVAUSO5vTwdeRa7Lv"
 ],
 [
+"2026-11-30T10:35|Junior Boys|In The Morning",
+"spotify:track:4LfBwjE0Fhm4n5fvJSc2QQ"
+],
+[
 "2026-11-30T10:31|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
 "spotify:track:6QTVocXJIT6QomBx2QuBBm"
+],
+[
+"2026-11-30T10:26|Getdown Services|Get Back Jamie",
+"spotify:track:6hvHhfgN7zC0m0FTELFGr2"
 ],
 [
 "2026-11-30T10:22|Agnes Obel|Laymelli (Edit)",
@@ -3793,6 +3849,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T13:32|Donkey Kid|Goldmine",
+"t": "2026-11-30T13:32:00+01:00",
+"artist": "Donkey Kid",
+"title": "Goldmine"
+},
+{
+"id": "2026-11-30T13:27|Cupidon feat. Milaa|Feel It",
+"t": "2026-11-30T13:27:00+01:00",
+"artist": "Cupidon feat. Milaa",
+"title": "Feel It"
+},
+{
+"id": "2026-11-30T13:23|Lightning Seeds|Pure",
+"t": "2026-11-30T13:23:00+01:00",
+"artist": "Lightning Seeds",
+"title": "Pure"
+},
+{
+"id": "2026-11-30T13:19|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"t": "2026-11-30T13:19:00+01:00",
+"artist": "Nightmares On Wax feat. Mozez",
+"title": "You Wish (Abbey Road Fuzz Gospel Version)"
+},
 {
 "id": "2026-11-30T13:15|Juliet|Avalon",
 "t": "2026-11-30T13:15:00+01:00",
@@ -9174,24 +9254,6 @@
 "t": "2026-11-23T13:41:00+01:00",
 "artist": "Boards Of Canada",
 "title": "Prophecy At 1420 MHz (Edit)"
-},
-{
-"id": "2026-11-23T13:35|Bonaparte|KiOSKO",
-"t": "2026-11-23T13:35:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
-},
-{
-"id": "2026-11-23T13:32|John Maus|No Title (Molly)",
-"t": "2026-11-23T13:32:00+01:00",
-"artist": "John Maus",
-"title": "No Title (Molly)"
-},
-{
-"id": "2026-11-23T13:26|Agnes Obel|Laymelli (Edit)",
-"t": "2026-11-23T13:26:00+01:00",
-"artist": "Agnes Obel",
-"title": "Laymelli (Edit)"
 }
 ]
 }
