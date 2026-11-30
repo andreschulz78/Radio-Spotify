@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T05:33:57.390755+01:00",
+"updated": "2026-11-30T05:45:57.391072+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T05:29:57.390635+01:00",
+"synced": "2026-11-30T05:45:57.391072+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,28 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 1
+"2026-11-30": 6
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlPUUyZ6aE2E28tag2Capf8goOn100",
+"snapshot": "AAAlPqzr1MGWqUcufx3YhnUw8XuLeuQ3",
 "playlist": [
+[
+"2026-11-30T05:39|Duran Duran|New Moon On Monday (Album Version)",
+"spotify:track:0SmEW4XcBuQPsOx5AgjjSV"
+],
+[
+"2026-11-30T05:33|MorMor feat. Celeste|Like Heaven",
+"spotify:track:5pZGuhprytXKB7QRMul3jq"
+],
+[
+"2026-11-30T05:28|Gotts Street Park feat. Pip Millett|Got To Be Good",
+"spotify:track:6yE6Pgow6jdsChOOAdKwaV"
+],
+[
+"2026-11-30T05:24|Arlo Parks|Hurt",
+"spotify:track:3OREiYBiC7wSpOLukQMDZR"
+],
 [
 "2026-11-30T05:21|David Byrne|T Shirt",
 "spotify:track:0u0xPd6CRdaJK62D6Lo72P"
@@ -3561,6 +3577,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T05:39|Duran Duran|New Moon On Monday (Album Version)",
+"t": "2026-11-30T05:39:00+01:00",
+"artist": "Duran Duran",
+"title": "New Moon On Monday (Album Version)"
+},
+{
+"id": "2026-11-30T05:33|MorMor feat. Celeste|Like Heaven",
+"t": "2026-11-30T05:33:00+01:00",
+"artist": "MorMor feat. Celeste",
+"title": "Like Heaven"
+},
+{
+"id": "2026-11-30T05:28|Gotts Street Park feat. Pip Millett|Got To Be Good",
+"t": "2026-11-30T05:28:00+01:00",
+"artist": "Gotts Street Park feat. Pip Millett",
+"title": "Got To Be Good"
+},
 {
 "id": "2026-11-30T05:24|Arlo Parks|Hurt",
 "t": "2026-11-30T05:24:00+01:00",
@@ -8936,18 +8970,6 @@
 "t": "2026-11-23T05:47:00+01:00",
 "artist": "Automatic",
 "title": "Shadowplay"
-},
-{
-"id": "2026-11-23T05:42|Stella|Charmed",
-"t": "2026-11-23T05:42:00+01:00",
-"artist": "Stella",
-"title": "Charmed"
-},
-{
-"id": "2026-11-23T05:36|Gomez|Here Comes The Breeze",
-"t": "2026-11-23T05:36:00+01:00",
-"artist": "Gomez",
-"title": "Here Comes The Breeze"
 }
 ]
 }
