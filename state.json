@@ -1,9 +1,9 @@
 {
-"updated": "2026-11-30T14:11:52.944877+01:00",
+"updated": "2026-11-30T14:23:52.945201+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T13:59:52.944458+01:00",
+"synced": "2026-11-30T14:15:52.944987+01:00",
 "pruned": "2026-11-30",
 "calls": {
 "2026-11-23": 155,
@@ -13,12 +13,24 @@
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 82
+"2026-11-30": 86
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlY/T2b4Hs2JB4CcZTe1/LDz/sTh8d",
+"snapshot": "AAAlZJAWkLdriY/n3+/UdYudME8fDjoS",
 "playlist": [
+[
+"2026-11-30T14:09|The Good, The Bad & The Queen|Herculean",
+"spotify:track:0zYtheRbGX9P8nlE7CH77b"
+],
+[
+"2026-11-30T14:05|M83|Midnight City",
+"spotify:track:3qskhJwO5DsJzHO5n39TXj"
+],
+[
+"2026-11-30T13:57|Sam Burton|I'm A Stranger",
+"spotify:track:4hAYraVhSzgMTdvftCcqKo"
+],
 [
 "2026-11-30T13:50|Ibibio Sound Machine|Love",
 "spotify:track:0JGa4KrhqriWUuPcni3I8D"
@@ -3893,6 +3905,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T14:17|Boards Of Canada|Prophecy At 1420 MHz (Edit)",
+"t": "2026-11-30T14:17:00+01:00",
+"artist": "Boards Of Canada",
+"title": "Prophecy At 1420 MHz (Edit)"
+},
+{
+"id": "2026-11-30T14:14|Elke Brauweiler|Grün und Blau",
+"t": "2026-11-30T14:14:00+01:00",
+"artist": "Elke Brauweiler",
+"title": "Grün und Blau"
+},
+{
+"id": "2026-11-30T14:09|The Good, The Bad & The Queen|Herculean",
+"t": "2026-11-30T14:09:00+01:00",
+"artist": "The Good, The Bad & The Queen",
+"title": "Herculean"
+},
 {
 "id": "2026-11-30T14:05|M83|Midnight City",
 "t": "2026-11-30T14:05:00+01:00",
@@ -9286,18 +9316,6 @@
 "t": "2026-11-23T14:25:00+01:00",
 "artist": "Black Marble",
 "title": "Jim Carol New Year"
-},
-{
-"id": "2026-11-23T14:21|Natacha Atlas|It's A Man's World",
-"t": "2026-11-23T14:21:00+01:00",
-"artist": "Natacha Atlas",
-"title": "It's A Man's World"
-},
-{
-"id": "2026-11-23T14:17|The Roots feat. Erykah Badu|You Got Me",
-"t": "2026-11-23T14:17:00+01:00",
-"artist": "The Roots feat. Erykah Badu",
-"title": "You Got Me"
 }
 ]
 }
