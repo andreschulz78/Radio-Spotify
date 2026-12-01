@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-01T22:49:58.786512+01:00",
+"updated": "2026-12-01T23:01:58.786810+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-01T22:37:58.786177+01:00",
+"synced": "2026-12-01T22:53:58.786603+01:00",
 "pruned": "2026-12-01",
 "calls": {
 "2026-11-24": 144,
@@ -13,11 +13,11 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 121
+"2026-12-01": 140
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlsQRcGBU7BBAurzLz6Iprj1XeXwfJ",
+"snapshot": "AAAludpnCdQRfWl/1JuOg65FM2K/2ofT",
 "playlist": [
 [
 "2026-12-01T20:53|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
@@ -332,12 +332,24 @@
 "spotify:track:1Bq65xKgu0kjSUMUlfWyPl"
 ],
 [
+"2026-12-01T12:19|Stereo Total|Die Frau in der Musik",
+"spotify:track:4GUImJYWLqz2XpYDRq503y"
+],
+[
 "2026-12-01T12:10|Sam Burton|I'm A Stranger",
 "spotify:track:4hAYraVhSzgMTdvftCcqKo"
 ],
 [
+"2026-12-01T12:06|Alt-J|Breezeblocks",
+"spotify:track:5cztEUNyEVLr352T49bAyy"
+],
+[
 "2026-12-01T12:02|Overmono feat. Ruthven|Gem Lingo (ovr now)",
 "spotify:track:6dSqM0tWJPlchpmGrEwC1c"
+],
+[
+"2026-12-01T11:55|Kate Bush|King Of The Mountain",
+"spotify:track:09sbuqGCIGS6WdN6lzRNMg"
 ],
 [
 "2026-12-01T11:49|Eilis Frawley|Taken, Never Erased",
@@ -346,6 +358,10 @@
 [
 "2026-12-01T11:34|Fontaines D.C.|Marianne",
 "spotify:track:69rHKcrQpYGfToPThOV1UB"
+],
+[
+"2026-12-01T11:31|Grace Ives|Lullaby",
+"spotify:track:1fTvkU6kdBi5PIvljWboKt"
 ],
 [
 "2026-12-01T11:26|Hannah Jadagu|Curse",
@@ -360,6 +376,22 @@
 "spotify:track:3U6hRsB4wRDjsg2pEsJWhA"
 ],
 [
+"2026-12-01T11:05|Nilüfer Yanya|Just A Western (Boy Harsher Remix)",
+"spotify:track:69GRL4Pmz6yxw3CUkaeP2A"
+],
+[
+"2026-12-01T10:56|Jonathan Bree|You're So Cool",
+"spotify:track:4LH6HkYPI5c5VxIcf0pUyv"
+],
+[
+"2026-12-01T10:49|Elbow|Open Arms",
+"spotify:track:3TYBV4u7ozeKBJju6UGGvq"
+],
+[
+"2026-12-01T10:45|Tom Waits|Temptation",
+"spotify:track:4HQC28jBkBbPz7rggcPMW8"
+],
+[
 "2026-12-01T10:34|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
 "spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
 ],
@@ -368,12 +400,24 @@
 "spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
 ],
 [
+"2026-12-01T10:24|Bat For Lashes|Kids In The Dark",
+"spotify:track:0z6iaUiuQqeCMHZtQ0ET66"
+],
+[
 "2026-12-01T10:21|Super Furry Animals|Juxtapozed With U",
 "spotify:track:250GQ4cfWW4Vq23MFSqxoH"
 ],
 [
+"2026-12-01T10:09|Little Simz|Free",
+"spotify:track:05i0gnCc4Tj9Rshavrirfh"
+],
+[
 "2026-12-01T10:05|Get Well Soon|Siri, What Ruined The West ?",
 "spotify:track:3XY1xxFHeGHDDt33V6GoE2"
+],
+[
+"2026-12-01T09:57|Father John Misty|Mr. Tillman",
+"spotify:track:6wOk4I34MXPyqEfzoQZBNL"
 ],
 [
 "2026-12-01T09:49|Queen feat. David Bowie|Under Pressure",

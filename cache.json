@@ -687,6 +687,10 @@
 "u": "spotify:track:678wI419HyRL4qSTbXdyLu",
 "d": "2026-12-01T04:02:06.773470+01:00"
 },
+"austra|bittersweet": {
+"u": "spotify:track:3pCriLGrMVAJ2JB3iISziX",
+"d": "2026-12-01T22:57:58.786691+01:00"
+},
 "austra|lose it": {
 "u": "spotify:track:4xi9OcyjMfvBdQ6JvNnk8D",
 "d": "2026-11-19T00:00:40.586677+01:00"
@@ -838,6 +842,10 @@
 "bat for lashes|daniel": {
 "u": "spotify:track:3jgGvWC8icBVtEj0ZzCvBf",
 "d": "2026-11-23T02:33:34.244456+01:00"
+},
+"bat for lashes|kids in the dark": {
+"u": "spotify:track:0z6iaUiuQqeCMHZtQ0ET66",
+"d": "2026-12-01T22:53:58.786603+01:00"
 },
 "bauhaus|she s in parties": {
 "u": "spotify:track:2RQkcg3BPdm8wJDVbrFRzr",
@@ -3163,6 +3171,10 @@
 "u": "spotify:track:0QA1dDs6A2xLr7nxWFpeJN",
 "d": "2026-11-25T02:33:22.476024+01:00"
 },
+"father john misty|mr tillman": {
+"u": "spotify:track:6wOk4I34MXPyqEfzoQZBNL",
+"d": "2026-12-01T22:53:58.786603+01:00"
+},
 "father john misty|the old law": {
 "u": "spotify:track:1JeJ5XwrM2qPa7tDS2CRQx",
 "d": "2026-11-23T02:33:34.244456+01:00"
@@ -3401,7 +3413,7 @@
 },
 "freebass|the god machine": {
 "u": null,
-"d": "2026-11-28T15:19:34.385668+01:00"
+"d": "2026-12-01T23:01:58.786810+01:00"
 },
 "freedom fry|corde sensible": {
 "u": "spotify:track:4xT742OmuB5WOoN9OEdBe8",
@@ -5729,7 +5741,7 @@
 },
 "lessons|tempest": {
 "u": null,
-"d": "2026-11-28T15:15:34.385559+01:00"
+"d": "2026-12-01T23:01:58.786810+01:00"
 },
 "leyya|sometimes you re lonely": {
 "u": "spotify:track:4HsNsGkrYU83sIK57jvxfD",
@@ -5806,6 +5818,10 @@
 "little element|birds leave": {
 "u": "spotify:track:1nwJZqzh1cVOd8WlmvlWo5",
 "d": "2026-11-06T00:02:55.176430+01:00"
+},
+"little simz|free": {
+"u": "spotify:track:05i0gnCc4Tj9Rshavrirfh",
+"d": "2026-12-01T22:53:58.786603+01:00"
 },
 "little simz|heart on fire": {
 "u": "spotify:track:5OJUTZS9QE2qem6FDsEnOM",
@@ -7919,6 +7935,10 @@
 "u": "spotify:track:7JgNAnCjJvL8hBR1kmCOFF",
 "d": "2026-11-04T00:03:15.612079+01:00"
 },
+"razorlight|before i fall to pieces": {
+"u": "spotify:track:0Mz07VC8F7BD8lQoyDW0Ng",
+"d": "2026-12-01T22:57:58.786691+01:00"
+},
 "razorlight|golden touch": {
 "u": "spotify:track:13bEwk7dTy0RdOAY3ZNNBD",
 "d": "2026-11-13T00:01:31.520817+01:00"
@@ -8493,7 +8513,7 @@
 },
 "siouxsie and the banshees|cities in dust": {
 "u": null,
-"d": "2026-11-28T15:15:34.385559+01:00"
+"d": "2026-12-01T23:01:58.786810+01:00"
 },
 "siouxsie and the banshees|dear prudence": {
 "u": "spotify:track:5MIKICXnCVgmrpkzdtuK4V",
@@ -10950,6 +10970,10 @@
 "westbam feat richard butler|you need the drugs": {
 "u": "spotify:track:6pe8uuwBkHqKvcvRLcPdRR",
 "d": "2026-11-07T00:03:52.409314+01:00"
+},
+"westbam ml feat the beloved|sky is the limit": {
+"u": "spotify:track:75NhbnULYj5KiqaoihGkm7",
+"d": "2026-12-01T22:57:58.786691+01:00"
 },
 "westside cowboy|kick stones the boys": {
 "u": "spotify:track:6qIdkfxjme3OEkdgsA8ANp",
