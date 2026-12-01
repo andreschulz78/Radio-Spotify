@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-01T07:26:06.778197+01:00",
+"updated": "2026-12-01T07:38:06.778477+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-01T07:18:06.778011+01:00",
+"synced": "2026-12-01T07:34:06.778383+01:00",
 "pruned": "2026-12-01",
 "calls": {
 "2026-11-24": 144,
@@ -13,12 +13,24 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 21
+"2026-12-01": 22
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlj+70zz0IPhH1Z1M6Z0vWD7O2TS+R",
+"snapshot": "AAAlkBOAmPn8Oe6omfvYGAwnAQfNE7l3",
 "playlist": [
+[
+"2026-12-01T07:22|Jonathan Jeremiah|The Stars Are Out",
+"spotify:track:2WzUjUpe0a1So75rgTtIL2"
+],
+[
+"2026-12-01T07:17|Cake|I Will Survive",
+"spotify:track:4THrHKyBL0yaDDw9yg37Zk"
+],
+[
+"2026-12-01T07:13|Ibibio Sound Machine|Love",
+"spotify:track:0JGa4KrhqriWUuPcni3I8D"
+],
 [
 "2026-12-01T07:06|Pamela.|Better than Before",
 "spotify:track:30ewsn0jSF9Jme7Altrz9X"
@@ -3621,6 +3633,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-01T07:28|Django Django|Cameos",
+"t": "2026-12-01T07:28:00+01:00",
+"artist": "Django Django",
+"title": "Cameos"
+},
 {
 "id": "2026-12-01T07:22|Jonathan Jeremiah|The Stars Are Out",
 "t": "2026-12-01T07:22:00+01:00",
@@ -9044,12 +9062,6 @@
 "t": "2026-11-24T07:40:00+01:00",
 "artist": "Fuffifufzich",
 "title": "New Era"
-},
-{
-"id": "2026-11-24T07:33|Two Door Cinema Club|Happy Customers",
-"t": "2026-11-24T07:33:00+01:00",
-"artist": "Two Door Cinema Club",
-"title": "Happy Customers"
 }
 ]
 }
