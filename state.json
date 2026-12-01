@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-01T07:38:06.778477+01:00",
+"updated": "2026-12-01T07:50:06.778761+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-01T07:34:06.778383+01:00",
+"synced": "2026-12-01T07:50:06.778761+01:00",
 "pruned": "2026-12-01",
 "calls": {
 "2026-11-24": 144,
@@ -13,12 +13,24 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 22
+"2026-12-01": 26
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlkBOAmPn8Oe6omfvYGAwnAQfNE7l3",
+"snapshot": "AAAlkUyqmZZIcbkq/4bDZK8ELfcmY2M0",
 "playlist": [
+[
+"2026-12-01T07:43|The Cranberries|When You're Gone",
+"spotify:track:2YhWMvoePeRIGG5m0yWQkZ"
+],
+[
+"2026-12-01T07:36|Vampire Weekend|A-Punk",
+"spotify:track:2DrGEaqoruCSn0FffWCf5O"
+],
+[
+"2026-12-01T07:28|Django Django|Cameos",
+"spotify:track:6q1og9CkTnFTTYqOSN9ed3"
+],
 [
 "2026-12-01T07:22|Jonathan Jeremiah|The Stars Are Out",
 "spotify:track:2WzUjUpe0a1So75rgTtIL2"
@@ -3633,6 +3645,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-01T07:43|The Cranberries|When You're Gone",
+"t": "2026-12-01T07:43:00+01:00",
+"artist": "The Cranberries",
+"title": "When You're Gone"
+},
+{
+"id": "2026-12-01T07:36|Vampire Weekend|A-Punk",
+"t": "2026-12-01T07:36:00+01:00",
+"artist": "Vampire Weekend",
+"title": "A-Punk"
+},
 {
 "id": "2026-12-01T07:28|Django Django|Cameos",
 "t": "2026-12-01T07:28:00+01:00",
@@ -9044,24 +9068,6 @@
 "t": "2026-11-24T07:56:00+01:00",
 "artist": "Black Marble",
 "title": "Jim Carol New Year"
-},
-{
-"id": "2026-11-24T07:48|Jackson, Joe|Be my number two",
-"t": "2026-11-24T07:48:00+01:00",
-"artist": "Jackson, Joe",
-"title": "Be my number two"
-},
-{
-"id": "2026-11-24T07:45|Keane|Somewhere Only We Know",
-"t": "2026-11-24T07:45:00+01:00",
-"artist": "Keane",
-"title": "Somewhere Only We Know"
-},
-{
-"id": "2026-11-24T07:40|Fuffifufzich|New Era",
-"t": "2026-11-24T07:40:00+01:00",
-"artist": "Fuffifufzich",
-"title": "New Era"
 }
 ]
 }
