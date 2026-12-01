@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-01T07:14:06.777918+01:00",
+"updated": "2026-12-01T07:26:06.778197+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-01T07:02:06.777661+01:00",
+"synced": "2026-12-01T07:18:06.778011+01:00",
 "pruned": "2026-12-01",
 "calls": {
 "2026-11-24": 144,
@@ -13,12 +13,20 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 18
+"2026-12-01": 21
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAljuqoG9g/r6iN4I5LDaAGKtTqBCZU",
+"snapshot": "AAAlj+70zz0IPhH1Z1M6Z0vWD7O2TS+R",
 "playlist": [
+[
+"2026-12-01T07:06|Pamela.|Better than Before",
+"spotify:track:30ewsn0jSF9Jme7Altrz9X"
+],
+[
+"2026-12-01T06:58|Seeed|Ticket",
+"spotify:track:4LpSundAJ1F7G1VFipCl42"
+],
 [
 "2026-12-01T06:50|The Strokes|Going Shopping",
 "spotify:track:4dUOhTTMy4ITIbNQKPKYFP"
@@ -3613,6 +3621,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-01T07:22|Jonathan Jeremiah|The Stars Are Out",
+"t": "2026-12-01T07:22:00+01:00",
+"artist": "Jonathan Jeremiah",
+"title": "The Stars Are Out"
+},
+{
+"id": "2026-12-01T07:17|Cake|I Will Survive",
+"t": "2026-12-01T07:17:00+01:00",
+"artist": "Cake",
+"title": "I Will Survive"
+},
+{
+"id": "2026-12-01T07:13|Ibibio Sound Machine|Love",
+"t": "2026-12-01T07:13:00+01:00",
+"artist": "Ibibio Sound Machine",
+"title": "Love"
+},
 {
 "id": "2026-12-01T07:06|Pamela.|Better than Before",
 "t": "2026-12-01T07:06:00+01:00",
@@ -9024,18 +9050,6 @@
 "t": "2026-11-24T07:33:00+01:00",
 "artist": "Two Door Cinema Club",
 "title": "Happy Customers"
-},
-{
-"id": "2026-11-24T07:25|Leon Bridges|Light The Way",
-"t": "2026-11-24T07:25:00+01:00",
-"artist": "Leon Bridges",
-"title": "Light The Way"
-},
-{
-"id": "2026-11-24T07:17|Amanda Blank|Something Bigger, Something Better",
-"t": "2026-11-24T07:17:00+01:00",
-"artist": "Amanda Blank",
-"title": "Something Bigger, Something Better"
 }
 ]
 }
