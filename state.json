@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T09:26:06.780940+01:00",
+"updated": "2026-12-01T09:38:06.781207+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 46
+"2026-12-01": 47
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3701,6 +3701,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-01T09:27|Deichkind|Fresh ist vorne",
+"t": "2026-12-01T09:27:00+01:00",
+"artist": "Deichkind",
+"title": "Fresh ist vorne"
+},
+{
+"id": "2026-12-01T09:23|Aurora|All My Demons Greeting Me As A Friend",
+"t": "2026-12-01T09:23:00+01:00",
+"artist": "Aurora",
+"title": "All My Demons Greeting Me As A Friend"
+},
 {
 "id": "2026-12-01T09:17|Tame Impala|Dracula",
 "t": "2026-12-01T09:17:00+01:00",
@@ -9118,12 +9130,6 @@
 "t": "2026-11-24T09:41:00+01:00",
 "artist": "Django Django",
 "title": "Cameos"
-},
-{
-"id": "2026-11-24T09:32|MorMor feat. Celeste|Like Heaven",
-"t": "2026-11-24T09:32:00+01:00",
-"artist": "MorMor feat. Celeste",
-"title": "Like Heaven"
 }
 ]
 }
