@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T06:14:06.776543+01:00",
+"updated": "2026-12-01T06:26:06.776824+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 8
+"2026-12-01": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3549,6 +3549,84 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-01T06:18|Automatic|Shadowplay",
+"t": "2026-12-01T06:18:00+01:00",
+"artist": "Automatic",
+"title": "Shadowplay"
+},
+{
+"id": "2026-12-01T06:14|Adam Green|Emily",
+"t": "2026-12-01T06:14:00+01:00",
+"artist": "Adam Green",
+"title": "Emily"
+},
+{
+"id": "2026-12-01T06:06|Derya Yildirim & Grup Simsek|Cool Hand",
+"t": "2026-12-01T06:06:00+01:00",
+"artist": "Derya Yildirim & Grup Simsek",
+"title": "Cool Hand"
+},
+{
+"id": "2026-12-01T05:56|Joy Crookes|Feet Don't Fail Me Now",
+"t": "2026-12-01T05:56:00+01:00",
+"artist": "Joy Crookes",
+"title": "Feet Don't Fail Me Now"
+},
+{
+"id": "2026-12-01T05:52|Dekker|Pick It Up, Put It Back",
+"t": "2026-12-01T05:52:00+01:00",
+"artist": "Dekker",
+"title": "Pick It Up, Put It Back"
+},
+{
+"id": "2026-12-01T05:48|Keshavara|Moondram Sevi",
+"t": "2026-12-01T05:48:00+01:00",
+"artist": "Keshavara",
+"title": "Moondram Sevi"
+},
+{
+"id": "2026-12-01T05:42|Emeli Sandé|One Of These Things First",
+"t": "2026-12-01T05:42:00+01:00",
+"artist": "Emeli Sandé",
+"title": "One Of These Things First"
+},
+{
+"id": "2026-12-01T05:38|Michelle Shocked|Anchorage",
+"t": "2026-12-01T05:38:00+01:00",
+"artist": "Michelle Shocked",
+"title": "Anchorage"
+},
+{
+"id": "2026-12-01T05:33|Baxter Dury|I'm Not Your Dog",
+"t": "2026-12-01T05:33:00+01:00",
+"artist": "Baxter Dury",
+"title": "I'm Not Your Dog"
+},
+{
+"id": "2026-12-01T05:25|Florence + The Machine|King",
+"t": "2026-12-01T05:25:00+01:00",
+"artist": "Florence + The Machine",
+"title": "King"
+},
+{
+"id": "2026-12-01T05:19|Kaktus Einarsson feat. John Grant|Follow",
+"t": "2026-12-01T05:19:00+01:00",
+"artist": "Kaktus Einarsson feat. John Grant",
+"title": "Follow"
+},
+{
+"id": "2026-12-01T05:13|Manic Street Preachers|If You Tolerate This Your Children Will Be Next",
+"t": "2026-12-01T05:13:00+01:00",
+"artist": "Manic Street Preachers",
+"title": "If You Tolerate This Your Children Will Be Next"
+},
+{
+"id": "2026-12-01T05:06|Flora Hibberd|Bowling Ball",
+"t": "2026-12-01T05:06:00+01:00",
+"artist": "Flora Hibberd",
+"title": "Bowling Ball"
+},
 {
 "id": "2026-11-30T20:53|2raumwohnung|Lass die Pferde frei (Radio Edit)",
 "t": "2026-11-30T20:53:00+01:00",
@@ -8900,18 +8978,6 @@
 "t": "2026-11-24T06:33:00+01:00",
 "artist": "Arctic Monkeys",
 "title": "Fluorescent Adolescent"
-},
-{
-"id": "2026-11-24T06:23|Tristan Brusch|Vierzehn",
-"t": "2026-11-24T06:23:00+01:00",
-"artist": "Tristan Brusch",
-"title": "Vierzehn"
-},
-{
-"id": "2026-11-24T06:17|R.E.M.|Daysleeper",
-"t": "2026-11-24T06:17:00+01:00",
-"artist": "R.E.M.",
-"title": "Daysleeper"
 }
 ]
 }
