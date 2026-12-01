@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-01T06:50:06.777375+01:00",
+"updated": "2026-12-01T07:02:06.777661+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-01T06:46:06.777277+01:00",
+"synced": "2026-12-01T07:02:06.777661+01:00",
 "pruned": "2026-12-01",
 "calls": {
 "2026-11-24": 144,
@@ -13,12 +13,20 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 16
+"2026-12-01": 17
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAljX7YEW2o2H1aSP/i0nHfBFJW8MKh",
+"snapshot": "AAAljuqoG9g/r6iN4I5LDaAGKtTqBCZU",
 "playlist": [
+[
+"2026-12-01T06:50|The Strokes|Going Shopping",
+"spotify:track:4dUOhTTMy4ITIbNQKPKYFP"
+],
+[
+"2026-12-01T06:45|Doechii|Anxiety",
+"spotify:track:1musbempyJAw5gfSKZHXP9"
+],
 [
 "2026-12-01T06:35|Blur|The Narcissist",
 "spotify:track:35d93v9AXADp8Wc0qJ3mIo"
@@ -3605,6 +3613,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-01T06:50|The Strokes|Going Shopping",
+"t": "2026-12-01T06:50:00+01:00",
+"artist": "The Strokes",
+"title": "Going Shopping"
+},
 {
 "id": "2026-12-01T06:45|Doechii|Anxiety",
 "t": "2026-12-01T06:45:00+01:00",
@@ -9022,12 +9036,6 @@
 "t": "2026-11-24T07:05:00+01:00",
 "artist": "Haim",
 "title": "Los Angeles"
-},
-{
-"id": "2026-11-24T06:56|Jim James|Come Again",
-"t": "2026-11-24T06:56:00+01:00",
-"artist": "Jim James",
-"title": "Come Again"
 }
 ]
 }
