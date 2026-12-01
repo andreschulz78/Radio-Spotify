@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-01T08:50:06.780148+01:00",
+"updated": "2026-12-01T09:02:06.780403+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-01T08:38:06.779868+01:00",
+"synced": "2026-12-01T08:54:06.780242+01:00",
 "pruned": "2026-12-01",
 "calls": {
 "2026-11-24": 144,
@@ -13,12 +13,20 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 35
+"2026-12-01": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAllAolMTwR1Zel2Im27soM7YG59o/H",
+"snapshot": "AAAlmZ+nmzTice02px0QRzWkOg1MYWIM",
 "playlist": [
+[
+"2026-12-01T08:45|Klee|Für Alle, die",
+"spotify:track:18EALdmGjJFvaPCmmVyOlT"
+],
+[
+"2026-12-01T08:35|Jamie xx|Dream Night",
+"spotify:track:2DewmibGFWxakcxvVyf2Tv"
+],
 [
 "2026-12-01T08:28|Sofi O|Breezin 4ever",
 "spotify:track:317uzShQHVqZ3aEseBTolK"
@@ -3552,10 +3560,6 @@
 "spotify:track:6xl52ErKTebAhTyH01MiE1"
 ],
 [
-"2026-11-24T08:54|Yard Act|You're Gonna Need A Little Music",
-"spotify:track:43KS2LpjMVkvJdprLaoQxQ"
-],
-[
 "2026-11-24T08:47|Art d'Ecco|Survival Of The Fittest",
 "spotify:track:2p66RxPoZQd6E8fbq2QOIF"
 ],
@@ -3673,6 +3677,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-01T08:51|My Morning Jacket|Out In The Open",
+"t": "2026-12-01T08:51:00+01:00",
+"artist": "My Morning Jacket",
+"title": "Out In The Open"
+},
 {
 "id": "2026-12-01T08:45|Klee|Für Alle, die",
 "t": "2026-12-01T08:45:00+01:00",
@@ -9090,12 +9100,6 @@
 "t": "2026-11-24T09:05:00+01:00",
 "artist": "Young Franco w/ EARTHGANG & Jafunk",
 "title": "Lose Control"
-},
-{
-"id": "2026-11-24T08:54|Yard Act|You're Gonna Need A Little Music",
-"t": "2026-11-24T08:54:00+01:00",
-"artist": "Yard Act",
-"title": "You're Gonna Need A Little Music"
 }
 ]
 }
