@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-01T22:13:58.785461+01:00",
+"updated": "2026-12-01T22:25:58.785831+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-01T22:05:58.785237+01:00",
+"synced": "2026-12-01T22:21:58.785708+01:00",
 "pruned": "2026-12-01",
 "calls": {
 "2026-11-24": 144,
@@ -13,11 +13,11 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 80
+"2026-12-01": 97
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlpQDlpL8HuMBeJ8N0xutY6LTaSa0h",
+"snapshot": "AAAlre2rFdIhL+sACLmkiorEnggNlrpi",
 "playlist": [
 [
 "2026-12-01T20:53|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
@@ -180,20 +180,52 @@
 "spotify:track:1WSXieHimlAi2I3hG52aNP"
 ],
 [
+"2026-12-01T15:52|Pet Shop Boys|Always On My Mind",
+"spotify:track:4Kr88522J5rlVaO9ZgCXGL"
+],
+[
 "2026-12-01T15:44|Andrew Collberg|Hi Hopes (Edit)",
 "spotify:track:1kjdZI17F6ONf5iluLS0in"
+],
+[
+"2026-12-01T15:31|Benjamin Gibbard & Tom Howe|Frightening Fishes",
+"spotify:track:51RsJySU0hYlm2AGDsnmWZ"
 ],
 [
 "2026-12-01T15:24|Mittekill|Der Gönner",
 "spotify:track:4hs9EAQ8t9Ch4WrlnMG8ac"
 ],
 [
+"2026-12-01T15:21|Barbarossa|Hide",
+"spotify:track:1aK0JgLdxk3WVZjOFY3yVL"
+],
+[
 "2026-12-01T15:18|Carla Bruni|Quelque chose",
 "spotify:track:45UVzUVdOmTXVkkaGp0eeG"
 ],
 [
+"2026-12-01T15:09|Hot Chip feat. Beth Ditto|Me In Your Head (Radio Edit)",
+"spotify:track:7vQXPJFTVl9co8Fxqeb4yq"
+],
+[
+"2026-12-01T15:06|The Libertines|What Became Of The Likely Lads",
+"spotify:track:66LhZ5MlfjbARjdzMsH67M"
+],
+[
+"2026-12-01T14:55|Ela Minus|Broken",
+"spotify:track:3n4FkCfKlscDqYPMcTBdXm"
+],
+[
+"2026-12-01T14:48|Westbam Feat. Bernard Sumner|She Wants",
+"spotify:track:2bQGkC5o5tLsRvvzp9XYWA"
+],
+[
 "2026-12-01T14:42|Nichtseattle|Ich mit Brille",
 "spotify:track:1C0Lpji3kKe7rZie1LC4bx"
+],
+[
+"2026-12-01T14:39|Genesis Owusu|Get Inspired",
+"spotify:track:4Og0uXMYqouN7xOQ7u8jiW"
 ],
 [
 "2026-12-01T14:34|Ben Kweller|Falling",
@@ -204,12 +236,20 @@
 "spotify:track:1pDiRrLro0tlhsPSexB3Zv"
 ],
 [
+"2026-12-01T14:25|Banks & Steelz feat. Florence Welch|Wild Season",
+"spotify:track:78t31YeF2hp8grJskZUMQd"
+],
+[
 "2026-12-01T14:22|Jordan Rakei|Enemies",
 "spotify:track:0X9GwAax0c0HPe3iIoDVW6"
 ],
 [
 "2026-12-01T14:19|Reyna Tropical|Conexión Ancestral",
 "spotify:track:66NoT1tpX8AzNQai4iUlVt"
+],
+[
+"2026-12-01T14:15|Queens Of The Stone Age|The Lost Art Of Keeping A Secret",
+"spotify:track:1RwDsaft1szD0FO3DVEtaT"
 ],
 [
 "2026-12-01T14:09|Everything But The Girl|Young and Dumb",
@@ -222,6 +262,14 @@
 [
 "2026-12-01T13:56|Ayele|Fractured (Radio Edit)",
 "spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
+[
+"2026-12-01T13:50|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
+"spotify:track:1BwI5snBaiYwICFPRYz12V"
+],
+[
+"2026-12-01T13:46|Twin Peaks|Dance Through It",
+"spotify:track:67h9LKpx4DPy0YYiR0O08n"
 ],
 [
 "2026-12-01T13:34|Mac DeMarco|The Way You 'd Love Her",
