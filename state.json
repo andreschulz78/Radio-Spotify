@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-01T09:14:06.780676+01:00",
+"updated": "2026-12-01T09:26:06.780940+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-01T09:10:06.780584+01:00",
+"synced": "2026-12-01T09:26:06.780940+01:00",
 "pruned": "2026-12-01",
 "calls": {
 "2026-11-24": 144,
@@ -13,12 +13,20 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 42
+"2026-12-01": 46
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlmngCR1rXHG6c1JZ6xch0SkCMABrO",
+"snapshot": "AAAlnC1ZhFdkefvacN1nDot4iC6jzRbz",
 "playlist": [
+[
+"2026-12-01T09:17|Tame Impala|Dracula",
+"spotify:track:709ZIqPHyFOpx2QdjmeWAM"
+],
+[
+"2026-12-01T09:14|The Bird And The Bee|Again & again",
+"spotify:track:4UgRNSqERZ5ibpS8bY7L0B"
+],
 [
 "2026-12-01T09:06|Travis|Gaslight",
 "spotify:track:6i5RonwR52WwcSmVcyzhsy"
@@ -1342,6 +1350,10 @@
 [
 "2026-11-28T09:24|The Avalanches|Frontier Psychiatrist",
 "spotify:track:32VXSNLZd0Z1ec7L075V3F"
+],
+[
+"2026-11-28T09:10|Robert Plant & Alison Krauss|Searching For My Lover",
+"spotify:track:56RKBQRoPy89TiA9ThGrnY"
 ],
 [
 "2026-11-28T09:04|Andrew Collberg|Hi Hopes (Edit)",
@@ -3689,6 +3701,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-01T09:17|Tame Impala|Dracula",
+"t": "2026-12-01T09:17:00+01:00",
+"artist": "Tame Impala",
+"title": "Dracula"
+},
+{
+"id": "2026-12-01T09:14|The Bird And The Bee|Again & again",
+"t": "2026-12-01T09:14:00+01:00",
+"artist": "The Bird And The Bee",
+"title": "Again & again"
+},
 {
 "id": "2026-12-01T09:06|Travis|Gaslight",
 "t": "2026-12-01T09:06:00+01:00",
@@ -9100,18 +9124,6 @@
 "t": "2026-11-24T09:32:00+01:00",
 "artist": "MorMor feat. Celeste",
 "title": "Like Heaven"
-},
-{
-"id": "2026-11-24T09:23|Rufus Wainwright|14th Street",
-"t": "2026-11-24T09:23:00+01:00",
-"artist": "Rufus Wainwright",
-"title": "14th Street"
-},
-{
-"id": "2026-11-24T09:17|Robyn|Dancing On My Own (Radio Edit)",
-"t": "2026-11-24T09:17:00+01:00",
-"artist": "Robyn",
-"title": "Dancing On My Own (Radio Edit)"
 }
 ]
 }
