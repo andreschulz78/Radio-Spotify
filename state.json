@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T08:38:06.779868+01:00",
+"updated": "2026-12-01T08:50:06.780148+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-11-28": 135,
 "2026-11-29": 73,
 "2026-11-30": 146,
-"2026-12-01": 33
+"2026-12-01": 35
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3673,6 +3673,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-01T08:45|Klee|Für Alle, die",
+"t": "2026-12-01T08:45:00+01:00",
+"artist": "Klee",
+"title": "Für Alle, die"
+},
+{
+"id": "2026-12-01T08:35|Jamie xx|Dream Night",
+"t": "2026-12-01T08:35:00+01:00",
+"artist": "Jamie xx",
+"title": "Dream Night"
+},
 {
 "id": "2026-12-01T08:28|Sofi O|Breezin 4ever",
 "t": "2026-12-01T08:28:00+01:00",
@@ -9084,18 +9096,6 @@
 "t": "2026-11-24T08:54:00+01:00",
 "artist": "Yard Act",
 "title": "You're Gonna Need A Little Music"
-},
-{
-"id": "2026-11-24T08:47|Art d'Ecco|Survival Of The Fittest",
-"t": "2026-11-24T08:47:00+01:00",
-"artist": "Art d'Ecco",
-"title": "Survival Of The Fittest"
-},
-{
-"id": "2026-11-24T08:41|Francis|Bridges",
-"t": "2026-11-24T08:41:00+01:00",
-"artist": "Francis",
-"title": "Bridges"
 }
 ]
 }
