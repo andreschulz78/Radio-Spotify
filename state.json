@@ -1,24 +1,75 @@
 {
-"updated": "2026-11-30T18:47:52.953987+01:00",
+"updated": "2026-12-01T04:02:06.773470+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-11-30T18:47:52.953987+01:00",
-"pruned": "2026-11-30",
+"synced": "2026-12-01T04:02:06.773470+01:00",
+"pruned": "2026-12-01",
 "calls": {
-"2026-11-23": 155,
 "2026-11-24": 144,
 "2026-11-25": 153,
 "2026-11-26": 171,
 "2026-11-27": 131,
 "2026-11-28": 135,
 "2026-11-29": 73,
-"2026-11-30": 134
+"2026-11-30": 146
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAle4imGDwskAmVd75J+P/ecWaadEGA",
+"snapshot": "AAAlhEo9D3Rt85x62LAQfszVEFwEJnxE",
 "playlist": [
+[
+"2026-11-30T20:53|2raumwohnung|Lass die Pferde frei (Radio Edit)",
+"spotify:track:6iKF2dQJNLjEAvNjIYAreO"
+],
+[
+"2026-11-30T20:41|Beck|It Ends Right Here",
+"spotify:track:3PmyDf7Zu4vveCnayueVYX"
+],
+[
+"2026-11-30T20:38|Sergio Torales feat. Der Assistent|Veo",
+"spotify:track:6k1tMxv0y7hJJsQMMfnE6p"
+],
+[
+"2026-11-30T20:24|The Divine Comedy|Gin Soaked Boy",
+"spotify:track:2x7SM4qcKy5hVUrUa21awr"
+],
+[
+"2026-11-30T20:12|James Blake|I Had a Dream She Took My Hand",
+"spotify:track:2hUOnJj6B7938kFBcPO6l5"
+],
+[
+"2026-11-30T20:04|Jordan Rakei|Enemies",
+"spotify:track:0X9GwAax0c0HPe3iIoDVW6"
+],
+[
+"2026-11-30T19:53|Frazey Ford|Done",
+"spotify:track:0SBgqjWlmhPfz5HTl9yHp3"
+],
+[
+"2026-11-30T19:43|CECI feat. Lords of Lounge|Honey Honey",
+"spotify:track:1I3D3G5pwYFKNYGIYTLRCq"
+],
+[
+"2026-11-30T19:30|Romy|Lifetime",
+"spotify:track:023GoM1byudLGkMZDLweRJ"
+],
+[
+"2026-11-30T19:18|Bent feat. Zoe Johnston|Swollen",
+"spotify:track:6rtxmbG53Ap3imc4M3UCWV"
+],
+[
+"2026-11-30T19:06|Nihils|Lavender",
+"spotify:track:24IHKK4RZRa5WYOEigkp5h"
+],
+[
+"2026-11-30T18:56|Kings Of Leon|My Whole World",
+"spotify:track:2tfc81XZfVReM0kYQqv7o3"
+],
+[
+"2026-11-30T18:48|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
+],
 [
 "2026-11-30T18:43|Uffie & Feadz|Pop The Glock",
 "spotify:track:6AAHR0dF3PJK0z2Iwfk184"
@@ -3502,581 +3553,87 @@
 [
 "2026-11-24T05:37|Erasure|Love To Hate You",
 "spotify:track:4gmRCtp5sbGMyUlaluAM7l"
-],
-[
-"2026-11-23T20:56|A Certain Ratio|SAMO",
-"spotify:track:3Wq2wvnuNvaThXm2qTdpTc"
-],
-[
-"2026-11-23T20:53|Σtella|Belinda",
-"spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
-],
-[
-"2026-11-23T20:42|Supergrass|Moving",
-"spotify:track:2kcXC0MgOYWI7GJl9OpOLs"
-],
-[
-"2026-11-23T20:30|Vanessa Paradis|Divine Idylle",
-"spotify:track:7kmqdgrgrMBnVNhoLyVNWC"
-],
-[
-"2026-11-23T20:25|Mittekill|Der Gönner",
-"spotify:track:4hs9EAQ8t9Ch4WrlnMG8ac"
-],
-[
-"2026-11-23T20:17|Daft Punk|Voyager",
-"spotify:track:7cMFjxhbXBpOlais7KMF3j"
-],
-[
-"2026-11-23T20:06|Alexander IV & IYAMAH|About Us",
-"spotify:track:0c3tXpFKZilDSR3yAphPZt"
-],
-[
-"2026-11-23T19:55|Kaktus Einarsson feat. John Grant|Follow",
-"spotify:track:0bbPqdrMN94XmIlBQS21B3"
-],
-[
-"2026-11-23T19:53|The Avalanches feat. Karen O|Blue Shadows",
-"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
-],
-[
-"2026-11-23T19:49|Travis|The Beautiful Occupation",
-"spotify:track:7I3bIdkyKPb37g6WKWnSwJ"
-],
-[
-"2026-11-23T19:41|Vince Staples|Tulsa, OK",
-"spotify:track:4lyK8sT0dLpxSBv14wtVet"
-],
-[
-"2026-11-23T19:30|Yndling|Time Time Time (I'm in the Palm of Your Hand)",
-"spotify:track:02UC3kQj8XFMqW1oeVo9xD"
-],
-[
-"2026-11-23T19:06|Andrew Collberg|Hi Hopes (Edit)",
-"spotify:track:1kjdZI17F6ONf5iluLS0in"
-],
-[
-"2026-11-23T18:56|M/A/R/R/S (MARRS)|Pump Up The Volume",
-"spotify:track:6rsPAZHDOhzjbbgnODls3Y"
-],
-[
-"2026-11-23T18:49|Benjamin Clementine|In Fact You Know You Gotto Go",
-"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
-],
-[
-"2026-11-23T18:46|Nightcrawlers|Push The Feeling On",
-"spotify:track:1yFM7HgktMNF4x7zgNuHT4"
-],
-[
-"2026-11-23T18:42|Delays|Hey Girl",
-"spotify:track:1PgqUPtsPsQxucFNLM0BxS"
-],
-[
-"2026-11-23T18:36|Kaeto|Distance",
-"spotify:track:62pL71pOrLHUoZ2ak7biKM"
-],
-[
-"2026-11-23T18:33|Christine And The Queens feat. Dam-Funk|Damn, dis-moi",
-"spotify:track:3UdpmDD7psclT8I1vltIbp"
-],
-[
-"2026-11-23T18:26|Ásgeir|Against The Current",
-"spotify:track:5udQbIlHLaD6QRDJmv0bjX"
-],
-[
-"2026-11-23T18:19|Sparkling & COMA|It Won't Be Like This Forever",
-"spotify:track:1w6NksiUfe5WNa5wZAJXYO"
-],
-[
-"2026-11-23T18:06|Gorillaz|Baby Queen",
-"spotify:track:0dFwiyWPwC2yML3ZH7B56V"
-],
-[
-"2026-11-23T17:56|Gang Starr|Lovesick",
-"spotify:track:6biAvuLvtDrIZI9kKKkhgC"
-],
-[
-"2026-11-23T17:49|Bonobo|Shokoufeh",
-"spotify:track:5cZ6iDczIvnNezs5sqdgU8"
-],
-[
-"2026-11-23T17:45|The Big Moon|F.O.R.E.V.E.R",
-"spotify:track:0UaPOdi1O83vr1oTXaGqgx"
-],
-[
-"2026-11-23T17:37|Malcolm McLaren|Waltz Darling",
-"spotify:track:6aFashqJgI4KEGK8x2qlTM"
-],
-[
-"2026-11-23T17:32|Johnny Marr|Hi Hello",
-"spotify:track:2ZKDmfp73hHLIdII19TSK1"
-],
-[
-"2026-11-23T17:24|Tikhet|Trouble Is A State Of Mind",
-"spotify:track:5CGkv2xYLtHRrq5gbGlv4n"
-],
-[
-"2026-11-23T17:16|Sade|By Your Side",
-"spotify:track:50AzDsOwxZucIkyAfoPOgR"
-],
-[
-"2026-11-23T17:06|Antony Szmierek|Chalk (Radio Edit)",
-"spotify:track:5HdeMdzAlNKwCM4L9cjehN"
-],
-[
-"2026-11-23T16:57|Moscoman & Tom Sanders|In Stereo",
-"spotify:track:6VBbmDuYFGj4xAxLM79JB7"
-],
-[
-"2026-11-23T16:50|Natasha Bedingfield|These Words",
-"spotify:track:3zgx4lzPow9i0Ms3wzuOLd"
-],
-[
-"2026-11-23T16:47|Jimi Tenor|Take Me Baby",
-"spotify:track:4FrZW51thy9bB0ZKj6kvWE"
-],
-[
-"2026-11-23T16:44|Beck|It Ends Right Here",
-"spotify:track:3PmyDf7Zu4vveCnayueVYX"
-],
-[
-"2026-11-23T16:41|Leon Bridges|Talk it over",
-"spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
-],
-[
-"2026-11-23T16:33|Romy|She's On My Mind",
-"spotify:track:4heve4ydl1u6V3AD4moZq9"
-],
-[
-"2026-11-23T16:24|UFOs|UFO (Radio Edit)",
-"spotify:track:7pA7CZIJUpcD5X0QpLlESx"
-],
-[
-"2026-11-23T16:18|Radiohead|Reckoner",
-"spotify:track:02ppMPbg1OtEdHgoPqoqju"
-],
-[
-"2026-11-23T16:10|1-800 Girls feat. Art School Girlfriend|sometimes",
-"spotify:track:4akb3UnPEbDpUBc8JdQ5ED"
-],
-[
-"2026-11-23T16:06|Sister Sledge|Thinking Of You",
-"spotify:track:7mimnm2QlSzW3J38FRMETP"
-],
-[
-"2026-11-23T15:57|Sam Burton|I'm A Stranger",
-"spotify:track:4hAYraVhSzgMTdvftCcqKo"
-],
-[
-"2026-11-23T15:53|Jorja Smith|Blue Lights",
-"spotify:track:2is3sT9juWji2uUZk63g5E"
-],
-[
-"2026-11-23T15:45|Roxy Music|Love Is The Drug",
-"spotify:track:1dSKlvsF5OfSgJOPslLDYf"
-],
-[
-"2026-11-23T15:32|Overmono feat. Ruthven|Gem Lingo (ovr now)",
-"spotify:track:6dSqM0tWJPlchpmGrEwC1c"
-],
-[
-"2026-11-23T15:24|Diplo feat. Elderbrook & Andhim|One By One (Sofia Kourtesis Remix)",
-"spotify:track:2jsjMCChlnHQ3RwqO626bk"
-],
-[
-"2026-11-23T15:21|Cassia|lovedrunk",
-"spotify:track:73HM4oXqEBDbeKn8GexF3c"
-],
-[
-"2026-11-23T15:17|DJ Koze|Spiralen (Radio Edit)",
-"spotify:track:03ra0kWWPT8fW3sy6onMfc"
-],
-[
-"2026-11-23T15:08|Flora Hibberd|Bowling Ball",
-"spotify:track:2Bqy2DIYw0DXkZj8gHTg2p"
-],
-[
-"2026-11-23T15:05|Niki & The Dove|Empires",
-"spotify:track:5rkmOa4PAh1aBMFph5Jdqa"
-],
-[
-"2026-11-23T14:55|Niklas Paschburg feat. luisa|Dark Side Of The Hill",
-"spotify:track:6tthQj4l0bgkXOjIMoFhGC"
-],
-[
-"2026-11-23T14:49|Sonny & Cher|The Beat Goes On",
-"spotify:track:6WIh0P8aupqSHeqUULThF0"
-],
-[
-"2026-11-23T14:43|Austra|Math Equation",
-"spotify:track:2r6yEYmV8vu1pjVHmKEr0f"
-],
-[
-"2026-11-23T14:39|The Flaming Lips|Flowers Of Neptune 6 (Edit)",
-"spotify:track:5b1vz9671RQaDF2VF4gt4Y"
-],
-[
-"2026-11-23T14:34|BICEP feat. SOARR|Air (Radio Edit)",
-"spotify:track:2infXICqVSUM3bbGSOgFOY"
-],
-[
-"2026-11-23T14:30|Keshavara|Moondram Sevi",
-"spotify:track:0jpeIdUkge4S8dMS0nkZ6r"
-],
-[
-"2026-11-23T14:25|Black Marble|Jim Carol New Year",
-"spotify:track:3UhXNJjt6Y0sNCEwwhoJnT"
-],
-[
-"2026-11-23T14:21|Natacha Atlas|It's A Man's World",
-"spotify:track:1ldLIYoRF5IVsWveYjDMCn"
-],
-[
-"2026-11-23T14:17|The Roots feat. Erykah Badu|You Got Me",
-"spotify:track:71he7ShvDkKna60RozMqyN"
-],
-[
-"2026-11-23T14:10|Otto von Bismarck|Nicht Hier Nicht Heute",
-"spotify:track:0O1DwdMy31buHLNhAg2tpB"
-],
-[
-"2026-11-23T14:08|Modeselektor|IWUDLYK",
-"spotify:track:0ETCwiSL7d6N9Wg4jJn5Gz"
-],
-[
-"2026-11-23T14:05|Kraak & Smaak feat. Ben Westbeech|Squeeze Me",
-"spotify:track:1gaLHzVXNgbxswzVwdAfTY"
-],
-[
-"2026-11-23T13:57|The Drums feat. Mareux|It Didn't Matter",
-"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
-],
-[
-"2026-11-23T13:50|Sylvan Esso|Right to Left",
-"spotify:track:78xiuouD9dMXKXGKdDnjqB"
-],
-[
-"2026-11-23T13:45|Neneh Cherry|I've Got You Under My Skin",
-"spotify:track:6byGjGICQgmQNh1v9IVqzj"
-],
-[
-"2026-11-23T13:41|Boards Of Canada|Prophecy At 1420 MHz (Edit)",
-"spotify:track:4gYaI1S9Qug6B96E2HwxeN"
-],
-[
-"2026-11-23T13:35|Bonaparte|KiOSKO",
-"spotify:track:5seYGZRYuD3oPMxryJdvOk"
-],
-[
-"2026-11-23T13:32|John Maus|No Title (Molly)",
-"spotify:track:1JLHc5b7wSxHpuIA8qbMNh"
-],
-[
-"2026-11-23T13:26|Agnes Obel|Laymelli (Edit)",
-"spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
-],
-[
-"2026-11-23T13:22|Talk Talk|Such A Shame",
-"spotify:track:35JhxrwW2bBAiMcnrmuLEN"
-],
-[
-"2026-11-23T13:18|Kid Fonque feat. Sio|Rekindled",
-"spotify:track:6tYcwTCS7qtLFoKhBwcpAP"
-],
-[
-"2026-11-23T13:16|B O D I E S|The Dream",
-"spotify:track:6yXr7ficDnBqxEDiZaY89D"
-],
-[
-"2026-11-23T13:06|Jamie xx|Dream Night",
-"spotify:track:2DewmibGFWxakcxvVyf2Tv"
-],
-[
-"2026-11-23T12:55|Mykki Blanco feat. ANOHNI & Kelsey Lu|French Lessons",
-"spotify:track:7kivbAAHjxCOnBtkQzRO8p"
-],
-[
-"2026-11-23T12:51|Dina Summer|Who Am I",
-"spotify:track:3ogp9WuXzBCfWVN7ZMwHIA"
-],
-[
-"2026-11-23T12:42|Air|Playground Love",
-"spotify:track:6L5RI9isQPvFyl1yCxnFFb"
-],
-[
-"2026-11-23T12:38|Ex:Re|Sleep",
-"spotify:track:31hSy1c6SWABIV3W1LqjMz"
-],
-[
-"2026-11-23T12:35|Loverman|Differences Aside",
-"spotify:track:0olICfJFNxKfPeZtNgPa7G"
-],
-[
-"2026-11-23T12:31|L'Rain|Elmyra (Edit)",
-"spotify:track:5pedzmyyKGTs8PV23dnvbc"
-],
-[
-"2026-11-23T12:28|Moloko|The Time Is Now",
-"spotify:track:3tuLL88krXBbkE8rjPWrRs"
-],
-[
-"2026-11-23T12:22|Wallners|Movie Stars",
-"spotify:track:7xesRbRs3O1MLOgWqMSN7a"
-],
-[
-"2026-11-23T12:09|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"spotify:track:6QTVocXJIT6QomBx2QuBBm"
-],
-[
-"2026-11-23T12:06|Woodkid|I Love You",
-"spotify:track:47sP9utcdOeL1zD6mEeFiU"
-],
-[
-"2026-11-23T11:57|Ibibio Sound Machine|Love",
-"spotify:track:0JGa4KrhqriWUuPcni3I8D"
-],
-[
-"2026-11-23T11:51|Get Well Soon|Siri, What Ruined The West ?",
-"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
-],
-[
-"2026-11-23T11:47|Unknown Mortal Orchestra|Nadja",
-"spotify:track:2AojQfi1k8pgwyg1Ii0Ly8"
-],
-[
-"2026-11-23T11:43|Udo Jürgens|Ein ehrenwertes Haus",
-"spotify:track:2DpCxiddPgG8z4OlpGoxBc"
-],
-[
-"2026-11-23T11:36|K. D. Lang|Constant Craving",
-"spotify:track:1Hh0zS3b9pszJA7wnNeWG0"
-],
-[
-"2026-11-23T11:31|Nia Archives|There Goes Ma Head",
-"spotify:track:0ceKqpXrrC3CtFwFiLJeoY"
-],
-[
-"2026-11-23T11:29|The Dig|Million Dollar Man",
-"spotify:track:3u1c4BJRtbS08gRTEjzK49"
-],
-[
-"2026-11-23T11:24|EELS|Congratulations To Me",
-"spotify:track:0PsZbSqZk6s6bEw5Ff3xrS"
-],
-[
-"2026-11-23T11:20|Loma|How It Starts (Radio Edit)",
-"spotify:track:0X9wvHNouiEKb1mq375aVr"
-],
-[
-"2026-11-23T11:16|Bonobo|Me And You (Radio Edit)",
-"spotify:track:3K3yAN6QVsLNM3tNkn8zuo"
-],
-[
-"2026-11-23T11:13|Kraftwerk|Tour de France",
-"spotify:track:7JryYiDLZ8fBKu6yBbu5aH"
-],
-[
-"2026-11-23T11:09|Alewya|Maktoub",
-"spotify:track:56DYNKo3QHkakqOUkWi3vl"
-],
-[
-"2026-11-23T11:05|Tame Impala|Dracula",
-"spotify:track:709ZIqPHyFOpx2QdjmeWAM"
-],
-[
-"2026-11-23T10:56|Boundzound|Louder",
-"spotify:track:5xj6oVUhSt0AIvDJbAUJbI"
-],
-[
-"2026-11-23T10:49|Fun Lovin' Criminals|Up On The Hill",
-"spotify:track:1CBg1jbeiBf6c8OmaVilwv"
-],
-[
-"2026-11-23T10:38|CECI feat. Lords of Lounge|Honey Honey",
-"spotify:track:1I3D3G5pwYFKNYGIYTLRCq"
-],
-[
-"2026-11-23T10:33|Slowdive|Alife",
-"spotify:track:2ceUzieIOIwYKA9zOiWkto"
-],
-[
-"2026-11-23T10:27|Grandmaster Flash|White Lines",
-"spotify:track:7GvZtpqEouSERLuYl4HJ78"
-],
-[
-"2026-11-23T10:23|ODESZA feat. Ólafur Arnalds|Light Of Day (Radio Edit)",
-"spotify:track:58sa3HUZL71gpMB6XvhaUo"
-],
-[
-"2026-11-23T10:18|Yard Act|Janey Said (Edit)",
-"spotify:track:0mV0B0SbcF6CMSdDyDNYpR"
-],
-[
-"2026-11-23T10:08|2raumwohnung|Lass die Pferde frei (Radio Edit)",
-"spotify:track:6iKF2dQJNLjEAvNjIYAreO"
-],
-[
-"2026-11-23T10:04|Moscoman feat. Tom Sanders|What Do We Care",
-"spotify:track:2AeJDk8SG8OmffAO7YkdDm"
-],
-[
-"2026-11-23T09:55|MODERAT|Easy Prey (Edit)",
-"spotify:track:3mgJYuqeyyr0CRJFriv7KO"
-],
-[
-"2026-11-23T09:49|Bilderbuch|Baby Junkie",
-"spotify:track:1bPs9oNEaAEUYfCL7tH79W"
-],
-[
-"2026-11-23T09:46|The Raconteurs|Now That You're Gone",
-"spotify:track:6jk6eCkFvfEJZkQnZ8F2W2"
-],
-[
-"2026-11-23T09:42|Kelela|the bridge (feat. PinkPantheress)",
-"spotify:track:4Og22Djtd18AVqNgijpLsX"
-],
-[
-"2026-11-23T09:34|The Neighbourhood|Private",
-"spotify:track:1735xgk2J8CHCGY2LS1HM6"
-],
-[
-"2026-11-23T09:26|Friedberg|Goodwife",
-"spotify:track:1H89j9NLse1E0Kmjb3tzW6"
-],
-[
-"2026-11-23T09:20|Bentley Rhythm Ace|Bentley's Gonna Sort It Out",
-"spotify:track:6zkzVqF9cR4uHYyytxQ8Dz"
-],
-[
-"2026-11-23T09:15|Rainald Grebe|Meganice Zeit (Edit)",
-"spotify:track:10RQomV6eOIvheZrOz4RKw"
-],
-[
-"2026-11-23T09:06|Jürgen Paape feat. Hella|Grace (A Tale)",
-"spotify:track:1YlGQvoDePtFI0SjRazsvC"
-],
-[
-"2026-11-23T08:57|Joy Wellboy|Birds",
-"spotify:track:642171jGo2HkiteFwIH8Rm"
-],
-[
-"2026-11-23T08:50|Black Palms Orchestra|Twin Peaks Theme",
-"spotify:track:0WbmDP8LILca17ycA65104"
-],
-[
-"2026-11-23T08:47|The Black Keys|On Repeat",
-"spotify:track:2B5ZNovTMGMW50ml95BP7L"
-],
-[
-"2026-11-23T08:42|Gena feat. Liv.e, Karriem Riggins|Circlesz",
-"spotify:track:5jFt1do9B6cGoM0vhErWHO"
-],
-[
-"2026-11-23T08:33|Chinese American Bear|Dance Dance Dance (Edit)",
-"spotify:track:3Ct3ro3LnsTHjeRVPNSG5s"
-],
-[
-"2026-11-23T08:17|Fine Young Cannibals|I'm Not The Man I Used To Be",
-"spotify:track:0ce4Ru8pHOZKijojglD4JS"
-],
-[
-"2026-11-23T08:13|Ibeyi|Hurry Hurry",
-"spotify:track:4BGA7VW330Eu1kaFNi98cG"
-],
-[
-"2026-11-23T08:05|Smidley feat. Lucy Dacus|Capstone",
-"spotify:track:0YosJMrYxYQP7mLXfFo0p1"
-],
-[
-"2026-11-23T07:56|Death Cab For Cutie|Pep Talk",
-"spotify:track:3ra7fDLqfUHBWBL702fOAn"
-],
-[
-"2026-11-23T07:48|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
-"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
-],
-[
-"2026-11-23T07:33|Metronomy|Everything Goes My Way",
-"spotify:track:67wcAJeaNwGm0fcB4HzzYm"
-],
-[
-"2026-11-23T07:25|Eilis Frawley|Taken, Never Erased",
-"spotify:track:5a3IV4xiA81Ucn98CHtJzb"
-],
-[
-"2026-11-23T07:17|Fatboy Slim|Sunset (Bird Of Prey)",
-"spotify:track:3gYirViZoSFeJg7l80g0gs"
-],
-[
-"2026-11-23T07:14|Melanie De Biasio|Gold Junkies",
-"spotify:track:060SpUvFgCgJbJeNbwTe63"
-],
-[
-"2026-11-23T06:55|Dina Ögon|Det läcker",
-"spotify:track:6GffMzseDk8LgpRNFW9Hca"
-],
-[
-"2026-11-23T06:47|Vince Staples|Cotton",
-"spotify:track:2Dh62ulfuwM2lOWPy4TLEb"
-],
-[
-"2026-11-23T06:42|Mishlawi|All Night",
-"spotify:track:4jvhvr8QBAlC85ovP8zTph"
-],
-[
-"2026-11-23T06:34|Tikhet|Burndowner",
-"spotify:track:76iRkapw7dHIlJhSoy7PCv"
-],
-[
-"2026-11-23T06:24|Frokedal|Believe",
-"spotify:track:3LWd1sfyFzgWMTXh2mnCFb"
-],
-[
-"2026-11-23T06:12|Bombay Bicycle Club|Come To",
-"spotify:track:6bv0EXeNvAwxNAod6KlJSW"
-],
-[
-"2026-11-23T05:56|The Haunted Youth|Emo Song (Single Edit)",
-"spotify:track:6qu8d97OdqArFeSyV8eOVb"
-],
-[
-"2026-11-23T05:51|Django Django|Swimming At Night",
-"spotify:track:5qtyV8dvPGGoAQOQIZoZHP"
-],
-[
-"2026-11-23T05:47|Automatic|Shadowplay",
-"spotify:track:0pT1m2UpNBliUb6W7S7YzA"
-],
-[
-"2026-11-23T05:42|Stella|Charmed",
-"spotify:track:1vKuECX3fkzJmkJjOUpAVF"
-],
-[
-"2026-11-23T05:36|Gomez|Here Comes The Breeze",
-"spotify:track:7oJcjscFfvG5SL0o65cpfs"
-],
-[
-"2026-11-23T05:31|Prince|Raspberry Beret",
-"spotify:track:69WMtlQZLc9zw537JOMFE2"
-],
-[
-"2026-11-23T05:25|Mano Le Tough|Aye Aye Mi Mi (Radio Edit)",
-"spotify:track:0z3tkvYZ6wudpfiPLad50j"
-],
-[
-"2026-11-23T05:18|Fontaines D.C. & ROSALIA|Where Is Gone?",
-"spotify:track:6ZH1yeWUf3Xp2XO0EZk91i"
-],
-[
-"2026-11-23T05:12|Mother Soki|Thicken",
-"spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
-],
-[
-"2026-11-23T05:03|Milan Ring|Leo",
-"spotify:track:4VwPMpZ4svZluuiZj9vNSM"
 ]
 ],
 "entries": [
+{
+"id": "2026-11-30T20:53|2raumwohnung|Lass die Pferde frei (Radio Edit)",
+"t": "2026-11-30T20:53:00+01:00",
+"artist": "2raumwohnung",
+"title": "Lass die Pferde frei (Radio Edit)"
+},
+{
+"id": "2026-11-30T20:41|Beck|It Ends Right Here",
+"t": "2026-11-30T20:41:00+01:00",
+"artist": "Beck",
+"title": "It Ends Right Here"
+},
+{
+"id": "2026-11-30T20:38|Sergio Torales feat. Der Assistent|Veo",
+"t": "2026-11-30T20:38:00+01:00",
+"artist": "Sergio Torales feat. Der Assistent",
+"title": "Veo"
+},
+{
+"id": "2026-11-30T20:24|The Divine Comedy|Gin Soaked Boy",
+"t": "2026-11-30T20:24:00+01:00",
+"artist": "The Divine Comedy",
+"title": "Gin Soaked Boy"
+},
+{
+"id": "2026-11-30T20:12|James Blake|I Had a Dream She Took My Hand",
+"t": "2026-11-30T20:12:00+01:00",
+"artist": "James Blake",
+"title": "I Had a Dream She Took My Hand"
+},
+{
+"id": "2026-11-30T20:04|Jordan Rakei|Enemies",
+"t": "2026-11-30T20:04:00+01:00",
+"artist": "Jordan Rakei",
+"title": "Enemies"
+},
+{
+"id": "2026-11-30T19:53|Frazey Ford|Done",
+"t": "2026-11-30T19:53:00+01:00",
+"artist": "Frazey Ford",
+"title": "Done"
+},
+{
+"id": "2026-11-30T19:43|CECI feat. Lords of Lounge|Honey Honey",
+"t": "2026-11-30T19:43:00+01:00",
+"artist": "CECI feat. Lords of Lounge",
+"title": "Honey Honey"
+},
+{
+"id": "2026-11-30T19:30|Romy|Lifetime",
+"t": "2026-11-30T19:30:00+01:00",
+"artist": "Romy",
+"title": "Lifetime"
+},
+{
+"id": "2026-11-30T19:18|Bent feat. Zoe Johnston|Swollen",
+"t": "2026-11-30T19:18:00+01:00",
+"artist": "Bent feat. Zoe Johnston",
+"title": "Swollen"
+},
+{
+"id": "2026-11-30T19:06|Nihils|Lavender",
+"t": "2026-11-30T19:06:00+01:00",
+"artist": "Nihils",
+"title": "Lavender"
+},
+{
+"id": "2026-11-30T18:56|Kings Of Leon|My Whole World",
+"t": "2026-11-30T18:56:00+01:00",
+"artist": "Kings Of Leon",
+"title": "My Whole World"
+},
+{
+"id": "2026-11-30T18:48|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"t": "2026-11-30T18:48:00+01:00",
+"artist": "Meshell Ndegeocello feat. Cat Power",
+"title": "Don’t You Want Me"
+},
 {
 "id": "2026-11-30T18:43|Uffie & Feadz|Pop The Glock",
 "t": "2026-11-30T18:43:00+01:00",
@@ -9404,96 +8961,6 @@
 "t": "2026-11-24T05:37:00+01:00",
 "artist": "Erasure",
 "title": "Love To Hate You"
-},
-{
-"id": "2026-11-23T20:56|A Certain Ratio|SAMO",
-"t": "2026-11-23T20:56:00+01:00",
-"artist": "A Certain Ratio",
-"title": "SAMO"
-},
-{
-"id": "2026-11-23T20:53|Σtella|Belinda",
-"t": "2026-11-23T20:53:00+01:00",
-"artist": "Σtella",
-"title": "Belinda"
-},
-{
-"id": "2026-11-23T20:42|Supergrass|Moving",
-"t": "2026-11-23T20:42:00+01:00",
-"artist": "Supergrass",
-"title": "Moving"
-},
-{
-"id": "2026-11-23T20:30|Vanessa Paradis|Divine Idylle",
-"t": "2026-11-23T20:30:00+01:00",
-"artist": "Vanessa Paradis",
-"title": "Divine Idylle"
-},
-{
-"id": "2026-11-23T20:25|Mittekill|Der Gönner",
-"t": "2026-11-23T20:25:00+01:00",
-"artist": "Mittekill",
-"title": "Der Gönner"
-},
-{
-"id": "2026-11-23T20:17|Daft Punk|Voyager",
-"t": "2026-11-23T20:17:00+01:00",
-"artist": "Daft Punk",
-"title": "Voyager"
-},
-{
-"id": "2026-11-23T20:06|Alexander IV & IYAMAH|About Us",
-"t": "2026-11-23T20:06:00+01:00",
-"artist": "Alexander IV & IYAMAH",
-"title": "About Us"
-},
-{
-"id": "2026-11-23T19:55|Kaktus Einarsson feat. John Grant|Follow",
-"t": "2026-11-23T19:55:00+01:00",
-"artist": "Kaktus Einarsson feat. John Grant",
-"title": "Follow"
-},
-{
-"id": "2026-11-23T19:53|The Avalanches feat. Karen O|Blue Shadows",
-"t": "2026-11-23T19:53:00+01:00",
-"artist": "The Avalanches feat. Karen O",
-"title": "Blue Shadows"
-},
-{
-"id": "2026-11-23T19:49|Travis|The Beautiful Occupation",
-"t": "2026-11-23T19:49:00+01:00",
-"artist": "Travis",
-"title": "The Beautiful Occupation"
-},
-{
-"id": "2026-11-23T19:41|Vince Staples|Tulsa, OK",
-"t": "2026-11-23T19:41:00+01:00",
-"artist": "Vince Staples",
-"title": "Tulsa, OK"
-},
-{
-"id": "2026-11-23T19:30|Yndling|Time Time Time (I'm in the Palm of Your Hand)",
-"t": "2026-11-23T19:30:00+01:00",
-"artist": "Yndling",
-"title": "Time Time Time (I'm in the Palm of Your Hand)"
-},
-{
-"id": "2026-11-23T19:06|Andrew Collberg|Hi Hopes (Edit)",
-"t": "2026-11-23T19:06:00+01:00",
-"artist": "Andrew Collberg",
-"title": "Hi Hopes (Edit)"
-},
-{
-"id": "2026-11-23T18:56|M/A/R/R/S (MARRS)|Pump Up The Volume",
-"t": "2026-11-23T18:56:00+01:00",
-"artist": "M/A/R/R/S (MARRS)",
-"title": "Pump Up The Volume"
-},
-{
-"id": "2026-11-23T18:49|Benjamin Clementine|In Fact You Know You Gotto Go",
-"t": "2026-11-23T18:49:00+01:00",
-"artist": "Benjamin Clementine",
-"title": "In Fact You Know You Gotto Go"
 }
 ]
 }
