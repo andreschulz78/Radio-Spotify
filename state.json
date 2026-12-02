@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-02T20:06:49.860828+01:00",
+"updated": "2026-12-02T20:18:49.861190+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-02T19:54:49.860441+01:00",
+"synced": "2026-12-02T20:18:49.861190+01:00",
 "pruned": "2026-12-02",
 "calls": {
 "2026-11-25": 153,
@@ -13,11 +13,11 @@
 "2026-11-29": 73,
 "2026-11-30": 146,
 "2026-12-01": 141,
-"2026-12-02": 132
+"2026-12-02": 134
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAl8KQy0f9ihLWAE+LDueIA5V06FF7y",
+"snapshot": "AAAl8kObt/1Nuq/l9x/rVaXR3ilja+eQ",
 "playlist": [
 [
 "2026-12-02T18:55|Neneh Cherry|I've Got You Under My Skin",
@@ -3526,10 +3526,6 @@
 [
 "2026-11-25T20:22|De La Soul|Ring Ring Ring (Ha Ha Hey)",
 "spotify:track:1zRW3vr3uw0tdG7iLWUZpn"
-],
-[
-"2026-11-25T20:18|Steve Lacy|Show You Me",
-"spotify:track:4f50UTC41M2Ah5itifSGE5"
 ],
 [
 "2026-11-25T20:04|Smidley feat. Lucy Dacus|Capstone",
@@ -8974,12 +8970,6 @@
 "t": "2026-11-25T20:22:00+01:00",
 "artist": "De La Soul",
 "title": "Ring Ring Ring (Ha Ha Hey)"
-},
-{
-"id": "2026-11-25T20:18|Steve Lacy|Show You Me",
-"t": "2026-11-25T20:18:00+01:00",
-"artist": "Steve Lacy",
-"title": "Show You Me"
 }
 ]
 }
