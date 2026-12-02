@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-02T18:06:49.856697+01:00",
+"updated": "2026-12-02T18:18:49.857231+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-02T17:58:49.856522+01:00",
+"synced": "2026-12-02T18:14:49.857032+01:00",
 "pruned": "2026-12-02",
 "calls": {
 "2026-11-25": 153,
@@ -13,12 +13,20 @@
 "2026-11-29": 73,
 "2026-11-30": 146,
 "2026-12-01": 141,
-"2026-12-02": 40
+"2026-12-02": 60
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlyx2w8zvstgtQh8MMJIFKqdHm38L7",
+"snapshot": "AAAl1vQ/ZkiIMVIyeKRijKkQOUIHPtXk",
 "playlist": [
+[
+"2026-12-02T18:07|Gorillaz feat. Thundercat|Cracker Island",
+"spotify:track:2W3ZpQg9i6lE6kmHbcdu9N"
+],
+[
+"2026-12-02T17:56|Johnny Marr|Lightning People",
+"spotify:track:6oSc21PMomTLgFUDCH5V5w"
+],
 [
 "2026-12-02T17:48|Emma Donovan & The Putbacks|My Goodness",
 "spotify:track:1NOIze2LpDHUqnJ7fH6IMJ"
@@ -164,8 +172,16 @@
 "spotify:track:0bbPqdrMN94XmIlBQS21B3"
 ],
 [
+"2026-12-02T14:16|Brijean|Ocean",
+"spotify:track:5SABRQWhJuGGrJHnYi6Zko"
+],
+[
 "2026-12-02T14:08|Ebow feat. FAYIM|Club 1990",
 "spotify:track:6gc4rTPbCBj7r52kwSGucl"
+],
+[
+"2026-12-02T14:06|Angel Olsen|Forgiven/Forgotten",
+"spotify:track:20UtnbIYnaXcmP6mNWvknV"
 ],
 [
 "2026-12-02T13:57|Underworld|Burst Of Laughter",
@@ -180,16 +196,32 @@
 "spotify:track:1yxpRDrcK5ExwNiThPa9Uh"
 ],
 [
+"2026-12-02T13:43|Boygenius|Not Strong Enough",
+"spotify:track:09DR0sHnQUhHOiSNttc1mv"
+],
+[
 "2026-12-02T13:40|Austra|Bittersweet",
 "spotify:track:3pCriLGrMVAJ2JB3iISziX"
+],
+[
+"2026-12-02T13:35|Missy Elliott feat. MC Solaar|All N My Grill",
+"spotify:track:4vO3U8AKIjwBEBCTbEFbD9"
 ],
 [
 "2026-12-02T13:31|Keshavara|Moondram Sevi",
 "spotify:track:0jpeIdUkge4S8dMS0nkZ6r"
 ],
 [
+"2026-12-02T13:25|Lykke Li|Lucky Again",
+"spotify:track:0n63xAny4NjxRNgKnboEp8"
+],
+[
 "2026-12-02T13:22|St. Vincent|...At The Holiday Party",
 "spotify:track:5LvNPnYoZA1XCMgUGgAges"
+],
+[
+"2026-12-02T13:18|Babyshambles|Killamangiro",
+"spotify:track:2akc7nuNfesNnhnzze6JqG"
 ],
 [
 "2026-12-02T13:09|Aurora|All My Demons Greeting Me As A Friend",
@@ -200,8 +232,24 @@
 "spotify:track:66GKPLUMYSsSWirLHvEr0q"
 ],
 [
+"2026-12-02T12:55|(Sandy) Alex G|Proud",
+"spotify:track:2vrUEPFeTnkeLqmG1JXiaZ"
+],
+[
+"2026-12-02T12:50|J. J. Cale|After Midnight",
+"spotify:track:1PC5GV3OaoXx5em8ttQOMI"
+],
+[
 "2026-12-02T12:46|Ex:Re|Sleep",
 "spotify:track:31hSy1c6SWABIV3W1LqjMz"
+],
+[
+"2026-12-02T12:43|Metronomy|Night Owl",
+"spotify:track:6qOBFuoFiay0tRAs5en6nB"
+],
+[
+"2026-12-02T12:38|Trentemøller|My Dreams",
+"spotify:track:0tarTsZ3dSp8Zn8U8BtwdE"
 ],
 [
 "2026-12-02T12:36|Mishlawi|All Night",
@@ -210,6 +258,10 @@
 [
 "2026-12-02T12:31|Big Thief|All Night All Day",
 "spotify:track:3gVrDEjo68KtplLuZuATTI"
+],
+[
+"2026-12-02T12:28|Justice feat. Tame Impala|One Night / All Night (Radio Edit)",
+"spotify:track:7sjuNUjWtSqhbxJ3RAUffm"
 ],
 [
 "2026-12-02T12:24|CECI feat. Lords of Lounge|Honey Honey",
@@ -3356,10 +3408,6 @@
 "spotify:track:4zgFh0ZXkVcyXpJbteYviU"
 ],
 [
-"2026-11-25T18:14|Fleetwood Mac|Peacekeeper",
-"spotify:track:47QCcoUKxDP1vuli0LwT8G"
-],
-[
 "2026-11-25T18:05|Leon Bridges|Light The Way",
 "spotify:track:3G1hTUddM2diIyYA0yy9kS"
 ],
@@ -3377,6 +3425,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-02T18:10|Hot Chip feat. Beth Ditto|Me In Your Head (Radio Edit)",
+"t": "2026-12-02T18:10:00+01:00",
+"artist": "Hot Chip feat. Beth Ditto",
+"title": "Me In Your Head (Radio Edit)"
+},
+{
+"id": "2026-12-02T18:07|Gorillaz feat. Thundercat|Cracker Island",
+"t": "2026-12-02T18:07:00+01:00",
+"artist": "Gorillaz feat. Thundercat",
+"title": "Cracker Island"
+},
 {
 "id": "2026-12-02T17:56|Johnny Marr|Lightning People",
 "t": "2026-12-02T17:56:00+01:00",
@@ -8782,18 +8842,6 @@
 "t": "2026-11-25T18:25:00+01:00",
 "artist": "Death Cab For Cutie",
 "title": "Stay Young, Go Dancing"
-},
-{
-"id": "2026-11-25T18:18|Arlo Parks|Heaven",
-"t": "2026-11-25T18:18:00+01:00",
-"artist": "Arlo Parks",
-"title": "Heaven"
-},
-{
-"id": "2026-11-25T18:14|Fleetwood Mac|Peacekeeper",
-"t": "2026-11-25T18:14:00+01:00",
-"artist": "Fleetwood Mac",
-"title": "Peacekeeper"
 }
 ]
 }
