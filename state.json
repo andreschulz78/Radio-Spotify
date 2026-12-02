@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-02T20:42:49.861999+01:00",
+"updated": "2026-12-02T20:54:49.862396+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-02T20:34:49.861668+01:00",
+"synced": "2026-12-02T20:50:49.862196+01:00",
 "pruned": "2026-12-02",
 "calls": {
 "2026-11-25": 153,
@@ -13,12 +13,36 @@
 "2026-11-29": 73,
 "2026-11-30": 146,
 "2026-12-01": 141,
-"2026-12-02": 137
+"2026-12-02": 139
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAl83lB7mPcwoAx9N5c3DDVOqhjuEXz",
+"snapshot": "AAAl9GaGK3Jps6HcrqltSfoLw8Mrp0hz",
 "playlist": [
+[
+"2026-12-02T20:45|Hannah Jadagu|Curse",
+"spotify:track:7pQId23MVVM18bOPZ7v9qH"
+],
+[
+"2026-12-02T20:42|Deki Alem|Shadowman",
+"spotify:track:0cytkUZkllEce2mqaMRvlZ"
+],
+[
+"2026-12-02T20:39|Anna B Savage|Donegal",
+"spotify:track:0HAdH23SJjK8sB7P0DJcV2"
+],
+[
+"2026-12-02T20:35|Grace Cummings|I'm Not Crazy",
+"spotify:track:70QaE9UJ2uTVwC4IGS6yvU"
+],
+[
+"2026-12-02T20:32|Boys Noize feat. Jake Shears|All I want",
+"spotify:track:1i8j2WWRPfxcyxoz80eOFm"
+],
+[
+"2026-12-02T20:29|Heather Nova|Lie Down In The Bed You've Made",
+"spotify:track:33LWisNCcs7Id69mTw4h3P"
+],
 [
 "2026-12-02T20:26|54 Ultra|Tell Me",
 "spotify:track:6iXIvHGsLMJ89TuW1S9E3C"
@@ -3605,6 +3629,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-02T20:45|Hannah Jadagu|Curse",
+"t": "2026-12-02T20:45:00+01:00",
+"artist": "Hannah Jadagu",
+"title": "Curse"
+},
+{
+"id": "2026-12-02T20:42|Deki Alem|Shadowman",
+"t": "2026-12-02T20:42:00+01:00",
+"artist": "Deki Alem",
+"title": "Shadowman"
+},
+{
+"id": "2026-12-02T20:39|Anna B Savage|Donegal",
+"t": "2026-12-02T20:39:00+01:00",
+"artist": "Anna B Savage",
+"title": "Donegal"
+},
 {
 "id": "2026-12-02T20:35|Grace Cummings|I'm Not Crazy",
 "t": "2026-12-02T20:35:00+01:00",
@@ -8974,12 +9016,6 @@
 "t": "2026-11-26T05:03:00+01:00",
 "artist": "MRCY feat. Yazmin Lacey",
 "title": "Better Days"
-},
-{
-"id": "2026-11-25T20:52|A.G. Sully|Psyche",
-"t": "2026-11-25T20:52:00+01:00",
-"artist": "A.G. Sully",
-"title": "Psyche"
 }
 ]
 }
