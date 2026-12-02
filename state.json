@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-02T18:42:49.857875+01:00",
+"updated": "2026-12-02T18:54:49.858220+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-02T18:30:49.857562+01:00",
+"synced": "2026-12-02T18:46:49.858010+01:00",
 "pruned": "2026-12-02",
 "calls": {
 "2026-11-25": 153,
@@ -13,12 +13,16 @@
 "2026-11-29": 73,
 "2026-11-30": 146,
 "2026-12-01": 141,
-"2026-12-02": 87
+"2026-12-02": 104
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAl3oEt6jr1Nok6aWqdHasf8KT9ZN9+",
+"snapshot": "AAAl5q1FsmTjmIOEPzcj3j0kMgdnZJE7",
 "playlist": [
+[
+"2026-12-02T18:35|Parker, Maceo|Sing a simple song",
+"spotify:track:3hyjdgNRMZcleyw1MqFIZJ"
+],
 [
 "2026-12-02T18:26|Thievery Corporation|Shadows Of Ourselves",
 "spotify:track:6QiSPrFxkGpgzkOjGlYHnH"
@@ -372,24 +376,64 @@
 "spotify:track:78xiuouD9dMXKXGKdDnjqB"
 ],
 [
+"2026-12-02T10:18|Arcade Fire|Empty room",
+"spotify:track:3KX0CbXVvEb81gL0LIanR4"
+],
+[
 "2026-12-02T10:09|Alewya|Cairo FM",
 "spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
+[
+"2026-12-02T10:05|Beirut|Postcards From Italy",
+"spotify:track:7H0UxIN751StFi2tznmHlg"
 ],
 [
 "2026-12-02T09:56|Σtella|Belinda",
 "spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
 ],
 [
+"2026-12-02T09:50|Fred Again.. feat. Baxter Dury|Baxter (these are my friends)",
+"spotify:track:6Orwi1oYLckpnBF7NbCbrg"
+],
+[
+"2026-12-02T09:46|Belle & Sebastian|Sunday's Pretty Icons",
+"spotify:track:6njtRqSiiTCx6GcupLdT4R"
+],
+[
 "2026-12-02T09:42|Ayele|Fractured (Radio Edit)",
 "spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
+[
+"2026-12-02T09:34|Nick Waterhouse|Place Names",
+"spotify:track:6B5O3ZcOBBM4FYLBAeGOTc"
+],
+[
+"2026-12-02T09:24|Anika|Finger Pies",
+"spotify:track:7p8DQKk7rKQNaSDD2tGXW3"
 ],
 [
 "2026-12-02T09:18|Leon Bridges|Light The Way",
 "spotify:track:3G1hTUddM2diIyYA0yy9kS"
 ],
 [
+"2026-12-02T09:14|Britney Spears|Toxic",
+"spotify:track:6I9VzXrHxO9rA9A5euc8Ak"
+],
+[
+"2026-12-02T09:06|Japanese Breakfast|Kokomo, IN",
+"spotify:track:0O4sIQ728ugLlwBVaxF8UM"
+],
+[
+"2026-12-02T08:56|Interpol|Fables",
+"spotify:track:7qaJfp7zJoJoLxdkVnwgC2"
+],
+[
 "2026-12-02T08:48|Danger Dan|Dass es hier so schön ist",
 "spotify:track:1HGb9YabpkJHq6i8A1HY6n"
+],
+[
+"2026-12-02T08:44|Cate Le Bon|Moderation",
+"spotify:track:63G3L4BpdEyhjvQK3KwDNw"
 ],
 [
 "2026-12-02T08:34|The Avalanches feat. Karen O|Blue Shadows",
@@ -414,6 +458,10 @@
 [
 "2026-12-02T07:58|Eilis Frawley|Taken, Never Erased",
 "spotify:track:5a3IV4xiA81Ucn98CHtJzb"
+],
+[
+"2026-12-02T07:51|Queen|Don't Stop Me Now",
+"spotify:track:1NHWG8zxSEypSRF3UufrnO"
 ],
 [
 "2026-12-02T07:17|Chet Faker|Over You (Radio Edit)",
@@ -3481,6 +3529,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-02T18:45|Remi Wolf|Cinderella",
+"t": "2026-12-02T18:45:00+01:00",
+"artist": "Remi Wolf",
+"title": "Cinderella"
+},
 {
 "id": "2026-12-02T18:35|Parker, Maceo|Sing a simple song",
 "t": "2026-12-02T18:35:00+01:00",
@@ -8886,24 +8940,6 @@
 "t": "2026-11-25T18:57:00+01:00",
 "artist": "Maya Jane Coles feat. Claudia Kane",
 "title": "Run To You"
-},
-{
-"id": "2026-11-25T18:50|Apparat|Little Feet (Radio Edit)",
-"t": "2026-11-25T18:50:00+01:00",
-"artist": "Apparat",
-"title": "Little Feet (Radio Edit)"
-},
-{
-"id": "2026-11-25T18:47|The Egg|Wall",
-"t": "2026-11-25T18:47:00+01:00",
-"artist": "The Egg",
-"title": "Wall"
-},
-{
-"id": "2026-11-25T18:43|John K. Samson|Postdoc Blues",
-"t": "2026-11-25T18:43:00+01:00",
-"artist": "John K. Samson",
-"title": "Postdoc Blues"
 }
 ]
 }
