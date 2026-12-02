@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-02T17:54:49.856404+01:00",
+"updated": "2026-12-02T18:06:49.856697+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-02T17:42:49.855924+01:00",
+"synced": "2026-12-02T17:58:49.856522+01:00",
 "pruned": "2026-12-02",
 "calls": {
 "2026-11-25": 153,
@@ -13,12 +13,20 @@
 "2026-11-29": 73,
 "2026-11-30": 146,
 "2026-12-01": 141,
-"2026-12-02": 22
+"2026-12-02": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAlw+8EeCac7kgIyUAzggiKdvVBvsse",
+"snapshot": "AAAlyx2w8zvstgtQh8MMJIFKqdHm38L7",
 "playlist": [
+[
+"2026-12-02T17:48|Emma Donovan & The Putbacks|My Goodness",
+"spotify:track:1NOIze2LpDHUqnJ7fH6IMJ"
+],
+[
+"2026-12-02T17:41|Loyle Carner|Nobody Knows (Ladas Road)",
+"spotify:track:56Afib9o78iCsB7c5sNOXn"
+],
 [
 "2026-12-02T17:36|Automatic|Shadowplay",
 "spotify:track:0pT1m2UpNBliUb6W7S7YzA"
@@ -64,12 +72,32 @@
 "spotify:track:7xesRbRs3O1MLOgWqMSN7a"
 ],
 [
+"2026-12-02T16:33|Digitalism, Softee|Highlight (Radio Edit)",
+"spotify:track:6Hk8rWDxNUrSL0Paz4LDOF"
+],
+[
+"2026-12-02T16:23|John Cale feat. Weyes Blood|Story Of Blood (Radio Edit)",
+"spotify:track:0MtY5fVdx8fnPzqooOwok4"
+],
+[
+"2026-12-02T16:19|Bran Van 3000|Drinking In L.A.",
+"spotify:track:4WEaJQLlhlkOU7YJDLhn7x"
+],
+[
 "2026-12-02T16:13|Ibeyi|Hurry Hurry",
 "spotify:track:4BGA7VW330Eu1kaFNi98cG"
 ],
 [
+"2026-12-02T16:09|Phoenix|Long Distance Call",
+"spotify:track:0WmE3ClXnk5G8kG9aB9D15"
+],
+[
 "2026-12-02T16:06|Aka Kelzz|Memories",
 "spotify:track:2VhET892wU8tKC33Y9OfdB"
+],
+[
+"2026-12-02T15:57|The Undertones|Fight My Corner",
+"spotify:track:7L1D9288LDoP6fEpq0doIC"
 ],
 [
 "2026-12-02T15:43|Django Django|Year Of The Snake",
@@ -84,12 +112,20 @@
 "spotify:track:1ZnXuijpwEBjhNxpEnb8WH"
 ],
 [
+"2026-12-02T15:20|Yeasayer|Silly Me",
+"spotify:track:3HrlzXiaTg6jrPJTrSEfW4"
+],
+[
 "2026-12-02T15:10|Fuffifufzich|New Era",
 "spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
 ],
 [
 "2026-12-02T15:07|Alice Costelloe|How Can I",
 "spotify:track:6ev5ii9Zpk67XEhdNTtY5z"
+],
+[
+"2026-12-02T14:57|Amanda Blank|A Love Song",
+"spotify:track:2Dwz1vCTk9OC91Z8j0yLQv"
 ],
 [
 "2026-12-02T14:50|Rex Orange County feat. Tyler, The Creator|Open A Window",
@@ -104,12 +140,24 @@
 "spotify:track:5oV0DfWqOf8hn40u37hepA"
 ],
 [
+"2026-12-02T14:40|RAYE|Nightingale Lane.",
+"spotify:track:7j7J2M3ZsKOsrhBueDjhqF"
+],
+[
 "2026-12-02T14:35|The National|Conversation 16",
 "spotify:track:3w5Ds2BvBErbi6Xwn0tzxb"
 ],
 [
 "2026-12-02T14:33|Peki Momés|Ahşap Kutu",
 "spotify:track:0ldb6REGn8guDjkpA21tJx"
+],
+[
+"2026-12-02T14:29|The Arcs|EYEZ",
+"spotify:track:5VllbPPu1vVNSMEwUBm1wr"
+],
+[
+"2026-12-02T14:24|Nancy Sinatra & Lee Hazlewood|Lady Bird",
+"spotify:track:1ixklIx8NoGTFPLePorib7"
 ],
 [
 "2026-12-02T14:20|Kaktus Einarsson feat. John Grant|Follow",
@@ -3329,6 +3377,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-02T17:56|Johnny Marr|Lightning People",
+"t": "2026-12-02T17:56:00+01:00",
+"artist": "Johnny Marr",
+"title": "Lightning People"
+},
+{
+"id": "2026-12-02T17:48|Emma Donovan & The Putbacks|My Goodness",
+"t": "2026-12-02T17:48:00+01:00",
+"artist": "Emma Donovan & The Putbacks",
+"title": "My Goodness"
+},
 {
 "id": "2026-12-02T17:41|Loyle Carner|Nobody Knows (Ladas Road)",
 "t": "2026-12-02T17:41:00+01:00",
@@ -8734,18 +8794,6 @@
 "t": "2026-11-25T18:14:00+01:00",
 "artist": "Fleetwood Mac",
 "title": "Peacekeeper"
-},
-{
-"id": "2026-11-25T18:05|Leon Bridges|Light The Way",
-"t": "2026-11-25T18:05:00+01:00",
-"artist": "Leon Bridges",
-"title": "Light The Way"
-},
-{
-"id": "2026-11-25T17:55|The Style Council featuring Tracey Thor|The Paris Match",
-"t": "2026-11-25T17:55:00+01:00",
-"artist": "The Style Council featuring Tracey Thor",
-"title": "The Paris Match"
 }
 ]
 }
