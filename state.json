@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-03T20:56:20.942642+01:00",
+"updated": "2026-12-03T21:08:20.942957+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-03T20:48:20.942422+01:00",
+"synced": "2026-12-03T21:04:20.942873+01:00",
 "pruned": "2026-12-03",
 "calls": {
 "2026-11-26": 171,
@@ -13,12 +13,16 @@
 "2026-11-30": 146,
 "2026-12-01": 141,
 "2026-12-02": 143,
-"2026-12-03": 100
+"2026-12-03": 120
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmGwnPAwO98+Q0KeXS2g5mybvH/hc4",
+"snapshot": "AAAmJdbQ/wRxm8yKF5pn0g9a6lLMcZOR",
 "playlist": [
+[
+"2026-12-03T20:52|Mother Soki|Much Cry, Little Wool",
+"spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
+],
 [
 "2026-12-03T20:42|Ayele|Fractured (Radio Edit)",
 "spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
@@ -428,6 +432,14 @@
 "spotify:track:4CrnExkcZkg6Aek113hAWl"
 ],
 [
+"2026-12-03T09:56|The Big Pink|Dominos",
+"spotify:track:5IrWHq2Iyd7j5xXUX5OBNg"
+],
+[
+"2026-12-03T09:50|Winston Surfshirt|Make A Move",
+"spotify:track:2EdfGE9RUdWBPgpeJvkWLD"
+],
+[
 "2026-12-03T09:47|Mother Soki|Thicken",
 "spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
 ],
@@ -448,12 +460,20 @@
 "spotify:track:5seYGZRYuD3oPMxryJdvOk"
 ],
 [
+"2026-12-03T09:12|The Strokes|Razorblade",
+"spotify:track:4UF1eupXP9Zz5GpYepyOxI"
+],
+[
 "2026-12-03T09:06|Widowspeak|Soft Cover (Edit)",
 "spotify:track:4O6f5Bgs94sUNNkNAdNyhW"
 ],
 [
 "2026-12-03T08:57|Ibeyi|Hurry Hurry",
 "spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
+[
+"2026-12-03T08:54|Trentemøller|Moan",
+"spotify:track:63SL0UCgya5Bvxfm8jkMbE"
 ],
 [
 "2026-12-03T08:47|Fuffifufzich|New Era",
@@ -468,16 +488,32 @@
 "spotify:track:2UAkEjYSrOg66DYvZxnf34"
 ],
 [
+"2026-12-03T08:27|Flavien Berger|Bleu sous-marin",
+"spotify:track:3uYPkAftV21duUdjrciW1E"
+],
+[
 "2026-12-03T08:23|J.Bernardt|Love Is On My Mind",
 "spotify:track:4LuP3veDBkqnyLQvgDQpJb"
+],
+[
+"2026-12-03T08:15|Pulp|Do You Remember The First Time?",
+"spotify:track:6TXHo410Y1fubZ2QtXjNOB"
 ],
 [
 "2026-12-03T08:11|Keshavara|Oracular",
 "spotify:track:41sGSIiPi1QAYaL6nUWSDg"
 ],
 [
+"2026-12-03T08:05|Babyshambles|You Talk",
+"spotify:track:3rtkoN3YlwVmDgXf4DOBee"
+],
+[
 "2026-12-03T07:56|Klaxons|Golden Skans",
 "spotify:track:6BqWhxll86CGGE6WxgdRqG"
+],
+[
+"2026-12-03T07:49|MiA.|Panzer",
+"spotify:track:1YP91WEKMNrJb09ByrdF2C"
 ],
 [
 "2026-12-03T07:43|Fontaines D.C. & ROSALIA|Where Is Gone?",
@@ -492,12 +528,20 @@
 "spotify:track:0LhuToBNSlvYc4IwVJpYWH"
 ],
 [
+"2026-12-03T07:17|Sheryl Crow|Soak Up The Sun",
+"spotify:track:1v2ECI79z8S4PQv9xYwIfU"
+],
+[
 "2026-12-03T07:14|Bilderbuch|Baby Junkie",
 "spotify:track:1bPs9oNEaAEUYfCL7tH79W"
 ],
 [
 "2026-12-03T07:06|Kronstad 23|Høytrykk",
 "spotify:track:6B44D99N2FplJvlfUBIdzV"
+],
+[
+"2026-12-03T06:56|New Order|Krafty",
+"spotify:track:2aWAADQfmGdMNZkaHrk4yX"
 ],
 [
 "2026-12-03T06:51|Sofi O|Breezin 4ever",
