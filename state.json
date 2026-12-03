@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-03T19:56:20.940943+01:00",
+"updated": "2026-12-03T20:08:20.941285+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-03T19:44:20.940591+01:00",
+"synced": "2026-12-03T20:00:20.941058+01:00",
 "pruned": "2026-12-03",
 "calls": {
 "2026-11-26": 171,
@@ -13,12 +13,20 @@
 "2026-11-30": 146,
 "2026-12-01": 141,
 "2026-12-02": 143,
-"2026-12-03": 21
+"2026-12-03": 38
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAl/mOHM5cxPsXEYAejLokhTkciXu7a",
+"snapshot": "AAAmBTB0j+gpnDyIo7UTJ81BPhoGiG95",
 "playlist": [
+[
+"2026-12-03T19:49|Kasabian|L.S.F.",
+"spotify:track:0w21XZhGlmIexgtDpmtnzT"
+],
+[
+"2026-12-03T19:46|Linka Moja|Men R Dogs",
+"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
+],
 [
 "2026-12-03T19:21|Angie McMahon|Letting Go",
 "spotify:track:2XHznZZIWLkh7xO3WQAjpp"
@@ -36,6 +44,10 @@
 "spotify:track:7aMdmpShbYFRbdJigosY7C"
 ],
 [
+"2026-12-03T18:39|Beatrick, Co Lee|Iceberg",
+"spotify:track:4LsSAMYbCvZEMth6smYYCi"
+],
+[
 "2026-12-03T18:36|The Avalanches feat. Karen O|Blue Shadows",
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
 ],
@@ -44,12 +56,40 @@
 "spotify:track:6CSpmRlGT82RrGNJotD9gJ"
 ],
 [
+"2026-12-03T18:23|Binder & Krieglstein|Wir wissen nicht... (Shantel Remix)",
+"spotify:track:5HfLKOObzzbJPut5johntY"
+],
+[
+"2026-12-03T18:17|Kate Nash|Foundations",
+"spotify:track:3PY6DWrkuIt6LZgFesrIkJ"
+],
+[
 "2026-12-03T18:09|Black Marble|Jim Carol New Year",
 "spotify:track:3UhXNJjt6Y0sNCEwwhoJnT"
 ],
 [
+"2026-12-03T18:06|The Shacks|Follow Me",
+"spotify:track:4IUbfsJy47LWM39TglPb2A"
+],
+[
+"2026-12-03T17:57|Goldfrapp|Anymore",
+"spotify:track:0S9LHJEz7wnmwZwKq7jSs2"
+],
+[
 "2026-12-03T17:51|Still Blank|Ain't Quite Right (Edit)",
 "spotify:track:5nWOtBZtVpDEhPBhDZzudd"
+],
+[
+"2026-12-03T17:47|Lenny Kravitz|Mr. Cab Driver",
+"spotify:track:29SkFrotMPQH88drC646sy"
+],
+[
+"2026-12-03T17:39|Strand of Oaks|Shut In",
+"spotify:track:7FnUr9SVipxmyXcCQHFPG8"
+],
+[
+"2026-12-03T17:35|Adele|Rumour Has It",
+"spotify:track:5mFMb5OHI3cN0UjITVztCj"
 ],
 [
 "2026-12-03T17:27|Kollektiv Turmstrasse feat. Joel Stewart|When The Lights Go Lower",
@@ -64,8 +104,16 @@
 "spotify:track:69rHKcrQpYGfToPThOV1UB"
 ],
 [
+"2026-12-03T17:07|Readymade FC feat. Queen Kaltoum|The Light At The End Of The Tunnel (Matthew Herbert Remix)",
+"spotify:track:5B71wCMyoEbmvK9TXxxiYn"
+],
+[
 "2026-12-03T16:57|Boy Harsher|Tough Luck (When You Don't Call)",
 "spotify:track:109AVLNWp2BnTXTzF4j6XE"
+],
+[
+"2026-12-03T16:46|Add N To X|Plug Me In",
+"spotify:track:5b9Riz6w7F2lhUVNlrAsnW"
 ],
 [
 "2026-12-03T16:43|Flora Hibberd|Bowling Ball",
@@ -3349,6 +3397,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-03T19:55|Tame Impala|Dracula",
+"t": "2026-12-03T19:55:00+01:00",
+"artist": "Tame Impala",
+"title": "Dracula"
+},
+{
+"id": "2026-12-03T19:53|Friedberg|Goodwife",
+"t": "2026-12-03T19:53:00+01:00",
+"artist": "Friedberg",
+"title": "Goodwife"
+},
 {
 "id": "2026-12-03T19:49|Kasabian|L.S.F.",
 "t": "2026-12-03T19:49:00+01:00",
@@ -8814,12 +8874,6 @@
 "t": "2026-11-26T20:18:00+01:00",
 "artist": "Stella Donnelly",
 "title": "Laying Low"
-},
-{
-"id": "2026-11-26T20:05|Pearl Jam|The Fixer",
-"t": "2026-11-26T20:05:00+01:00",
-"artist": "Pearl Jam",
-"title": "The Fixer"
 }
 ]
 }
