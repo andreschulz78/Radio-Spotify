@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-03T20:20:20.941636+01:00",
+"updated": "2026-12-03T20:32:20.941963+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-03T20:16:20.941514+01:00",
+"synced": "2026-12-03T20:32:20.941963+01:00",
 "pruned": "2026-12-03",
 "calls": {
 "2026-11-26": 171,
@@ -13,11 +13,11 @@
 "2026-11-30": 146,
 "2026-12-01": 141,
 "2026-12-02": 143,
-"2026-12-03": 57
+"2026-12-03": 73
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmDUjXVsZh21cbek9eLElnjwwtuINa",
+"snapshot": "AAAmFBEk/J02e7HCk1UxbjgkyRrSZV7r",
 "playlist": [
 [
 "2026-12-03T20:06|The Black Keys|Everlasting Light",
@@ -244,8 +244,20 @@
 "spotify:track:30ewsn0jSF9Jme7Altrz9X"
 ],
 [
+"2026-12-03T13:48|King Princess|Prophet",
+"spotify:track:76iJDW91y17ESNzUfygTcE"
+],
+[
+"2026-12-03T13:45|AVEC|Granny",
+"spotify:track:0cDWHDEzlHFCf8PMdKjWYS"
+],
+[
 "2026-12-03T13:42|Elfi|A2",
 "spotify:track:4AX1PLLr5l0HxhktmFSEk3"
+],
+[
+"2026-12-03T13:38|Levellers|What A Beautiful Day",
+"spotify:track:5j0XJ1vof3LsnIXDsDFtrK"
 ],
 [
 "2026-12-03T13:35|Get Well Soon|Siri, What Ruined The West ?",
@@ -256,12 +268,28 @@
 "spotify:track:2Y4hGtm2AwkE0zge2CrqB8"
 ],
 [
+"2026-12-03T13:26|Jamie T.|Power Over Men",
+"spotify:track:4YYbZODiJA7j53777zUjFj"
+],
+[
+"2026-12-03T13:22|Tom Waits|Downtown Train",
+"spotify:track:1kQToxrczVpLtYdssdOsrr"
+],
+[
 "2026-12-03T13:19|Eilis Frawley|Taken, Never Erased",
 "spotify:track:5a3IV4xiA81Ucn98CHtJzb"
 ],
 [
+"2026-12-03T13:15|Who Made Who|Space For Rent",
+"spotify:track:5rPZjM2GAPCJjDmrudhWux"
+],
+[
 "2026-12-03T13:10|Alewya|Cairo FM",
 "spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
+[
+"2026-12-03T13:06|Bombay Bicycle Club feat. Lucy Rose|Willow",
+"spotify:track:7m1qFwzJnebBiWkzE7RgDq"
 ],
 [
 "2026-12-03T12:56|Avalon Emerson|Eden",
@@ -276,6 +304,14 @@
 "spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
 ],
 [
+"2026-12-03T12:44|Snow Patrol|Called Out In The Dark",
+"spotify:track:4UrmmXStaqiT5sSC7QO6HK"
+],
+[
+"2026-12-03T12:39|Joy Wellboy|No Mistakes",
+"spotify:track:7osGs0KIjfW6KanrsVsUDp"
+],
+[
 "2026-12-03T12:36|Odd Beholder|Internet Famous",
 "spotify:track:50h9Bp3vYgDfv0852K2ZYJ"
 ],
@@ -286,6 +322,10 @@
 [
 "2026-12-03T12:24|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
 "spotify:track:7KdcqWI6cLahL9BZW2OQvV"
+],
+[
+"2026-12-03T12:21|Kaiser Chiefs|Modern Way",
+"spotify:track:0NrXd3e8BRWhpyy9nsDQLF"
 ],
 [
 "2026-12-03T12:08|Interpol|Iron City",
@@ -3449,6 +3489,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-03T20:22|Hard Pop|Sehnsucht",
+"t": "2026-12-03T20:22:00+01:00",
+"artist": "Hard Pop",
+"title": "Sehnsucht"
+},
 {
 "id": "2026-12-03T20:06|The Black Keys|Everlasting Light",
 "t": "2026-12-03T20:06:00+01:00",
@@ -8914,18 +8960,6 @@
 "t": "2026-11-26T20:34:00+01:00",
 "artist": "Interpol",
 "title": "Iron City"
-},
-{
-"id": "2026-11-26T20:26|Bonaparte|KiOSKO",
-"t": "2026-11-26T20:26:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
-},
-{
-"id": "2026-11-26T20:21|The Godfathers|Birth, School, Work, Death",
-"t": "2026-11-26T20:21:00+01:00",
-"artist": "The Godfathers",
-"title": "Birth, School, Work, Death"
 }
 ]
 }
