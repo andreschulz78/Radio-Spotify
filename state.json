@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-03T21:08:20.942957+01:00",
+"updated": "2026-12-03T21:20:20.943287+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-03T21:04:20.942873+01:00",
+"synced": "2026-12-03T21:20:20.943287+01:00",
 "pruned": "2026-12-03",
 "calls": {
 "2026-11-26": 171,
@@ -13,11 +13,11 @@
 "2026-11-30": 146,
 "2026-12-01": 141,
 "2026-12-02": 143,
-"2026-12-03": 120
+"2026-12-03": 136
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmJdbQ/wRxm8yKF5pn0g9a6lLMcZOR",
+"snapshot": "AAAmKcpnXORkbi07ujA8Y09tBzpBWzo+",
 "playlist": [
 [
 "2026-12-03T20:52|Mother Soki|Much Cry, Little Wool",
@@ -556,6 +556,10 @@
 "spotify:track:7qgYR8fHsHyyS5WKvA9srS"
 ],
 [
+"2026-12-03T06:34|Travis|Selfish Jean",
+"spotify:track:28ybnmXVoOiLa2Hxp9ViPY"
+],
+[
 "2026-12-03T06:24|Ex:Re|Radio Station",
 "spotify:track:2ixKxWKW6ejtIVr5gm00K7"
 ],
@@ -570,6 +574,10 @@
 [
 "2026-12-03T06:06|Joshua Idehen|Could Be Forever",
 "spotify:track:0ZUKth5xg7UM6Q73YhDq2w"
+],
+[
+"2026-12-03T05:57|The Whitest Boy Alive|1517",
+"spotify:track:27DY6stVlTf9S7d0Lsan5t"
 ],
 [
 "2026-12-03T05:54|Junior Varsity|Bass Drum",
@@ -588,12 +596,32 @@
 "spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
 ],
 [
+"2026-12-03T05:33|Kakkmaddafakka|Galapagos",
+"spotify:track:6mlxiRdWk7IQ159QHWHwHx"
+],
+[
+"2026-12-03T05:27|Fishbach|Night Bird (petit monstre)",
+"spotify:track:2GR6x2WqftJtfjOtjRbSib"
+],
+[
+"2026-12-03T05:24|Chic|Good Times",
+"spotify:track:0G3fbPbE1vGeABDEZF0jeG"
+],
+[
+"2026-12-03T05:22|Eyedress|Something About You (feat. Dent May)",
+"spotify:track:6pWSmD3BAnMm8LUlLSeJro"
+],
+[
 "2026-12-03T05:16|Steve Lacy|Show You Me",
 "spotify:track:4f50UTC41M2Ah5itifSGE5"
 ],
 [
 "2026-12-03T05:13|SOFY|50/50",
 "spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
+],
+[
+"2026-12-03T05:07|Sugar Ray|Every Morning",
+"spotify:track:2ouURa1AIXp3AvkS52Jry5"
 ],
 [
 "2026-12-03T05:03|A$AP Rocky|Punk Rocky",
