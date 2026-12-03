@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-03T20:08:20.941285+01:00",
+"updated": "2026-12-03T20:20:20.941636+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-03T20:00:20.941058+01:00",
+"synced": "2026-12-03T20:16:20.941514+01:00",
 "pruned": "2026-12-03",
 "calls": {
 "2026-11-26": 171,
@@ -13,12 +13,24 @@
 "2026-11-30": 146,
 "2026-12-01": 141,
 "2026-12-02": 143,
-"2026-12-03": 38
+"2026-12-03": 57
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmBTB0j+gpnDyIo7UTJ81BPhoGiG95",
+"snapshot": "AAAmDUjXVsZh21cbek9eLElnjwwtuINa",
 "playlist": [
+[
+"2026-12-03T20:06|The Black Keys|Everlasting Light",
+"spotify:track:50ruR1ueH4wroJBpJOnjQS"
+],
+[
+"2026-12-03T19:55|Tame Impala|Dracula",
+"spotify:track:709ZIqPHyFOpx2QdjmeWAM"
+],
+[
+"2026-12-03T19:53|Friedberg|Goodwife",
+"spotify:track:1H89j9NLse1E0Kmjb3tzW6"
+],
 [
 "2026-12-03T19:49|Kasabian|L.S.F.",
 "spotify:track:0w21XZhGlmIexgtDpmtnzT"
@@ -124,6 +136,10 @@
 "spotify:track:4dUOhTTMy4ITIbNQKPKYFP"
 ],
 [
+"2026-12-03T16:25|Falco|Der Kommissar (Rap' that)",
+"spotify:track:2O6PpbG3lO2SgayE61kFV9"
+],
+[
 "2026-12-03T16:21|Saint Motel|My Type",
 "spotify:track:2DFi8rwHcVkTTgu7PULhtI"
 ],
@@ -144,16 +160,40 @@
 "spotify:track:0JGa4KrhqriWUuPcni3I8D"
 ],
 [
+"2026-12-03T15:52|The 13th Floor Elevators|You're Gonna Miss Me",
+"spotify:track:5Yoj7WP6lpURxXQpy2ohmJ"
+],
+[
 "2026-12-03T15:46|Richard Ashcroft|Music Is Power",
 "spotify:track:36E5ydu47DI0oXGqtWke20"
+],
+[
+"2026-12-03T15:32|Caesars|Jerk It Out",
+"spotify:track:5XMjXjwCkJVmk0AHm7z8IV"
+],
+[
+"2026-12-03T15:23|Midnight Oil|The Dead Heart",
+"spotify:track:7nfGP5B3Pc508kEb6zL6r9"
 ],
 [
 "2026-12-03T15:19|The Drums feat. Mareux|It Didn't Matter",
 "spotify:track:10kxTiNUTo4nlEbH1EzoX1"
 ],
 [
+"2026-12-03T15:17|Donkey Kid|nicht zurück",
+"spotify:track:1Jqie0hgg4uoTnArdMUyRX"
+],
+[
 "2026-12-03T15:08|Gabriels|Break It",
 "spotify:track:5WiVqnjVzB9tNXqeSKZgxH"
+],
+[
+"2026-12-03T15:05|Telekinesis|Please Ask For Help",
+"spotify:track:1xfx5HZEY2iAE5pznOaZjl"
+],
+[
+"2026-12-03T14:56|AnnenMayKantereit|Vielleicht vielleicht",
+"spotify:track:17lu3VOOdnuf6fvtj6TDL5"
 ],
 [
 "2026-12-03T14:49|Sylvan Esso|Right to Left",
@@ -164,12 +204,24 @@
 "spotify:track:76iRkapw7dHIlJhSoy7PCv"
 ],
 [
+"2026-12-03T14:42|James Brown|Papa's Got A Brand New Bag",
+"spotify:track:3fw9Ec6UtBKyQa4wod0bIB"
+],
+[
+"2026-12-03T14:36|Die Sterne|Fan von Irgendwas",
+"spotify:track:4UrbsIJ4cuIGvxSHq10jT5"
+],
+[
 "2026-12-03T14:34|Getdown Services|I Cant Die Like That",
 "spotify:track:1sz8JVpCkXEHr9QtK8Xlvw"
 ],
 [
 "2026-12-03T14:31|Lusts|Sometimes",
 "spotify:track:0r9Wr99KvRYaWh0WyyXaHw"
+],
+[
+"2026-12-03T14:26|Morrissey|Irish Blood, English Heart",
+"spotify:track:7EFsJjojQiJbpWWBKpyzN0"
 ],
 [
 "2026-12-03T14:23|Beck|It Ends Right Here",
@@ -3397,6 +3449,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-03T20:06|The Black Keys|Everlasting Light",
+"t": "2026-12-03T20:06:00+01:00",
+"artist": "The Black Keys",
+"title": "Everlasting Light"
+},
 {
 "id": "2026-12-03T19:55|Tame Impala|Dracula",
 "t": "2026-12-03T19:55:00+01:00",
@@ -8868,12 +8926,6 @@
 "t": "2026-11-26T20:21:00+01:00",
 "artist": "The Godfathers",
 "title": "Birth, School, Work, Death"
-},
-{
-"id": "2026-11-26T20:18|Stella Donnelly|Laying Low",
-"t": "2026-11-26T20:18:00+01:00",
-"artist": "Stella Donnelly",
-"title": "Laying Low"
 }
 ]
 }
