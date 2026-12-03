@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-03T20:44:20.942308+01:00",
+"updated": "2026-12-03T20:56:20.942642+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-03T20:32:20.941963+01:00",
+"synced": "2026-12-03T20:48:20.942422+01:00",
 "pruned": "2026-12-03",
 "calls": {
 "2026-11-26": 171,
@@ -13,12 +13,16 @@
 "2026-11-30": 146,
 "2026-12-01": 141,
 "2026-12-02": 143,
-"2026-12-03": 83
+"2026-12-03": 100
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmFBEk/J02e7HCk1UxbjgkyRrSZV7r",
+"snapshot": "AAAmGwnPAwO98+Q0KeXS2g5mybvH/hc4",
 "playlist": [
+[
+"2026-12-03T20:42|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
 [
 "2026-12-03T20:06|The Black Keys|Everlasting Light",
 "spotify:track:50ruR1ueH4wroJBpJOnjQS"
@@ -336,6 +340,18 @@
 "spotify:track:22uuH9uHRSdS2y2zvS5uEt"
 ],
 [
+"2026-12-03T11:57|Bob Dylan|Lay Lady Lay",
+"spotify:track:4uYwlMp841PLJmj1gJJwIq"
+],
+[
+"2026-12-03T11:51|Jack White|I'm Shakin'",
+"spotify:track:07AjyDeE85pDr4Dj8BzgWB"
+],
+[
+"2026-12-03T11:48|Air|Alpha Beta Gaga",
+"spotify:track:2sNGaLOMBIkyVFPsQqPQdW"
+],
+[
 "2026-12-03T11:45|Jordan Rakei|Enemies",
 "spotify:track:0X9GwAax0c0HPe3iIoDVW6"
 ],
@@ -348,8 +364,20 @@
 "spotify:track:1w6NksiUfe5WNa5wZAJXYO"
 ],
 [
+"2026-12-03T11:31|Die Ärzte|Himmelblau",
+"spotify:track:7fq710Wt4xdERqce0uAhNw"
+],
+[
+"2026-12-03T11:25|Blues Brothers|Soul Man",
+"spotify:track:5z2F9FkKdhd9HOSTI1GxRq"
+],
+[
 "2026-12-03T11:22|Sinkane|So It Goes (Radio Edit)",
 "spotify:track:54i5LZ6OJK5Qerml1Isb6o"
+],
+[
+"2026-12-03T11:18|Mirwais|Naive Song",
+"spotify:track:3oK0sqmYxpXb8Ct6lr3b16"
 ],
 [
 "2026-12-03T11:07|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
@@ -360,8 +388,16 @@
 "spotify:track:5jFt1do9B6cGoM0vhErWHO"
 ],
 [
+"2026-12-03T10:56|Mark Ronson & Anderson .Paak|Then There Were Two",
+"spotify:track:3HOwzZCW4jgwls1nX215Ie"
+],
+[
 "2026-12-03T10:49|Hot Chip|Random Violence (Radio Edit)",
 "spotify:track:0T3vTM8KUAwGMukdAhNVj2"
+],
+[
+"2026-12-03T10:46|PawPaw Rod|Glass House",
+"spotify:track:7eOunaNuVmDp5ii1bDqWz8"
 ],
 [
 "2026-12-03T10:34|Kaeto|Distance",
@@ -374,6 +410,18 @@
 [
 "2026-12-03T10:25|Smidley feat. Lucy Dacus|Capstone",
 "spotify:track:0YosJMrYxYQP7mLXfFo0p1"
+],
+[
+"2026-12-03T10:21|Feder feat. Lyse|Goodbye",
+"spotify:track:738BXwyDgu05xAuPZ0CxIK"
+],
+[
+"2026-12-03T10:18|Pavement|Major Leagues",
+"spotify:track:6hXzGc9Sj1vQQNvMmZdZvW"
+],
+[
+"2026-12-03T10:08|Emiliana Torrini|Me And Armini (Mr. Dan's Magic Typewriter Remix)",
+"spotify:track:3S66BwHfsbsbOTcesKxYqz"
 ],
 [
 "2026-12-03T10:05|Anderson .Paak & Cordae|A Good Day",
@@ -3489,6 +3537,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-03T20:52|Mother Soki|Much Cry, Little Wool",
+"t": "2026-12-03T20:52:00+01:00",
+"artist": "Mother Soki",
+"title": "Much Cry, Little Wool"
+},
+{
+"id": "2026-12-03T20:48|Alexander Scheer und Band|03. Gras",
+"t": "2026-12-03T20:48:00+01:00",
+"artist": "Alexander Scheer und Band",
+"title": "03. Gras"
+},
+{
+"id": "2026-12-03T20:42|Ayele|Fractured (Radio Edit)",
+"t": "2026-12-03T20:42:00+01:00",
+"artist": "Ayele",
+"title": "Fractured (Radio Edit)"
+},
 {
 "id": "2026-12-03T20:32|Die (Z)Erbochenen Igel|Heavy Metal",
 "t": "2026-12-03T20:32:00+01:00",
@@ -8942,18 +9008,6 @@
 "t": "2026-11-27T05:03:00+01:00",
 "artist": "Saint Etienne",
 "title": "Heart Failed (In The Back Of A Taxi)"
-},
-{
-"id": "2026-11-26T20:52|Karl die Große|Liebeslied",
-"t": "2026-11-26T20:52:00+01:00",
-"artist": "Karl die Große",
-"title": "Liebeslied"
-},
-{
-"id": "2026-11-26T20:47|Danger Dan|Dass es hier so schön ist",
-"t": "2026-11-26T20:47:00+01:00",
-"artist": "Danger Dan",
-"title": "Dass es hier so schön ist"
 }
 ]
 }
