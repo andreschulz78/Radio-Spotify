@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T12:29:51.004071+01:00",
+"updated": "2026-12-04T12:41:51.004431+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 72
+"2026-12-04": 74
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3617,6 +3617,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T12:36|Kaktus Einarsson feat. Damon Albarn|Gumbri",
+"t": "2026-12-04T12:36:00+01:00",
+"artist": "Kaktus Einarsson feat. Damon Albarn",
+"title": "Gumbri"
+},
+{
+"id": "2026-12-04T12:31|Ibeyi|Hurry Hurry",
+"t": "2026-12-04T12:31:00+01:00",
+"artist": "Ibeyi",
+"title": "Hurry Hurry"
+},
+{
+"id": "2026-12-04T12:25|Placebo|Every You Every Me",
+"t": "2026-12-04T12:25:00+01:00",
+"artist": "Placebo",
+"title": "Every You Every Me"
+},
 {
 "id": "2026-12-04T12:18|Ane Brun|Two In This Story",
 "t": "2026-12-04T12:18:00+01:00",
@@ -9064,18 +9082,6 @@
 "t": "2026-11-27T12:43:00+01:00",
 "artist": "Mother Soki",
 "title": "Much Cry, Little Wool"
-},
-{
-"id": "2026-11-27T12:35|Idles|Grace (Radio Edit)",
-"t": "2026-11-27T12:35:00+01:00",
-"artist": "Idles",
-"title": "Grace (Radio Edit)"
-},
-{
-"id": "2026-11-27T12:30|Pamela.|Better than Before",
-"t": "2026-11-27T12:30:00+01:00",
-"artist": "Pamela.",
-"title": "Better than Before"
 }
 ]
 }
