@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T13:41:51.006120+01:00",
+"updated": "2026-12-04T13:53:51.006466+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T13:33:51.005926+01:00",
+"synced": "2026-12-04T13:49:51.006351+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,16 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 84
+"2026-12-04": 87
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmTA24q1fZze01fLFXv3uRZupo8KMj",
+"snapshot": "AAAmTZKP6vYW7r7ZvbJM7GFo+KtO4Zus",
 "playlist": [
+[
+"2026-12-04T13:30|My Morning Jacket|Penny For Your Thoughts",
+"spotify:track:3208eSvcpK2azG2Clk7XSI"
+],
 [
 "2026-12-04T13:23|J.Bernardt|Love Is On My Mind",
 "spotify:track:4LuP3veDBkqnyLQvgDQpJb"
@@ -3653,6 +3657,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T13:46|Panic At The Disco|Nine In The Afternoon",
+"t": "2026-12-04T13:46:00+01:00",
+"artist": "Panic At The Disco",
+"title": "Nine In The Afternoon"
+},
+{
+"id": "2026-12-04T13:42|Stefanie Schrank|Shapeshifter (Edit)",
+"t": "2026-12-04T13:42:00+01:00",
+"artist": "Stefanie Schrank",
+"title": "Shapeshifter (Edit)"
+},
 {
 "id": "2026-12-04T13:30|My Morning Jacket|Penny For Your Thoughts",
 "t": "2026-12-04T13:30:00+01:00",
@@ -9088,18 +9104,6 @@
 "t": "2026-11-27T13:54:00+01:00",
 "artist": "Moderat",
 "title": "A New Error (Edit)"
-},
-{
-"id": "2026-11-27T13:48|Washed Out|Amor Fati",
-"t": "2026-11-27T13:48:00+01:00",
-"artist": "Washed Out",
-"title": "Amor Fati"
-},
-{
-"id": "2026-11-27T13:44|De La Soul feat. Otis Redding|Eye Know",
-"t": "2026-11-27T13:44:00+01:00",
-"artist": "De La Soul feat. Otis Redding",
-"title": "Eye Know"
 }
 ]
 }
