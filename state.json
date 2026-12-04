@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T14:17:51.007106+01:00",
+"updated": "2026-12-04T14:29:51.007449+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T14:05:51.006773+01:00",
+"synced": "2026-12-04T14:21:51.007222+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,20 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 91
+"2026-12-04": 93
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmUD/FEn2l0m3PyKf8DXVpdRhTUO70",
+"snapshot": "AAAmUfbgSM7fuyemZiqxvfh29h4HO+VB",
 "playlist": [
+[
+"2026-12-04T14:10|Σtella|Belinda",
+"spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
+],
+[
+"2026-12-04T14:05|Joe Goddard feat. Barrie|Moments Die (Radio Edit)",
+"spotify:track:19DhgwtEahVgIKQmZNVs9Y"
+],
 [
 "2026-12-04T13:57|Kelela|the bridge (feat. PinkPantheress)",
 "spotify:track:4Og22Djtd18AVqNgijpLsX"
@@ -3669,6 +3677,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T14:20|D’Leesa|Healer",
+"t": "2026-12-04T14:20:00+01:00",
+"artist": "D’Leesa",
+"title": "Healer"
+},
 {
 "id": "2026-12-04T14:10|Σtella|Belinda",
 "t": "2026-12-04T14:10:00+01:00",
@@ -9104,24 +9118,6 @@
 "t": "2026-11-27T14:32:00+01:00",
 "artist": "The Haunted Youth",
 "title": "Teen Rebel (Edit)"
-},
-{
-"id": "2026-11-27T14:28|Róisín Murphy|Incapable (Edit)",
-"t": "2026-11-27T14:28:00+01:00",
-"artist": "Róisín Murphy",
-"title": "Incapable (Edit)"
-},
-{
-"id": "2026-11-27T14:22|Automatic|Shadowplay",
-"t": "2026-11-27T14:22:00+01:00",
-"artist": "Automatic",
-"title": "Shadowplay"
-},
-{
-"id": "2026-11-27T14:19|Jungle|Happy Man",
-"t": "2026-11-27T14:19:00+01:00",
-"artist": "Jungle",
-"title": "Happy Man"
 }
 ]
 }
