@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T13:53:51.006466+01:00",
+"updated": "2026-12-04T14:05:51.006773+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T13:49:51.006351+01:00",
+"synced": "2026-12-04T14:05:51.006773+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,28 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 87
+"2026-12-04": 91
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmTZKP6vYW7r7ZvbJM7GFo+KtO4Zus",
+"snapshot": "AAAmUD/FEn2l0m3PyKf8DXVpdRhTUO70",
 "playlist": [
+[
+"2026-12-04T13:57|Kelela|the bridge (feat. PinkPantheress)",
+"spotify:track:4Og22Djtd18AVqNgijpLsX"
+],
+[
+"2026-12-04T13:53|Mother Soki|Much Cry, Little Wool",
+"spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
+],
+[
+"2026-12-04T13:46|Panic At The Disco|Nine In The Afternoon",
+"spotify:track:1S30kHvkkdMkcuCTGSgS41"
+],
+[
+"2026-12-04T13:42|Stefanie Schrank|Shapeshifter (Edit)",
+"spotify:track:66IeUXk8TlxHv9eNUFGCto"
+],
 [
 "2026-12-04T13:30|My Morning Jacket|Penny For Your Thoughts",
 "spotify:track:3208eSvcpK2azG2Clk7XSI"
@@ -3544,10 +3560,6 @@
 "spotify:track:2bwxqGKS5GPXfNanAIRe2p"
 ],
 [
-"2026-11-27T14:05|Gena feat. Liv.e, Karriem Riggins|Circlesz",
-"spotify:track:5jFt1do9B6cGoM0vhErWHO"
-],
-[
 "2026-11-27T13:54|Moderat|A New Error (Edit)",
 "spotify:track:1fmoCZ6mtMiqA5GHWPcZz9"
 ],
@@ -3657,6 +3669,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T13:57|Kelela|the bridge (feat. PinkPantheress)",
+"t": "2026-12-04T13:57:00+01:00",
+"artist": "Kelela",
+"title": "the bridge (feat. PinkPantheress)"
+},
+{
+"id": "2026-12-04T13:53|Mother Soki|Much Cry, Little Wool",
+"t": "2026-12-04T13:53:00+01:00",
+"artist": "Mother Soki",
+"title": "Much Cry, Little Wool"
+},
 {
 "id": "2026-12-04T13:46|Panic At The Disco|Nine In The Afternoon",
 "t": "2026-12-04T13:46:00+01:00",
@@ -9092,18 +9116,6 @@
 "t": "2026-11-27T14:09:00+01:00",
 "artist": "Jamiroquai",
 "title": "Seven Days In Sunny June"
-},
-{
-"id": "2026-11-27T14:05|Gena feat. Liv.e, Karriem Riggins|Circlesz",
-"t": "2026-11-27T14:05:00+01:00",
-"artist": "Gena feat. Liv.e, Karriem Riggins",
-"title": "Circlesz"
-},
-{
-"id": "2026-11-27T13:54|Moderat|A New Error (Edit)",
-"t": "2026-11-27T13:54:00+01:00",
-"artist": "Moderat",
-"title": "A New Error (Edit)"
 }
 ]
 }
