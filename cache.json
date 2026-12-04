@@ -119,6 +119,10 @@
 "u": "spotify:track:6VObnIkLVruX4UVyxWhlqm",
 "d": "2026-11-24T00:03:22.726853+01:00"
 },
+"adriano celentano|svalutation": {
+"u": "spotify:track:274k9VMh666pQWMV2plXqV",
+"d": "2026-12-04T10:53:51.001303+01:00"
+},
 "afro celt sound system feat p gabriel|when you re falling": {
 "u": "spotify:track:0oSzVcEuAOhrSBGzXW2qWV",
 "d": "2026-11-19T00:00:40.586677+01:00"
@@ -490,10 +494,6 @@
 "angelo badalamenti|twin peaks theme": {
 "u": "spotify:track:7FO7BolIZsl1o8DDSjeOph",
 "d": "2026-10-31T00:00:00.233654+01:00"
-},
-"angel|the winter song": {
-"u": null,
-"d": "2026-12-03T21:24:20.943402+01:00"
 },
 "angie mcmahon|letting go": {
 "u": "spotify:track:2XHznZZIWLkh7xO3WQAjpp",
@@ -2997,7 +2997,7 @@
 },
 "el vy|return to the moon": {
 "u": "spotify:track:1tFlVn4Eui4VsPTa5jlzIx",
-"d": "2026-10-29T00:02:55.368937+01:00"
+"d": "2026-12-04T10:53:51.001303+01:00"
 },
 "ela minus|broken": {
 "u": "spotify:track:3n4FkCfKlscDqYPMcTBdXm",
@@ -4767,6 +4767,10 @@
 "u": "spotify:track:0zOetqld1KfVuaa6et4C7Q",
 "d": "2026-11-01T00:02:44.613186+01:00"
 },
+"jamie t|hippodrome": {
+"u": "spotify:track:3ouStb8Q4Tjgg6SdONuDIr",
+"d": "2026-12-04T10:53:51.001303+01:00"
+},
 "jamie t|power over men": {
 "u": "spotify:track:4YYbZODiJA7j53777zUjFj",
 "d": "2026-12-04T00:00:20.947920+01:00"
@@ -5057,7 +5061,7 @@
 },
 "john maus|the combine": {
 "u": "spotify:track:6JyGk2O6Mb1dNG474bJf77",
-"d": "2026-11-06T00:02:55.176430+01:00"
+"d": "2026-12-04T10:53:51.001303+01:00"
 },
 "john miles|music": {
 "u": "spotify:track:1IyC6ovFQuM9oUS8LmTkE4",
@@ -5149,7 +5153,7 @@
 },
 "jorja smith|don t leave": {
 "u": "spotify:track:44kUOVs16iRf11YjO7aaRW",
-"d": "2026-11-29T00:00:10.330423+01:00"
+"d": "2026-12-04T10:53:51.001303+01:00"
 },
 "jorja smith|price of it all": {
 "u": "spotify:track:5hOYoIl6OVuGT1Ma1PI5TY",
@@ -5241,7 +5245,7 @@
 },
 "julia jacklin|you were right": {
 "u": "spotify:track:3oWElH2PFEX2bQdwhrIxNh",
-"d": "2026-11-12T00:03:43.161136+01:00"
+"d": "2026-12-04T10:53:51.001303+01:00"
 },
 "julia stone|dance": {
 "u": "spotify:track:3fV88jo8gxqBxVdq84yc7V",
@@ -5638,10 +5642,6 @@
 "kindness|swingin party": {
 "u": "spotify:track:30CHepNhUAml9rw1Z0qPRf",
 "d": "2026-11-09T00:00:51.957349+01:00"
-},
-"king gizzard the lizard wizard|magenta mountain edit": {
-"u": null,
-"d": "2026-12-03T21:24:20.943402+01:00"
 },
 "king hannah|new york let s do nothing": {
 "u": "spotify:track:43TN8zLpTz75TIvWSZ6cr3",
@@ -6645,7 +6645,7 @@
 },
 "mc solaar|nouveau western": {
 "u": "spotify:track:4svCpwxfUDLGBa123fBDfM",
-"d": "2026-11-13T00:01:31.520817+01:00"
+"d": "2026-12-04T10:53:51.001303+01:00"
 },
 "meagre martin|please clap": {
 "u": "spotify:track:5tFdafNAfx0k4a29muk2jS",
@@ -7961,7 +7961,7 @@
 },
 "phosphorescent|new birth in new england radio edit": {
 "u": "spotify:track:27sYjzLP1g4xUrCKNvpBBW",
-"d": "2026-11-05T00:02:15.684801+01:00"
+"d": "2026-12-04T10:53:51.001303+01:00"
 },
 "pineapple thief the|scattering like flies": {
 "u": "spotify:track:2ns0HPsoqZebb2OGPgoyWz",
@@ -9073,7 +9073,7 @@
 },
 "slut|for the soul there is no hospital": {
 "u": "spotify:track:5mnuzWflnGcWcPVzmUfNcP",
-"d": "2026-11-29T00:00:10.330423+01:00"
+"d": "2026-12-04T10:53:51.001303+01:00"
 },
 "sly the family stone|family affair": {
 "u": "spotify:track:4m2puCJzXRjyjwkbtOMhj2",
@@ -10741,7 +10741,7 @@
 },
 "the war on drugs|i don t live here anymore radio edit": {
 "u": "spotify:track:5Uou8idst1XJc0F6MRAk5S",
-"d": "2026-11-04T00:03:15.612079+01:00"
+"d": "2026-12-04T10:53:51.001303+01:00"
 },
 "the war on drugs|red eyes": {
 "u": "spotify:track:3ZATMtNpzBKCLwE07hwgPc",
@@ -10910,6 +10910,10 @@
 "tlc|waterfalls": {
 "u": "spotify:track:6qspW4YKycviDFjHBOaqUY",
 "d": "2026-11-13T00:01:31.520817+01:00"
+},
+"tocotronic|digital ist besser": {
+"u": "spotify:track:7f37BXBRXBlEmGRjd15bdG",
+"d": "2026-12-04T10:53:51.001303+01:00"
 },
 "todd rundgren|hello it s me": {
 "u": "spotify:track:20OPtTXspuUTRVTROMZHnF",
