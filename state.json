@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T13:29:51.005805+01:00",
+"updated": "2026-12-04T13:41:51.006120+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T13:17:51.005459+01:00",
+"synced": "2026-12-04T13:33:51.005926+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,16 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 82
+"2026-12-04": 84
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmS03AzMxt/10MAbA8ToRUqvd62gI9",
+"snapshot": "AAAmTA24q1fZze01fLFXv3uRZupo8KMj",
 "playlist": [
+[
+"2026-12-04T13:23|J.Bernardt|Love Is On My Mind",
+"spotify:track:4LuP3veDBkqnyLQvgDQpJb"
+],
 [
 "2026-12-04T13:10|The Beloved|The sun rising",
 "spotify:track:7qE6W2TW0ldRfjDHivaU0r"
@@ -3649,6 +3653,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T13:30|My Morning Jacket|Penny For Your Thoughts",
+"t": "2026-12-04T13:30:00+01:00",
+"artist": "My Morning Jacket",
+"title": "Penny For Your Thoughts"
+},
+{
+"id": "2026-12-04T13:23|J.Bernardt|Love Is On My Mind",
+"t": "2026-12-04T13:23:00+01:00",
+"artist": "J.Bernardt",
+"title": "Love Is On My Mind"
+},
 {
 "id": "2026-12-04T13:10|The Beloved|The sun rising",
 "t": "2026-12-04T13:10:00+01:00",
@@ -9084,18 +9100,6 @@
 "t": "2026-11-27T13:44:00+01:00",
 "artist": "De La Soul feat. Otis Redding",
 "title": "Eye Know"
-},
-{
-"id": "2026-11-27T13:34|Bilderbuch|Zahlen als Beweis",
-"t": "2026-11-27T13:34:00+01:00",
-"artist": "Bilderbuch",
-"title": "Zahlen als Beweis"
-},
-{
-"id": "2026-11-27T13:31|SOFY|50/50",
-"t": "2026-11-27T13:31:00+01:00",
-"artist": "SOFY",
-"title": "50/50"
 }
 ]
 }
