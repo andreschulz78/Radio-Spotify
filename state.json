@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T14:29:51.007449+01:00",
+"updated": "2026-12-04T14:41:51.007791+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T14:21:51.007222+01:00",
+"synced": "2026-12-04T14:37:51.007680+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,28 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 93
+"2026-12-04": 97
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmUfbgSM7fuyemZiqxvfh29h4HO+VB",
+"snapshot": "AAAmUrJrLNY5SacDeOzZ5StC0PT6Aag1",
 "playlist": [
+[
+"2026-12-04T14:30|Teenage Fanclub|Sparky's Dream",
+"spotify:track:2dAWHiEg6UlcDgK0IDyiy3"
+],
+[
+"2026-12-04T14:28|Tuvaband|Im Safely Passing in Time",
+"spotify:track:4j4DRKqZ0wUeKMLSkFZ8O5"
+],
+[
+"2026-12-04T14:24|D'Angelo and The Vanguard|The Door",
+"spotify:track:10772yYCkLuadtiVAcHkk2"
+],
+[
+"2026-12-04T14:20|D’Leesa|Healer",
+"spotify:track:3dyQvN3fiYktWEhQ7WavRn"
+],
 [
 "2026-12-04T14:10|Σtella|Belinda",
 "spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
@@ -3677,6 +3693,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T14:30|Teenage Fanclub|Sparky's Dream",
+"t": "2026-12-04T14:30:00+01:00",
+"artist": "Teenage Fanclub",
+"title": "Sparky's Dream"
+},
+{
+"id": "2026-12-04T14:28|Tuvaband|Im Safely Passing in Time",
+"t": "2026-12-04T14:28:00+01:00",
+"artist": "Tuvaband",
+"title": "Im Safely Passing in Time"
+},
+{
+"id": "2026-12-04T14:24|D'Angelo and The Vanguard|The Door",
+"t": "2026-12-04T14:24:00+01:00",
+"artist": "D'Angelo and The Vanguard",
+"title": "The Door"
+},
 {
 "id": "2026-12-04T14:20|D’Leesa|Healer",
 "t": "2026-12-04T14:20:00+01:00",
@@ -9112,12 +9146,6 @@
 "t": "2026-11-27T14:43:00+01:00",
 "artist": "Garbage",
 "title": "Stupid Girl"
-},
-{
-"id": "2026-11-27T14:32|The Haunted Youth|Teen Rebel (Edit)",
-"t": "2026-11-27T14:32:00+01:00",
-"artist": "The Haunted Youth",
-"title": "Teen Rebel (Edit)"
 }
 ]
 }
