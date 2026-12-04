@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T12:17:51.003738+01:00",
+"updated": "2026-12-04T12:29:51.004071+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T12:13:51.003612+01:00",
+"synced": "2026-12-04T12:29:51.004071+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,24 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 70
+"2026-12-04": 72
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmR6cAQBXdaIUTIj7AuWcaoUPgTMb+",
+"snapshot": "AAAmSKl+pEoy1QCgBiGZfd487Fq9zjRV",
 "playlist": [
+[
+"2026-12-04T12:18|Ane Brun|Two In This Story",
+"spotify:track:7Etua9zkc2b11KDoRljJ77"
+],
+[
+"2026-12-04T12:13|Ane Brun|Two In This Story",
+"spotify:track:7Etua9zkc2b11KDoRljJ77"
+],
+[
+"2026-12-04T12:11|Benjamin Clementine|In Fact You Know You Gotto Go",
+"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
+],
 [
 "2026-12-04T12:05|Haim|Home",
 "spotify:track:1GPrL6feCYodRiYlZkXs5I"
@@ -3605,6 +3617,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T12:18|Ane Brun|Two In This Story",
+"t": "2026-12-04T12:18:00+01:00",
+"artist": "Ane Brun",
+"title": "Two In This Story"
+},
+{
+"id": "2026-12-04T12:13|Ane Brun|Two In This Story",
+"t": "2026-12-04T12:13:00+01:00",
+"artist": "Ane Brun",
+"title": "Two In This Story"
+},
 {
 "id": "2026-12-04T12:11|Benjamin Clementine|In Fact You Know You Gotto Go",
 "t": "2026-12-04T12:11:00+01:00",
@@ -9052,12 +9076,6 @@
 "t": "2026-11-27T12:30:00+01:00",
 "artist": "Pamela.",
 "title": "Better than Before"
-},
-{
-"id": "2026-11-27T12:24|Lauryn Hill|Everything Is Everything",
-"t": "2026-11-27T12:24:00+01:00",
-"artist": "Lauryn Hill",
-"title": "Everything Is Everything"
 }
 ]
 }
