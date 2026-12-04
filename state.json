@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T12:53:51.004779+01:00",
+"updated": "2026-12-04T13:05:51.005138+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T12:45:51.004544+01:00",
+"synced": "2026-12-04T13:01:51.005026+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,20 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 76
+"2026-12-04": 79
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmSY5ZlMQUrSK1q+SUyrlBv15njqTl",
+"snapshot": "AAAmSs6ieXXA+HPjYbi0miHsKVIgCLXd",
 "playlist": [
+[
+"2026-12-04T12:49|Dramas|Mess",
+"spotify:track:0YKIn1FFwm066LCUWMZ6Vd"
+],
+[
+"2026-12-04T12:45|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
+"spotify:track:7yoMPzWspldzHkGNhTGEgw"
+],
 [
 "2026-12-04T12:36|Kaktus Einarsson feat. Damon Albarn|Gumbri",
 "spotify:track:4EdwDCywIQW8ONF7HmdEPp"
@@ -3629,6 +3637,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T12:57|Jamila Woods feat. Saba|Practice",
+"t": "2026-12-04T12:57:00+01:00",
+"artist": "Jamila Woods feat. Saba",
+"title": "Practice"
+},
+{
+"id": "2026-12-04T12:49|Dramas|Mess",
+"t": "2026-12-04T12:49:00+01:00",
+"artist": "Dramas",
+"title": "Mess"
+},
 {
 "id": "2026-12-04T12:45|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
 "t": "2026-12-04T12:45:00+01:00",
@@ -9070,18 +9090,6 @@
 "t": "2026-11-27T13:09:00+01:00",
 "artist": "Eskobar",
 "title": "On the ground"
-},
-{
-"id": "2026-11-27T13:04|Kitty Solaris|Follow the Beatniks",
-"t": "2026-11-27T13:04:00+01:00",
-"artist": "Kitty Solaris",
-"title": "Follow the Beatniks"
-},
-{
-"id": "2026-11-27T12:55|Marvin Gaye|Inner City Blues (Make Me Wanna Holler)",
-"t": "2026-11-27T12:55:00+01:00",
-"artist": "Marvin Gaye",
-"title": "Inner City Blues (Make Me Wanna Holler)"
 }
 ]
 }
