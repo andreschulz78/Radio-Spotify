@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T16:29:51.010759+01:00",
+"updated": "2026-12-04T19:56:08.277211+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T16:29:51.010759+01:00",
+"synced": "2026-12-04T19:56:08.277211+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,40 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 120
+"2026-12-04": 122
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmXRuS17Ts+g+Af4nRZ9KsCqSs0z0V",
+"snapshot": "AAAmXnaRZBaseK9gGmJE9WwA+D4ilQkh",
 "playlist": [
+[
+"2026-12-04T18:54|White Light; Bogaert, Jo|I want you to know me",
+"spotify:track:5NAUay8UI7f1SfK19sgPxJ"
+],
+[
+"2026-12-04T17:57|Django Django|Cameos",
+"spotify:track:6q1og9CkTnFTTYqOSN9ed3"
+],
+[
+"2026-12-04T16:57|Boards of Canada|Roygbiv",
+"spotify:track:5Hf2h59YLInKlic7ooWZVd"
+],
+[
+"2026-12-04T16:48|Hannah Jadagu|Curse",
+"spotify:track:7pQId23MVVM18bOPZ7v9qH"
+],
+[
+"2026-12-04T16:42|Nichtseattle|Ich mit Brille",
+"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
+],
+[
+"2026-12-04T16:31|Neal Francis|Hide",
+"spotify:track:197QlBcwTnJNU8DAf3BNLo"
+],
+[
+"2026-12-04T16:26|Grace Cummings|I'm Not Crazy",
+"spotify:track:70QaE9UJ2uTVwC4IGS6yvU"
+],
 [
 "2026-12-04T16:22|Teitur|Sara",
 "spotify:track:4TvVROoIz0iTqwhLY2SzT6"
@@ -3757,6 +3785,48 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T18:54|White Light; Bogaert, Jo|I want you to know me",
+"t": "2026-12-04T18:54:00+01:00",
+"artist": "White Light; Bogaert, Jo",
+"title": "I want you to know me"
+},
+{
+"id": "2026-12-04T17:57|Django Django|Cameos",
+"t": "2026-12-04T17:57:00+01:00",
+"artist": "Django Django",
+"title": "Cameos"
+},
+{
+"id": "2026-12-04T16:57|Boards of Canada|Roygbiv",
+"t": "2026-12-04T16:57:00+01:00",
+"artist": "Boards of Canada",
+"title": "Roygbiv"
+},
+{
+"id": "2026-12-04T16:48|Hannah Jadagu|Curse",
+"t": "2026-12-04T16:48:00+01:00",
+"artist": "Hannah Jadagu",
+"title": "Curse"
+},
+{
+"id": "2026-12-04T16:42|Nichtseattle|Ich mit Brille",
+"t": "2026-12-04T16:42:00+01:00",
+"artist": "Nichtseattle",
+"title": "Ich mit Brille"
+},
+{
+"id": "2026-12-04T16:31|Neal Francis|Hide",
+"t": "2026-12-04T16:31:00+01:00",
+"artist": "Neal Francis",
+"title": "Hide"
+},
+{
+"id": "2026-12-04T16:26|Grace Cummings|I'm Not Crazy",
+"t": "2026-12-04T16:26:00+01:00",
+"artist": "Grace Cummings",
+"title": "I'm Not Crazy"
+},
 {
 "id": "2026-12-04T16:22|Teitur|Sara",
 "t": "2026-12-04T16:22:00+01:00",
@@ -9174,36 +9244,6 @@
 "t": "2026-11-28T06:04:00+01:00",
 "artist": "Jungle",
 "title": "Let's Go Back"
-},
-{
-"id": "2026-11-27T16:58|!!! (Chk Chk Chk)|Lucy Mongoosey",
-"t": "2026-11-27T16:58:00+01:00",
-"artist": "!!! (Chk Chk Chk)",
-"title": "Lucy Mongoosey"
-},
-{
-"id": "2026-11-27T16:50|The Human League|Being Boiled",
-"t": "2026-11-27T16:50:00+01:00",
-"artist": "The Human League",
-"title": "Being Boiled"
-},
-{
-"id": "2026-11-27T16:47|Underworld|Bird 1",
-"t": "2026-11-27T16:47:00+01:00",
-"artist": "Underworld",
-"title": "Bird 1"
-},
-{
-"id": "2026-11-27T16:35|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-11-27T16:35:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
-},
-{
-"id": "2026-11-27T16:32|Tom Liwa|Für die linke Spur zu langsam",
-"t": "2026-11-27T16:32:00+01:00",
-"artist": "Tom Liwa",
-"title": "Für die linke Spur zu langsam"
 }
 ]
 }
