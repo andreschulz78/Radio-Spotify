@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T11:53:51.003030+01:00",
+"updated": "2026-12-04T12:05:51.003386+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T11:41:51.002681+01:00",
+"synced": "2026-12-04T11:57:51.003148+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,24 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 64
+"2026-12-04": 67
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmRYeF8Lz87wIf6Us3bbG9TLbx4UNy",
+"snapshot": "AAAmRrRBUPRuRde6KM6sx8GryOFKU35V",
 "playlist": [
+[
+"2026-12-04T11:50|Moonlight Breakfast|If Not Now, Then When?!",
+"spotify:track:7rqjXsHITwfxR5XoKIGsaJ"
+],
+[
+"2026-12-04T11:46|Moglii|Crush",
+"spotify:track:6rP3JtsrgWtcZ2jgebjO9M"
+],
+[
+"2026-12-04T11:39|Novelist feat. Jorja Smith|Answered Prayer",
+"spotify:track:2Vbujfub1FKFLN8QuZuVBB"
+],
 [
 "2026-12-04T11:33|Noah & The Whale|Blue Skies",
 "spotify:track:1gsL7hLa7Y8U3kuzhrF2kL"
@@ -3585,6 +3597,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T11:57|Keane|Spiralling",
+"t": "2026-12-04T11:57:00+01:00",
+"artist": "Keane",
+"title": "Spiralling"
+},
+{
+"id": "2026-12-04T11:50|Moonlight Breakfast|If Not Now, Then When?!",
+"t": "2026-12-04T11:50:00+01:00",
+"artist": "Moonlight Breakfast",
+"title": "If Not Now, Then When?!"
+},
 {
 "id": "2026-12-04T11:46|Moglii|Crush",
 "t": "2026-12-04T11:46:00+01:00",
@@ -9026,18 +9050,6 @@
 "t": "2026-11-27T12:12:00+01:00",
 "artist": "Natalie Bergman",
 "title": "Gunslinger"
-},
-{
-"id": "2026-11-27T12:04|Tunde Adebimpe|God Knows",
-"t": "2026-11-27T12:04:00+01:00",
-"artist": "Tunde Adebimpe",
-"title": "God Knows"
-},
-{
-"id": "2026-11-27T11:55|Fujiya & Miyagi|Knickerbocker",
-"t": "2026-11-27T11:55:00+01:00",
-"artist": "Fujiya & Miyagi",
-"title": "Knickerbocker"
 }
 ]
 }
