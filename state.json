@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T12:41:51.004431+01:00",
+"updated": "2026-12-04T12:53:51.004779+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T12:29:51.004071+01:00",
+"synced": "2026-12-04T12:45:51.004544+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,24 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 74
+"2026-12-04": 76
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmSKl+pEoy1QCgBiGZfd487Fq9zjRV",
+"snapshot": "AAAmSY5ZlMQUrSK1q+SUyrlBv15njqTl",
 "playlist": [
+[
+"2026-12-04T12:36|Kaktus Einarsson feat. Damon Albarn|Gumbri",
+"spotify:track:4EdwDCywIQW8ONF7HmdEPp"
+],
+[
+"2026-12-04T12:31|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
+[
+"2026-12-04T12:25|Placebo|Every You Every Me",
+"spotify:track:2Srd8Jgif3kc6ou6Z4pSYJ"
+],
 [
 "2026-12-04T12:18|Ane Brun|Two In This Story",
 "spotify:track:7Etua9zkc2b11KDoRljJ77"
@@ -3617,6 +3629,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T12:45|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
+"t": "2026-12-04T12:45:00+01:00",
+"artist": "Shari Vari, Helena Ratka, Sophia Kennedy",
+"title": "Fluch"
+},
 {
 "id": "2026-12-04T12:36|Kaktus Einarsson feat. Damon Albarn|Gumbri",
 "t": "2026-12-04T12:36:00+01:00",
@@ -9064,24 +9082,6 @@
 "t": "2026-11-27T12:55:00+01:00",
 "artist": "Marvin Gaye",
 "title": "Inner City Blues (Make Me Wanna Holler)"
-},
-{
-"id": "2026-11-27T12:50|Supershy & Tom Misch|Don't Let Go",
-"t": "2026-11-27T12:50:00+01:00",
-"artist": "Supershy & Tom Misch",
-"title": "Don't Let Go"
-},
-{
-"id": "2026-11-27T12:47|The Strokes|12:51 (Twelve Fiftyone)",
-"t": "2026-11-27T12:47:00+01:00",
-"artist": "The Strokes",
-"title": "12:51 (Twelve Fiftyone)"
-},
-{
-"id": "2026-11-27T12:43|Mother Soki|Much Cry, Little Wool",
-"t": "2026-11-27T12:43:00+01:00",
-"artist": "Mother Soki",
-"title": "Much Cry, Little Wool"
 }
 ]
 }
