@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T11:17:51.002015+01:00",
+"updated": "2026-12-04T11:29:51.002348+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T11:09:51.001781+01:00",
+"synced": "2026-12-04T11:25:51.002244+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,24 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 39
+"2026-12-04": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmO63LnRMed/AXVn9iNkHXgF07w2SI",
+"snapshot": "AAAmQr4k2eH+HG4UCS2o9tvcGq631BvA",
 "playlist": [
+[
+"2026-12-04T11:23|Florence + The Machine|Free",
+"spotify:track:6k7vblX4M4TgEjPt6jLoHZ"
+],
+[
+"2026-12-04T11:15|Barry Can't Swim; Erick the Architect|5432!",
+"spotify:track:6ognsNkoRGcvG1qD5wkzWx"
+],
+[
+"2026-12-04T11:06|Tunng|Dark Heart",
+"spotify:track:5bGQ59IQAOvQK60Kj4qkMy"
+],
 [
 "2026-12-04T10:57|Biig Piig|Don't Turn Around",
 "spotify:track:1eYKJWV1eK85T5AZwvwOuH"
@@ -148,6 +160,18 @@
 "spotify:track:4CrnExkcZkg6Aek113hAWl"
 ],
 [
+"2026-12-04T07:25|Zaho de Sagazan|Les garçons",
+"spotify:track:5R2vhB1BdBj517BCqGMncJ"
+],
+[
+"2026-12-04T07:18|The Jackson Sisters|I Believe In Miracles",
+"spotify:track:7cnurYkLGrwfZyoQDmo0e1"
+],
+[
+"2026-12-04T07:14|Alicia Keys|Love Looks Better",
+"spotify:track:0HL5XOeVxgX1cEPY2KgRRa"
+],
+[
 "2026-12-04T07:06|EL VY|Return To The Moon",
 "spotify:track:1tFlVn4Eui4VsPTa5jlzIx"
 ],
@@ -160,12 +184,24 @@
 "spotify:track:4Og22Djtd18AVqNgijpLsX"
 ],
 [
+"2026-12-04T06:47|Calexico|Under The Wheels",
+"spotify:track:2wxdersBrizcdEDwlb42b2"
+],
+[
+"2026-12-04T06:44|Andreya Casablanca|Talk About It",
+"spotify:track:4No5JekPpCEwyomn8q25k0"
+],
+[
 "2026-12-04T06:34|Keshavara|Moondram Sevi",
 "spotify:track:0jpeIdUkge4S8dMS0nkZ6r"
 ],
 [
 "2026-12-04T06:25|Bonobo|Shokoufeh",
 "spotify:track:5cZ6iDczIvnNezs5sqdgU8"
+],
+[
+"2026-12-04T06:16|Still Corners|Mystery Road",
+"spotify:track:7F3hWAsgUJJ0iybQriKG1S"
 ],
 [
 "2026-12-04T06:12|Tikhet|Burndowner",
@@ -180,12 +216,24 @@
 "spotify:track:4svCpwxfUDLGBa123fBDfM"
 ],
 [
+"2026-12-04T05:51|Seinabo Sey|Hard Time",
+"spotify:track:3gFS9CKU70Wm7vAoA0O1uW"
+],
+[
 "2026-12-04T05:48|Ibibio Sound Machine|Love",
 "spotify:track:0JGa4KrhqriWUuPcni3I8D"
 ],
 [
 "2026-12-04T05:42|Austra & Patrick Holland|Siren Reprise",
 "spotify:track:678wI419HyRL4qSTbXdyLu"
+],
+[
+"2026-12-04T05:38|Dolly Parton feat. Kenny Rogers|A Christmas to remember",
+"spotify:track:2TBBZNf7Zq8QXWVp8E9Ip5"
+],
+[
+"2026-12-04T05:32|Tash Sultana|Greed",
+"spotify:track:08ieGNMFXGov5zk7VZ6box"
 ],
 [
 "2026-12-04T05:17|Get Well Soon|Siri, What Ruined The West ?",
@@ -3504,10 +3552,6 @@
 "spotify:track:4xyZ8TMuWWlSCN3NRUsOCq"
 ],
 [
-"2026-11-27T11:25|Erykah Badu & Alchemist|Witch Doctor (Edit)",
-"spotify:track:7H2FmMnHfLRj8yoJpdl6A6"
-],
-[
 "2026-11-27T11:21|Zoot Woman|Grey Day",
 "spotify:track:63FQ1HxgsuogOVqcnY8d3T"
 ],
@@ -3521,6 +3565,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T11:23|Florence + The Machine|Free",
+"t": "2026-12-04T11:23:00+01:00",
+"artist": "Florence + The Machine",
+"title": "Free"
+},
+{
+"id": "2026-12-04T11:15|Barry Can't Swim; Erick the Architect|5432!",
+"t": "2026-12-04T11:15:00+01:00",
+"artist": "Barry Can't Swim; Erick the Architect",
+"title": "5432!"
+},
 {
 "id": "2026-12-04T11:06|Tunng|Dark Heart",
 "t": "2026-12-04T11:06:00+01:00",
@@ -8962,18 +9018,6 @@
 "t": "2026-11-27T11:31:00+01:00",
 "artist": "Michael Kiwanuka",
 "title": "The Rest Of Me"
-},
-{
-"id": "2026-11-27T11:25|Erykah Badu & Alchemist|Witch Doctor (Edit)",
-"t": "2026-11-27T11:25:00+01:00",
-"artist": "Erykah Badu & Alchemist",
-"title": "Witch Doctor (Edit)"
-},
-{
-"id": "2026-11-27T11:21|Zoot Woman|Grey Day",
-"t": "2026-11-27T11:21:00+01:00",
-"artist": "Zoot Woman",
-"title": "Grey Day"
 }
 ]
 }
