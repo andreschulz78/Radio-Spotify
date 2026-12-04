@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T10:53:51.001303+01:00",
+"updated": "2026-12-04T11:05:51.001669+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 12
+"2026-12-04": 21
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3469,6 +3469,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T10:57|Biig Piig|Don't Turn Around",
+"t": "2026-12-04T10:57:00+01:00",
+"artist": "Biig Piig",
+"title": "Don't Turn Around"
+},
+{
+"id": "2026-12-04T10:52|Kings Of Leon|Wasted Time",
+"t": "2026-12-04T10:52:00+01:00",
+"artist": "Kings Of Leon",
+"title": "Wasted Time"
+},
+{
+"id": "2026-12-04T10:50|Sofi O|Breezin 4ever",
+"t": "2026-12-04T10:50:00+01:00",
+"artist": "Sofi O",
+"title": "Breezin 4ever"
+},
 {
 "id": "2026-12-04T10:46|Slut|For The Soul There Is No Hospital",
 "t": "2026-12-04T10:46:00+01:00",
@@ -8904,12 +8922,6 @@
 "t": "2026-11-27T11:11:00+01:00",
 "artist": "Brittany Howard",
 "title": "Stay High"
-},
-{
-"id": "2026-11-27T11:05|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"t": "2026-11-27T11:05:00+01:00",
-"artist": "Ane Brun feat. Röyksopp",
-"title": "Eat The Fruit (Radio Edit)"
 }
 ]
 }
