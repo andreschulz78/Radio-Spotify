@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T15:05:51.008465+01:00",
+"updated": "2026-12-04T15:17:51.008765+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T14:53:51.008108+01:00",
+"synced": "2026-12-04T15:09:51.008547+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,20 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 102
+"2026-12-04": 104
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmVWnFABTI94XnVlY70KJsYrI9ugPG",
+"snapshot": "AAAmVrZ/chaN1orc+yYGkC0WWyMdYI4H",
 "playlist": [
+[
+"2026-12-04T14:56|Fionn Regan|Your love is Like Wine (Solstice Mix)",
+"spotify:track:5R3ReFp3QKhrEqA6q3vQ1E"
+],
+[
+"2026-12-04T14:52|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
 [
 "2026-12-04T14:46|Beach House|Once Twice Melody (Radio Edit)",
 "spotify:track:4UexrxBMEyacoNwOvmx6XQ"
@@ -3701,6 +3709,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T15:08|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
+"t": "2026-12-04T15:08:00+01:00",
+"artist": "DJ Seinfeld feat. TS Graye",
+"title": "U Can't Come Home (Radio Edit)"
+},
+{
+"id": "2026-12-04T15:04|JJerome87|Green Velvet",
+"t": "2026-12-04T15:04:00+01:00",
+"artist": "JJerome87",
+"title": "Green Velvet"
+},
 {
 "id": "2026-12-04T14:56|Fionn Regan|Your love is Like Wine (Solstice Mix)",
 "t": "2026-12-04T14:56:00+01:00",
@@ -9142,18 +9162,6 @@
 "t": "2026-11-27T15:19:00+01:00",
 "artist": "Skeleten",
 "title": "Walking On Your Name"
-},
-{
-"id": "2026-11-27T15:15|Oasis|Go Let It Out",
-"t": "2026-11-27T15:15:00+01:00",
-"artist": "Oasis",
-"title": "Go Let It Out"
-},
-{
-"id": "2026-11-27T15:08|Sofi O|Breezin 4ever",
-"t": "2026-11-27T15:08:00+01:00",
-"artist": "Sofi O",
-"title": "Breezin 4ever"
 }
 ]
 }
