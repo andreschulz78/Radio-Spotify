@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T11:05:51.001669+01:00",
+"updated": "2026-12-04T11:17:51.002015+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T10:53:51.001303+01:00",
+"synced": "2026-12-04T11:09:51.001781+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,24 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 21
+"2026-12-04": 39
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmMoLdaRaZwXrHYDkHLOQb3Jjjvyfz",
+"snapshot": "AAAmO63LnRMed/AXVn9iNkHXgF07w2SI",
 "playlist": [
+[
+"2026-12-04T10:57|Biig Piig|Don't Turn Around",
+"spotify:track:1eYKJWV1eK85T5AZwvwOuH"
+],
+[
+"2026-12-04T10:52|Kings Of Leon|Wasted Time",
+"spotify:track:7v0jQy8SFflF113lN2KBjk"
+],
+[
+"2026-12-04T10:50|Sofi O|Breezin 4ever",
+"spotify:track:317uzShQHVqZ3aEseBTolK"
+],
 [
 "2026-12-04T10:46|Slut|For The Soul There Is No Hospital",
 "spotify:track:5mnuzWflnGcWcPVzmUfNcP"
@@ -52,12 +64,32 @@
 "spotify:track:6dSqM0tWJPlchpmGrEwC1c"
 ],
 [
+"2026-12-04T09:57|Liz Lawrence|None Of My Friends",
+"spotify:track:0ryoNw5Mxzu9ATZYAs5v2O"
+],
+[
 "2026-12-04T09:50|John Maus|The Combine",
 "spotify:track:6JyGk2O6Mb1dNG474bJf77"
 ],
 [
+"2026-12-04T09:47|Mystery Jets feat. Laura Marling|Young Love",
+"spotify:track:5Bp3OmGILMam5w6KnafdKY"
+],
+[
+"2026-12-04T09:40|Kruder & Dorfmeister starring Valerie Etienne|Play With Me",
+"spotify:track:6fZRT8IfcvZIsjo95drQXa"
+],
+[
+"2026-12-04T09:34|Tyler, The Creator|I Don't Love You Anymore",
+"spotify:track:5A0M6B0RBSXSNWv0wcppZ9"
+],
+[
 "2026-12-04T09:27|Elvis Costello|Welcome To The Working Week",
 "spotify:track:39rkLB2TEENIvhwAlRC5ae"
+],
+[
+"2026-12-04T09:20|The KVB|World On Fire",
+"spotify:track:26fRELnhI8nMvCobKlVAXc"
 ],
 [
 "2026-12-04T09:15|The Big Moon|F.O.R.E.V.E.R",
@@ -68,6 +100,10 @@
 "spotify:track:5Uou8idst1XJc0F6MRAk5S"
 ],
 [
+"2026-12-04T08:56|Ilgen-Nur|In My Head",
+"spotify:track:6CXcU3ZvGATIjUE074vw1u"
+],
+[
 "2026-12-04T08:49|Stella Donnelly|Laying Low",
 "spotify:track:0jWZDtZgmV2LZ2iW4c3yB7"
 ],
@@ -76,8 +112,16 @@
 "spotify:track:54i5LZ6OJK5Qerml1Isb6o"
 ],
 [
+"2026-12-04T08:35|Phoebe Bridgers|Kyoto",
+"spotify:track:41AlN934iycErjzCzwtO3C"
+],
+[
 "2026-12-04T08:25|BICEP feat. SOARR|Air (Radio Edit)",
 "spotify:track:2infXICqVSUM3bbGSOgFOY"
+],
+[
+"2026-12-04T08:18|Catatonia|Mulder and Scully",
+"spotify:track:2jlJVAqrN7bHsw7EwPOIIi"
 ],
 [
 "2026-12-04T08:14|UFOs|UFO (Radio Edit)",
@@ -88,8 +132,16 @@
 "spotify:track:6v7hCIRoJkuYShT0wls1gD"
 ],
 [
+"2026-12-04T07:56|Poliça|Wandering Star",
+"spotify:track:3knjH2NQ4OC9pgXnoHKkmh"
+],
+[
 "2026-12-04T07:46|54 Ultra|Tell Me",
 "spotify:track:6iXIvHGsLMJ89TuW1S9E3C"
+],
+[
+"2026-12-04T07:42|Romy|The Sea",
+"spotify:track:0DsQ0M6qf1aJvZmktDwxy8"
 ],
 [
 "2026-12-04T07:34|Anderson .Paak & Cordae|A Good Day",
@@ -3469,6 +3521,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T11:06|Tunng|Dark Heart",
+"t": "2026-12-04T11:06:00+01:00",
+"artist": "Tunng",
+"title": "Dark Heart"
+},
 {
 "id": "2026-12-04T10:57|Biig Piig|Don't Turn Around",
 "t": "2026-12-04T10:57:00+01:00",
@@ -8916,12 +8974,6 @@
 "t": "2026-11-27T11:21:00+01:00",
 "artist": "Zoot Woman",
 "title": "Grey Day"
-},
-{
-"id": "2026-11-27T11:11|Brittany Howard|Stay High",
-"t": "2026-11-27T11:11:00+01:00",
-"artist": "Brittany Howard",
-"title": "Stay High"
 }
 ]
 }
