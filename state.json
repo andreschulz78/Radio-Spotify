@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T21:08:08.279226+01:00",
+"updated": "2026-12-04T21:20:08.279550+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T19:56:08.277211+01:00",
+"synced": "2026-12-04T21:12:08.279338+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,16 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 122
+"2026-12-04": 126
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmXnaRZBaseK9gGmJE9WwA+D4ilQkh",
+"snapshot": "AAAmX/VLTjaP1MqKF3W3FJC/zznahUSA",
 "playlist": [
+[
+"2026-12-04T21:04|Lisa O'Neill|Paddy",
+"spotify:track:4z7j1MUDZUPGchdLMGZYJX"
+],
 [
 "2026-12-04T18:54|White Light; Bogaert, Jo|I want you to know me",
 "spotify:track:5NAUay8UI7f1SfK19sgPxJ"
@@ -3785,6 +3789,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T21:11|Helene Fischer|WAS HAST DU MIT MIR GEMACHT",
+"t": "2026-12-04T21:11:00+01:00",
+"artist": "Helene Fischer",
+"title": "WAS HAST DU MIT MIR GEMACHT"
+},
+{
+"id": "2026-12-04T21:04|Lisa O'Neill|Paddy",
+"t": "2026-12-04T21:04:00+01:00",
+"artist": "Lisa O'Neill",
+"title": "Paddy"
+},
 {
 "id": "2026-12-04T18:54|White Light; Bogaert, Jo|I want you to know me",
 "t": "2026-12-04T18:54:00+01:00",
