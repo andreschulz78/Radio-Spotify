@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-04T22:20:08.281176+01:00",
+"updated": "2026-12-04T22:32:08.281495+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T22:16:08.281072+01:00",
+"synced": "2026-12-04T22:32:08.281495+01:00",
 "pruned": "2026-12-04",
 "calls": {
 "2026-11-27": 131,
@@ -13,12 +13,16 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 139
+"2026-12-04": 143
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmY6kMpggIS+ypzYy7T54vaOKcXopN",
+"snapshot": "AAAmZN3q6w4ZR5GTCw8BPsJJp7H33lsV",
 "playlist": [
+[
+"2026-12-04T22:19|Purple Pilgrims|Wherever You Go, There You Are",
+"spotify:track:4xETGjr6G0aK1ykdKivqlB"
+],
 [
 "2026-12-04T22:09|Purple Pilgrims|Outside",
 "spotify:track:2PvIlbYyWnYPipFniXO7sX"
@@ -3813,6 +3817,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-04T22:19|Purple Pilgrims|Wherever You Go, There You Are",
+"t": "2026-12-04T22:19:00+01:00",
+"artist": "Purple Pilgrims",
+"title": "Wherever You Go, There You Are"
+},
 {
 "id": "2026-12-04T22:09|Purple Pilgrims|Outside",
 "t": "2026-12-04T22:09:00+01:00",
