@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T11:30:50.496773+01:00",
+"updated": "2026-12-05T11:42:50.497171+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 25
+"2026-12-05": 35
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3793,6 +3793,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-05T11:35|Crosby, Stills & Nash|Dark Star",
+"t": "2026-12-05T11:35:00+01:00",
+"artist": "Crosby, Stills & Nash",
+"title": "Dark Star"
+},
+{
+"id": "2026-12-05T11:31|Warpaint|Common Blue",
+"t": "2026-12-05T11:31:00+01:00",
+"artist": "Warpaint",
+"title": "Common Blue"
+},
 {
 "id": "2026-12-05T11:26|The Liminianas feat. Laurent Garnier|Saul",
 "t": "2026-12-05T11:26:00+01:00",
@@ -9318,18 +9330,6 @@
 "t": "2026-11-28T11:44:00+01:00",
 "artist": "Daft Punk feat. Pharrell Williams",
 "title": "Lose Yourself To Dance"
-},
-{
-"id": "2026-11-28T11:35|Lola Young|Flicker Of Light",
-"t": "2026-11-28T11:35:00+01:00",
-"artist": "Lola Young",
-"title": "Flicker Of Light"
-},
-{
-"id": "2026-11-28T11:32|Leon Bridges|Talk it over",
-"t": "2026-11-28T11:32:00+01:00",
-"artist": "Leon Bridges",
-"title": "Talk it over"
 }
 ]
 }
