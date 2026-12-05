@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T08:07:03.961873+01:00",
+"updated": "2026-12-05T08:19:03.962123+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T07:59:03.961706+01:00",
+"synced": "2026-12-05T08:15:03.962040+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,12 +13,24 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 18
+"2026-12-05": 21
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmdwICSGV3YG9ZkRoBwPnYxWQIm9N9",
+"snapshot": "AAAmeOBeG/Dzs1jPX0mwXfg+v/7lj0Qw",
 "playlist": [
+[
+"2026-12-05T08:13|Soft Cell|Say Hello, Wave Goodbye",
+"spotify:track:5wtpqoAn9JgJoQHkGKw44p"
+],
+[
+"2026-12-05T08:04|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
+[
+"2026-12-05T07:57|Nihils|Lavender",
+"spotify:track:24IHKK4RZRa5WYOEigkp5h"
+],
 [
 "2026-12-05T07:50|Spiller|Groove Jet (If This Ain't Love)",
 "spotify:track:0uZzV9dlrCuoOCLKVBEfxt"
@@ -3685,6 +3697,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-05T08:13|Soft Cell|Say Hello, Wave Goodbye",
+"t": "2026-12-05T08:13:00+01:00",
+"artist": "Soft Cell",
+"title": "Say Hello, Wave Goodbye"
+},
+{
+"id": "2026-12-05T08:04|Ayele|Fractured (Radio Edit)",
+"t": "2026-12-05T08:04:00+01:00",
+"artist": "Ayele",
+"title": "Fractured (Radio Edit)"
+},
 {
 "id": "2026-12-05T07:57|Nihils|Lavender",
 "t": "2026-12-05T07:57:00+01:00",
@@ -9216,12 +9240,6 @@
 "t": "2026-11-28T08:20:00+01:00",
 "artist": "Kaktus Einarsson feat. John Grant",
 "title": "Follow"
-},
-{
-"id": "2026-11-28T08:16|Django Django|In Your Beat",
-"t": "2026-11-28T08:16:00+01:00",
-"artist": "Django Django",
-"title": "In Your Beat"
 }
 ]
 }
