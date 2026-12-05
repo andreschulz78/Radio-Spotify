@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T06:19:03.959543+01:00",
+"updated": "2026-12-05T06:31:03.959797+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T06:07:03.959292+01:00",
+"synced": "2026-12-05T06:23:03.959631+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,12 +13,24 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 5
+"2026-12-05": 6
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmbwDnQWouQbFM52bycv2cBZ+FLnH4",
+"snapshot": "AAAmcGYpNaJ+IDvZE4tgv1dL005hSCuA",
 "playlist": [
+[
+"2026-12-05T06:12|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
+[
+"2026-12-05T06:07|A Flock Of Seagulls|I Ran",
+"spotify:track:6vKVuBeExHlEh9cZ8Ppk8t"
+],
+[
+"2026-12-05T06:03|Hazel English|Wake UP!",
+"spotify:track:3Dw27w24SRG4QDP5UNJcEd"
+],
 [
 "2026-12-04T22:36|Damon Locks & D-Composed|We Stay Beginning",
 "spotify:track:3joRcsHlBwSNHANTl3IKzr"
@@ -3613,6 +3625,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-05T06:23|Baxter Dury|Mr W4",
+"t": "2026-12-05T06:23:00+01:00",
+"artist": "Baxter Dury",
+"title": "Mr W4"
+},
+{
+"id": "2026-12-05T06:18|Holybones And Hak Baker|Englishman",
+"t": "2026-12-05T06:18:00+01:00",
+"artist": "Holybones And Hak Baker",
+"title": "Englishman"
+},
+{
+"id": "2026-12-05T06:12|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2026-12-05T06:12:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
 {
 "id": "2026-12-05T06:07|A Flock Of Seagulls|I Ran",
 "t": "2026-12-05T06:07:00+01:00",
@@ -9132,24 +9162,6 @@
 "t": "2026-11-28T06:34:00+01:00",
 "artist": "L'Rain",
 "title": "Elmyra (Edit)"
-},
-{
-"id": "2026-11-28T06:30|Kevin Morby|Javelin",
-"t": "2026-11-28T06:30:00+01:00",
-"artist": "Kevin Morby",
-"title": "Javelin"
-},
-{
-"id": "2026-11-28T06:25|Interpol|Iron City",
-"t": "2026-11-28T06:25:00+01:00",
-"artist": "Interpol",
-"title": "Iron City"
-},
-{
-"id": "2026-11-28T06:21|Róisín Murphy|Ten Miles High",
-"t": "2026-11-28T06:21:00+01:00",
-"artist": "Róisín Murphy",
-"title": "Ten Miles High"
 }
 ]
 }
