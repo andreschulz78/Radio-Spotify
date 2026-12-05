@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T07:55:03.961618+01:00",
+"updated": "2026-12-05T08:07:03.961873+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T07:43:03.961369+01:00",
+"synced": "2026-12-05T07:59:03.961706+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,12 +13,24 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 17
+"2026-12-05": 18
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmdo30I8tSOADAaaIWIn5QiiunxF0f",
+"snapshot": "AAAmdwICSGV3YG9ZkRoBwPnYxWQIm9N9",
 "playlist": [
+[
+"2026-12-05T07:50|Spiller|Groove Jet (If This Ain't Love)",
+"spotify:track:0uZzV9dlrCuoOCLKVBEfxt"
+],
+[
+"2026-12-05T07:44|The Drums feat. Mareux|It Didn't Matter",
+"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
+[
+"2026-12-05T07:40|Elfi|A2",
+"spotify:track:4AX1PLLr5l0HxhktmFSEk3"
+],
 [
 "2026-12-05T07:32|Kutiman feat. Dekel|My Everything",
 "spotify:track:3NBweAfNWhU9Zu1xDLHAR8"
@@ -3673,6 +3685,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-05T07:57|Nihils|Lavender",
+"t": "2026-12-05T07:57:00+01:00",
+"artist": "Nihils",
+"title": "Lavender"
+},
 {
 "id": "2026-12-05T07:50|Spiller|Groove Jet (If This Ain't Love)",
 "t": "2026-12-05T07:50:00+01:00",
@@ -9204,18 +9222,6 @@
 "t": "2026-11-28T08:16:00+01:00",
 "artist": "Django Django",
 "title": "In Your Beat"
-},
-{
-"id": "2026-11-28T08:07|Vince Staples|Cotton",
-"t": "2026-11-28T08:07:00+01:00",
-"artist": "Vince Staples",
-"title": "Cotton"
-},
-{
-"id": "2026-11-28T07:56|Girlwoman|Rote Riesen schlafen nicht",
-"t": "2026-11-28T07:56:00+01:00",
-"artist": "Girlwoman",
-"title": "Rote Riesen schlafen nicht"
 }
 ]
 }
