@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T16:30:50.505001+01:00",
+"updated": "2026-12-05T16:42:50.505345+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9164,18 +9164,6 @@
 "t": "2026-11-28T16:43:00+01:00",
 "artist": "Foo Fighters",
 "title": "Baker Street"
-},
-{
-"id": "2026-11-28T16:37|Helge Schneider and The Firefuckers|Copacabana (at the Copa)",
-"t": "2026-11-28T16:37:00+01:00",
-"artist": "Helge Schneider and The Firefuckers",
-"title": "Copacabana (at the Copa)"
-},
-{
-"id": "2026-11-28T16:32|Parquet Courts|Dust",
-"t": "2026-11-28T16:32:00+01:00",
-"artist": "Parquet Courts",
-"title": "Dust"
 }
 ]
 }
