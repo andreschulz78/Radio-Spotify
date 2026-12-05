@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-05T03:55:03.956438+01:00",
+"updated": "2026-12-05T04:07:03.956709+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-04T22:48:08.281920+01:00",
-"pruned": "2026-12-04",
+"synced": "2026-12-05T04:03:03.956611+01:00",
+"pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
 "2026-11-29": 73,
@@ -12,11 +12,11 @@
 "2026-12-01": 141,
 "2026-12-02": 143,
 "2026-12-03": 140,
-"2026-12-04": 152
+"2026-12-04": 162
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmZR1Oa70vFB8o/gDUzTMd5l6Q0GD0",
+"snapshot": "AAAmboZoPfCT8OSj+pZV1tmbCHo1ERkT",
 "playlist": [
 [
 "2026-12-04T22:36|Damon Locks & D-Composed|We Stay Beginning",
@@ -3613,214 +3613,6 @@
 [
 "2026-11-28T06:04|Jungle|Let's Go Back",
 "spotify:track:3fvZo45Y28ly1QBo05pujJ"
-],
-[
-"2026-11-27T16:50|The Human League|Being Boiled",
-"spotify:track:2xN8RYKg69sdfoqtvYnwwM"
-],
-[
-"2026-11-27T16:47|Underworld|Bird 1",
-"spotify:track:5opyNgOYUjQ5k9hHXbrNcn"
-],
-[
-"2026-11-27T16:35|The Big Moon|F.O.R.E.V.E.R",
-"spotify:track:0UaPOdi1O83vr1oTXaGqgx"
-],
-[
-"2026-11-27T16:21|Arrested Development|Honeymoon Day",
-"spotify:track:2LXaCTVfKr7tmydxrlz6pu"
-],
-[
-"2026-11-27T16:10|Nneka|The Uncomfortable Truth",
-"spotify:track:7dgXAMBsP66cnNXbb7fPxC"
-],
-[
-"2026-11-27T16:08|Westside Cowboy|Kick Stones (The Boys)",
-"spotify:track:6qIdkfxjme3OEkdgsA8ANp"
-],
-[
-"2026-11-27T16:05|Bonobo feat. Joy Crookes|Always on Your Side",
-"spotify:track:6jJTpzMquQLVuUkM2vVEIF"
-],
-[
-"2026-11-27T15:56|Lily Allen|Dallas Major",
-"spotify:track:1ECugAb7Pg6UDA501YYgH9"
-],
-[
-"2026-11-27T15:50|Black Marble|Jim Carol New Year",
-"spotify:track:3UhXNJjt6Y0sNCEwwhoJnT"
-],
-[
-"2026-11-27T15:42|Public Service Broadcasting|People Let's Dance (Radio Edit)",
-"spotify:track:1n3MxWIGudmSpOP8eA5g45"
-],
-[
-"2026-11-27T15:35|The xx|I Dare You",
-"spotify:track:3pAw0BXL8acShtjUwLosw8"
-],
-[
-"2026-11-27T15:31|LCD Soundsystem|Home (Tom Sharkett Edit 2)",
-"spotify:track:5gmv3BgePSYiHnPJgY7oTJ"
-],
-[
-"2026-11-27T15:24|EELS|Congratulations To Me",
-"spotify:track:0PsZbSqZk6s6bEw5Ff3xrS"
-],
-[
-"2026-11-27T15:19|Skeleten|Walking On Your Name",
-"spotify:track:0sbcE7ltIt3tM47UTK0mmP"
-],
-[
-"2026-11-27T15:15|Oasis|Go Let It Out",
-"spotify:track:550p36erUmJ1UFfmHH8eFp"
-],
-[
-"2026-11-27T15:08|Sofi O|Breezin 4ever",
-"spotify:track:317uzShQHVqZ3aEseBTolK"
-],
-[
-"2026-11-27T15:05|When Saints Go Machine|Kelly",
-"spotify:track:4C39zJ6Fuujo6d8ZTiBztT"
-],
-[
-"2026-11-27T14:56|MorMor feat. Celeste|Like Heaven",
-"spotify:track:5pZGuhprytXKB7QRMul3jq"
-],
-[
-"2026-11-27T14:47|Sylvan Esso|Right to Left",
-"spotify:track:78xiuouD9dMXKXGKdDnjqB"
-],
-[
-"2026-11-27T14:43|Garbage|Stupid Girl",
-"spotify:track:0ezoKbJegQvIzPY3yCkqdu"
-],
-[
-"2026-11-27T14:32|The Haunted Youth|Teen Rebel (Edit)",
-"spotify:track:3x20zcKUu6rKKsaHdGhyL9"
-],
-[
-"2026-11-27T14:28|Róisín Murphy|Incapable (Edit)",
-"spotify:track:5us7s2ORQ1w4jozfxdhADQ"
-],
-[
-"2026-11-27T14:22|Automatic|Shadowplay",
-"spotify:track:0pT1m2UpNBliUb6W7S7YzA"
-],
-[
-"2026-11-27T14:19|Jungle|Happy Man",
-"spotify:track:50pEmS593x4xb305XdICSP"
-],
-[
-"2026-11-27T14:09|Jamiroquai|Seven Days In Sunny June",
-"spotify:track:2bwxqGKS5GPXfNanAIRe2p"
-],
-[
-"2026-11-27T13:54|Moderat|A New Error (Edit)",
-"spotify:track:1fmoCZ6mtMiqA5GHWPcZz9"
-],
-[
-"2026-11-27T13:48|Washed Out|Amor Fati",
-"spotify:track:4XYxBgTd33PjJeiXnwVLwL"
-],
-[
-"2026-11-27T13:44|De La Soul feat. Otis Redding|Eye Know",
-"spotify:track:1q1AdQLArP7xxM5phOTUki"
-],
-[
-"2026-11-27T13:34|Bilderbuch|Zahlen als Beweis",
-"spotify:track:4DMzOq4TEfN1brCgM0wKVg"
-],
-[
-"2026-11-27T13:31|SOFY|50/50",
-"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
-],
-[
-"2026-11-27T13:24|Fuffifufzich|Lack Again",
-"spotify:track:0csuheZz5qd87BbKZjJgTe"
-],
-[
-"2026-11-27T13:21|Kevin Morby|PBJ (Edit)",
-"spotify:track:5rjtzSA5VBWg7zmuOGg5Dz"
-],
-[
-"2026-11-27T13:09|Eskobar|On the ground",
-"spotify:track:76ucFr2xhp9g41JuG1bRRL"
-],
-[
-"2026-11-27T13:04|Kitty Solaris|Follow the Beatniks",
-"spotify:track:3Lww3IVo0ZfY8gpstVdzj1"
-],
-[
-"2026-11-27T12:55|Marvin Gaye|Inner City Blues (Make Me Wanna Holler)",
-"spotify:track:3YuITg7r7NeG4Wb8S8GOHy"
-],
-[
-"2026-11-27T12:50|Supershy & Tom Misch|Don't Let Go",
-"spotify:track:4s3xXkjGYSwI01zTp5f1by"
-],
-[
-"2026-11-27T12:47|The Strokes|12:51 (Twelve Fiftyone)",
-"spotify:track:6Yu1OL8I0D4vjOzYdsXYGK"
-],
-[
-"2026-11-27T12:43|Mother Soki|Much Cry, Little Wool",
-"spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
-],
-[
-"2026-11-27T12:35|Idles|Grace (Radio Edit)",
-"spotify:track:6rToVOpguiIYGabUf4VG3R"
-],
-[
-"2026-11-27T12:30|Pamela.|Better than Before",
-"spotify:track:30ewsn0jSF9Jme7Altrz9X"
-],
-[
-"2026-11-27T12:24|Lauryn Hill|Everything Is Everything",
-"spotify:track:7t86fVeDAd63ThaR0ZkxXS"
-],
-[
-"2026-11-27T12:17|Moderat|Rusty Nails",
-"spotify:track:0aUtDDfbI5EKUJDaUKRM9B"
-],
-[
-"2026-11-27T12:12|Natalie Bergman|Gunslinger",
-"spotify:track:1Is6GwdWFuEXCbzkoEatb4"
-],
-[
-"2026-11-27T12:04|Tunde Adebimpe|God Knows",
-"spotify:track:1g9o6MNw8DQEFGmKQwbyYa"
-],
-[
-"2026-11-27T11:55|Fujiya & Miyagi|Knickerbocker",
-"spotify:track:2LaxQIT4heN80xHBuKOhHY"
-],
-[
-"2026-11-27T11:48|Ex:Re|Radio Station",
-"spotify:track:2ixKxWKW6ejtIVr5gm00K7"
-],
-[
-"2026-11-27T11:44|Jeff Buckley|Last Goodbye",
-"spotify:track:0y5CnV2idm2KkQEudDjfDT"
-],
-[
-"2026-11-27T11:35|Yazmin Lacey|Summer Haze",
-"spotify:track:465QjZo1z1JAuLTTC7DnuK"
-],
-[
-"2026-11-27T11:31|Michael Kiwanuka|The Rest Of Me",
-"spotify:track:4xyZ8TMuWWlSCN3NRUsOCq"
-],
-[
-"2026-11-27T11:21|Zoot Woman|Grey Day",
-"spotify:track:63FQ1HxgsuogOVqcnY8d3T"
-],
-[
-"2026-11-27T11:11|Brittany Howard|Stay High",
-"spotify:track:10dqWdhsDBjltY1B4TPnMd"
-],
-[
-"2026-11-27T11:05|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"spotify:track:6QTVocXJIT6QomBx2QuBBm"
 ]
 ],
 "entries": [
