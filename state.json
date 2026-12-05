@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T14:18:50.501614+01:00",
+"updated": "2026-12-05T14:30:50.501942+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T14:06:50.501337+01:00",
+"synced": "2026-12-05T14:30:50.501942+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,11 +13,11 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 47
+"2026-12-05": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmg2Cq5Drfel16jP/G3uyxN9n9FbLw",
+"snapshot": "AAAmhEyjfXKR5E106umUEpgs1PrUAyDG",
 "playlist": [
 [
 "2026-12-05T13:57|Devendra Banhart|Für Hildegard von Bingen",
@@ -3562,10 +3562,6 @@
 [
 "2026-11-28T14:34|Dekker|Pick It Up, Put It Back",
 "spotify:track:0LhuToBNSlvYc4IwVJpYWH"
-],
-[
-"2026-11-28T14:30|Wet Leg|Chaise Longue",
-"spotify:track:7iqAuZe5yS0suLQcFfVK39"
 ],
 [
 "2026-11-28T14:24|Benjamin Clementine|In Fact You Know You Gotto Go",
@@ -9310,24 +9306,6 @@
 "t": "2026-11-28T14:34:00+01:00",
 "artist": "Dekker",
 "title": "Pick It Up, Put It Back"
-},
-{
-"id": "2026-11-28T14:30|Wet Leg|Chaise Longue",
-"t": "2026-11-28T14:30:00+01:00",
-"artist": "Wet Leg",
-"title": "Chaise Longue"
-},
-{
-"id": "2026-11-28T14:24|Benjamin Clementine|In Fact You Know You Gotto Go",
-"t": "2026-11-28T14:24:00+01:00",
-"artist": "Benjamin Clementine",
-"title": "In Fact You Know You Gotto Go"
-},
-{
-"id": "2026-11-28T14:20|Orbital feat. Zola Jesus|New France",
-"t": "2026-11-28T14:20:00+01:00",
-"artist": "Orbital feat. Zola Jesus",
-"title": "New France"
 }
 ]
 }
