@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T11:42:50.497171+01:00",
+"updated": "2026-12-05T11:54:50.497545+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T11:30:50.496773+01:00",
+"synced": "2026-12-05T11:46:50.497324+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,12 +13,20 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 35
+"2026-12-05": 42
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmeXn7qdwIYPv79YZZcpEkad9kCeIS",
+"snapshot": "AAAmgJzD+F8m8na2wAUrtKNCUwvt8tVG",
 "playlist": [
+[
+"2026-12-05T11:35|Crosby, Stills & Nash|Dark Star",
+"spotify:track:40lm5PFVQopOYaIXmyWNS9"
+],
+[
+"2026-12-05T11:31|Warpaint|Common Blue",
+"spotify:track:4ywML3rFjamKeKg1GE689X"
+],
 [
 "2026-12-05T11:26|The Liminianas feat. Laurent Garnier|Saul",
 "spotify:track:4VVPMtMYnIanTBIN7c39VH"
@@ -56,8 +64,16 @@
 "spotify:track:0LtOwyZoSNZKJWHqjzADpW"
 ],
 [
+"2026-12-05T10:31|Gotan Project|Diferente",
+"spotify:track:7vN00JiGhgYIzE49aeHM21"
+],
+[
 "2026-12-05T10:25|Timmy Thomas|Why Can't We Live Together",
 "spotify:track:722E6CPY8biq4sUnf40u6Y"
+],
+[
+"2026-12-05T10:22|Sleaford Mods|Bad Santa",
+"spotify:track:3itmiSzPfp07SokxnsKI2V"
 ],
 [
 "2026-12-05T10:18|Σtella|Belinda",
@@ -84,12 +100,20 @@
 "spotify:track:4b3EgGk2hdOQwBHvFQUTmJ"
 ],
 [
+"2026-12-05T09:35|The Korgis|Everybody's Got To Learn Sometime",
+"spotify:track:1FctcqfLUnpEAj9xEukqnc"
+],
+[
 "2026-12-05T09:32|New German Cinema|Water Drops",
 "spotify:track:65SwobxDwUigYvd91PIAuF"
 ],
 [
 "2026-12-05T09:25|Vince Staples|Tulsa, OK",
 "spotify:track:4lyK8sT0dLpxSBv14wtVet"
+],
+[
+"2026-12-05T09:22|low|Just like christmas",
+"spotify:track:4zMP6aieSmWQNFdp3O4Owv"
 ],
 [
 "2026-12-05T09:09|Loma|How It Starts (Radio Edit)",
@@ -100,8 +124,20 @@
 "spotify:track:4C2o68XUoLpjvncsNsgwjA"
 ],
 [
+"2026-12-05T08:57|SAULT|Let Me Go",
+"spotify:track:26xVUCHQFmxDhSIo9coq40"
+],
+[
+"2026-12-05T08:51|Timo Maas feat. Kelis|Help Me",
+"spotify:track:0pMf7kQNcbr63W0Cb2Sfyx"
+],
+[
 "2026-12-05T08:48|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
 "spotify:track:7KdcqWI6cLahL9BZW2OQvV"
+],
+[
+"2026-12-05T08:41|Khaled|Aïcha",
+"spotify:track:0cYX51Hneb8qIOx0tHm7ng"
 ],
 [
 "2026-12-05T08:32|Simen Mitlid|It's Okay",
@@ -3793,6 +3829,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-05T11:45|Peki Momés|Ahşap Kutu",
+"t": "2026-12-05T11:45:00+01:00",
+"artist": "Peki Momés",
+"title": "Ahşap Kutu"
+},
 {
 "id": "2026-12-05T11:35|Crosby, Stills & Nash|Dark Star",
 "t": "2026-12-05T11:35:00+01:00",
@@ -9318,18 +9360,6 @@
 "t": "2026-11-28T11:56:00+01:00",
 "artist": "Wham!",
 "title": "Everything She Wants (Edit)"
-},
-{
-"id": "2026-11-28T11:49|Yard Act|You're Gonna Need A Little Music",
-"t": "2026-11-28T11:49:00+01:00",
-"artist": "Yard Act",
-"title": "You're Gonna Need A Little Music"
-},
-{
-"id": "2026-11-28T11:44|Daft Punk feat. Pharrell Williams|Lose Yourself To Dance",
-"t": "2026-11-28T11:44:00+01:00",
-"artist": "Daft Punk feat. Pharrell Williams",
-"title": "Lose Yourself To Dance"
 }
 ]
 }
