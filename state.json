@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T21:05:54.725260+01:00",
+"updated": "2026-12-05T21:17:54.725549+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T16:22:50.504751+01:00",
+"synced": "2026-12-05T21:13:54.725439+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,11 +13,11 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 62
+"2026-12-05": 64
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmjMzU1ir/K7hch8/X7+vLelJXugVY",
+"snapshot": "AAAmjR3IQn3KtNmsdiIPMwFfJcFVN/55",
 "playlist": [
 [
 "2026-12-05T13:57|Devendra Banhart|Für Hildegard von Bingen",
@@ -3438,10 +3438,6 @@
 [
 "2026-11-28T21:21|Jozef Van Wissem, Jim Jarmusch, Coutney Barnett|Never Like You Said",
 "spotify:track:1Y3bQ4i9WQI4E7vlWTrCTs"
-],
-[
-"2026-11-28T21:13|U2|Silencio",
-"spotify:track:6eVoCbEtFjzfYeWJjkD3gP"
 ],
 [
 "2026-11-28T21:03|Le Bien|Lucy",
@@ -9104,12 +9100,6 @@
 "t": "2026-11-28T21:21:00+01:00",
 "artist": "Jozef Van Wissem, Jim Jarmusch, Coutney Barnett",
 "title": "Never Like You Said"
-},
-{
-"id": "2026-11-28T21:13|U2|Silencio",
-"t": "2026-11-28T21:13:00+01:00",
-"artist": "U2",
-"title": "Silencio"
 }
 ]
 }
