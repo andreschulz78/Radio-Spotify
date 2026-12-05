@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T15:30:50.503383+01:00",
+"updated": "2026-12-05T15:42:50.503688+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T15:18:50.503028+01:00",
+"synced": "2026-12-05T15:34:50.503473+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,11 +13,11 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 52
+"2026-12-05": 56
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmhwfHQnaXlvtsQc5JvTPSv2NbjnjP",
+"snapshot": "AAAmi+QQ/2zIf1QMW0XPrHSlk6VAoRT7",
 "playlist": [
 [
 "2026-12-05T13:57|Devendra Banhart|Für Hildegard von Bingen",
@@ -3510,10 +3510,6 @@
 [
 "2026-11-28T15:44|Fatoni|Wann werd ich endlich ausgetauscht?",
 "spotify:track:4a7eliu528rEJyI23MrzHT"
-],
-[
-"2026-11-28T15:34|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
-"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
 ],
 [
 "2026-11-28T15:32|Anthea|Run",
@@ -9220,18 +9216,6 @@
 "t": "2026-11-28T15:44:00+01:00",
 "artist": "Fatoni",
 "title": "Wann werd ich endlich ausgetauscht?"
-},
-{
-"id": "2026-11-28T15:34|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
-"t": "2026-11-28T15:34:00+01:00",
-"artist": "Meshell Ndegeocello feat. Cat Power",
-"title": "Don’t You Want Me"
-},
-{
-"id": "2026-11-28T15:32|Anthea|Run",
-"t": "2026-11-28T15:32:00+01:00",
-"artist": "Anthea",
-"title": "Run"
 }
 ]
 }
