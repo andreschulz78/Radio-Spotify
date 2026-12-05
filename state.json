@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T06:31:03.959797+01:00",
+"updated": "2026-12-05T06:43:03.960055+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T06:23:03.959631+01:00",
+"synced": "2026-12-05T06:39:03.959975+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,12 +13,28 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 6
+"2026-12-05": 7
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmcGYpNaJ+IDvZE4tgv1dL005hSCuA",
+"snapshot": "AAAmcQzdMsOXw2roneE1ODCIZPMPDf4j",
 "playlist": [
+[
+"2026-12-05T06:31|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-12-05T06:27|Linka Moja|Men R Dogs",
+"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
+],
+[
+"2026-12-05T06:23|Baxter Dury|Mr W4",
+"spotify:track:4lMutNwoqKN9Nu3OH4YoN5"
+],
+[
+"2026-12-05T06:18|Holybones And Hak Baker|Englishman",
+"spotify:track:2JUuTZGYhFValMxODAuhue"
+],
 [
 "2026-12-05T06:12|The Avalanches feat. Karen O|Blue Shadows",
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
@@ -3625,6 +3641,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-05T06:31|Bonaparte|KiOSKO",
+"t": "2026-12-05T06:31:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
+{
+"id": "2026-12-05T06:27|Linka Moja|Men R Dogs",
+"t": "2026-12-05T06:27:00+01:00",
+"artist": "Linka Moja",
+"title": "Men R Dogs"
+},
 {
 "id": "2026-12-05T06:23|Baxter Dury|Mr W4",
 "t": "2026-12-05T06:23:00+01:00",
@@ -9156,12 +9184,6 @@
 "t": "2026-11-28T06:44:00+01:00",
 "artist": "Black Marble",
 "title": "Jim Carol New Year"
-},
-{
-"id": "2026-11-28T06:34|L'Rain|Elmyra (Edit)",
-"t": "2026-11-28T06:34:00+01:00",
-"artist": "L'Rain",
-"title": "Elmyra (Edit)"
 }
 ]
 }
