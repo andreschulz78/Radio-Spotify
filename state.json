@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T07:07:03.960609+01:00",
+"updated": "2026-12-05T07:19:03.960869+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T06:55:03.960331+01:00",
+"synced": "2026-12-05T07:11:03.960693+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,12 +13,20 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 11
+"2026-12-05": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmciQCzyBFqohqLjGI/tgfMUMzDKhl",
+"snapshot": "AAAmdETpzhug9zBg2bsm33RM4ZeiiRcw",
 "playlist": [
+[
+"2026-12-05T07:05|Haerts|Shivering",
+"spotify:track:26d1lKf05IlwtICVew4cbc"
+],
+[
+"2026-12-05T06:56|Washed Out|Hard To Say Good Bye",
+"spotify:track:3IrBsMDbRUZYIMcNcA7pPq"
+],
 [
 "2026-12-05T06:50|BENEE|Happen To Me",
 "spotify:track:4Kjo34blxmLG5HNUKEvHRM"
@@ -3604,10 +3612,6 @@
 "spotify:track:5O1tikYb6HKrP5cxSQv0iV"
 ],
 [
-"2026-11-28T07:11|Day one|Waiting For A Break",
-"spotify:track:0r4RyzEwbNSnyfdcdk1NI3"
-],
-[
 "2026-11-28T07:04|Nabihah Iqbal|This World Couldn't See Us",
 "spotify:track:13cQU9GKHqSDInv3s7h9fm"
 ],
@@ -3653,6 +3657,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-05T07:13|Yard Act|You're Gonna Need A Little Music",
+"t": "2026-12-05T07:13:00+01:00",
+"artist": "Yard Act",
+"title": "You're Gonna Need A Little Music"
+},
+{
+"id": "2026-12-05T07:05|Haerts|Shivering",
+"t": "2026-12-05T07:05:00+01:00",
+"artist": "Haerts",
+"title": "Shivering"
+},
 {
 "id": "2026-12-05T06:56|Washed Out|Hard To Say Good Bye",
 "t": "2026-12-05T06:56:00+01:00",
@@ -9184,18 +9200,6 @@
 "t": "2026-11-28T07:22:00+01:00",
 "artist": "Keshavara",
 "title": "Der Spiegelmann"
-},
-{
-"id": "2026-11-28T07:19|Aurora|All My Demons Greeting Me As A Friend",
-"t": "2026-11-28T07:19:00+01:00",
-"artist": "Aurora",
-"title": "All My Demons Greeting Me As A Friend"
-},
-{
-"id": "2026-11-28T07:11|Day one|Waiting For A Break",
-"t": "2026-11-28T07:11:00+01:00",
-"artist": "Day one",
-"title": "Waiting For A Break"
 }
 ]
 }
