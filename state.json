@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-05T06:43:03.960055+01:00",
+"updated": "2026-12-05T06:55:03.960331+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-05T06:39:03.959975+01:00",
+"synced": "2026-12-05T06:55:03.960331+01:00",
 "pruned": "2026-12-05",
 "calls": {
 "2026-11-28": 135,
@@ -13,12 +13,24 @@
 "2026-12-02": 143,
 "2026-12-03": 140,
 "2026-12-04": 162,
-"2026-12-05": 7
+"2026-12-05": 10
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmcQzdMsOXw2roneE1ODCIZPMPDf4j",
+"snapshot": "AAAmciQCzyBFqohqLjGI/tgfMUMzDKhl",
 "playlist": [
+[
+"2026-12-05T06:50|BENEE|Happen To Me",
+"spotify:track:4Kjo34blxmLG5HNUKEvHRM"
+],
+[
+"2026-12-05T06:44|Coldcut feat. Robert Owens|Walk A Mile In My Shoes",
+"spotify:track:5xfTwaPwFnQiaNcYi7YSrp"
+],
+[
+"2026-12-05T06:40|Nilüfer Yanya|Kneel",
+"spotify:track:3zHlu8zTCOQ2R6nobGogKJ"
+],
 [
 "2026-12-05T06:31|Bonaparte|KiOSKO",
 "spotify:track:5seYGZRYuD3oPMxryJdvOk"
@@ -3641,6 +3653,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-05T06:50|BENEE|Happen To Me",
+"t": "2026-12-05T06:50:00+01:00",
+"artist": "BENEE",
+"title": "Happen To Me"
+},
+{
+"id": "2026-12-05T06:44|Coldcut feat. Robert Owens|Walk A Mile In My Shoes",
+"t": "2026-12-05T06:44:00+01:00",
+"artist": "Coldcut feat. Robert Owens",
+"title": "Walk A Mile In My Shoes"
+},
+{
+"id": "2026-12-05T06:40|Nilüfer Yanya|Kneel",
+"t": "2026-12-05T06:40:00+01:00",
+"artist": "Nilüfer Yanya",
+"title": "Kneel"
+},
 {
 "id": "2026-12-05T06:31|Bonaparte|KiOSKO",
 "t": "2026-12-05T06:31:00+01:00",
@@ -9172,18 +9202,6 @@
 "t": "2026-11-28T06:56:00+01:00",
 "artist": "Tom Misch feat. De La Soul",
 "title": "It Runs Through Me  (Radio Edit)"
-},
-{
-"id": "2026-11-28T06:50|Bleachers|Blood Brothers",
-"t": "2026-11-28T06:50:00+01:00",
-"artist": "Bleachers",
-"title": "Blood Brothers"
-},
-{
-"id": "2026-11-28T06:44|Black Marble|Jim Carol New Year",
-"t": "2026-11-28T06:44:00+01:00",
-"artist": "Black Marble",
-"title": "Jim Carol New Year"
 }
 ]
 }
