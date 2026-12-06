@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T09:55:46.962325+01:00",
+"updated": "2026-12-06T10:07:46.962679+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T09:43:46.961960+01:00",
+"synced": "2026-12-06T09:59:46.962447+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,24 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 30
+"2026-12-06": 37
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmozP1CB4p7wLDwESe8kyfZCSJZXAf",
+"snapshot": "AAAmqh9Qda4v0Pw9xpTJ9/TyjkqCqIdf",
 "playlist": [
+[
+"2026-12-06T09:52|Ex:Re|Sleep",
+"spotify:track:31hSy1c6SWABIV3W1LqjMz"
+],
+[
+"2026-12-06T09:49|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
+],
+[
+"2026-12-06T09:40|Sam Burton|I'm A Stranger",
+"spotify:track:4hAYraVhSzgMTdvftCcqKo"
+],
 [
 "2026-12-06T09:31|Kurtis Blow|The Breaks (Single Version)",
 "spotify:track:4v9f595ZJ5iV4JxYuLKqK0"
@@ -40,6 +52,10 @@
 "spotify:track:0QgR03vMDoBoLgcu08EtKl"
 ],
 [
+"2026-12-06T08:56|Kid Cudi feat. MGMT & Ratatat|Pursuit Of Happiness",
+"spotify:track:4kTLpAbhuEGHAAdDjOIWaa"
+],
+[
 "2026-12-06T08:53|MorMor feat. Celeste|Like Heaven",
 "spotify:track:5pZGuhprytXKB7QRMul3jq"
 ],
@@ -48,8 +64,16 @@
 "spotify:track:5O1tikYb6HKrP5cxSQv0iV"
 ],
 [
+"2026-12-06T08:45|Angela McCluskey|It's Been Done",
+"spotify:track:5N0hrACgK70wIy6SB4pgMH"
+],
+[
 "2026-12-06T08:31|Marlon Magnee|People Are Afraid",
 "spotify:track:4ARZSaY13oxocIbvHBKoLi"
+],
+[
+"2026-12-06T08:27|Aaron Frazer|Over You",
+"spotify:track:0dSV9jmXcPOXOyDtP8D89M"
 ],
 [
 "2026-12-06T08:18|Bronski Beat|Smalltown Boy",
@@ -60,6 +84,10 @@
 "spotify:track:0c3tXpFKZilDSR3yAphPZt"
 ],
 [
+"2026-12-06T08:05|Hak Baker|Full On (KILIMANJARO Remix)",
+"spotify:track:7KXtsy8RVVeVL5vj6twTTV"
+],
+[
 "2026-12-06T07:52|Jamie T|Tallahassee",
 "spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
 ],
@@ -68,8 +96,16 @@
 "spotify:track:2tfc81XZfVReM0kYQqv7o3"
 ],
 [
+"2026-12-06T07:41|Jessie Ware|Running",
+"spotify:track:7dvgYLO6r33uGK11GYDoJA"
+],
+[
 "2026-12-06T07:35|Interpol|Iron City",
 "spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
+[
+"2026-12-06T07:32|The Black Seeds|Better Days",
+"spotify:track:3dj79SgVgqrDiDFW0TXlY6"
 ],
 [
 "2026-12-06T07:28|Anderson .Paak & Cordae|A Good Day",
@@ -3513,6 +3549,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T09:56|College feat. Electric Youth|A Real Hero",
+"t": "2026-12-06T09:56:00+01:00",
+"artist": "College feat. Electric Youth",
+"title": "A Real Hero"
+},
 {
 "id": "2026-12-06T09:52|Ex:Re|Sleep",
 "t": "2026-12-06T09:52:00+01:00",
@@ -8714,18 +8756,6 @@
 "t": "2026-11-29T10:08:00+01:00",
 "artist": "Ayele",
 "title": "Fractured (Radio Edit)"
-},
-{
-"id": "2026-11-29T10:05|Zaho de Sagazan|Modern Love",
-"t": "2026-11-29T10:05:00+01:00",
-"artist": "Zaho de Sagazan",
-"title": "Modern Love"
-},
-{
-"id": "2026-11-29T09:56|Element Of Crime|Am Ende denk ich immer nur an Dich",
-"t": "2026-11-29T09:56:00+01:00",
-"artist": "Element Of Crime",
-"title": "Am Ende denk ich immer nur an Dich"
 }
 ]
 }
