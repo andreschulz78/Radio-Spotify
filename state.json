@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T10:31:46.963498+01:00",
+"updated": "2026-12-06T10:43:46.963935+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 42
+"2026-12-06": 44
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3569,6 +3569,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T10:36|Young Fathers|I Heard",
+"t": "2026-12-06T10:36:00+01:00",
+"artist": "Young Fathers",
+"title": "I Heard"
+},
+{
+"id": "2026-12-06T10:31|Andrew Collberg|Hi Hopes (Edit)",
+"t": "2026-12-06T10:31:00+01:00",
+"artist": "Andrew Collberg",
+"title": "Hi Hopes (Edit)"
+},
 {
 "id": "2026-12-06T10:27|Zoot Woman|Just A Friend Of Mine",
 "t": "2026-12-06T10:27:00+01:00",
@@ -8770,18 +8782,6 @@
 "t": "2026-11-29T10:50:00+01:00",
 "artist": "Bonaparte",
 "title": "KiOSKO"
-},
-{
-"id": "2026-11-29T10:41|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"t": "2026-11-29T10:41:00+01:00",
-"artist": "Sassy 009 feat. Blood Orange",
-"title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-11-29T10:33|The Clash|The Magnificent Seven",
-"t": "2026-11-29T10:33:00+01:00",
-"artist": "The Clash",
-"title": "The Magnificent Seven"
 }
 ]
 }
