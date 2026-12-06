@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T09:43:46.961960+01:00",
+"updated": "2026-12-06T09:55:46.962325+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 21
+"2026-12-06": 30
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3513,6 +3513,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T09:52|Ex:Re|Sleep",
+"t": "2026-12-06T09:52:00+01:00",
+"artist": "Ex:Re",
+"title": "Sleep"
+},
+{
+"id": "2026-12-06T09:49|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"t": "2026-12-06T09:49:00+01:00",
+"artist": "Nightmares On Wax feat. Mozez",
+"title": "You Wish (Abbey Road Fuzz Gospel Version)"
+},
+{
+"id": "2026-12-06T09:40|Sam Burton|I'm A Stranger",
+"t": "2026-12-06T09:40:00+01:00",
+"artist": "Sam Burton",
+"title": "I'm A Stranger"
+},
 {
 "id": "2026-12-06T09:31|Kurtis Blow|The Breaks (Single Version)",
 "t": "2026-12-06T09:31:00+01:00",
@@ -8708,12 +8726,6 @@
 "t": "2026-11-29T09:56:00+01:00",
 "artist": "Element Of Crime",
 "title": "Am Ende denk ich immer nur an Dich"
-},
-{
-"id": "2026-11-29T09:50|Jamiroquai|Shake It On",
-"t": "2026-11-29T09:50:00+01:00",
-"artist": "Jamiroquai",
-"title": "Shake It On"
 }
 ]
 }
