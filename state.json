@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T06:41:31.518830+01:00",
+"updated": "2026-12-06T06:53:31.519192+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T06:37:31.518741+01:00",
+"synced": "2026-12-06T06:53:31.519192+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,28 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 6
+"2026-12-06": 8
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmnNeKCqfQzovqeShF+2lzCVWOLtpp",
+"snapshot": "AAAmnQCx3ohOm4cZQL/9TBa0YsObAs77",
 "playlist": [
+[
+"2026-12-06T06:47|Fontaines D.C.|Marianne",
+"spotify:track:69rHKcrQpYGfToPThOV1UB"
+],
+[
+"2026-12-06T06:44|Ella Eyre|Kintsugi",
+"spotify:track:3x6gA8SG2NB2XQ9gmgggT9"
+],
+[
+"2026-12-06T06:39|Curtis Mayfield|Freddie's Dead",
+"spotify:track:2TcZ0F3g5Yy7MYdzF3RvQX"
+],
+[
+"2026-12-06T06:34|Agnes Obel|Laymelli (Edit)",
+"spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
+],
 [
 "2026-12-06T06:31|Gorillaz|Baby Queen",
 "spotify:track:0dFwiyWPwC2yML3ZH7B56V"
@@ -3417,6 +3433,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T06:47|Fontaines D.C.|Marianne",
+"t": "2026-12-06T06:47:00+01:00",
+"artist": "Fontaines D.C.",
+"title": "Marianne"
+},
+{
+"id": "2026-12-06T06:44|Ella Eyre|Kintsugi",
+"t": "2026-12-06T06:44:00+01:00",
+"artist": "Ella Eyre",
+"title": "Kintsugi"
+},
+{
+"id": "2026-12-06T06:39|Curtis Mayfield|Freddie's Dead",
+"t": "2026-12-06T06:39:00+01:00",
+"artist": "Curtis Mayfield",
+"title": "Freddie's Dead"
+},
+{
+"id": "2026-12-06T06:34|Agnes Obel|Laymelli (Edit)",
+"t": "2026-12-06T06:34:00+01:00",
+"artist": "Agnes Obel",
+"title": "Laymelli (Edit)"
+},
 {
 "id": "2026-12-06T06:31|Gorillaz|Baby Queen",
 "t": "2026-12-06T06:31:00+01:00",
@@ -8594,18 +8634,6 @@
 "t": "2026-11-29T06:56:00+01:00",
 "artist": "Christan Löffler feat. Mohna",
 "title": "Haul"
-},
-{
-"id": "2026-11-29T06:50|George Harrison|My Sweet Lord",
-"t": "2026-11-29T06:50:00+01:00",
-"artist": "George Harrison",
-"title": "My Sweet Lord"
-},
-{
-"id": "2026-11-29T06:46|Gotye feat. Kimbra|Somebody That I Used To Know",
-"t": "2026-11-29T06:46:00+01:00",
-"artist": "Gotye feat. Kimbra",
-"title": "Somebody That I Used To Know"
 }
 ]
 }
