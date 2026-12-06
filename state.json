@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T10:19:46.963073+01:00",
+"updated": "2026-12-06T10:31:46.963498+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T10:15:46.962932+01:00",
+"synced": "2026-12-06T10:31:46.963498+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,20 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 41
+"2026-12-06": 42
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmrPtTQsy9PPQVy3+jGY64TqgTGX2o",
+"snapshot": "AAAmrVCbRy4V9S1UNbtYMR9icvmzIgJi",
 "playlist": [
+[
+"2026-12-06T10:27|Zoot Woman|Just A Friend Of Mine",
+"spotify:track:6cazCQbbG14E2Np8ZzkbJm"
+],
+[
+"2026-12-06T10:24|Bonobo|Shokoufeh",
+"spotify:track:5cZ6iDczIvnNezs5sqdgU8"
+],
 [
 "2026-12-06T10:13|L'Rain|Elmyra (Edit)",
 "spotify:track:5pedzmyyKGTs8PV23dnvbc"
@@ -3561,6 +3569,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T10:27|Zoot Woman|Just A Friend Of Mine",
+"t": "2026-12-06T10:27:00+01:00",
+"artist": "Zoot Woman",
+"title": "Just A Friend Of Mine"
+},
+{
+"id": "2026-12-06T10:24|Bonobo|Shokoufeh",
+"t": "2026-12-06T10:24:00+01:00",
+"artist": "Bonobo",
+"title": "Shokoufeh"
+},
 {
 "id": "2026-12-06T10:13|L'Rain|Elmyra (Edit)",
 "t": "2026-12-06T10:13:00+01:00",
@@ -8762,18 +8782,6 @@
 "t": "2026-11-29T10:33:00+01:00",
 "artist": "The Clash",
 "title": "The Magnificent Seven"
-},
-{
-"id": "2026-11-29T10:28|Blood Orange feat. Caroline Polachek, Lorde, and Mustafa|Mind Loaded (Edit)",
-"t": "2026-11-29T10:28:00+01:00",
-"artist": "Blood Orange feat. Caroline Polachek, Lorde, and Mustafa",
-"title": "Mind Loaded (Edit)"
-},
-{
-"id": "2026-11-29T10:25|Black Marble|Jim Carol New Year",
-"t": "2026-11-29T10:25:00+01:00",
-"artist": "Black Marble",
-"title": "Jim Carol New Year"
 }
 ]
 }
