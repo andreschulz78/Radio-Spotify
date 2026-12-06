@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T07:29:31.520175+01:00",
+"updated": "2026-12-06T09:43:46.961960+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T07:25:31.520113+01:00",
+"synced": "2026-12-06T09:43:46.961960+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,72 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 16
+"2026-12-06": 21
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmohMSIgLQoz5m2c+e6KRj9reEAmpW",
+"snapshot": "AAAmozP1CB4p7wLDwESe8kyfZCSJZXAf",
 "playlist": [
+[
+"2026-12-06T09:31|Kurtis Blow|The Breaks (Single Version)",
+"spotify:track:4v9f595ZJ5iV4JxYuLKqK0"
+],
+[
+"2026-12-06T09:24|Ray LaMontagne|Trouble",
+"spotify:track:3EYPQzSf6xrUdifslF8EhW"
+],
+[
+"2026-12-06T09:14|Automatic|Shadowplay",
+"spotify:track:0pT1m2UpNBliUb6W7S7YzA"
+],
+[
+"2026-12-06T09:10|Harp|Throne Of Amber (Edit)",
+"spotify:track:0o0poDJFR3tknRxiNVjdRb"
+],
+[
+"2026-12-06T09:04|The Whitest Boy Alive|Burning",
+"spotify:track:0QgR03vMDoBoLgcu08EtKl"
+],
+[
+"2026-12-06T08:53|MorMor feat. Celeste|Like Heaven",
+"spotify:track:5pZGuhprytXKB7QRMul3jq"
+],
+[
+"2026-12-06T08:49|Aurora|All My Demons Greeting Me As A Friend",
+"spotify:track:5O1tikYb6HKrP5cxSQv0iV"
+],
+[
+"2026-12-06T08:31|Marlon Magnee|People Are Afraid",
+"spotify:track:4ARZSaY13oxocIbvHBKoLi"
+],
+[
+"2026-12-06T08:18|Bronski Beat|Smalltown Boy",
+"spotify:track:5vmRQ3zELMLUQPo2FLQ76x"
+],
+[
+"2026-12-06T08:14|Alexander IV & IYAMAH|About Us",
+"spotify:track:0c3tXpFKZilDSR3yAphPZt"
+],
+[
+"2026-12-06T07:52|Jamie T|Tallahassee",
+"spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
+],
+[
+"2026-12-06T07:45|Kings Of Leon|My Whole World",
+"spotify:track:2tfc81XZfVReM0kYQqv7o3"
+],
+[
+"2026-12-06T07:35|Interpol|Iron City",
+"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
+[
+"2026-12-06T07:28|Anderson .Paak & Cordae|A Good Day",
+"spotify:track:4CrnExkcZkg6Aek113hAWl"
+],
+[
+"2026-12-06T07:24|CECI feat. Lords of Lounge|Honey Honey",
+"spotify:track:1I3D3G5pwYFKNYGIYTLRCq"
+],
 [
 "2026-12-06T07:18|The Sundays|Here's Where The Story Ends",
 "spotify:track:5gSHlT2SI0dtjeHrjj96A1"
@@ -3453,6 +3513,144 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T09:31|Kurtis Blow|The Breaks (Single Version)",
+"t": "2026-12-06T09:31:00+01:00",
+"artist": "Kurtis Blow",
+"title": "The Breaks (Single Version)"
+},
+{
+"id": "2026-12-06T09:24|Ray LaMontagne|Trouble",
+"t": "2026-12-06T09:24:00+01:00",
+"artist": "Ray LaMontagne",
+"title": "Trouble"
+},
+{
+"id": "2026-12-06T09:14|Automatic|Shadowplay",
+"t": "2026-12-06T09:14:00+01:00",
+"artist": "Automatic",
+"title": "Shadowplay"
+},
+{
+"id": "2026-12-06T09:10|Harp|Throne Of Amber (Edit)",
+"t": "2026-12-06T09:10:00+01:00",
+"artist": "Harp",
+"title": "Throne Of Amber (Edit)"
+},
+{
+"id": "2026-12-06T09:04|The Whitest Boy Alive|Burning",
+"t": "2026-12-06T09:04:00+01:00",
+"artist": "The Whitest Boy Alive",
+"title": "Burning"
+},
+{
+"id": "2026-12-06T08:56|Kid Cudi feat. MGMT & Ratatat|Pursuit Of Happiness",
+"t": "2026-12-06T08:56:00+01:00",
+"artist": "Kid Cudi feat. MGMT & Ratatat",
+"title": "Pursuit Of Happiness"
+},
+{
+"id": "2026-12-06T08:53|MorMor feat. Celeste|Like Heaven",
+"t": "2026-12-06T08:53:00+01:00",
+"artist": "MorMor feat. Celeste",
+"title": "Like Heaven"
+},
+{
+"id": "2026-12-06T08:49|Aurora|All My Demons Greeting Me As A Friend",
+"t": "2026-12-06T08:49:00+01:00",
+"artist": "Aurora",
+"title": "All My Demons Greeting Me As A Friend"
+},
+{
+"id": "2026-12-06T08:45|Angela McCluskey|It's Been Done",
+"t": "2026-12-06T08:45:00+01:00",
+"artist": "Angela McCluskey",
+"title": "It's Been Done"
+},
+{
+"id": "2026-12-06T08:35|Ya Tseen feat. Portugal. The Man|Knives  (Radio Edit)",
+"t": "2026-12-06T08:35:00+01:00",
+"artist": "Ya Tseen feat. Portugal. The Man",
+"title": "Knives  (Radio Edit)"
+},
+{
+"id": "2026-12-06T08:31|Marlon Magnee|People Are Afraid",
+"t": "2026-12-06T08:31:00+01:00",
+"artist": "Marlon Magnee",
+"title": "People Are Afraid"
+},
+{
+"id": "2026-12-06T08:27|Aaron Frazer|Over You",
+"t": "2026-12-06T08:27:00+01:00",
+"artist": "Aaron Frazer",
+"title": "Over You"
+},
+{
+"id": "2026-12-06T08:18|Bronski Beat|Smalltown Boy",
+"t": "2026-12-06T08:18:00+01:00",
+"artist": "Bronski Beat",
+"title": "Smalltown Boy"
+},
+{
+"id": "2026-12-06T08:14|Alexander IV & IYAMAH|About Us",
+"t": "2026-12-06T08:14:00+01:00",
+"artist": "Alexander IV & IYAMAH",
+"title": "About Us"
+},
+{
+"id": "2026-12-06T08:05|Hak Baker|Full On (KILIMANJARO Remix)",
+"t": "2026-12-06T08:05:00+01:00",
+"artist": "Hak Baker",
+"title": "Full On (KILIMANJARO Remix)"
+},
+{
+"id": "2026-12-06T07:57|Shantel|Oh So Lovely",
+"t": "2026-12-06T07:57:00+01:00",
+"artist": "Shantel",
+"title": "Oh So Lovely"
+},
+{
+"id": "2026-12-06T07:52|Jamie T|Tallahassee",
+"t": "2026-12-06T07:52:00+01:00",
+"artist": "Jamie T",
+"title": "Tallahassee"
+},
+{
+"id": "2026-12-06T07:45|Kings Of Leon|My Whole World",
+"t": "2026-12-06T07:45:00+01:00",
+"artist": "Kings Of Leon",
+"title": "My Whole World"
+},
+{
+"id": "2026-12-06T07:41|Jessie Ware|Running",
+"t": "2026-12-06T07:41:00+01:00",
+"artist": "Jessie Ware",
+"title": "Running"
+},
+{
+"id": "2026-12-06T07:35|Interpol|Iron City",
+"t": "2026-12-06T07:35:00+01:00",
+"artist": "Interpol",
+"title": "Iron City"
+},
+{
+"id": "2026-12-06T07:32|The Black Seeds|Better Days",
+"t": "2026-12-06T07:32:00+01:00",
+"artist": "The Black Seeds",
+"title": "Better Days"
+},
+{
+"id": "2026-12-06T07:28|Anderson .Paak & Cordae|A Good Day",
+"t": "2026-12-06T07:28:00+01:00",
+"artist": "Anderson .Paak & Cordae",
+"title": "A Good Day"
+},
+{
+"id": "2026-12-06T07:24|CECI feat. Lords of Lounge|Honey Honey",
+"t": "2026-12-06T07:24:00+01:00",
+"artist": "CECI feat. Lords of Lounge",
+"title": "Honey Honey"
+},
 {
 "id": "2026-12-06T07:18|The Sundays|Here's Where The Story Ends",
 "t": "2026-12-06T07:18:00+01:00",
@@ -8516,138 +8714,6 @@
 "t": "2026-11-29T09:50:00+01:00",
 "artist": "Jamiroquai",
 "title": "Shake It On"
-},
-{
-"id": "2026-11-29T09:41|Nick Cave & The Bad Seeds|Wild God (Radio Edit)",
-"t": "2026-11-29T09:41:00+01:00",
-"artist": "Nick Cave & The Bad Seeds",
-"title": "Wild God (Radio Edit)"
-},
-{
-"id": "2026-11-29T09:32|Tikhet|Burndowner",
-"t": "2026-11-29T09:32:00+01:00",
-"artist": "Tikhet",
-"title": "Burndowner"
-},
-{
-"id": "2026-11-29T09:26|Portishead|Sour Times",
-"t": "2026-11-29T09:26:00+01:00",
-"artist": "Portishead",
-"title": "Sour Times"
-},
-{
-"id": "2026-11-29T09:14|Emma-Jean Thackray|Save Me",
-"t": "2026-11-29T09:14:00+01:00",
-"artist": "Emma-Jean Thackray",
-"title": "Save Me"
-},
-{
-"id": "2026-11-29T09:11|2raumwohnung|Lass die Pferde frei (Radio Edit)",
-"t": "2026-11-29T09:11:00+01:00",
-"artist": "2raumwohnung",
-"title": "Lass die Pferde frei (Radio Edit)"
-},
-{
-"id": "2026-11-29T09:04|The Cure|Cut Here",
-"t": "2026-11-29T09:04:00+01:00",
-"artist": "The Cure",
-"title": "Cut Here"
-},
-{
-"id": "2026-11-29T08:56|Tracey Thorn|Maybe This Christmas",
-"t": "2026-11-29T08:56:00+01:00",
-"artist": "Tracey Thorn",
-"title": "Maybe This Christmas"
-},
-{
-"id": "2026-11-29T08:51|Jacob Bellens|Back To You",
-"t": "2026-11-29T08:51:00+01:00",
-"artist": "Jacob Bellens",
-"title": "Back To You"
-},
-{
-"id": "2026-11-29T08:48|The Drums feat. Mareux|It Didn't Matter",
-"t": "2026-11-29T08:48:00+01:00",
-"artist": "The Drums feat. Mareux",
-"title": "It Didn't Matter"
-},
-{
-"id": "2026-11-29T08:44|Kelela|the bridge (feat. PinkPantheress)",
-"t": "2026-11-29T08:44:00+01:00",
-"artist": "Kelela",
-"title": "the bridge (feat. PinkPantheress)"
-},
-{
-"id": "2026-11-29T08:41|Inxs|Mystify",
-"t": "2026-11-29T08:41:00+01:00",
-"artist": "Inxs",
-"title": "Mystify"
-},
-{
-"id": "2026-11-29T08:32|Balu Brigada|Backseat (Edit)",
-"t": "2026-11-29T08:32:00+01:00",
-"artist": "Balu Brigada",
-"title": "Backseat (Edit)"
-},
-{
-"id": "2026-11-29T08:25|Youssou N'Dour & Neneh Cherry|7 Seconds",
-"t": "2026-11-29T08:25:00+01:00",
-"artist": "Youssou N'Dour & Neneh Cherry",
-"title": "7 Seconds"
-},
-{
-"id": "2026-11-29T08:20|1-800 Girls feat. Art School Girlfriend|sometimes",
-"t": "2026-11-29T08:20:00+01:00",
-"artist": "1-800 Girls feat. Art School Girlfriend",
-"title": "sometimes"
-},
-{
-"id": "2026-11-29T08:08|Hot Chip|Random Violence (Radio Edit)",
-"t": "2026-11-29T08:08:00+01:00",
-"artist": "Hot Chip",
-"title": "Random Violence (Radio Edit)"
-},
-{
-"id": "2026-11-29T08:05|The Beach Boys|Wouldn't it be nice",
-"t": "2026-11-29T08:05:00+01:00",
-"artist": "The Beach Boys",
-"title": "Wouldn't it be nice"
-},
-{
-"id": "2026-11-29T07:56|Talk Talk|Dum Dum Girl",
-"t": "2026-11-29T07:56:00+01:00",
-"artist": "Talk Talk",
-"title": "Dum Dum Girl"
-},
-{
-"id": "2026-11-29T07:52|The Allergies|Felony",
-"t": "2026-11-29T07:52:00+01:00",
-"artist": "The Allergies",
-"title": "Felony"
-},
-{
-"id": "2026-11-29T07:49|Natalie Bergmann|White Oak (Kosta G. Remix)",
-"t": "2026-11-29T07:49:00+01:00",
-"artist": "Natalie Bergmann",
-"title": "White Oak (Kosta G. Remix)"
-},
-{
-"id": "2026-11-29T07:45|Joachim Pastor feat. Florence Bird|Wayfaring Stranger (Remix)",
-"t": "2026-11-29T07:45:00+01:00",
-"artist": "Joachim Pastor feat. Florence Bird",
-"title": "Wayfaring Stranger (Remix)"
-},
-{
-"id": "2026-11-29T07:41|Agnes Obel|Laymelli (Edit)",
-"t": "2026-11-29T07:41:00+01:00",
-"artist": "Agnes Obel",
-"title": "Laymelli (Edit)"
-},
-{
-"id": "2026-11-29T07:32|Pink Floyd|Money",
-"t": "2026-11-29T07:32:00+01:00",
-"artist": "Pink Floyd",
-"title": "Money"
 }
 ]
 }
