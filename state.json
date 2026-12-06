@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T10:07:46.962679+01:00",
+"updated": "2026-12-06T10:19:46.963073+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T09:59:46.962447+01:00",
+"synced": "2026-12-06T10:15:46.962932+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,28 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 37
+"2026-12-06": 41
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmqh9Qda4v0Pw9xpTJ9/TyjkqCqIdf",
+"snapshot": "AAAmrPtTQsy9PPQVy3+jGY64TqgTGX2o",
 "playlist": [
+[
+"2026-12-06T10:13|L'Rain|Elmyra (Edit)",
+"spotify:track:5pedzmyyKGTs8PV23dnvbc"
+],
+[
+"2026-12-06T10:08|Bruce Springsteen|Streets Of Philadelphia",
+"spotify:track:14EOQhsx4YEn8jKkBWK3ZE"
+],
+[
+"2026-12-06T10:04|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"spotify:track:18PftHVAUSO5vTwdeRa7Lv"
+],
+[
+"2026-12-06T09:56|College feat. Electric Youth|A Real Hero",
+"spotify:track:1aJrVsHwcQMZ8TZ6mlvT5J"
+],
 [
 "2026-12-06T09:52|Ex:Re|Sleep",
 "spotify:track:31hSy1c6SWABIV3W1LqjMz"
@@ -3376,10 +3392,6 @@
 "spotify:track:3UhXNJjt6Y0sNCEwwhoJnT"
 ],
 [
-"2026-11-29T10:15|Bryan Ferry|Reason Or Rhyme (Babylon Berlin Version)",
-"spotify:track:5PoB7munnzbE1Bt5wEfFiu"
-],
-[
 "2026-11-29T10:08|Ayele|Fractured (Radio Edit)",
 "spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
 ],
@@ -3549,6 +3561,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T10:13|L'Rain|Elmyra (Edit)",
+"t": "2026-12-06T10:13:00+01:00",
+"artist": "L'Rain",
+"title": "Elmyra (Edit)"
+},
+{
+"id": "2026-12-06T10:08|Bruce Springsteen|Streets Of Philadelphia",
+"t": "2026-12-06T10:08:00+01:00",
+"artist": "Bruce Springsteen",
+"title": "Streets Of Philadelphia"
+},
+{
+"id": "2026-12-06T10:04|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"t": "2026-12-06T10:04:00+01:00",
+"artist": "Natalie Bergmann",
+"title": "White Oak (Kosta G. Remix)"
+},
 {
 "id": "2026-12-06T09:56|College feat. Electric Youth|A Real Hero",
 "t": "2026-12-06T09:56:00+01:00",
@@ -8744,18 +8774,6 @@
 "t": "2026-11-29T10:25:00+01:00",
 "artist": "Black Marble",
 "title": "Jim Carol New Year"
-},
-{
-"id": "2026-11-29T10:15|Bryan Ferry|Reason Or Rhyme (Babylon Berlin Version)",
-"t": "2026-11-29T10:15:00+01:00",
-"artist": "Bryan Ferry",
-"title": "Reason Or Rhyme (Babylon Berlin Version)"
-},
-{
-"id": "2026-11-29T10:08|Ayele|Fractured (Radio Edit)",
-"t": "2026-11-29T10:08:00+01:00",
-"artist": "Ayele",
-"title": "Fractured (Radio Edit)"
 }
 ]
 }
