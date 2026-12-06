@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T11:55:46.966270+01:00",
+"updated": "2026-12-06T12:07:46.966668+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T11:51:46.966117+01:00",
+"synced": "2026-12-06T12:07:46.966668+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,24 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 55
+"2026-12-06": 56
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmssed+moJ4AuoYRCnldzt46FWCslA",
+"snapshot": "AAAms3/1grpEdCFgvuBJ/lbb7tRzy/gb",
 "playlist": [
+[
+"2026-12-06T11:56|Nourished by Time|When The War Is Over",
+"spotify:track:6CSpmRlGT82RrGNJotD9gJ"
+],
+[
+"2026-12-06T11:51|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
+[
+"2026-12-06T11:48|The Drums feat. Mareux|It Didn't Matter",
+"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
 [
 "2026-12-06T11:44|The Big Moon|F.O.R.E.V.E.R",
 "spotify:track:0UaPOdi1O83vr1oTXaGqgx"
@@ -3613,6 +3625,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T11:56|Nourished by Time|When The War Is Over",
+"t": "2026-12-06T11:56:00+01:00",
+"artist": "Nourished by Time",
+"title": "When The War Is Over"
+},
 {
 "id": "2026-12-06T11:51|Ayele|Fractured (Radio Edit)",
 "t": "2026-12-06T11:51:00+01:00",
@@ -8832,12 +8850,6 @@
 "t": "2026-11-30T05:03:00+01:00",
 "artist": "The Avalanches feat. Karen O",
 "title": "Blue Shadows"
-},
-{
-"id": "2026-11-29T11:56|Current Swell|Christmas Alone",
-"t": "2026-11-29T11:56:00+01:00",
-"artist": "Current Swell",
-"title": "Christmas Alone"
 }
 ]
 }
