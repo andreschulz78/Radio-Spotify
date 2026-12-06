@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T07:05:31.519541+01:00",
+"updated": "2026-12-06T07:17:31.519894+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T06:53:31.519192+01:00",
+"synced": "2026-12-06T07:09:31.519667+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,20 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 8
+"2026-12-06": 11
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmnQCx3ohOm4cZQL/9TBa0YsObAs77",
+"snapshot": "AAAmnvi7Wdac6q4MfdzEuJvRa1BL6RsT",
 "playlist": [
+[
+"2026-12-06T06:56|Jamie xx|Dream Night",
+"spotify:track:2DewmibGFWxakcxvVyf2Tv"
+],
+[
+"2026-12-06T06:51|Steve Lacy|Show You Me",
+"spotify:track:4f50UTC41M2Ah5itifSGE5"
+],
 [
 "2026-12-06T06:47|Fontaines D.C.|Marianne",
 "spotify:track:69rHKcrQpYGfToPThOV1UB"
@@ -3433,6 +3441,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T07:08|Mother Soki|Much Cry, Little Wool",
+"t": "2026-12-06T07:08:00+01:00",
+"artist": "Mother Soki",
+"title": "Much Cry, Little Wool"
+},
+{
+"id": "2026-12-06T07:04|Jamiroquai|Canned Heat",
+"t": "2026-12-06T07:04:00+01:00",
+"artist": "Jamiroquai",
+"title": "Canned Heat"
+},
 {
 "id": "2026-12-06T06:56|Jamie xx|Dream Night",
 "t": "2026-12-06T06:56:00+01:00",
@@ -8622,18 +8642,6 @@
 "t": "2026-11-29T07:18:00+01:00",
 "artist": "U2",
 "title": "Magnificent"
-},
-{
-"id": "2026-11-29T07:15|Jordan Rakei|Enemies",
-"t": "2026-11-29T07:15:00+01:00",
-"artist": "Jordan Rakei",
-"title": "Enemies"
-},
-{
-"id": "2026-11-29T07:11|Bran Van 3000 feat. Curtis Mayfield|Astounded",
-"t": "2026-11-29T07:11:00+01:00",
-"artist": "Bran Van 3000 feat. Curtis Mayfield",
-"title": "Astounded"
 }
 ]
 }
