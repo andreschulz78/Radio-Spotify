@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T11:19:46.965111+01:00",
+"updated": "2026-12-06T11:31:46.965495+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 49
+"2026-12-06": 50
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3597,6 +3597,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T11:19|Angela Aux & Sam Irl|Killer Kid (Dub-Version)",
+"t": "2026-12-06T11:19:00+01:00",
+"artist": "Angela Aux & Sam Irl",
+"title": "Killer Kid (Dub-Version)"
+},
 {
 "id": "2026-12-06T11:09|Kate Bush|December Will Be Magic Again",
 "t": "2026-12-06T11:09:00+01:00",
@@ -8804,12 +8810,6 @@
 "t": "2026-11-29T11:32:00+01:00",
 "artist": "Jamie T",
 "title": "Tallahassee"
-},
-{
-"id": "2026-11-29T11:27|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
-"t": "2026-11-29T11:27:00+01:00",
-"artist": "Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar",
-"title": "Orange County"
 }
 ]
 }
