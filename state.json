@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T13:07:46.968611+01:00",
+"updated": "2026-12-06T13:19:46.969032+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T12:55:46.968272+01:00",
+"synced": "2026-12-06T13:11:46.968760+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,20 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 63
+"2026-12-06": 64
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmtgJzjUeTQxiu27jq5JBcoHDvZW3M",
+"snapshot": "AAAmt1tTX7B16d4X4wObP+ZlyrBhAbRe",
 "playlist": [
+[
+"2026-12-06T13:04|Leon Bridges|Light The Way",
+"spotify:track:3G1hTUddM2diIyYA0yy9kS"
+],
+[
+"2026-12-06T12:57|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
 [
 "2026-12-06T12:52|Yard Act|Janey Said (Edit)",
 "spotify:track:0mV0B0SbcF6CMSdDyDNYpR"
@@ -3653,6 +3661,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T13:04|Leon Bridges|Light The Way",
+"t": "2026-12-06T13:04:00+01:00",
+"artist": "Leon Bridges",
+"title": "Light The Way"
+},
 {
 "id": "2026-12-06T12:57|The Avalanches feat. Karen O|Blue Shadows",
 "t": "2026-12-06T12:57:00+01:00",
