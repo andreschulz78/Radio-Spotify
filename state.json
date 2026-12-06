@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T12:43:46.967872+01:00",
+"updated": "2026-12-06T12:55:46.968272+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T12:39:46.967706+01:00",
+"synced": "2026-12-06T12:55:46.968272+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,20 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 60
+"2026-12-06": 63
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmtRM0uQu+BvDOnMYFTEkBd9iKs9ue",
+"snapshot": "AAAmtgJzjUeTQxiu27jq5JBcoHDvZW3M",
 "playlist": [
+[
+"2026-12-06T12:52|Yard Act|Janey Said (Edit)",
+"spotify:track:0mV0B0SbcF6CMSdDyDNYpR"
+],
+[
+"2026-12-06T12:42|Smith & Burrows|As The Snowflakes Fall",
+"spotify:track:2Hz57u4brnuNIJqRc2p3Rz"
+],
 [
 "2026-12-06T12:32|Moscoman & Tom Sanders|In Stereo",
 "spotify:track:6VBbmDuYFGj4xAxLM79JB7"
@@ -3645,6 +3653,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T12:52|Yard Act|Janey Said (Edit)",
+"t": "2026-12-06T12:52:00+01:00",
+"artist": "Yard Act",
+"title": "Janey Said (Edit)"
+},
+{
+"id": "2026-12-06T12:42|Smith & Burrows|As The Snowflakes Fall",
+"t": "2026-12-06T12:42:00+01:00",
+"artist": "Smith & Burrows",
+"title": "As The Snowflakes Fall"
+},
 {
 "id": "2026-12-06T12:32|Moscoman & Tom Sanders|In Stereo",
 "t": "2026-12-06T12:32:00+01:00",
