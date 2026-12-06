@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T06:17:31.518233+01:00",
+"updated": "2026-12-06T06:29:31.518566+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T06:05:31.517952+01:00",
+"synced": "2026-12-06T06:21:31.518342+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,24 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 3
+"2026-12-06": 5
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmmcdT8Z9rW7A1QO4YMbwzIQcM87L7",
+"snapshot": "AAAmm3qp/p7fLMjmzniRStgW+GEihBHg",
 "playlist": [
+[
+"2026-12-06T06:15|SOFY|50/50",
+"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
+],
+[
+"2026-12-06T06:10|Blood Orange|Sutphin Boulevard",
+"spotify:track:4vWicVZ9gWT6735Tt3NME6"
+],
+[
+"2026-12-06T06:06|James Blake|I Had a Dream She Took My Hand",
+"spotify:track:2hUOnJj6B7938kFBcPO6l5"
+],
 [
 "2026-12-06T06:03|Jungle|Carry On",
 "spotify:track:5qx7XFScCKSzEaxzlubxa2"
@@ -3372,10 +3384,6 @@
 "spotify:track:1qbmS6ep2hbBRaEZFpn7BX"
 ],
 [
-"2026-11-29T06:21|R.E.M.|Losing My Religion",
-"spotify:track:6bCPryuQjsts5cEybA3Nb5"
-],
-[
 "2026-11-29T06:16|Donkey Kid|Goldmine",
 "spotify:track:69FHTmDAbvdCOlRqV49R3L"
 ],
@@ -3393,6 +3401,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T06:17|Donkey Kid|Goldmine",
+"t": "2026-12-06T06:17:00+01:00",
+"artist": "Donkey Kid",
+"title": "Goldmine"
+},
+{
+"id": "2026-12-06T06:15|SOFY|50/50",
+"t": "2026-12-06T06:15:00+01:00",
+"artist": "SOFY",
+"title": "50/50"
+},
 {
 "id": "2026-12-06T06:10|Blood Orange|Sutphin Boulevard",
 "t": "2026-12-06T06:10:00+01:00",
@@ -8570,24 +8590,6 @@
 "t": "2026-11-29T06:33:00+01:00",
 "artist": "Yard Act",
 "title": "You're Gonna Need A Little Music"
-},
-{
-"id": "2026-11-29T06:29|Anderson .Paak|Celebrate",
-"t": "2026-11-29T06:29:00+01:00",
-"artist": "Anderson .Paak",
-"title": "Celebrate"
-},
-{
-"id": "2026-11-29T06:26|Olivia Dean|Man I Need",
-"t": "2026-11-29T06:26:00+01:00",
-"artist": "Olivia Dean",
-"title": "Man I Need"
-},
-{
-"id": "2026-11-29T06:21|R.E.M.|Losing My Religion",
-"t": "2026-11-29T06:21:00+01:00",
-"artist": "R.E.M.",
-"title": "Losing My Religion"
 }
 ]
 }
