@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T06:29:31.518566+01:00",
+"updated": "2026-12-06T06:41:31.518830+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T06:21:31.518342+01:00",
+"synced": "2026-12-06T06:37:31.518741+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,28 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 5
+"2026-12-06": 6
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmm3qp/p7fLMjmzniRStgW+GEihBHg",
+"snapshot": "AAAmnNeKCqfQzovqeShF+2lzCVWOLtpp",
 "playlist": [
+[
+"2026-12-06T06:31|Gorillaz|Baby Queen",
+"spotify:track:0dFwiyWPwC2yML3ZH7B56V"
+],
+[
+"2026-12-06T06:26|Grim104|Monstera",
+"spotify:track:3rSiXUS27EJxisY62sEqmJ"
+],
+[
+"2026-12-06T06:23|Odd Beholder|Internet Famous",
+"spotify:track:50h9Bp3vYgDfv0852K2ZYJ"
+],
+[
+"2026-12-06T06:17|Donkey Kid|Goldmine",
+"spotify:track:69FHTmDAbvdCOlRqV49R3L"
+],
 [
 "2026-12-06T06:15|SOFY|50/50",
 "spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
@@ -3401,6 +3417,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T06:31|Gorillaz|Baby Queen",
+"t": "2026-12-06T06:31:00+01:00",
+"artist": "Gorillaz",
+"title": "Baby Queen"
+},
+{
+"id": "2026-12-06T06:26|Grim104|Monstera",
+"t": "2026-12-06T06:26:00+01:00",
+"artist": "Grim104",
+"title": "Monstera"
+},
+{
+"id": "2026-12-06T06:23|Odd Beholder|Internet Famous",
+"t": "2026-12-06T06:23:00+01:00",
+"artist": "Odd Beholder",
+"title": "Internet Famous"
+},
 {
 "id": "2026-12-06T06:17|Donkey Kid|Goldmine",
 "t": "2026-12-06T06:17:00+01:00",
@@ -8572,24 +8606,6 @@
 "t": "2026-11-29T06:46:00+01:00",
 "artist": "Gotye feat. Kimbra",
 "title": "Somebody That I Used To Know"
-},
-{
-"id": "2026-11-29T06:41|UFOs|UFO (Radio Edit)",
-"t": "2026-11-29T06:41:00+01:00",
-"artist": "UFOs",
-"title": "UFO (Radio Edit)"
-},
-{
-"id": "2026-11-29T06:38|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"t": "2026-11-29T06:38:00+01:00",
-"artist": "Ane Brun feat. Röyksopp",
-"title": "Eat The Fruit (Radio Edit)"
-},
-{
-"id": "2026-11-29T06:33|Yard Act|You're Gonna Need A Little Music",
-"t": "2026-11-29T06:33:00+01:00",
-"artist": "Yard Act",
-"title": "You're Gonna Need A Little Music"
 }
 ]
 }
