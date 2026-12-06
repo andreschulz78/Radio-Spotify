@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-06T12:31:46.967450+01:00",
+"updated": "2026-12-06T12:43:46.967872+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-06T12:23:46.967192+01:00",
+"synced": "2026-12-06T12:39:46.967706+01:00",
 "pruned": "2026-12-06",
 "calls": {
 "2026-11-29": 73,
@@ -13,12 +13,24 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 58
+"2026-12-06": 60
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmtB/LyLOIYtYjDP2CBNZN5K90mbh1",
+"snapshot": "AAAmtRM0uQu+BvDOnMYFTEkBd9iKs9ue",
 "playlist": [
+[
+"2026-12-06T12:32|Moscoman & Tom Sanders|In Stereo",
+"spotify:track:6VBbmDuYFGj4xAxLM79JB7"
+],
+[
+"2026-12-06T12:26|Mélanie Pain|7 ou 8 fois",
+"spotify:track:7DcT5yNAONvfhCRnSh1pR0"
+],
+[
+"2026-12-06T12:23|Sinkane|So It Goes (Radio Edit)",
+"spotify:track:54i5LZ6OJK5Qerml1Isb6o"
+],
 [
 "2026-12-06T12:16|Woodkid|Iron",
 "spotify:track:59JXnQ3QCfMX572aDTYd46"
@@ -3633,6 +3645,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-06T12:32|Moscoman & Tom Sanders|In Stereo",
+"t": "2026-12-06T12:32:00+01:00",
+"artist": "Moscoman & Tom Sanders",
+"title": "In Stereo"
+},
+{
+"id": "2026-12-06T12:26|Mélanie Pain|7 ou 8 fois",
+"t": "2026-12-06T12:26:00+01:00",
+"artist": "Mélanie Pain",
+"title": "7 ou 8 fois"
+},
 {
 "id": "2026-12-06T12:23|Sinkane|So It Goes (Radio Edit)",
 "t": "2026-12-06T12:23:00+01:00",
