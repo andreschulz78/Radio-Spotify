@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T06:41:19.209154+01:00",
+"updated": "2026-12-07T08:54:13.238750+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T06:33:19.208939+01:00",
+"synced": "2026-12-07T08:54:13.238750+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,76 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 11
+"2026-12-07": 15
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmzvo6ZXPoLAz4HHSDYdZm0+/5QnpZ",
+"snapshot": "AAAmz678ZVfvXBTx+5LL3CsoG8qI6AOy",
 "playlist": [
+[
+"2026-12-07T08:42|Tanita Tikaram|Twist In My Sobriety",
+"spotify:track:651In9fY9BregQWY0cF7l2"
+],
+[
+"2026-12-07T08:34|Andrew Collberg|Hi Hopes (Edit)",
+"spotify:track:1kjdZI17F6ONf5iluLS0in"
+],
+[
+"2026-12-07T08:24|Westside Cowboy|Kick Stones (The Boys)",
+"spotify:track:6qIdkfxjme3OEkdgsA8ANp"
+],
+[
+"2026-12-07T08:18|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
+[
+"2026-12-07T08:13|Arctic Monkeys|Tranquility Base Hotel & Casino",
+"spotify:track:2MgHR3W3xEwn7EQu0ZEihw"
+],
+[
+"2026-12-07T08:05|Leon Bridges|Talk it over",
+"spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
+],
+[
+"2026-12-07T07:55|Planningtorock feat. Romy|The One",
+"spotify:track:5MkC4l5EgOeLTd0CNb7IJz"
+],
+[
+"2026-12-07T07:48|Hannah Jadagu|Curse",
+"spotify:track:7pQId23MVVM18bOPZ7v9qH"
+],
+[
+"2026-12-07T07:43|Suede|Animal Nitrate",
+"spotify:track:4Gnh6o3Dw6CIo0NB0gYShS"
+],
+[
+"2026-12-07T07:35|Automatic|Mercury",
+"spotify:track:0koaXm11b7sizUYJ67ebyn"
+],
+[
+"2026-12-07T07:26|Dekker|Pick It Up, Put It Back",
+"spotify:track:0LhuToBNSlvYc4IwVJpYWH"
+],
+[
+"2026-12-07T07:17|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"spotify:track:18PftHVAUSO5vTwdeRa7Lv"
+],
+[
+"2026-12-07T07:05|Overmono feat. Ruthven|Gem Lingo (ovr now)",
+"spotify:track:6dSqM0tWJPlchpmGrEwC1c"
+],
+[
+"2026-12-07T06:48|Spoon|Silver Girl",
+"spotify:track:1OcSRuRiQ7QKCGZ0WQTdnV"
+],
+[
+"2026-12-07T06:42|Kelela|the bridge (feat. PinkPantheress)",
+"spotify:track:4Og22Djtd18AVqNgijpLsX"
+],
+[
+"2026-12-07T06:33|Matthew E. White feat. Natalie Prass|Cool Out",
+"spotify:track:0sVe9dSeNSisHB0OocGykj"
+],
 [
 "2026-12-07T06:23|Buvette|Now Or Never",
 "spotify:track:39AemcuZE0BBV6a0EPVZZ0"
@@ -3529,6 +3593,108 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T08:42|Tanita Tikaram|Twist In My Sobriety",
+"t": "2026-12-07T08:42:00+01:00",
+"artist": "Tanita Tikaram",
+"title": "Twist In My Sobriety"
+},
+{
+"id": "2026-12-07T08:34|Andrew Collberg|Hi Hopes (Edit)",
+"t": "2026-12-07T08:34:00+01:00",
+"artist": "Andrew Collberg",
+"title": "Hi Hopes (Edit)"
+},
+{
+"id": "2026-12-07T08:24|Westside Cowboy|Kick Stones (The Boys)",
+"t": "2026-12-07T08:24:00+01:00",
+"artist": "Westside Cowboy",
+"title": "Kick Stones (The Boys)"
+},
+{
+"id": "2026-12-07T08:18|Ibeyi|Hurry Hurry",
+"t": "2026-12-07T08:18:00+01:00",
+"artist": "Ibeyi",
+"title": "Hurry Hurry"
+},
+{
+"id": "2026-12-07T08:13|Arctic Monkeys|Tranquility Base Hotel & Casino",
+"t": "2026-12-07T08:13:00+01:00",
+"artist": "Arctic Monkeys",
+"title": "Tranquility Base Hotel & Casino"
+},
+{
+"id": "2026-12-07T08:05|Leon Bridges|Talk it over",
+"t": "2026-12-07T08:05:00+01:00",
+"artist": "Leon Bridges",
+"title": "Talk it over"
+},
+{
+"id": "2026-12-07T07:55|Planningtorock feat. Romy|The One",
+"t": "2026-12-07T07:55:00+01:00",
+"artist": "Planningtorock feat. Romy",
+"title": "The One"
+},
+{
+"id": "2026-12-07T07:48|Hannah Jadagu|Curse",
+"t": "2026-12-07T07:48:00+01:00",
+"artist": "Hannah Jadagu",
+"title": "Curse"
+},
+{
+"id": "2026-12-07T07:43|Suede|Animal Nitrate",
+"t": "2026-12-07T07:43:00+01:00",
+"artist": "Suede",
+"title": "Animal Nitrate"
+},
+{
+"id": "2026-12-07T07:35|Automatic|Mercury",
+"t": "2026-12-07T07:35:00+01:00",
+"artist": "Automatic",
+"title": "Mercury"
+},
+{
+"id": "2026-12-07T07:26|Dekker|Pick It Up, Put It Back",
+"t": "2026-12-07T07:26:00+01:00",
+"artist": "Dekker",
+"title": "Pick It Up, Put It Back"
+},
+{
+"id": "2026-12-07T07:17|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"t": "2026-12-07T07:17:00+01:00",
+"artist": "Natalie Bergmann",
+"title": "White Oak (Kosta G. Remix)"
+},
+{
+"id": "2026-12-07T07:13|Bangles|Walk Like An Egyptian",
+"t": "2026-12-07T07:13:00+01:00",
+"artist": "Bangles",
+"title": "Walk Like An Egyptian"
+},
+{
+"id": "2026-12-07T07:05|Overmono feat. Ruthven|Gem Lingo (ovr now)",
+"t": "2026-12-07T07:05:00+01:00",
+"artist": "Overmono feat. Ruthven",
+"title": "Gem Lingo (ovr now)"
+},
+{
+"id": "2026-12-07T06:55|De La Soul featuring Chaka Khan|All Good?",
+"t": "2026-12-07T06:55:00+01:00",
+"artist": "De La Soul featuring Chaka Khan",
+"title": "All Good?"
+},
+{
+"id": "2026-12-07T06:48|Spoon|Silver Girl",
+"t": "2026-12-07T06:48:00+01:00",
+"artist": "Spoon",
+"title": "Silver Girl"
+},
+{
+"id": "2026-12-07T06:42|Kelela|the bridge (feat. PinkPantheress)",
+"t": "2026-12-07T06:42:00+01:00",
+"artist": "Kelela",
+"title": "the bridge (feat. PinkPantheress)"
+},
 {
 "id": "2026-12-07T06:33|Matthew E. White feat. Natalie Prass|Cool Out",
 "t": "2026-12-07T06:33:00+01:00",
@@ -8736,120 +8902,6 @@
 "t": "2026-11-30T08:57:00+01:00",
 "artist": "WhoMadeWho",
 "title": "Hi & Low"
-},
-{
-"id": "2026-11-30T08:52|EELS|Congratulations To Me",
-"t": "2026-11-30T08:52:00+01:00",
-"artist": "EELS",
-"title": "Congratulations To Me"
-},
-{
-"id": "2026-11-30T08:48|Aretha Franklin|A Rose Is Still A Rose",
-"t": "2026-11-30T08:48:00+01:00",
-"artist": "Aretha Franklin",
-"title": "A Rose Is Still A Rose"
-},
-{
-"id": "2026-11-30T08:44|SOFY|50/50",
-"t": "2026-11-30T08:44:00+01:00",
-"artist": "SOFY",
-"title": "50/50"
-},
-{
-"id": "2026-11-30T08:34|Ethan French|reckless and arranged - day 56 (extended)",
-"t": "2026-11-30T08:34:00+01:00",
-"artist": "Ethan French",
-"title": "reckless and arranged - day 56 (extended)"
-},
-{
-"id": "2026-11-30T08:25|Anderson .Paak & Cordae|A Good Day",
-"t": "2026-11-30T08:25:00+01:00",
-"artist": "Anderson .Paak & Cordae",
-"title": "A Good Day"
-},
-{
-"id": "2026-11-30T08:19|Joe Jackson|Steppin' out",
-"t": "2026-11-30T08:19:00+01:00",
-"artist": "Joe Jackson",
-"title": "Steppin' out"
-},
-{
-"id": "2026-11-30T08:14|Boy Harsher|Tough Luck (When You Don't Call)",
-"t": "2026-11-30T08:14:00+01:00",
-"artist": "Boy Harsher",
-"title": "Tough Luck (When You Don't Call)"
-},
-{
-"id": "2026-11-30T08:06|Moon Duo|Stars Are The Light",
-"t": "2026-11-30T08:06:00+01:00",
-"artist": "Moon Duo",
-"title": "Stars Are The Light"
-},
-{
-"id": "2026-11-30T07:55|Stars|Take Me To The Riot",
-"t": "2026-11-30T07:55:00+01:00",
-"artist": "Stars",
-"title": "Take Me To The Riot"
-},
-{
-"id": "2026-11-30T07:48|Neal Francis|Hide",
-"t": "2026-11-30T07:48:00+01:00",
-"artist": "Neal Francis",
-"title": "Hide"
-},
-{
-"id": "2026-11-30T07:40|The Liminanas|Calentita",
-"t": "2026-11-30T07:40:00+01:00",
-"artist": "The Liminanas",
-"title": "Calentita"
-},
-{
-"id": "2026-11-30T07:35|Leon Bridges|Talk it over",
-"t": "2026-11-30T07:35:00+01:00",
-"artist": "Leon Bridges",
-"title": "Talk it over"
-},
-{
-"id": "2026-11-30T07:25|Fantastic Negrito|The Duffler",
-"t": "2026-11-30T07:25:00+01:00",
-"artist": "Fantastic Negrito",
-"title": "The Duffler"
-},
-{
-"id": "2026-11-30T07:16|Fontaines D.C.|Marianne",
-"t": "2026-11-30T07:16:00+01:00",
-"artist": "Fontaines D.C.",
-"title": "Marianne"
-},
-{
-"id": "2026-11-30T07:12|Jungle Brothers|Because I Got It Like That",
-"t": "2026-11-30T07:12:00+01:00",
-"artist": "Jungle Brothers",
-"title": "Because I Got It Like That"
-},
-{
-"id": "2026-11-30T07:06|Smidley feat. Lucy Dacus|Capstone",
-"t": "2026-11-30T07:06:00+01:00",
-"artist": "Smidley feat. Lucy Dacus",
-"title": "Capstone"
-},
-{
-"id": "2026-11-30T06:55|Caribou|Odessa",
-"t": "2026-11-30T06:55:00+01:00",
-"artist": "Caribou",
-"title": "Odessa"
-},
-{
-"id": "2026-11-30T06:48|Benjamin Clementine|In Fact You Know You Gotto Go",
-"t": "2026-11-30T06:48:00+01:00",
-"artist": "Benjamin Clementine",
-"title": "In Fact You Know You Gotto Go"
-},
-{
-"id": "2026-11-30T06:42|Matthew E. White|Genuine Hesitation (Radio Edit)",
-"t": "2026-11-30T06:42:00+01:00",
-"artist": "Matthew E. White",
-"title": "Genuine Hesitation (Radio Edit)"
 }
 ]
 }
