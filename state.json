@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T12:54:13.245482+01:00",
+"updated": "2026-12-07T13:06:13.245825+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 71
+"2026-12-07": 72
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3761,6 +3761,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T12:56|Jib Kidder|Dozens",
+"t": "2026-12-07T12:56:00+01:00",
+"artist": "Jib Kidder",
+"title": "Dozens"
+},
+{
+"id": "2026-12-07T12:53|Bulgarian Cartrader|In My Zone (Radio Edit)",
+"t": "2026-12-07T12:53:00+01:00",
+"artist": "Bulgarian Cartrader",
+"title": "In My Zone (Radio Edit)"
+},
+{
+"id": "2026-12-07T12:49|Agnes Obel|Laymelli (Edit)",
+"t": "2026-12-07T12:49:00+01:00",
+"artist": "Agnes Obel",
+"title": "Laymelli (Edit)"
+},
 {
 "id": "2026-12-07T12:45|Tunng|Death Is The New Sex",
 "t": "2026-12-07T12:45:00+01:00",
@@ -9064,18 +9082,6 @@
 "t": "2026-11-30T13:08:00+01:00",
 "artist": "Hot Chip",
 "title": "Random Violence (Radio Edit)"
-},
-{
-"id": "2026-11-30T13:05|Seeed|Hale-Bopp",
-"t": "2026-11-30T13:05:00+01:00",
-"artist": "Seeed",
-"title": "Hale-Bopp"
-},
-{
-"id": "2026-11-30T12:57|Skegss|Out Of My Head",
-"t": "2026-11-30T12:57:00+01:00",
-"artist": "Skegss",
-"title": "Out Of My Head"
 }
 ]
 }
