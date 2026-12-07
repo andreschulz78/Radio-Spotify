@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T06:17:19.208469+01:00",
+"updated": "2026-12-07T06:29:19.208800+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 8
+"2026-12-07": 9
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3521,6 +3521,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T06:16|Sheila E. & Prince|A Love Bizarre",
+"t": "2026-12-07T06:16:00+01:00",
+"artist": "Sheila E. & Prince",
+"title": "A Love Bizarre"
+},
 {
 "id": "2026-12-07T06:11|Gaz Coombes|Don’t Say It’s Over",
 "t": "2026-12-07T06:11:00+01:00",
@@ -8830,18 +8836,6 @@
 "t": "2026-11-30T06:34:00+01:00",
 "artist": "Ibeyi",
 "title": "Hurry Hurry"
-},
-{
-"id": "2026-11-30T06:25|Peki Momés|Ahşap Kutu",
-"t": "2026-11-30T06:25:00+01:00",
-"artist": "Peki Momés",
-"title": "Ahşap Kutu"
-},
-{
-"id": "2026-11-30T06:18|Toots & The Maytals|Broadway Jungle",
-"t": "2026-11-30T06:18:00+01:00",
-"artist": "Toots & The Maytals",
-"title": "Broadway Jungle"
 }
 ]
 }
