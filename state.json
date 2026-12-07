@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T13:54:13.247189+01:00",
+"updated": "2026-12-07T14:06:13.247551+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T13:42:13.246867+01:00",
+"synced": "2026-12-07T13:58:13.247310+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,24 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 79
+"2026-12-07": 81
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm6ytYjUlxu3lNK1qWweS0Nycis76y",
+"snapshot": "AAAm7J7vvm5STt5m4zpgbOe0wg+GeqoA",
 "playlist": [
+[
+"2026-12-07T13:50|Beck|It Ends Right Here",
+"spotify:track:3PmyDf7Zu4vveCnayueVYX"
+],
+[
+"2026-12-07T13:47|Jessie Ware|Wildest Moments",
+"spotify:track:0nt09YWqPwIdYFzwmSNHSH"
+],
+[
+"2026-12-07T13:43|Massive Attack|Heat Miser",
+"spotify:track:1sMr77QrXyS9LRIhcCI2el"
+],
 [
 "2026-12-07T13:33|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
 "spotify:track:7KdcqWI6cLahL9BZW2OQvV"
@@ -3793,6 +3805,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T13:56|J.Bernardt|Love Is On My Mind",
+"t": "2026-12-07T13:56:00+01:00",
+"artist": "J.Bernardt",
+"title": "Love Is On My Mind"
+},
+{
+"id": "2026-12-07T13:50|Beck|It Ends Right Here",
+"t": "2026-12-07T13:50:00+01:00",
+"artist": "Beck",
+"title": "It Ends Right Here"
+},
+{
+"id": "2026-12-07T13:47|Jessie Ware|Wildest Moments",
+"t": "2026-12-07T13:47:00+01:00",
+"artist": "Jessie Ware",
+"title": "Wildest Moments"
+},
 {
 "id": "2026-12-07T13:43|Massive Attack|Heat Miser",
 "t": "2026-12-07T13:43:00+01:00",
@@ -9084,18 +9114,6 @@
 "t": "2026-11-30T14:09:00+01:00",
 "artist": "The Good, The Bad & The Queen",
 "title": "Herculean"
-},
-{
-"id": "2026-11-30T14:05|M83|Midnight City",
-"t": "2026-11-30T14:05:00+01:00",
-"artist": "M83",
-"title": "Midnight City"
-},
-{
-"id": "2026-11-30T13:57|Sam Burton|I'm A Stranger",
-"t": "2026-11-30T13:57:00+01:00",
-"artist": "Sam Burton",
-"title": "I'm A Stranger"
 }
 ]
 }
