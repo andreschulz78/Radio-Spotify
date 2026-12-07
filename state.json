@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T22:55:20.580284+01:00",
+"updated": "2026-12-07T23:07:20.580670+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T22:43:20.579972+01:00",
+"synced": "2026-12-07T22:59:20.580389+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,11 +13,11 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 103
+"2026-12-07": 122
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm8DB/9uUSFs7y3fpNGx8eA/MaJJom",
+"snapshot": "AAAm+uJCaUioxkyqQbyDCdphrmUNyIRO",
 "playlist": [
 [
 "2026-12-07T20:44|The Invisible|Wings",
@@ -48,12 +48,20 @@
 "spotify:track:2mN7nHZ78xasIVClB7Layc"
 ],
 [
+"2026-12-07T19:17|Der Assistent|Mann am Telefon",
+"spotify:track:2zb73QiR0addBmja8FYEdc"
+],
+[
 "2026-12-07T19:05|Nightbus|Angles Mortz",
 "spotify:track:5XvRng3X26Q3oGMEoFKsWo"
 ],
 [
 "2026-12-07T18:51|M.I.A.|Borders",
 "spotify:track:0cVeP9t3QChKYHKNGWfPnD"
+],
+[
+"2026-12-07T18:46|Echo & The Bunnymen|Get In The Car",
+"spotify:track:61YCjBU0nwNqJ407BQ3Pb7"
 ],
 [
 "2026-12-07T18:43|54 Ultra|Tell Me",
@@ -70,6 +78,10 @@
 [
 "2026-12-07T18:24|Everything But The Girl|Young and Dumb",
 "spotify:track:4b3EgGk2hdOQwBHvFQUTmJ"
+],
+[
+"2026-12-07T18:19|Public Enemy feat. Stephen Stills|He Got Game",
+"spotify:track:7aRGb3vZGMLNpK2PEdUjdA"
 ],
 [
 "2026-12-07T18:16|Bleachers|the van",
@@ -104,8 +116,16 @@
 "spotify:track:4tYeJ03pfClYTXqhao6PJf"
 ],
 [
+"2026-12-07T17:22|Cousines like Shit|Hair on Coffee",
+"spotify:track:5hKBkozQZ6EykWJawhK5N0"
+],
+[
 "2026-12-07T17:15|Keshavara|Oracular",
 "spotify:track:41sGSIiPi1QAYaL6nUWSDg"
+],
+[
+"2026-12-07T17:12|Martine Girault|Revival",
+"spotify:track:3Wk247NJ1cIC1AuvkCMEHM"
 ],
 [
 "2026-12-07T17:04|Jamie XX feat. Romy & Oliver Sim|Waited All Night",
@@ -120,6 +140,10 @@
 "spotify:track:0i4SCqKHjbBrPjUX4RPRq3"
 ],
 [
+"2026-12-07T16:45|Ian Brown|F.E.A.R. (Fear)",
+"spotify:track:1zZbdQaBQ0Qj7hIUG7acyc"
+],
+[
 "2026-12-07T16:41|Jamie Woon|Sharpness",
 "spotify:track:2dk5HQv2V6hEVeGGlPvCFA"
 ],
@@ -132,12 +156,24 @@
 "spotify:track:0PsZbSqZk6s6bEw5Ff3xrS"
 ],
 [
+"2026-12-07T16:22|A Tribe Called Quest|Can I Kick It?",
+"spotify:track:1gSDTZHemEViEBiXysrlo0"
+],
+[
 "2026-12-07T16:19|Alexander IV & IYAMAH|About Us",
 "spotify:track:0c3tXpFKZilDSR3yAphPZt"
 ],
 [
+"2026-12-07T16:09|Aimee Mann|I Was Thinking I Could Clean Up for Christmas",
+"spotify:track:7l2KfEDMVmRVj3lAvifiEd"
+],
+[
 "2026-12-07T16:06|The Drums feat. Mareux|It Didn't Matter",
 "spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
+[
+"2026-12-07T15:57|Marvin Gaye|Mercy Mercy Me",
+"spotify:track:3IDc87lrpEHWFBASmgTgFV"
 ],
 [
 "2026-12-07T15:51|The Avalanches feat. Karen O|Blue Shadows",
@@ -158,6 +194,14 @@
 [
 "2026-12-07T15:22|Σtella|Belinda",
 "spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
+],
+[
+"2026-12-07T15:16|grentperez|2DK (Edit)",
+"spotify:track:7ld4T52HZbs0OFSN6ZqciT"
+],
+[
+"2026-12-07T15:08|Gorillaz|Last Living Souls",
+"spotify:track:7JzmCjvB6bk48JghLyrg8N"
 ],
 [
 "2026-12-07T14:56|Tame Impala|Afterthought",
