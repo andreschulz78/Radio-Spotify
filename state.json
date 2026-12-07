@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T12:42:13.245155+01:00",
+"updated": "2026-12-07T12:54:13.245482+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T12:38:13.245041+01:00",
+"synced": "2026-12-07T12:54:13.245482+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,24 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 68
+"2026-12-07": 71
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm5uM16/nEIygI0ujwdg4al4V5q9Pg",
+"snapshot": "AAAm51zrAsdSKIuvCWshXdDXwV+DASPp",
 "playlist": [
+[
+"2026-12-07T12:45|Tunng|Death Is The New Sex",
+"spotify:track:3HfHhRmLB3KRk41X9wjJ1W"
+],
+[
+"2026-12-07T12:41|Niki & The Dove|Lost UB",
+"spotify:track:3ThGQ1GWcyLz5npRkyI0gu"
+],
+[
+"2026-12-07T12:34|Jeff Buckley|Hallelujah",
+"spotify:track:3pRaLNL3b8x5uBOcsgvdqM"
+],
 [
 "2026-12-07T12:29|Ryûichi Sakamoto & David Sylvian|Forbidden Colours",
 "spotify:track:5mvOFm7fHLFLyEQtusCmUf"
@@ -3749,6 +3761,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T12:45|Tunng|Death Is The New Sex",
+"t": "2026-12-07T12:45:00+01:00",
+"artist": "Tunng",
+"title": "Death Is The New Sex"
+},
+{
+"id": "2026-12-07T12:41|Niki & The Dove|Lost UB",
+"t": "2026-12-07T12:41:00+01:00",
+"artist": "Niki & The Dove",
+"title": "Lost UB"
+},
 {
 "id": "2026-12-07T12:34|Jeff Buckley|Hallelujah",
 "t": "2026-12-07T12:34:00+01:00",
@@ -9052,24 +9076,6 @@
 "t": "2026-11-30T12:57:00+01:00",
 "artist": "Skegss",
 "title": "Out Of My Head"
-},
-{
-"id": "2026-11-30T12:50|The Drums feat. Mareux|It Didn't Matter",
-"t": "2026-11-30T12:50:00+01:00",
-"artist": "The Drums feat. Mareux",
-"title": "It Didn't Matter"
-},
-{
-"id": "2026-11-30T12:46|Yes|Owner Of A Lonely Heart",
-"t": "2026-11-30T12:46:00+01:00",
-"artist": "Yes",
-"title": "Owner Of A Lonely Heart"
-},
-{
-"id": "2026-11-30T12:43|Gerry Read feat. Gregor|Taking All My Clothes Off",
-"t": "2026-11-30T12:43:00+01:00",
-"artist": "Gerry Read feat. Gregor",
-"title": "Taking All My Clothes Off"
 }
 ]
 }
