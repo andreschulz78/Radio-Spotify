@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T12:06:13.244118+01:00",
+"updated": "2026-12-07T12:18:13.244452+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3725,6 +3725,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T12:08|Fink|Looking Too Closely",
+"t": "2026-12-07T12:08:00+01:00",
+"artist": "Fink",
+"title": "Looking Too Closely"
+},
+{
+"id": "2026-12-07T12:05|SOFY|50/50",
+"t": "2026-12-07T12:05:00+01:00",
+"artist": "SOFY",
+"title": "50/50"
+},
 {
 "id": "2026-12-07T11:57|Phoenix feat. Ezra Koenig|Tonight (Radio Edit)",
 "t": "2026-12-07T11:57:00+01:00",
@@ -9040,18 +9052,6 @@
 "t": "2026-11-30T12:19:00+01:00",
 "artist": "Gisbert zu Knyphausen",
 "title": "Der Kerl den du vermisst"
-},
-{
-"id": "2026-11-30T12:12|Alewya|Maktoub",
-"t": "2026-11-30T12:12:00+01:00",
-"artist": "Alewya",
-"title": "Maktoub"
-},
-{
-"id": "2026-11-30T12:09|Stella Donnelly|Laying Low",
-"t": "2026-11-30T12:09:00+01:00",
-"artist": "Stella Donnelly",
-"title": "Laying Low"
 }
 ]
 }
