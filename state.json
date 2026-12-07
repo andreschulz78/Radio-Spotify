@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T10:42:13.241743+01:00",
+"updated": "2026-12-07T10:54:13.242100+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T10:30:13.241439+01:00",
+"synced": "2026-12-07T10:46:13.241864+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,20 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 39
+"2026-12-07": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm2128/XOurHY9SyOc90tH58JJMbxB",
+"snapshot": "AAAm3OdOG6k3tBwsWvGZ8cU52bCSOOuR",
 "playlist": [
+[
+"2026-12-07T10:35|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
+],
+[
+"2026-12-07T10:32|Scott Matthew|German",
+"spotify:track:0xqwxWOyCiPE8Me0WBqpGG"
+],
 [
 "2026-12-07T10:25|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
 "spotify:track:6QTVocXJIT6QomBx2QuBBm"
@@ -8990,12 +8998,6 @@
 "t": "2026-11-30T10:55:00+01:00",
 "artist": "Sinéad O'Connor",
 "title": "Mandinka"
-},
-{
-"id": "2026-11-30T10:48|Natalie Bergmann|White Oak (Kosta G. Remix)",
-"t": "2026-11-30T10:48:00+01:00",
-"artist": "Natalie Bergmann",
-"title": "White Oak (Kosta G. Remix)"
 }
 ]
 }
