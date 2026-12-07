@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T11:30:13.243100+01:00",
+"updated": "2026-12-07T11:42:13.243464+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T11:18:13.242758+01:00",
+"synced": "2026-12-07T11:34:13.243213+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,28 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 51
+"2026-12-07": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm4HB5DSRQb8vpN5TEHzFI4M917e+i",
+"snapshot": "AAAm4WwVamZoFc2veQHSRa5SBqIYImaI",
 "playlist": [
+[
+"2026-12-07T11:26|Crooked Colours|Come Back To You",
+"spotify:track:6twiVe7YH62G7fmYsYRpwN"
+],
+[
+"2026-12-07T11:22|Loma|Going Out",
+"spotify:track:1Fb4bA8ZHQdEM5XKncwnF8"
+],
+[
+"2026-12-07T11:17|Nichtseattle|Ich mit Brille",
+"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
+],
+[
+"2026-12-07T11:13|Fleetwood Mac|Tusk",
+"spotify:track:0iINibMKtoS8duvexsqnm5"
+],
 [
 "2026-12-07T11:09|Mike D|I Don't Care",
 "spotify:track:6ZnBdUwirE7UhqMlAlV35G"
@@ -3693,6 +3709,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T11:35|Bonaparte|KiOSKO",
+"t": "2026-12-07T11:35:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
+{
+"id": "2026-12-07T11:31|Austra & Patrick Holland|Siren Reprise",
+"t": "2026-12-07T11:31:00+01:00",
+"artist": "Austra & Patrick Holland",
+"title": "Siren Reprise"
+},
 {
 "id": "2026-12-07T11:26|Crooked Colours|Come Back To You",
 "t": "2026-12-07T11:26:00+01:00",
@@ -9002,24 +9030,6 @@
 "t": "2026-11-30T11:47:00+01:00",
 "artist": "Ideal",
 "title": "Erschiessen"
-},
-{
-"id": "2026-11-30T11:41|Sylvan Paul|Cool Girls",
-"t": "2026-11-30T11:41:00+01:00",
-"artist": "Sylvan Paul",
-"title": "Cool Girls"
-},
-{
-"id": "2026-11-30T11:35|Martin Kohlstedt|Gol (FM Belfast Rework)",
-"t": "2026-11-30T11:35:00+01:00",
-"artist": "Martin Kohlstedt",
-"title": "Gol (FM Belfast Rework)"
-},
-{
-"id": "2026-11-30T11:32|Keshavara|Oracular",
-"t": "2026-11-30T11:32:00+01:00",
-"artist": "Keshavara",
-"title": "Oracular"
 }
 ]
 }
