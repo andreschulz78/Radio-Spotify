@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T10:30:13.241439+01:00",
+"updated": "2026-12-07T10:42:13.241743+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 38
+"2026-12-07": 39
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3669,6 +3669,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T10:35|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"t": "2026-12-07T10:35:00+01:00",
+"artist": "Meshell Ndegeocello feat. Cat Power",
+"title": "Don’t You Want Me"
+},
+{
+"id": "2026-12-07T10:32|Scott Matthew|German",
+"t": "2026-12-07T10:32:00+01:00",
+"artist": "Scott Matthew",
+"title": "German"
+},
 {
 "id": "2026-12-07T10:25|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
 "t": "2026-12-07T10:25:00+01:00",
@@ -8984,18 +8996,6 @@
 "t": "2026-11-30T10:48:00+01:00",
 "artist": "Natalie Bergmann",
 "title": "White Oak (Kosta G. Remix)"
-},
-{
-"id": "2026-11-30T10:35|Junior Boys|In The Morning",
-"t": "2026-11-30T10:35:00+01:00",
-"artist": "Junior Boys",
-"title": "In The Morning"
-},
-{
-"id": "2026-11-30T10:31|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"t": "2026-11-30T10:31:00+01:00",
-"artist": "Ane Brun feat. Röyksopp",
-"title": "Eat The Fruit (Radio Edit)"
 }
 ]
 }
