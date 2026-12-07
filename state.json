@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T05:41:19.207499+01:00",
+"updated": "2026-12-07T05:53:19.207802+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T05:29:19.207159+01:00",
+"synced": "2026-12-07T05:45:19.207600+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,28 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 1
+"2026-12-07": 3
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAmypEsgx0Vipraokea02z2yQAy+Thm",
+"snapshot": "AAAmyyOtnKbmUl4o+awKE8K44Jtqlvg8",
 "playlist": [
+[
+"2026-12-07T05:40|Fun Lovin' Criminals|We Have All The Time In The World",
+"spotify:track:5cwqFWmVkwm1eNqzHodQdm"
+],
+[
+"2026-12-07T05:36|Marsheaux|Monument",
+"spotify:track:5hV7HrnBgfMBDSVAexhHRv"
+],
+[
+"2026-12-07T05:31|Alewya|Cairo FM",
+"spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
+[
+"2026-12-07T05:25|Sinkane|So It Goes (Radio Edit)",
+"spotify:track:54i5LZ6OJK5Qerml1Isb6o"
+],
 [
 "2026-12-07T05:22|Tikhet|Burndowner",
 "spotify:track:76iRkapw7dHIlJhSoy7PCv"
@@ -3485,6 +3501,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T05:40|Fun Lovin' Criminals|We Have All The Time In The World",
+"t": "2026-12-07T05:40:00+01:00",
+"artist": "Fun Lovin' Criminals",
+"title": "We Have All The Time In The World"
+},
 {
 "id": "2026-12-07T05:36|Marsheaux|Monument",
 "t": "2026-12-07T05:36:00+01:00",
@@ -8788,24 +8810,6 @@
 "t": "2026-11-30T05:56:00+01:00",
 "artist": "Beirut",
 "title": "Santa Fe"
-},
-{
-"id": "2026-11-30T05:52|Go-Go's|Our Lips Are Sealed",
-"t": "2026-11-30T05:52:00+01:00",
-"artist": "Go-Go's",
-"title": "Our Lips Are Sealed"
-},
-{
-"id": "2026-11-30T05:49|Westside Cowboy|Kick Stones (The Boys)",
-"t": "2026-11-30T05:49:00+01:00",
-"artist": "Westside Cowboy",
-"title": "Kick Stones (The Boys)"
-},
-{
-"id": "2026-11-30T05:43|Jim James|Come Again",
-"t": "2026-11-30T05:43:00+01:00",
-"artist": "Jim James",
-"title": "Come Again"
 }
 ]
 }
