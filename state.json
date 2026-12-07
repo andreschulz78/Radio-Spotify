@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T05:29:19.207159+01:00",
+"updated": "2026-12-07T05:41:19.207499+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -12,7 +12,8 @@
 "2026-12-03": 140,
 "2026-12-04": 162,
 "2026-12-05": 77,
-"2026-12-06": 106
+"2026-12-06": 106,
+"2026-12-07": 1
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3484,6 +3485,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T05:36|Marsheaux|Monument",
+"t": "2026-12-07T05:36:00+01:00",
+"artist": "Marsheaux",
+"title": "Monument"
+},
+{
+"id": "2026-12-07T05:31|Alewya|Cairo FM",
+"t": "2026-12-07T05:31:00+01:00",
+"artist": "Alewya",
+"title": "Cairo FM"
+},
+{
+"id": "2026-12-07T05:25|Sinkane|So It Goes (Radio Edit)",
+"t": "2026-12-07T05:25:00+01:00",
+"artist": "Sinkane",
+"title": "So It Goes (Radio Edit)"
+},
 {
 "id": "2026-12-07T05:22|Tikhet|Burndowner",
 "t": "2026-12-07T05:22:00+01:00",
@@ -8787,18 +8806,6 @@
 "t": "2026-11-30T05:43:00+01:00",
 "artist": "Jim James",
 "title": "Come Again"
-},
-{
-"id": "2026-11-30T05:39|Duran Duran|New Moon On Monday (Album Version)",
-"t": "2026-11-30T05:39:00+01:00",
-"artist": "Duran Duran",
-"title": "New Moon On Monday (Album Version)"
-},
-{
-"id": "2026-11-30T05:33|MorMor feat. Celeste|Like Heaven",
-"t": "2026-11-30T05:33:00+01:00",
-"artist": "MorMor feat. Celeste",
-"title": "Like Heaven"
 }
 ]
 }
