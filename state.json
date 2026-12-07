@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T13:30:13.246532+01:00",
+"updated": "2026-12-07T13:42:13.246867+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T13:26:13.246396+01:00",
+"synced": "2026-12-07T13:42:13.246867+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,24 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 76
+"2026-12-07": 78
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm6d0fM4p3TWYKmJBQTWtYuwO+fwd3",
+"snapshot": "AAAm6ytYjUlxu3lNK1qWweS0Nycis76y",
 "playlist": [
+[
+"2026-12-07T13:33|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"spotify:track:7KdcqWI6cLahL9BZW2OQvV"
+],
+[
+"2026-12-07T13:30|Jungle|Someday, Somewhere",
+"spotify:track:20FqWsyuUaQTU5tk4nP6eN"
+],
+[
+"2026-12-07T13:24|CECI feat. Lords of Lounge|Honey Honey",
+"spotify:track:1I3D3G5pwYFKNYGIYTLRCq"
+],
 [
 "2026-12-07T13:20|XTC|Making Plans For Nigel",
 "spotify:track:1XT5kxg6Tk0ukCO2vBQN4v"
@@ -3440,10 +3452,6 @@
 "spotify:track:7qgYR8fHsHyyS5WKvA9srS"
 ],
 [
-"2026-11-30T13:42|Lola Young|Don't Hate Me",
-"spotify:track:3xHiCTehVvsc7w26DuEdYw"
-],
-[
 "2026-11-30T13:38|Hannah Jadagu|My Love",
 "spotify:track:4XM4c3zMS0orMhblnrZwnS"
 ],
@@ -3785,6 +3793,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T13:33|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"t": "2026-12-07T13:33:00+01:00",
+"artist": "INNENRÄUME",
+"title": "Zwischen den Spuren (Radio Edit)"
+},
+{
+"id": "2026-12-07T13:30|Jungle|Someday, Somewhere",
+"t": "2026-12-07T13:30:00+01:00",
+"artist": "Jungle",
+"title": "Someday, Somewhere"
+},
 {
 "id": "2026-12-07T13:24|CECI feat. Lords of Lounge|Honey Honey",
 "t": "2026-12-07T13:24:00+01:00",
@@ -9076,30 +9096,6 @@
 "t": "2026-11-30T13:45:00+01:00",
 "artist": "Sofie Royer",
 "title": "Cowboy Mouth"
-},
-{
-"id": "2026-11-30T13:42|Lola Young|Don't Hate Me",
-"t": "2026-11-30T13:42:00+01:00",
-"artist": "Lola Young",
-"title": "Don't Hate Me"
-},
-{
-"id": "2026-11-30T13:38|Hannah Jadagu|My Love",
-"t": "2026-11-30T13:38:00+01:00",
-"artist": "Hannah Jadagu",
-"title": "My Love"
-},
-{
-"id": "2026-11-30T13:35|Jack Johnson & Lee \"Scratch\" Perry|Traffic In The Sky (Lee Scratch Perry Dub)",
-"t": "2026-11-30T13:35:00+01:00",
-"artist": "Jack Johnson & Lee \"Scratch\" Perry",
-"title": "Traffic In The Sky (Lee Scratch Perry Dub)"
-},
-{
-"id": "2026-11-30T13:32|Donkey Kid|Goldmine",
-"t": "2026-11-30T13:32:00+01:00",
-"artist": "Donkey Kid",
-"title": "Goldmine"
 }
 ]
 }
