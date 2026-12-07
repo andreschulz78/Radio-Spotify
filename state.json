@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T12:18:13.244452+01:00",
+"updated": "2026-12-07T12:30:13.244804+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T12:06:13.244118+01:00",
+"synced": "2026-12-07T12:22:13.244578+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,20 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 62
+"2026-12-07": 65
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm5BkqTFzxFXcjHVUSkYI62vtHUTrd",
+"snapshot": "AAAm5Qny0RXhSAX5fbu3kRurkCasUv0E",
 "playlist": [
+[
+"2026-12-07T12:08|Fink|Looking Too Closely",
+"spotify:track:7bhI6rnvaVw8qgZPn32qE0"
+],
+[
+"2026-12-07T12:05|SOFY|50/50",
+"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
+],
 [
 "2026-12-07T11:57|Phoenix feat. Ezra Koenig|Tonight (Radio Edit)",
 "spotify:track:4JvFNFTjEtZyEzh8w0YzHF"
@@ -3725,6 +3733,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T12:26|Modest Mouse|Float On",
+"t": "2026-12-07T12:26:00+01:00",
+"artist": "Modest Mouse",
+"title": "Float On"
+},
+{
+"id": "2026-12-07T12:22|Rone & Georgia|Waves Of Devotion",
+"t": "2026-12-07T12:22:00+01:00",
+"artist": "Rone & Georgia",
+"title": "Waves Of Devotion"
+},
+{
+"id": "2026-12-07T12:17|Apparat|Little Feet (Radio Edit)",
+"t": "2026-12-07T12:17:00+01:00",
+"artist": "Apparat",
+"title": "Little Feet (Radio Edit)"
+},
 {
 "id": "2026-12-07T12:08|Fink|Looking Too Closely",
 "t": "2026-12-07T12:08:00+01:00",
@@ -9034,24 +9060,6 @@
 "t": "2026-11-30T12:33:00+01:00",
 "artist": "Σtella",
 "title": "Belinda"
-},
-{
-"id": "2026-11-30T12:29|The Arcs|Keep On Dreaming",
-"t": "2026-11-30T12:29:00+01:00",
-"artist": "The Arcs",
-"title": "Keep On Dreaming"
-},
-{
-"id": "2026-11-30T12:23|Cigarettes After Sex|Apocalypse",
-"t": "2026-11-30T12:23:00+01:00",
-"artist": "Cigarettes After Sex",
-"title": "Apocalypse"
-},
-{
-"id": "2026-11-30T12:19|Gisbert zu Knyphausen|Der Kerl den du vermisst",
-"t": "2026-11-30T12:19:00+01:00",
-"artist": "Gisbert zu Knyphausen",
-"title": "Der Kerl den du vermisst"
 }
 ]
 }
