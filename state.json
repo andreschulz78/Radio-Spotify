@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T11:06:13.242442+01:00",
+"updated": "2026-12-07T11:18:13.242758+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T11:02:13.242331+01:00",
+"synced": "2026-12-07T11:18:13.242758+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,24 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 45
+"2026-12-07": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm3V6hWa8QPfbrXQscPHwFp+hcKWwS",
+"snapshot": "AAAm4HB5DSRQb8vpN5TEHzFI4M917e+i",
 "playlist": [
+[
+"2026-12-07T11:09|Mike D|I Don't Care",
+"spotify:track:6ZnBdUwirE7UhqMlAlV35G"
+],
+[
+"2026-12-07T11:06|Avalon Emerson|Jupiter and Mars",
+"spotify:track:6uzYz5meqzlTltQ6E15uPd"
+],
+[
+"2026-12-07T10:57|Beyond The Wizards Sleeve|Diagram Girl",
+"spotify:track:78cxCi96XfKQeqI90YdQrM"
+],
 [
 "2026-12-07T10:51|DJ Koze & Dirk von Lowtzow|Nur um Liebe",
 "spotify:track:5GwYOqpPAPyu78gT8w3M8I"
@@ -3448,10 +3460,6 @@
 "spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
 ],
 [
-"2026-11-30T11:18|BICEP feat. SOARR|Air (Radio Edit)",
-"spotify:track:2infXICqVSUM3bbGSOgFOY"
-],
-[
 "2026-11-30T11:14|Blondie|Atomic",
 "spotify:track:5QIbR39hAEDIOkr4ggh4xc"
 ],
@@ -3685,6 +3693,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T11:09|Mike D|I Don't Care",
+"t": "2026-12-07T11:09:00+01:00",
+"artist": "Mike D",
+"title": "I Don't Care"
+},
+{
+"id": "2026-12-07T11:06|Avalon Emerson|Jupiter and Mars",
+"t": "2026-12-07T11:06:00+01:00",
+"artist": "Avalon Emerson",
+"title": "Jupiter and Mars"
+},
 {
 "id": "2026-12-07T10:57|Beyond The Wizards Sleeve|Diagram Girl",
 "t": "2026-12-07T10:57:00+01:00",
@@ -8988,24 +9008,6 @@
 "t": "2026-11-30T11:22:00+01:00",
 "artist": "Interpol",
 "title": "Iron City"
-},
-{
-"id": "2026-11-30T11:18|BICEP feat. SOARR|Air (Radio Edit)",
-"t": "2026-11-30T11:18:00+01:00",
-"artist": "BICEP feat. SOARR",
-"title": "Air (Radio Edit)"
-},
-{
-"id": "2026-11-30T11:14|Blondie|Atomic",
-"t": "2026-11-30T11:14:00+01:00",
-"artist": "Blondie",
-"title": "Atomic"
-},
-{
-"id": "2026-11-30T11:08|Kutiman & Dekel|Hope",
-"t": "2026-11-30T11:08:00+01:00",
-"artist": "Kutiman & Dekel",
-"title": "Hope"
 }
 ]
 }
