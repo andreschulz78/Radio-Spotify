@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T14:06:13.247551+01:00",
+"updated": "2026-12-07T14:18:13.247897+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T13:58:13.247310+01:00",
+"synced": "2026-12-07T14:14:13.247780+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,20 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 81
+"2026-12-07": 86
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm7J7vvm5STt5m4zpgbOe0wg+GeqoA",
+"snapshot": "AAAm7n2v5TkJtjP3bLkpsCezTq32rT6Q",
 "playlist": [
+[
+"2026-12-07T14:04|Florence + The Machine|Rabbit Heart (Raise It Up)",
+"spotify:track:5jAYbBuwroXXigCj4IGFdA"
+],
+[
+"2026-12-07T13:56|J.Bernardt|Love Is On My Mind",
+"spotify:track:4LuP3veDBkqnyLQvgDQpJb"
+],
 [
 "2026-12-07T13:50|Beck|It Ends Right Here",
 "spotify:track:3PmyDf7Zu4vveCnayueVYX"
@@ -3440,10 +3448,6 @@
 "spotify:track:4gYaI1S9Qug6B96E2HwxeN"
 ],
 [
-"2026-11-30T14:14|Elke Brauweiler|Grün und Blau",
-"spotify:track:6vJF8IL8h21w31EgWgjKge"
-],
-[
 "2026-11-30T14:09|The Good, The Bad & The Queen|Herculean",
 "spotify:track:0zYtheRbGX9P8nlE7CH77b"
 ],
@@ -3805,6 +3809,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T14:09|Foo Fighters|Walking After You",
+"t": "2026-12-07T14:09:00+01:00",
+"artist": "Foo Fighters",
+"title": "Walking After You"
+},
+{
+"id": "2026-12-07T14:04|Florence + The Machine|Rabbit Heart (Raise It Up)",
+"t": "2026-12-07T14:04:00+01:00",
+"artist": "Florence + The Machine",
+"title": "Rabbit Heart (Raise It Up)"
+},
 {
 "id": "2026-12-07T13:56|J.Bernardt|Love Is On My Mind",
 "t": "2026-12-07T13:56:00+01:00",
@@ -9096,24 +9112,6 @@
 "t": "2026-11-30T14:21:00+01:00",
 "artist": "Extra Credit",
 "title": "It's Over (Edit)"
-},
-{
-"id": "2026-11-30T14:17|Boards Of Canada|Prophecy At 1420 MHz (Edit)",
-"t": "2026-11-30T14:17:00+01:00",
-"artist": "Boards Of Canada",
-"title": "Prophecy At 1420 MHz (Edit)"
-},
-{
-"id": "2026-11-30T14:14|Elke Brauweiler|Grün und Blau",
-"t": "2026-11-30T14:14:00+01:00",
-"artist": "Elke Brauweiler",
-"title": "Grün und Blau"
-},
-{
-"id": "2026-11-30T14:09|The Good, The Bad & The Queen|Herculean",
-"t": "2026-11-30T14:09:00+01:00",
-"artist": "The Good, The Bad & The Queen",
-"title": "Herculean"
 }
 ]
 }
