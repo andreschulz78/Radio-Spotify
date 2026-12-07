@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-07T14:18:13.247897+01:00",
+"updated": "2026-12-07T14:30:13.248231+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-07T14:14:13.247780+01:00",
+"synced": "2026-12-07T14:30:13.248231+01:00",
 "pruned": "2026-12-07",
 "calls": {
 "2026-11-30": 146,
@@ -13,12 +13,24 @@
 "2026-12-04": 162,
 "2026-12-05": 77,
 "2026-12-06": 106,
-"2026-12-07": 86
+"2026-12-07": 88
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAm7n2v5TkJtjP3bLkpsCezTq32rT6Q",
+"snapshot": "AAAm711EWccGit1YBdU/G2sMQSb3B8D9",
 "playlist": [
+[
+"2026-12-07T14:23|Donkey Kid|Goldmine",
+"spotify:track:69FHTmDAbvdCOlRqV49R3L"
+],
+[
+"2026-12-07T14:21|Curtis Waters feat. Harm Franklin|Stunnin'",
+"spotify:track:57Z3wNX4RooeGjVyW5HUl9"
+],
+[
+"2026-12-07T14:09|Foo Fighters|Walking After You",
+"spotify:track:7pS2OVdIWviLpz5GOtJLzz"
+],
 [
 "2026-12-07T14:04|Florence + The Machine|Rabbit Heart (Raise It Up)",
 "spotify:track:5jAYbBuwroXXigCj4IGFdA"
@@ -3809,6 +3821,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-07T14:23|Donkey Kid|Goldmine",
+"t": "2026-12-07T14:23:00+01:00",
+"artist": "Donkey Kid",
+"title": "Goldmine"
+},
+{
+"id": "2026-12-07T14:21|Curtis Waters feat. Harm Franklin|Stunnin'",
+"t": "2026-12-07T14:21:00+01:00",
+"artist": "Curtis Waters feat. Harm Franklin",
+"title": "Stunnin'"
+},
 {
 "id": "2026-12-07T14:09|Foo Fighters|Walking After You",
 "t": "2026-12-07T14:09:00+01:00",
@@ -9100,18 +9124,6 @@
 "t": "2026-11-30T14:31:00+01:00",
 "artist": "Yard Act",
 "title": "Janey Said (Edit)"
-},
-{
-"id": "2026-11-30T14:25|Tom Jones & The Cardigans|Burning Down The House",
-"t": "2026-11-30T14:25:00+01:00",
-"artist": "Tom Jones & The Cardigans",
-"title": "Burning Down The House"
-},
-{
-"id": "2026-11-30T14:21|Extra Credit|It's Over (Edit)",
-"t": "2026-11-30T14:21:00+01:00",
-"artist": "Extra Credit",
-"title": "It's Over (Edit)"
 }
 ]
 }
