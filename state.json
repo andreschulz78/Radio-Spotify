@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T12:09:24.818949+01:00",
+"updated": "2026-12-08T12:21:24.819313+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T12:01:24.818748+01:00",
+"synced": "2026-12-08T12:17:24.819177+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,20 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 65
+"2026-12-08": 67
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnG8q1Gf08aoXjelmXAbEW848jwYaM",
+"snapshot": "AAAnHJj2EaNHWafbq5tT6t4ckB03rF/O",
 "playlist": [
+[
+"2026-12-08T12:09|2raumwohnung|Lass die Pferde frei (Radio Edit)",
+"spotify:track:6iKF2dQJNLjEAvNjIYAreO"
+],
+[
+"2026-12-08T12:05|Ex:Re|Radio Station",
+"spotify:track:2ixKxWKW6ejtIVr5gm00K7"
+],
 [
 "2026-12-08T11:56|Antony Szmierek|Seminal (Edit)",
 "spotify:track:3E4Tw3ilp8Ms4a5hHWsIxO"
@@ -3729,6 +3737,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T12:16|Shirley Bassey, awayTEAM|Where Do I Begin (Love Story)",
+"t": "2026-12-08T12:16:00+01:00",
+"artist": "Shirley Bassey, awayTEAM",
+"title": "Where Do I Begin (Love Story)"
+},
+{
+"id": "2026-12-08T12:09|2raumwohnung|Lass die Pferde frei (Radio Edit)",
+"t": "2026-12-08T12:09:00+01:00",
+"artist": "2raumwohnung",
+"title": "Lass die Pferde frei (Radio Edit)"
+},
+{
+"id": "2026-12-08T12:05|Ex:Re|Radio Station",
+"t": "2026-12-08T12:05:00+01:00",
+"artist": "Ex:Re",
+"title": "Radio Station"
+},
 {
 "id": "2026-12-08T11:56|Antony Szmierek|Seminal (Edit)",
 "t": "2026-12-08T11:56:00+01:00",
@@ -9050,24 +9076,6 @@
 "t": "2026-12-01T12:25:00+01:00",
 "artist": "GusGus feat. VÖK",
 "title": "Higher"
-},
-{
-"id": "2026-12-01T12:21|Joy Division|Transmission",
-"t": "2026-12-01T12:21:00+01:00",
-"artist": "Joy Division",
-"title": "Transmission"
-},
-{
-"id": "2026-12-01T12:19|Stereo Total|Die Frau in der Musik",
-"t": "2026-12-01T12:19:00+01:00",
-"artist": "Stereo Total",
-"title": "Die Frau in der Musik"
-},
-{
-"id": "2026-12-01T12:10|Sam Burton|I'm A Stranger",
-"t": "2026-12-01T12:10:00+01:00",
-"artist": "Sam Burton",
-"title": "I'm A Stranger"
 }
 ]
 }
