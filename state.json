@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T13:57:24.822087+01:00",
+"updated": "2026-12-08T14:09:24.822465+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T13:53:24.821955+01:00",
+"synced": "2026-12-08T14:09:24.822465+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,20 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 90
+"2026-12-08": 94
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnJCSzxzB/ekMZHPpG16+a9nWbeBqn",
+"snapshot": "AAAnKAAvG3r1l2qL2KoDzbko5WG9YjdP",
 "playlist": [
+[
+"2026-12-08T13:54|Santigold|Disparate Youth",
+"spotify:track:7d23MhPFE9eB3U8DPRirnL"
+],
+[
+"2026-12-08T13:47|Andrew Collberg|Hi Hopes (Edit)",
+"spotify:track:1kjdZI17F6ONf5iluLS0in"
+],
 [
 "2026-12-08T13:44|Wallners|Movie Stars",
 "spotify:track:7xesRbRs3O1MLOgWqMSN7a"
@@ -3476,10 +3484,6 @@
 "spotify:track:1RwDsaft1szD0FO3DVEtaT"
 ],
 [
-"2026-12-01T14:09|Everything But The Girl|Young and Dumb",
-"spotify:track:4b3EgGk2hdOQwBHvFQUTmJ"
-],
-[
 "2026-12-01T14:05|José González|El Invento (Sofia Kourtesis Remix)",
 "spotify:track:0vPAplC4nNHPeRl5TcRL47"
 ],
@@ -3805,6 +3809,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T13:54|Santigold|Disparate Youth",
+"t": "2026-12-08T13:54:00+01:00",
+"artist": "Santigold",
+"title": "Disparate Youth"
+},
 {
 "id": "2026-12-08T13:47|Andrew Collberg|Hi Hopes (Edit)",
 "t": "2026-12-08T13:47:00+01:00",
@@ -9138,18 +9148,6 @@
 "t": "2026-12-01T14:15:00+01:00",
 "artist": "Queens Of The Stone Age",
 "title": "The Lost Art Of Keeping A Secret"
-},
-{
-"id": "2026-12-01T14:09|Everything But The Girl|Young and Dumb",
-"t": "2026-12-01T14:09:00+01:00",
-"artist": "Everything But The Girl",
-"title": "Young and Dumb"
-},
-{
-"id": "2026-12-01T14:05|José González|El Invento (Sofia Kourtesis Remix)",
-"t": "2026-12-01T14:05:00+01:00",
-"artist": "José González",
-"title": "El Invento (Sofia Kourtesis Remix)"
 }
 ]
 }
