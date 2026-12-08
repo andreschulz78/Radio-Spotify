@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T10:33:24.815917+01:00",
+"updated": "2026-12-08T10:45:24.816286+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T10:25:24.815672+01:00",
+"synced": "2026-12-08T10:41:24.816156+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,24 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 49
+"2026-12-08": 51
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnFfw3OLj3EbYUw8qQT1/qK7G4ohHM",
+"snapshot": "AAAnFguNQwgw1ZJY4MsC3pJjI2rdN0zK",
 "playlist": [
+[
+"2026-12-08T10:34|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
+"spotify:track:1BwI5snBaiYwICFPRYz12V"
+],
+[
+"2026-12-08T10:31|Lykke Li|Lucky Again",
+"spotify:track:0n63xAny4NjxRNgKnboEp8"
+],
+[
+"2026-12-08T10:26|Aimee Mann|Goose Snow Cone",
+"spotify:track:5kTijym0sA9x4j1oOYPbp7"
+],
 [
 "2026-12-08T10:22|Del Tha Funkee Homosapien|Mistadobalina",
 "spotify:track:2ECYtCiyC3zLvFTybWv75p"
@@ -3657,6 +3669,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T10:34|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
+"t": "2026-12-08T10:34:00+01:00",
+"artist": "Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson",
+"title": "Rush"
+},
+{
+"id": "2026-12-08T10:31|Lykke Li|Lucky Again",
+"t": "2026-12-08T10:31:00+01:00",
+"artist": "Lykke Li",
+"title": "Lucky Again"
+},
 {
 "id": "2026-12-08T10:26|Aimee Mann|Goose Snow Cone",
 "t": "2026-12-08T10:26:00+01:00",
@@ -8972,18 +8996,6 @@
 "t": "2026-12-01T10:49:00+01:00",
 "artist": "Elbow",
 "title": "Open Arms"
-},
-{
-"id": "2026-12-01T10:45|Tom Waits|Temptation",
-"t": "2026-12-01T10:45:00+01:00",
-"artist": "Tom Waits",
-"title": "Temptation"
-},
-{
-"id": "2026-12-01T10:34|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
-"t": "2026-12-01T10:34:00+01:00",
-"artist": "DJ Seinfeld feat. TS Graye",
-"title": "U Can't Come Home (Radio Edit)"
 }
 ]
 }
