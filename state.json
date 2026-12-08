@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T11:09:24.817106+01:00",
+"updated": "2026-12-08T11:21:24.817484+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T10:57:24.816721+01:00",
+"synced": "2026-12-08T11:13:24.817241+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,20 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 54
+"2026-12-08": 56
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnF9hTBHtP2YGt61p8f1TNWQqrI1O3",
+"snapshot": "AAAnGMbiEjY1DSWSiX0BP8WyzbfyLxMO",
 "playlist": [
+[
+"2026-12-08T11:05|Young Franco w/ EARTHGANG & Jafunk|Lose Control",
+"spotify:track:6xl52ErKTebAhTyH01MiE1"
+],
+[
+"2026-12-08T10:55|Bowie, David|Panic in Detroit",
+"spotify:track:39H1xVrwxDjeIzq4WMYIod"
+],
 [
 "2026-12-08T10:48|Kitt Philippa|Fahrenheit",
 "spotify:track:0EOd7cD5jdzQfE1PE50ogX"
@@ -3677,6 +3685,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T11:16|Bob Dylan|Like A Rolling Stone",
+"t": "2026-12-08T11:16:00+01:00",
+"artist": "Bob Dylan",
+"title": "Like A Rolling Stone"
+},
+{
+"id": "2026-12-08T11:07|Bat For Lashes|Kids In The Dark",
+"t": "2026-12-08T11:07:00+01:00",
+"artist": "Bat For Lashes",
+"title": "Kids In The Dark"
+},
+{
+"id": "2026-12-08T11:05|Young Franco w/ EARTHGANG & Jafunk|Lose Control",
+"t": "2026-12-08T11:05:00+01:00",
+"artist": "Young Franco w/ EARTHGANG & Jafunk",
+"title": "Lose Control"
+},
 {
 "id": "2026-12-08T10:55|Bowie, David|Panic in Detroit",
 "t": "2026-12-08T10:55:00+01:00",
@@ -8992,12 +9018,6 @@
 "t": "2026-12-01T11:22:00+01:00",
 "artist": "Rufus Wainwright",
 "title": "Across The Universe"
-},
-{
-"id": "2026-12-01T11:18|Kelela|the bridge (feat. PinkPantheress)",
-"t": "2026-12-01T11:18:00+01:00",
-"artist": "Kelela",
-"title": "the bridge (feat. PinkPantheress)"
 }
 ]
 }
