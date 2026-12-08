@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T11:33:24.817856+01:00",
+"updated": "2026-12-08T11:45:24.818209+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T11:29:24.817734+01:00",
+"synced": "2026-12-08T11:45:24.818209+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,28 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 58
+"2026-12-08": 62
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnGaXnrDTKxoFfIkhtJT28OFDu7x9t",
+"snapshot": "AAAnGpyx6coJjUS6Pc2O7ZC/Ph3kEX0L",
 "playlist": [
+[
+"2026-12-08T11:40|International Music|Farbiges Licht",
+"spotify:track:10OPQ40W9JMm7IWdYNcDNK"
+],
+[
+"2026-12-08T11:33|A.G. Sully|Psyche",
+"spotify:track:58EdbjtDOhgX3T1IoHGt5N"
+],
+[
+"2026-12-08T11:31|Cake|Perhaps, Perhaps, Perhaps",
+"spotify:track:0EzT2QizrC4PqT0iQilP1A"
+],
+[
+"2026-12-08T11:27|Agoria feat. Madison McFerrin|Getaway",
+"spotify:track:01RRBsQy5Me5wNeVEIprPU"
+],
 [
 "2026-12-08T11:23|Benjamin Clementine|In Fact You Know You Gotto Go",
 "spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
@@ -3697,6 +3713,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T11:40|International Music|Farbiges Licht",
+"t": "2026-12-08T11:40:00+01:00",
+"artist": "International Music",
+"title": "Farbiges Licht"
+},
+{
+"id": "2026-12-08T11:33|A.G. Sully|Psyche",
+"t": "2026-12-08T11:33:00+01:00",
+"artist": "A.G. Sully",
+"title": "Psyche"
+},
+{
+"id": "2026-12-08T11:31|Cake|Perhaps, Perhaps, Perhaps",
+"t": "2026-12-08T11:31:00+01:00",
+"artist": "Cake",
+"title": "Perhaps, Perhaps, Perhaps"
+},
 {
 "id": "2026-12-08T11:27|Agoria feat. Madison McFerrin|Getaway",
 "t": "2026-12-08T11:27:00+01:00",
@@ -9018,12 +9052,6 @@
 "t": "2026-12-01T11:49:00+01:00",
 "artist": "Eilis Frawley",
 "title": "Taken, Never Erased"
-},
-{
-"id": "2026-12-01T11:34|Fontaines D.C.|Marianne",
-"t": "2026-12-01T11:34:00+01:00",
-"artist": "Fontaines D.C.",
-"title": "Marianne"
 }
 ]
 }
