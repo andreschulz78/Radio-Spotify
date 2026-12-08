@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T20:43:52.523940+01:00",
+"updated": "2026-12-08T20:55:52.524290+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 100
+"2026-12-08": 109
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3965,6 +3965,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T20:51|Dina Ögon|Det läcker",
+"t": "2026-12-08T20:51:00+01:00",
+"artist": "Dina Ögon",
+"title": "Det läcker"
+},
+{
+"id": "2026-12-08T20:46|Nichtseattle|Ich mit Brille",
+"t": "2026-12-08T20:46:00+01:00",
+"artist": "Nichtseattle",
+"title": "Ich mit Brille"
+},
+{
+"id": "2026-12-08T20:42|Modeselektor|IWUDLYK",
+"t": "2026-12-08T20:42:00+01:00",
+"artist": "Modeselektor",
+"title": "IWUDLYK"
+},
 {
 "id": "2026-12-08T20:30|Anderson .Paak & Cordae|A Good Day",
 "t": "2026-12-08T20:30:00+01:00",
@@ -9316,12 +9334,6 @@
 "t": "2026-12-02T05:03:00+01:00",
 "artist": "Bombay Bicycle Club",
 "title": "I Can Hardly Speak"
-},
-{
-"id": "2026-12-01T20:53|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
-"t": "2026-12-01T20:53:00+01:00",
-"artist": "The Flaming Lips",
-"title": "God Will Control The Werewolves (Radio Edit)"
 }
 ]
 }
