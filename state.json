@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T08:33:24.812231+01:00",
+"updated": "2026-12-08T08:45:24.812629+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 4
+"2026-12-08": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3537,6 +3537,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T08:41|Fuffifufzich|Lack Again",
+"t": "2026-12-08T08:41:00+01:00",
+"artist": "Fuffifufzich",
+"title": "Lack Again"
+},
+{
+"id": "2026-12-08T08:34|The Raconteurs|Shine The Light On Me",
+"t": "2026-12-08T08:34:00+01:00",
+"artist": "The Raconteurs",
+"title": "Shine The Light On Me"
+},
+{
+"id": "2026-12-08T08:27|Everything But The Girl|Nothing Left To Lose (Radio Edit)",
+"t": "2026-12-08T08:27:00+01:00",
+"artist": "Everything But The Girl",
+"title": "Nothing Left To Lose (Radio Edit)"
+},
 {
 "id": "2026-12-08T08:22|Foo Fighters|Walking After You",
 "t": "2026-12-08T08:22:00+01:00",
@@ -8846,18 +8864,6 @@
 "t": "2026-12-01T08:51:00+01:00",
 "artist": "My Morning Jacket",
 "title": "Out In The Open"
-},
-{
-"id": "2026-12-01T08:45|Klee|Für Alle, die",
-"t": "2026-12-01T08:45:00+01:00",
-"artist": "Klee",
-"title": "Für Alle, die"
-},
-{
-"id": "2026-12-01T08:35|Jamie xx|Dream Night",
-"t": "2026-12-01T08:35:00+01:00",
-"artist": "Jamie xx",
-"title": "Dream Night"
 }
 ]
 }
