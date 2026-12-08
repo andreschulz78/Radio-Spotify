@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T10:45:24.816286+01:00",
+"updated": "2026-12-08T10:57:24.816721+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T10:41:24.816156+01:00",
+"synced": "2026-12-08T10:57:24.816721+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,20 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 51
+"2026-12-08": 53
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnFguNQwgw1ZJY4MsC3pJjI2rdN0zK",
+"snapshot": "AAAnF9hTBHtP2YGt61p8f1TNWQqrI1O3",
 "playlist": [
+[
+"2026-12-08T10:48|Kitt Philippa|Fahrenheit",
+"spotify:track:0EOd7cD5jdzQfE1PE50ogX"
+],
+[
+"2026-12-08T10:46|Mother's Cake|Love Your Smell",
+"spotify:track:7ushCmTr07sfa7zKAKkf70"
+],
 [
 "2026-12-08T10:34|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
 "spotify:track:1BwI5snBaiYwICFPRYz12V"
@@ -3669,6 +3677,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T10:48|Kitt Philippa|Fahrenheit",
+"t": "2026-12-08T10:48:00+01:00",
+"artist": "Kitt Philippa",
+"title": "Fahrenheit"
+},
+{
+"id": "2026-12-08T10:46|Mother's Cake|Love Your Smell",
+"t": "2026-12-08T10:46:00+01:00",
+"artist": "Mother's Cake",
+"title": "Love Your Smell"
+},
 {
 "id": "2026-12-08T10:34|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
 "t": "2026-12-08T10:34:00+01:00",
@@ -8984,18 +9004,6 @@
 "t": "2026-12-01T11:05:00+01:00",
 "artist": "Nilüfer Yanya",
 "title": "Just A Western (Boy Harsher Remix)"
-},
-{
-"id": "2026-12-01T10:56|Jonathan Bree|You're So Cool",
-"t": "2026-12-01T10:56:00+01:00",
-"artist": "Jonathan Bree",
-"title": "You're So Cool"
-},
-{
-"id": "2026-12-01T10:49|Elbow|Open Arms",
-"t": "2026-12-01T10:49:00+01:00",
-"artist": "Elbow",
-"title": "Open Arms"
 }
 ]
 }
