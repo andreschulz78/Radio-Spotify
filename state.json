@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T11:21:24.817484+01:00",
+"updated": "2026-12-08T11:33:24.817856+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T11:13:24.817241+01:00",
+"synced": "2026-12-08T11:29:24.817734+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,24 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 56
+"2026-12-08": 58
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnGMbiEjY1DSWSiX0BP8WyzbfyLxMO",
+"snapshot": "AAAnGaXnrDTKxoFfIkhtJT28OFDu7x9t",
 "playlist": [
+[
+"2026-12-08T11:23|Benjamin Clementine|In Fact You Know You Gotto Go",
+"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
+],
+[
+"2026-12-08T11:16|Bob Dylan|Like A Rolling Stone",
+"spotify:track:6W6VdR6GvDExlTEZhO2bsy"
+],
+[
+"2026-12-08T11:07|Bat For Lashes|Kids In The Dark",
+"spotify:track:0z6iaUiuQqeCMHZtQ0ET66"
+],
 [
 "2026-12-08T11:05|Young Franco w/ EARTHGANG & Jafunk|Lose Control",
 "spotify:track:6xl52ErKTebAhTyH01MiE1"
@@ -3685,6 +3697,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T11:27|Agoria feat. Madison McFerrin|Getaway",
+"t": "2026-12-08T11:27:00+01:00",
+"artist": "Agoria feat. Madison McFerrin",
+"title": "Getaway"
+},
+{
+"id": "2026-12-08T11:23|Benjamin Clementine|In Fact You Know You Gotto Go",
+"t": "2026-12-08T11:23:00+01:00",
+"artist": "Benjamin Clementine",
+"title": "In Fact You Know You Gotto Go"
+},
 {
 "id": "2026-12-08T11:16|Bob Dylan|Like A Rolling Stone",
 "t": "2026-12-08T11:16:00+01:00",
@@ -9000,24 +9024,6 @@
 "t": "2026-12-01T11:34:00+01:00",
 "artist": "Fontaines D.C.",
 "title": "Marianne"
-},
-{
-"id": "2026-12-01T11:31|Grace Ives|Lullaby",
-"t": "2026-12-01T11:31:00+01:00",
-"artist": "Grace Ives",
-"title": "Lullaby"
-},
-{
-"id": "2026-12-01T11:26|Hannah Jadagu|Curse",
-"t": "2026-12-01T11:26:00+01:00",
-"artist": "Hannah Jadagu",
-"title": "Curse"
-},
-{
-"id": "2026-12-01T11:22|Rufus Wainwright|Across The Universe",
-"t": "2026-12-01T11:22:00+01:00",
-"artist": "Rufus Wainwright",
-"title": "Across The Universe"
 }
 ]
 }
