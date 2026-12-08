@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T12:33:24.819683+01:00",
+"updated": "2026-12-08T12:45:24.820027+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 70
+"2026-12-08": 74
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3749,6 +3749,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T12:41|The Psychedelic Furs|Love My Way",
+"t": "2026-12-08T12:41:00+01:00",
+"artist": "The Psychedelic Furs",
+"title": "Love My Way"
+},
+{
+"id": "2026-12-08T12:38|Investment|Parlament der Liebe",
+"t": "2026-12-08T12:38:00+01:00",
+"artist": "Investment",
+"title": "Parlament der Liebe"
+},
+{
+"id": "2026-12-08T12:34|Rihanna|Love On The Brain",
+"t": "2026-12-08T12:34:00+01:00",
+"artist": "Rihanna",
+"title": "Love On The Brain"
+},
+{
+"id": "2026-12-08T12:30|Labi Siffre|It Must Be Love",
+"t": "2026-12-08T12:30:00+01:00",
+"artist": "Labi Siffre",
+"title": "It Must Be Love"
+},
 {
 "id": "2026-12-08T12:27|James Blake|I Had a Dream She Took My Hand",
 "t": "2026-12-08T12:27:00+01:00",
@@ -9070,24 +9094,6 @@
 "t": "2026-12-01T12:46:00+01:00",
 "artist": "Frank Spilker Gruppe",
 "title": "Es sieht gut aus"
-},
-{
-"id": "2026-12-01T12:44|Anderson .Paak & Cordae|A Good Day",
-"t": "2026-12-01T12:44:00+01:00",
-"artist": "Anderson .Paak & Cordae",
-"title": "A Good Day"
-},
-{
-"id": "2026-12-01T12:41|Arlo Parks|Too Good",
-"t": "2026-12-01T12:41:00+01:00",
-"artist": "Arlo Parks",
-"title": "Too Good"
-},
-{
-"id": "2026-12-01T12:37|Gorillaz feat. De La Soul|Feel Good Inc.",
-"t": "2026-12-01T12:37:00+01:00",
-"artist": "Gorillaz feat. De La Soul",
-"title": "Feel Good Inc."
 }
 ]
 }
