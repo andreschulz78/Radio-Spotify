@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T21:07:52.524632+01:00",
+"updated": "2026-12-08T21:19:52.524983+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T20:59:52.524397+01:00",
+"synced": "2026-12-08T21:15:52.524881+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,11 +13,11 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 130
+"2026-12-08": 138
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnNStGr+Ed+XBeqoCuAk0B4vpbLk4m",
+"snapshot": "AAAnOqAzcO/nB6e16ARtMKjJTTlxWtC2",
 "playlist": [
 [
 "2026-12-08T20:51|Dina Ögon|Det läcker",
@@ -196,8 +196,20 @@
 "spotify:track:5OJUTZS9QE2qem6FDsEnOM"
 ],
 [
+"2026-12-08T15:23|Monaco|What do you want from me",
+"spotify:track:3H097K41pskob32JipdXzK"
+],
+[
 "2026-12-08T15:20|Lola Young|Flicker Of Light",
 "spotify:track:3etbPFMXnAuShtcImz4UXW"
+],
+[
+"2026-12-08T15:16|The Specials|Racist Friend",
+"spotify:track:6v9e9xCba1kKewtfp8XlKK"
+],
+[
+"2026-12-08T15:12|Can|Vitamin C",
+"spotify:track:1dAVbMR2ts2HOztGTwqkNC"
 ],
 [
 "2026-12-08T15:07|Sylvan Esso|Right to Left",
@@ -216,6 +228,18 @@
 "spotify:track:1H89j9NLse1E0Kmjb3tzW6"
 ],
 [
+"2026-12-08T14:46|R.E.M.|Everybody Hurts",
+"spotify:track:6PypGyiu0Y2lCDBN1XZEnP"
+],
+[
+"2026-12-08T14:42|Spliff|Carbonara",
+"spotify:track:2FjORVPL2w8GtJucvZGCXq"
+],
+[
+"2026-12-08T14:35|The Divine Comedy|A Lady Of A Certain Age",
+"spotify:track:1R8uTKKZTWnHRkkpFWcJfd"
+],
+[
 "2026-12-08T14:31|Kelela|the bridge (feat. PinkPantheress)",
 "spotify:track:4Og22Djtd18AVqNgijpLsX"
 ],
@@ -232,8 +256,16 @@
 "spotify:track:2KzhbaZMPr8G4oOAS1jnvu"
 ],
 [
+"2026-12-08T14:13|Headjet|Wehrpflicht",
+"spotify:track:3VzgtyXhnXkQmhedPYJcif"
+],
+[
 "2026-12-08T14:08|Ibibio Sound Machine|Love",
 "spotify:track:0JGa4KrhqriWUuPcni3I8D"
+],
+[
+"2026-12-08T14:04|Travis|Love Will Come Through",
+"spotify:track:2izfjg0fdiyy7DJvYwHwvL"
 ],
 [
 "2026-12-08T13:54|Santigold|Disparate Youth",
