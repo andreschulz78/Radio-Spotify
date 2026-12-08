@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T13:45:24.821783+01:00",
+"updated": "2026-12-08T13:57:24.822087+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T13:37:24.821552+01:00",
+"synced": "2026-12-08T13:53:24.821955+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,20 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 88
+"2026-12-08": 90
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnIx6M7I2TmLBkaXm6R8bA2ZSSlmL/",
+"snapshot": "AAAnJCSzxzB/ekMZHPpG16+a9nWbeBqn",
 "playlist": [
+[
+"2026-12-08T13:44|Wallners|Movie Stars",
+"spotify:track:7xesRbRs3O1MLOgWqMSN7a"
+],
+[
+"2026-12-08T13:39|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
+],
 [
 "2026-12-08T13:32|Marika Hackman|Driving Under Stars",
 "spotify:track:0HotR5MIbpuG5FJs1pqhZ5"
@@ -3797,6 +3805,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T13:47|Andrew Collberg|Hi Hopes (Edit)",
+"t": "2026-12-08T13:47:00+01:00",
+"artist": "Andrew Collberg",
+"title": "Hi Hopes (Edit)"
+},
+{
+"id": "2026-12-08T13:44|Wallners|Movie Stars",
+"t": "2026-12-08T13:44:00+01:00",
+"artist": "Wallners",
+"title": "Movie Stars"
+},
 {
 "id": "2026-12-08T13:39|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
 "t": "2026-12-08T13:39:00+01:00",
@@ -9130,24 +9150,6 @@
 "t": "2026-12-01T14:05:00+01:00",
 "artist": "José González",
 "title": "El Invento (Sofia Kourtesis Remix)"
-},
-{
-"id": "2026-12-01T13:56|Ayele|Fractured (Radio Edit)",
-"t": "2026-12-01T13:56:00+01:00",
-"artist": "Ayele",
-"title": "Fractured (Radio Edit)"
-},
-{
-"id": "2026-12-01T13:50|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
-"t": "2026-12-01T13:50:00+01:00",
-"artist": "Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson",
-"title": "Rush"
-},
-{
-"id": "2026-12-01T13:46|Twin Peaks|Dance Through It",
-"t": "2026-12-01T13:46:00+01:00",
-"artist": "Twin Peaks",
-"title": "Dance Through It"
 }
 ]
 }
