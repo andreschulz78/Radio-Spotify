@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T10:09:24.815224+01:00",
+"updated": "2026-12-08T10:21:24.815549+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 44
+"2026-12-08": 45
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3641,6 +3641,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T10:08|Mother Soki|Thicken",
+"t": "2026-12-08T10:08:00+01:00",
+"artist": "Mother Soki",
+"title": "Thicken"
+},
+{
+"id": "2026-12-08T10:05|Pharell Williams|Happy",
+"t": "2026-12-08T10:05:00+01:00",
+"artist": "Pharell Williams",
+"title": "Happy"
+},
 {
 "id": "2026-12-08T09:55|Odd Beholder|Your Emancipation",
 "t": "2026-12-08T09:55:00+01:00",
@@ -8950,12 +8962,6 @@
 "t": "2026-12-01T10:24:00+01:00",
 "artist": "Bat For Lashes",
 "title": "Kids In The Dark"
-},
-{
-"id": "2026-12-01T10:21|Super Furry Animals|Juxtapozed With U",
-"t": "2026-12-01T10:21:00+01:00",
-"artist": "Super Furry Animals",
-"title": "Juxtapozed With U"
 }
 ]
 }
