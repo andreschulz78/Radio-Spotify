@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T10:21:24.815549+01:00",
+"updated": "2026-12-08T10:33:24.815917+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T10:09:24.815224+01:00",
+"synced": "2026-12-08T10:25:24.815672+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,28 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 45
+"2026-12-08": 49
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnFOLy7kGOPWVqIK1Mfa/2gP51Tfeg",
+"snapshot": "AAAnFfw3OLj3EbYUw8qQT1/qK7G4ohHM",
 "playlist": [
+[
+"2026-12-08T10:22|Del Tha Funkee Homosapien|Mistadobalina",
+"spotify:track:2ECYtCiyC3zLvFTybWv75p"
+],
+[
+"2026-12-08T10:18|Phoebe Bridgers|Lost Boys (Radio Edit)",
+"spotify:track:2Rbkkd9pKlLtBOhsp5NmSI"
+],
+[
+"2026-12-08T10:08|Mother Soki|Thicken",
+"spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
+],
+[
+"2026-12-08T10:05|Pharell Williams|Happy",
+"spotify:track:60nZcImufyMA1MKQY3dcCH"
+],
 [
 "2026-12-08T09:55|Odd Beholder|Your Emancipation",
 "spotify:track:1uLBaUVurwbtHnyAlD7ExO"
@@ -3641,6 +3657,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T10:26|Aimee Mann|Goose Snow Cone",
+"t": "2026-12-08T10:26:00+01:00",
+"artist": "Aimee Mann",
+"title": "Goose Snow Cone"
+},
+{
+"id": "2026-12-08T10:22|Del Tha Funkee Homosapien|Mistadobalina",
+"t": "2026-12-08T10:22:00+01:00",
+"artist": "Del Tha Funkee Homosapien",
+"title": "Mistadobalina"
+},
+{
+"id": "2026-12-08T10:18|Phoebe Bridgers|Lost Boys (Radio Edit)",
+"t": "2026-12-08T10:18:00+01:00",
+"artist": "Phoebe Bridgers",
+"title": "Lost Boys (Radio Edit)"
+},
 {
 "id": "2026-12-08T10:08|Mother Soki|Thicken",
 "t": "2026-12-08T10:08:00+01:00",
@@ -8950,18 +8984,6 @@
 "t": "2026-12-01T10:34:00+01:00",
 "artist": "DJ Seinfeld feat. TS Graye",
 "title": "U Can't Come Home (Radio Edit)"
-},
-{
-"id": "2026-12-01T10:30|Jamie T|Tallahassee",
-"t": "2026-12-01T10:30:00+01:00",
-"artist": "Jamie T",
-"title": "Tallahassee"
-},
-{
-"id": "2026-12-01T10:24|Bat For Lashes|Kids In The Dark",
-"t": "2026-12-01T10:24:00+01:00",
-"artist": "Bat For Lashes",
-"title": "Kids In The Dark"
 }
 ]
 }
