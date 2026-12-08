@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T12:21:24.819313+01:00",
+"updated": "2026-12-08T12:33:24.819683+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T12:17:24.819177+01:00",
+"synced": "2026-12-08T12:33:24.819683+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,28 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 67
+"2026-12-08": 70
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnHJj2EaNHWafbq5tT6t4ckB03rF/O",
+"snapshot": "AAAnHjS9EP+Jjq5oMTiqS46S4sHZDTCn",
 "playlist": [
+[
+"2026-12-08T12:27|James Blake|I Had a Dream She Took My Hand",
+"spotify:track:2hUOnJj6B7938kFBcPO6l5"
+],
+[
+"2026-12-08T12:23|Tony Allen feat. Damon Albarn|Go Back",
+"spotify:track:1GcFxbll8l5Vv9y7nrRHJ0"
+],
+[
+"2026-12-08T12:20|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
+"spotify:track:5M8eNQ6wLYPT9D60hbcxVU"
+],
+[
+"2026-12-08T12:16|Shirley Bassey, awayTEAM|Where Do I Begin (Love Story)",
+"spotify:track:74cTLzttRYdy798wjmudYR"
+],
 [
 "2026-12-08T12:09|2raumwohnung|Lass die Pferde frei (Radio Edit)",
 "spotify:track:6iKF2dQJNLjEAvNjIYAreO"
@@ -3464,10 +3480,6 @@
 "spotify:track:0d28khcov6AiegSCpG5TuT"
 ],
 [
-"2026-12-01T12:33|Sault|Good Things Will Come After the Pressure",
-"spotify:track:1Q3UUPU4Pl4zVsmIDsQxDU"
-],
-[
 "2026-12-01T12:29|The Beach Boys|Good Vibrations",
 "spotify:track:5t9KYe0Fhd5cW6UYT4qP8f"
 ],
@@ -3737,6 +3749,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T12:27|James Blake|I Had a Dream She Took My Hand",
+"t": "2026-12-08T12:27:00+01:00",
+"artist": "James Blake",
+"title": "I Had a Dream She Took My Hand"
+},
+{
+"id": "2026-12-08T12:23|Tony Allen feat. Damon Albarn|Go Back",
+"t": "2026-12-08T12:23:00+01:00",
+"artist": "Tony Allen feat. Damon Albarn",
+"title": "Go Back"
+},
+{
+"id": "2026-12-08T12:20|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
+"t": "2026-12-08T12:20:00+01:00",
+"artist": "Dahi feat. Kendrick Lamar & Amber Mark",
+"title": "How To Pray"
+},
 {
 "id": "2026-12-08T12:16|Shirley Bassey, awayTEAM|Where Do I Begin (Love Story)",
 "t": "2026-12-08T12:16:00+01:00",
@@ -9058,24 +9088,6 @@
 "t": "2026-12-01T12:37:00+01:00",
 "artist": "Gorillaz feat. De La Soul",
 "title": "Feel Good Inc."
-},
-{
-"id": "2026-12-01T12:33|Sault|Good Things Will Come After the Pressure",
-"t": "2026-12-01T12:33:00+01:00",
-"artist": "Sault",
-"title": "Good Things Will Come After the Pressure"
-},
-{
-"id": "2026-12-01T12:29|The Beach Boys|Good Vibrations",
-"t": "2026-12-01T12:29:00+01:00",
-"artist": "The Beach Boys",
-"title": "Good Vibrations"
-},
-{
-"id": "2026-12-01T12:25|GusGus feat. VÖK|Higher",
-"t": "2026-12-01T12:25:00+01:00",
-"artist": "GusGus feat. VÖK",
-"title": "Higher"
 }
 ]
 }
