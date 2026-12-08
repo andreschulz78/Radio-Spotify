@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T09:09:24.813380+01:00",
+"updated": "2026-12-08T09:21:24.813741+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T09:05:24.813254+01:00",
+"synced": "2026-12-08T09:21:24.813741+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,24 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 34
+"2026-12-08": 36
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnD531h1gMockCBCNqNKDCJYItX9tI",
+"snapshot": "AAAnEKkPNkh8DNOBTGnA0cCo1TTEp44C",
 "playlist": [
+[
+"2026-12-08T09:17|Distelmeyer, Jochen|Lass uns Liebe sein",
+"spotify:track:1zXowdbol2sMKZWnQmrFYl"
+],
+[
+"2026-12-08T09:13|Grace Ives|Trouble",
+"spotify:track:3IU8gx0FlYarKKA4TOgraH"
+],
+[
+"2026-12-08T09:06|Twin Shadow|Dominoes",
+"spotify:track:5cgK6Kvd1rLMqLbZIwytnh"
+],
 [
 "2026-12-08T08:56|J.Bernardt|Love Is On My Mind",
 "spotify:track:4LuP3veDBkqnyLQvgDQpJb"
@@ -3609,6 +3621,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T09:17|Distelmeyer, Jochen|Lass uns Liebe sein",
+"t": "2026-12-08T09:17:00+01:00",
+"artist": "Distelmeyer, Jochen",
+"title": "Lass uns Liebe sein"
+},
+{
+"id": "2026-12-08T09:13|Grace Ives|Trouble",
+"t": "2026-12-08T09:13:00+01:00",
+"artist": "Grace Ives",
+"title": "Trouble"
+},
+{
+"id": "2026-12-08T09:06|Twin Shadow|Dominoes",
+"t": "2026-12-08T09:06:00+01:00",
+"artist": "Twin Shadow",
+"title": "Dominoes"
+},
 {
 "id": "2026-12-08T08:56|J.Bernardt|Love Is On My Mind",
 "t": "2026-12-08T08:56:00+01:00",
@@ -8924,18 +8954,6 @@
 "t": "2026-12-01T09:23:00+01:00",
 "artist": "Aurora",
 "title": "All My Demons Greeting Me As A Friend"
-},
-{
-"id": "2026-12-01T09:17|Tame Impala|Dracula",
-"t": "2026-12-01T09:17:00+01:00",
-"artist": "Tame Impala",
-"title": "Dracula"
-},
-{
-"id": "2026-12-01T09:14|The Bird And The Bee|Again & again",
-"t": "2026-12-01T09:14:00+01:00",
-"artist": "The Bird And The Bee",
-"title": "Again & again"
 }
 ]
 }
