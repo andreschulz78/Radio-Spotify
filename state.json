@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T08:45:24.812629+01:00",
+"updated": "2026-12-08T08:57:24.812989+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T08:33:24.812231+01:00",
+"synced": "2026-12-08T08:49:24.812734+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,24 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 14
+"2026-12-08": 31
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnBFx52Nef+q02NmErgaDU0KPz3EfM",
+"snapshot": "AAAnDDooOlqAoasnnlDsGC4EGIaYDIye",
 "playlist": [
+[
+"2026-12-08T08:41|Fuffifufzich|Lack Again",
+"spotify:track:0csuheZz5qd87BbKZjJgTe"
+],
+[
+"2026-12-08T08:34|The Raconteurs|Shine The Light On Me",
+"spotify:track:3cbi23uR7cLGHAUDXM04AF"
+],
+[
+"2026-12-08T08:27|Everything But The Girl|Nothing Left To Lose (Radio Edit)",
+"spotify:track:5vOJiVTXCpHmARNkh5fCY7"
+],
 [
 "2026-12-08T08:22|Foo Fighters|Walking After You",
 "spotify:track:7pS2OVdIWviLpz5GOtJLzz"
@@ -52,12 +64,24 @@
 "spotify:track:4fPBB44eDH71YohayI4eKV"
 ],
 [
+"2026-12-08T07:31|EFEU|Diskothek",
+"spotify:track:1VNiHPbmxF9TtqLFAxgVb4"
+],
+[
+"2026-12-08T07:22|The Waitresses|Christmas Wrapping (Album Version)",
+"spotify:track:1OOJJFWkBmmZoedGsy1LRY"
+],
+[
 "2026-12-08T07:15|Peter Doherty & Frédéric Lo|You Can’t Keep It From Me Forever",
 "spotify:track:2l8j0MVvaz0bPvMRp9PTWz"
 ],
 [
 "2026-12-08T07:11|Fionn Regan|Your love is Like Wine (Solstice Mix)",
 "spotify:track:5R3ReFp3QKhrEqA6q3vQ1E"
+],
+[
+"2026-12-08T07:05|Nation of Language|Spare Me The Decision",
+"spotify:track:055hvmkl2KJAg0o3wMJXrF"
 ],
 [
 "2026-12-08T06:56|Paul Kalkbrenner|Sky And Sand",
@@ -72,8 +96,20 @@
 "spotify:track:1C0Lpji3kKe7rZie1LC4bx"
 ],
 [
+"2026-12-08T06:33|Madonna feat. Justin Timberlake|Four Minutes",
+"spotify:track:3BLQrC76YB29r1Z5hNJbti"
+],
+[
+"2026-12-08T06:24|Caribou|Our Love",
+"spotify:track:1YRaT9ueREhjYsugJpbgl2"
+],
+[
 "2026-12-08T06:21|Kaktus Einarsson feat. John Grant|Follow",
 "spotify:track:0bbPqdrMN94XmIlBQS21B3"
+],
+[
+"2026-12-08T06:15|The Housemartins|The People Who Grinned Themselves To Death",
+"spotify:track:22FlWTEMiHy7FxumVcPdck"
 ],
 [
 "2026-12-08T06:11|My Morning Jacket|Time Waited",
@@ -84,8 +120,16 @@
 "spotify:track:4mcH6gFj4qmp6k4QXraCV2"
 ],
 [
+"2026-12-08T05:57|Sam Fender|Will we talk?",
+"spotify:track:65GPm8Zn3n78BCqitmbNL9"
+],
+[
 "2026-12-08T05:52|Austra|Bittersweet",
 "spotify:track:3pCriLGrMVAJ2JB3iISziX"
+],
+[
+"2026-12-08T05:50|The Dead 60s|Ghostfaced Killer",
+"spotify:track:6mGw0kI6UXjzEaPatrD818"
 ],
 [
 "2026-12-08T05:45|Philipp Johann Thimm|Have You Ever (feat. KOKA)",
@@ -94,6 +138,14 @@
 [
 "2026-12-08T05:42|Frances Forever|Space Girl",
 "spotify:track:5JNot6ITMQC5cnDLyVemYh"
+],
+[
+"2026-12-08T05:37|Elmo & Patsy|Grandma Got Run Over By A Reindeer",
+"spotify:track:49iHYFjT5yO6WEw6KerX9o"
+],
+[
+"2026-12-08T05:31|Ezra Furman|Teddy I'm Ready",
+"spotify:track:0zcOxTB85kTxcKOuskMMK1"
 ],
 [
 "2026-12-08T05:23|Brandt Brauer Frick feat. Sophie Hunger|This feeling (Radio Edit)",
@@ -3537,6 +3589,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T08:51|Surfer Blood|Karen",
+"t": "2026-12-08T08:51:00+01:00",
+"artist": "Surfer Blood",
+"title": "Karen"
+},
+{
+"id": "2026-12-08T08:47|Sind|Karlshorst",
+"t": "2026-12-08T08:47:00+01:00",
+"artist": "Sind",
+"title": "Karlshorst"
+},
 {
 "id": "2026-12-08T08:41|Fuffifufzich|Lack Again",
 "t": "2026-12-08T08:41:00+01:00",
@@ -8858,12 +8922,6 @@
 "t": "2026-12-01T08:58:00+01:00",
 "artist": "Linka Moja",
 "title": "Men R Dogs"
-},
-{
-"id": "2026-12-01T08:51|My Morning Jacket|Out In The Open",
-"t": "2026-12-01T08:51:00+01:00",
-"artist": "My Morning Jacket",
-"title": "Out In The Open"
 }
 ]
 }
