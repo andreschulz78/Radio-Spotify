@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T11:45:24.818209+01:00",
+"updated": "2026-12-08T11:57:24.818607+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 62
+"2026-12-08": 64
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3713,6 +3713,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T11:50|A Fine Frenzy|Almost Lover",
+"t": "2026-12-08T11:50:00+01:00",
+"artist": "A Fine Frenzy",
+"title": "Almost Lover"
+},
+{
+"id": "2026-12-08T11:47|Robert Plant|Go Your Way",
+"t": "2026-12-08T11:47:00+01:00",
+"artist": "Robert Plant",
+"title": "Go Your Way"
+},
+{
+"id": "2026-12-08T11:45|Madanii|Dast",
+"t": "2026-12-08T11:45:00+01:00",
+"artist": "Madanii",
+"title": "Dast"
+},
 {
 "id": "2026-12-08T11:40|International Music|Farbiges Licht",
 "t": "2026-12-08T11:40:00+01:00",
@@ -9040,18 +9058,6 @@
 "t": "2026-12-01T12:02:00+01:00",
 "artist": "Overmono feat. Ruthven",
 "title": "Gem Lingo (ovr now)"
-},
-{
-"id": "2026-12-01T11:55|Kate Bush|King Of The Mountain",
-"t": "2026-12-01T11:55:00+01:00",
-"artist": "Kate Bush",
-"title": "King Of The Mountain"
-},
-{
-"id": "2026-12-01T11:49|Eilis Frawley|Taken, Never Erased",
-"t": "2026-12-01T11:49:00+01:00",
-"artist": "Eilis Frawley",
-"title": "Taken, Never Erased"
 }
 ]
 }
