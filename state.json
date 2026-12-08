@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T09:33:24.814082+01:00",
+"updated": "2026-12-08T09:45:24.814437+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T09:21:24.813741+01:00",
+"synced": "2026-12-08T09:37:24.814210+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,20 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 38
+"2026-12-08": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnEKkPNkh8DNOBTGnA0cCo1TTEp44C",
+"snapshot": "AAAnESmfHSAzMx4d3Fy6EPFacD+BToNg",
 "playlist": [
+[
+"2026-12-08T09:33|Stereo Total|Liebe zu dritt",
+"spotify:track:3zOD4xLGEacfjxPfhagpnB"
+],
+[
+"2026-12-08T09:24|Missy Elliott feat. Da Brat|Sock It 2 Me",
+"spotify:track:08bn759cPYICtUPoYx29P0"
+],
 [
 "2026-12-08T09:17|Distelmeyer, Jochen|Lass uns Liebe sein",
 "spotify:track:1zXowdbol2sMKZWnQmrFYl"
@@ -3621,6 +3629,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T09:41|Faithless|I Need Someone (Edit)",
+"t": "2026-12-08T09:41:00+01:00",
+"artist": "Faithless",
+"title": "I Need Someone (Edit)"
+},
+{
+"id": "2026-12-08T09:33|Stereo Total|Liebe zu dritt",
+"t": "2026-12-08T09:33:00+01:00",
+"artist": "Stereo Total",
+"title": "Liebe zu dritt"
+},
 {
 "id": "2026-12-08T09:24|Missy Elliott feat. Da Brat|Sock It 2 Me",
 "t": "2026-12-08T09:24:00+01:00",
@@ -8936,18 +8956,6 @@
 "t": "2026-12-01T09:46:00+01:00",
 "artist": "Westbam & ML feat. The Beloved",
 "title": "Sky Is The Limit"
-},
-{
-"id": "2026-12-01T09:43|Austra|Bittersweet",
-"t": "2026-12-01T09:43:00+01:00",
-"artist": "Austra",
-"title": "Bittersweet"
-},
-{
-"id": "2026-12-01T09:34|Razorlight|Before I Fall To Pieces",
-"t": "2026-12-01T09:34:00+01:00",
-"artist": "Razorlight",
-"title": "Before I Fall To Pieces"
 }
 ]
 }
