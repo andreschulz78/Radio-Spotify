@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T12:57:24.820334+01:00",
+"updated": "2026-12-08T13:09:24.820683+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T12:49:24.820126+01:00",
+"synced": "2026-12-08T13:05:24.820592+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,24 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 76
+"2026-12-08": 81
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnHwiQ2iH1OWbY7jkXlSy5EuvBGuwW",
+"snapshot": "AAAnId3/b0qMEF70Y5yu89TTf0J6gN38",
 "playlist": [
+[
+"2026-12-08T12:52|Kraftwerk|Computer Liebe",
+"spotify:track:5pedJwft0AMPUNkbEkQZbV"
+],
+[
+"2026-12-08T12:48|Rufus Wainwright|The One You Love",
+"spotify:track:0QdSaA288xAm07GNHoB68f"
+],
+[
+"2026-12-08T12:45|Hachiku|Tell Your Friends You Love Them",
+"spotify:track:74oyRCs3YL9LvMiwpy8dXA"
+],
 [
 "2026-12-08T12:41|The Psychedelic Furs|Love My Way",
 "spotify:track:1mqytV5qZcmzG6MgvJCpkQ"
@@ -3472,10 +3484,6 @@
 "spotify:track:2DZ8YYJHI1rmlq9W9snWcH"
 ],
 [
-"2026-12-01T13:05|Phoenix|Lasso",
-"spotify:track:4ImJBBTgtSsJOwEPO2D5pr"
-],
-[
 "2026-12-01T12:56|Beats International|Dub Be Good To Me (Just Be Good To Me)",
 "spotify:track:2egaUALV7H8XFfPI8EZDsr"
 ],
@@ -3765,6 +3773,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T12:52|Kraftwerk|Computer Liebe",
+"t": "2026-12-08T12:52:00+01:00",
+"artist": "Kraftwerk",
+"title": "Computer Liebe"
+},
 {
 "id": "2026-12-08T12:48|Rufus Wainwright|The One You Love",
 "t": "2026-12-08T12:48:00+01:00",
@@ -9092,18 +9106,6 @@
 "t": "2026-12-01T13:25:00+01:00",
 "artist": "The Avalanches feat. Karen O",
 "title": "Blue Shadows"
-},
-{
-"id": "2026-12-01T13:08|Oskar Haag|Sailor and the Sea?",
-"t": "2026-12-01T13:08:00+01:00",
-"artist": "Oskar Haag",
-"title": "Sailor and the Sea?"
-},
-{
-"id": "2026-12-01T13:05|Phoenix|Lasso",
-"t": "2026-12-01T13:05:00+01:00",
-"artist": "Phoenix",
-"title": "Lasso"
 }
 ]
 }
