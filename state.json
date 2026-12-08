@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T09:21:24.813741+01:00",
+"updated": "2026-12-08T09:33:24.814082+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 36
+"2026-12-08": 38
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3621,6 +3621,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-08T09:24|Missy Elliott feat. Da Brat|Sock It 2 Me",
+"t": "2026-12-08T09:24:00+01:00",
+"artist": "Missy Elliott feat. Da Brat",
+"title": "Sock It 2 Me"
+},
 {
 "id": "2026-12-08T09:17|Distelmeyer, Jochen|Lass uns Liebe sein",
 "t": "2026-12-08T09:17:00+01:00",
@@ -8942,18 +8948,6 @@
 "t": "2026-12-01T09:34:00+01:00",
 "artist": "Razorlight",
 "title": "Before I Fall To Pieces"
-},
-{
-"id": "2026-12-01T09:27|Deichkind|Fresh ist vorne",
-"t": "2026-12-01T09:27:00+01:00",
-"artist": "Deichkind",
-"title": "Fresh ist vorne"
-},
-{
-"id": "2026-12-01T09:23|Aurora|All My Demons Greeting Me As A Friend",
-"t": "2026-12-01T09:23:00+01:00",
-"artist": "Aurora",
-"title": "All My Demons Greeting Me As A Friend"
 }
 ]
 }
