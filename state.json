@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-08T20:55:52.524290+01:00",
+"updated": "2026-12-08T21:07:52.524632+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T20:43:52.523940+01:00",
+"synced": "2026-12-08T20:59:52.524397+01:00",
 "pruned": "2026-12-08",
 "calls": {
 "2026-12-01": 141,
@@ -13,12 +13,24 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 109
+"2026-12-08": 130
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnKTtN9u0u8YUuJMW5hGSFYZk1INTJ",
+"snapshot": "AAAnNStGr+Ed+XBeqoCuAk0B4vpbLk4m",
 "playlist": [
+[
+"2026-12-08T20:51|Dina Ögon|Det läcker",
+"spotify:track:6GffMzseDk8LgpRNFW9Hca"
+],
+[
+"2026-12-08T20:46|Nichtseattle|Ich mit Brille",
+"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
+],
+[
+"2026-12-08T20:42|Modeselektor|IWUDLYK",
+"spotify:track:0ETCwiSL7d6N9Wg4jJn5Gz"
+],
 [
 "2026-12-08T20:30|Anderson .Paak & Cordae|A Good Day",
 "spotify:track:4CrnExkcZkg6Aek113hAWl"
@@ -56,12 +68,28 @@
 "spotify:track:4yMAaPNlGMKNRO35hWBLtn"
 ],
 [
+"2026-12-08T18:48|Monty Python|Always Look On The Bright Side Of Life",
+"spotify:track:6eHuj3HhZ4jS9nyNVV03ET"
+],
+[
+"2026-12-08T18:42|The Streets|Blinded By The Lights",
+"spotify:track:6DoenX36UcAKSp6wR9UKxM"
+],
+[
 "2026-12-08T18:35|Bonobo feat. Joy Crookes|Always on Your Side",
 "spotify:track:6jJTpzMquQLVuUkM2vVEIF"
 ],
 [
+"2026-12-08T18:32|Gene|As Good As It Gets",
+"spotify:track:52tVIUFl9WVC9o0GBJILRM"
+],
+[
 "2026-12-08T18:23|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
 "spotify:track:7yoMPzWspldzHkGNhTGEgw"
+],
+[
+"2026-12-08T18:19|BADBADNOTGOOD & Little Dragon|Tried",
+"spotify:track:6N6uS2xx4ryb8zy3aqGpZO"
 ],
 [
 "2026-12-08T18:15|Keinemusik feat. Rampa &ME and Adam Port|Say What (feat. Chuala)",
@@ -70,6 +98,10 @@
 [
 "2026-12-08T18:10|Sam Burton|I'm A Stranger",
 "spotify:track:4hAYraVhSzgMTdvftCcqKo"
+],
+[
+"2026-12-08T18:06|Underworld|I Exhale",
+"spotify:track:3WnWo6h5N9tQi23hh14Yr6"
 ],
 [
 "2026-12-08T17:57|James|Just Like Fred Astaire",
@@ -84,12 +116,20 @@
 "spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
 ],
 [
+"2026-12-08T17:37|Elderbrook & Bob Moses|Inner light",
+"spotify:track:40tPP3K10yMZxwnT65REKj"
+],
+[
 "2026-12-08T17:33|Dino|Call Me",
 "spotify:track:3f8I8HeQfXNwmzuCtyVsS6"
 ],
 [
 "2026-12-08T17:24|The War On Drugs|Who's That",
 "spotify:track:2YPP52aPZiFUxTmbQTUiR6"
+],
+[
+"2026-12-08T17:19|This Mortal Coil|Song To The Siren",
+"spotify:track:26uVYNtKahTAcZMDWiuBnt"
 ],
 [
 "2026-12-08T17:14|Ibeyi|Hurry Hurry",
@@ -100,12 +140,20 @@
 "spotify:track:6g6DnHs3W4U6qMERbKwpDd"
 ],
 [
+"2026-12-08T16:58|Pavement|Gold Soundz",
+"spotify:track:3QVtDnXU5zqGWxWDFBMiDj"
+],
+[
 "2026-12-08T16:51|Hayley Williams|Simmer",
 "spotify:track:6PfRYKXnJAM0Wpvmh4mHId"
 ],
 [
 "2026-12-08T16:48|SOFY|50/50",
 "spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
+],
+[
+"2026-12-08T16:39|Smoke Fairies|We've Seen Birds",
+"spotify:track:0LvG0gnI1TGz63UQ89Am2v"
 ],
 [
 "2026-12-08T16:34|Beck|Up All Night",
@@ -116,6 +164,10 @@
 "spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
 ],
 [
+"2026-12-08T16:22|Norah Jones|Flipside",
+"spotify:track:5Ps9XMq4PDMDCNnp4JfYiI"
+],
+[
 "2026-12-08T16:18|Billy Nomates|The Test",
 "spotify:track:5MCtwpg6FCHEM8gFb0erM1"
 ],
@@ -124,8 +176,16 @@
 "spotify:track:36nAARGAPFW5omo7C9euJ9"
 ],
 [
+"2026-12-08T16:05|Lenny Kravitz|It Ain't Over 'til It's Over",
+"spotify:track:6VnpKLtfNH4Dk09YSGPSyR"
+],
+[
 "2026-12-08T15:58|Linka Moja|Men R Dogs",
 "spotify:track:7AgfOLYDB7GrgIWg60PBw7"
+],
+[
+"2026-12-08T15:52|Family Of The Year|Hero",
+"spotify:track:19xhBi0lstzdMrCRGx4SQb"
 ],
 [
 "2026-12-08T15:45|Jamie T|Tallahassee",
