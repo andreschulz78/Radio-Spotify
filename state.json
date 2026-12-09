@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T10:41:12.359282+01:00",
+"updated": "2026-12-09T10:53:12.359665+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T10:29:12.358868+01:00",
+"synced": "2026-12-09T10:45:12.359433+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,24 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 54
+"2026-12-09": 56
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnVoNkpCea0ZB9+C5Dqfryo06+KQfo",
+"snapshot": "AAAnWFV5VllumcJ1v1L8Y/+IT9aJYXiR",
 "playlist": [
+[
+"2026-12-09T10:41|Big Red Machine feat. Fleet Foxes & Anaïs Mitchell|Phoenix",
+"spotify:track:4Vs2i8GdP5s7vd8vfSRcDk"
+],
+[
+"2026-12-09T10:37|Ibibio Sound Machine|Love",
+"spotify:track:0JGa4KrhqriWUuPcni3I8D"
+],
+[
+"2026-12-09T10:25|J.Bernardt|Love Is On My Mind",
+"spotify:track:4LuP3veDBkqnyLQvgDQpJb"
+],
 [
 "2026-12-09T10:21|Automatic|Shadowplay",
 "spotify:track:0pT1m2UpNBliUb6W7S7YzA"
@@ -3484,10 +3496,6 @@
 "spotify:track:5jcOqevntlFikknib1ioyc"
 ],
 [
-"2026-12-02T10:45|Yazmin Lacey feat. TYSON|Water",
-"spotify:track:0iPRaGu0MkIfLHRjFfWedg"
-],
-[
 "2026-12-02T10:34|The Drums feat. Mareux|It Didn't Matter",
 "spotify:track:10kxTiNUTo4nlEbH1EzoX1"
 ],
@@ -3665,6 +3673,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T10:41|Big Red Machine feat. Fleet Foxes & Anaïs Mitchell|Phoenix",
+"t": "2026-12-09T10:41:00+01:00",
+"artist": "Big Red Machine feat. Fleet Foxes & Anaïs Mitchell",
+"title": "Phoenix"
+},
 {
 "id": "2026-12-09T10:37|Ibibio Sound Machine|Love",
 "t": "2026-12-09T10:37:00+01:00",
@@ -9028,18 +9042,6 @@
 "t": "2026-12-02T10:55:00+01:00",
 "artist": "The Knife",
 "title": "Heartbeats (Original Mix)"
-},
-{
-"id": "2026-12-02T10:48|Jean-Michel Jarre|Oxygene 4",
-"t": "2026-12-02T10:48:00+01:00",
-"artist": "Jean-Michel Jarre",
-"title": "Oxygene 4"
-},
-{
-"id": "2026-12-02T10:45|Yazmin Lacey feat. TYSON|Water",
-"t": "2026-12-02T10:45:00+01:00",
-"artist": "Yazmin Lacey feat. TYSON",
-"title": "Water"
 }
 ]
 }
