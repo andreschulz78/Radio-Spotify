@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T10:05:12.358126+01:00",
+"updated": "2026-12-09T10:17:12.358519+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T09:57:12.357920+01:00",
+"synced": "2026-12-09T10:13:12.358367+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,20 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 48
+"2026-12-09": 50
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnVLzc5y56isf5lv2CyY2IjiY5rtnM",
+"snapshot": "AAAnVeJMVQnSeRwzpc4ktvDIi5azJX3V",
 "playlist": [
+[
+"2026-12-09T10:05|Die Ärzte|Schrei nach Liebe",
+"spotify:track:4P4PHxZQ1FcwQKKnfEPsAZ"
+],
+[
+"2026-12-09T09:57|Benny Sings & Clara Hill|On Christmas Morning",
+"spotify:track:4KzkJmb9z1YUYrCTQPoDTY"
+],
 [
 "2026-12-09T09:49|DÖF|Codo (... düse im Sauseschritt)",
 "spotify:track:21mfojxP3w6vEHC2TLLLk5"
@@ -3645,6 +3653,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T10:10|Fontaines D.C.|Bug",
+"t": "2026-12-09T10:10:00+01:00",
+"artist": "Fontaines D.C.",
+"title": "Bug"
+},
+{
+"id": "2026-12-09T10:05|Die Ärzte|Schrei nach Liebe",
+"t": "2026-12-09T10:05:00+01:00",
+"artist": "Die Ärzte",
+"title": "Schrei nach Liebe"
+},
 {
 "id": "2026-12-09T09:57|Benny Sings & Clara Hill|On Christmas Morning",
 "t": "2026-12-09T09:57:00+01:00",
@@ -9008,12 +9028,6 @@
 "t": "2026-12-02T10:18:00+01:00",
 "artist": "Arcade Fire",
 "title": "Empty room"
-},
-{
-"id": "2026-12-02T10:09|Alewya|Cairo FM",
-"t": "2026-12-02T10:09:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
 }
 ]
 }
