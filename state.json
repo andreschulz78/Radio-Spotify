@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T10:53:12.359665+01:00",
+"updated": "2026-12-09T11:05:12.359960+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T10:45:12.359433+01:00",
+"synced": "2026-12-09T11:01:12.359852+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,20 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 56
+"2026-12-09": 59
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnWFV5VllumcJ1v1L8Y/+IT9aJYXiR",
+"snapshot": "AAAnWbgbDryNdDfzuHJx2wzBRu+iObE5",
 "playlist": [
+[
+"2026-12-09T10:56|Baxter Dury|Mr W4",
+"spotify:track:4lMutNwoqKN9Nu3OH4YoN5"
+],
+[
+"2026-12-09T10:51|Element Of Crime|Unscharf mit Katze",
+"spotify:track:1O8m8n95IRtYnAcoOsi2iC"
+],
 [
 "2026-12-09T10:41|Big Red Machine feat. Fleet Foxes & Anaïs Mitchell|Phoenix",
 "spotify:track:4Vs2i8GdP5s7vd8vfSRcDk"
@@ -3673,6 +3681,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T10:56|Baxter Dury|Mr W4",
+"t": "2026-12-09T10:56:00+01:00",
+"artist": "Baxter Dury",
+"title": "Mr W4"
+},
+{
+"id": "2026-12-09T10:51|Element Of Crime|Unscharf mit Katze",
+"t": "2026-12-09T10:51:00+01:00",
+"artist": "Element Of Crime",
+"title": "Unscharf mit Katze"
+},
 {
 "id": "2026-12-09T10:41|Big Red Machine feat. Fleet Foxes & Anaïs Mitchell|Phoenix",
 "t": "2026-12-09T10:41:00+01:00",
@@ -9030,18 +9050,6 @@
 "t": "2026-12-02T11:09:00+01:00",
 "artist": "Genesis Owusu",
 "title": "Human Again"
-},
-{
-"id": "2026-12-02T11:05|Olivia Dean|Nice To Each Other (Radio Edit)",
-"t": "2026-12-02T11:05:00+01:00",
-"artist": "Olivia Dean",
-"title": "Nice To Each Other (Radio Edit)"
-},
-{
-"id": "2026-12-02T10:55|The Knife|Heartbeats (Original Mix)",
-"t": "2026-12-02T10:55:00+01:00",
-"artist": "The Knife",
-"title": "Heartbeats (Original Mix)"
 }
 ]
 }
