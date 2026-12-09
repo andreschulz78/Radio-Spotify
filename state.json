@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T10:29:12.358868+01:00",
+"updated": "2026-12-09T10:41:12.359282+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 52
+"2026-12-09": 54
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3665,6 +3665,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T10:37|Ibibio Sound Machine|Love",
+"t": "2026-12-09T10:37:00+01:00",
+"artist": "Ibibio Sound Machine",
+"title": "Love"
+},
+{
+"id": "2026-12-09T10:31|The Smiths|How Soon Is Now",
+"t": "2026-12-09T10:31:00+01:00",
+"artist": "The Smiths",
+"title": "How Soon Is Now"
+},
+{
+"id": "2026-12-09T10:25|J.Bernardt|Love Is On My Mind",
+"t": "2026-12-09T10:25:00+01:00",
+"artist": "J.Bernardt",
+"title": "Love Is On My Mind"
+},
 {
 "id": "2026-12-09T10:21|Automatic|Shadowplay",
 "t": "2026-12-09T10:21:00+01:00",
@@ -9022,18 +9040,6 @@
 "t": "2026-12-02T10:45:00+01:00",
 "artist": "Yazmin Lacey feat. TYSON",
 "title": "Water"
-},
-{
-"id": "2026-12-02T10:34|The Drums feat. Mareux|It Didn't Matter",
-"t": "2026-12-02T10:34:00+01:00",
-"artist": "The Drums feat. Mareux",
-"title": "It Didn't Matter"
-},
-{
-"id": "2026-12-02T10:31|Sana Sana Musica|Hay Que Volver",
-"t": "2026-12-02T10:31:00+01:00",
-"artist": "Sana Sana Musica",
-"title": "Hay Que Volver"
 }
 ]
 }
