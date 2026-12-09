@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T08:17:12.354591+01:00",
+"updated": "2026-12-09T08:29:12.355018+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T08:05:12.354220+01:00",
+"synced": "2026-12-09T08:21:12.354802+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,24 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 30
+"2026-12-09": 31
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnTQ3IbmlLJ9fDhrGtnAcR9B/dIwnT",
+"snapshot": "AAAnTtt5SDExck3fVrdUBImHl0trQUos",
 "playlist": [
+[
+"2026-12-09T08:16|The War On Drugs|Under The Pressure",
+"spotify:track:5j58jhAFzAy0keSuQYsQBn"
+],
+[
+"2026-12-09T08:12|Natalie Jane Hill|Never Left Me",
+"spotify:track:5mYV6uf5S0ChjFoLJWUJHI"
+],
+[
+"2026-12-09T08:04|Alewya|Cairo FM",
+"spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
 [
 "2026-12-09T07:47|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
 "spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
@@ -3581,6 +3593,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T08:16|The War On Drugs|Under The Pressure",
+"t": "2026-12-09T08:16:00+01:00",
+"artist": "The War On Drugs",
+"title": "Under The Pressure"
+},
 {
 "id": "2026-12-09T08:12|Natalie Jane Hill|Never Left Me",
 "t": "2026-12-09T08:12:00+01:00",
@@ -8944,12 +8962,6 @@
 "t": "2026-12-02T08:34:00+01:00",
 "artist": "The Avalanches feat. Karen O",
 "title": "Blue Shadows"
-},
-{
-"id": "2026-12-02T08:24|Black Marble|Jim Carol New Year",
-"t": "2026-12-02T08:24:00+01:00",
-"artist": "Black Marble",
-"title": "Jim Carol New Year"
 }
 ]
 }
