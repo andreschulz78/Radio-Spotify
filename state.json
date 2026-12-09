@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T07:29:12.353228+01:00",
+"updated": "2026-12-09T07:41:12.353542+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T07:17:12.352886+01:00",
+"synced": "2026-12-09T07:33:12.353344+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,20 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 23
+"2026-12-09": 25
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnSlsNHeyhoIou1aKhdWn6A1Qvbp6b",
+"snapshot": "AAAnS2PNE1YiP7RktAU/cDNjy2o3WRQU",
 "playlist": [
+[
+"2026-12-09T07:24|Sivert Høyem|Sleepwalking Man",
+"spotify:track:0wn4T3IxuOj3rKgbDzSEac"
+],
+[
+"2026-12-09T07:16|Babybird|You're Gorgeous",
+"spotify:track:4rPoJUEsbj9f1ExAjORKLR"
+],
 [
 "2026-12-09T07:11|Tikhet|Burndowner",
 "spotify:track:76iRkapw7dHIlJhSoy7PCv"
@@ -3557,6 +3565,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T07:33|Jona Lewie|Stop The Cavalry",
+"t": "2026-12-09T07:33:00+01:00",
+"artist": "Jona Lewie",
+"title": "Stop The Cavalry"
+},
+{
+"id": "2026-12-09T07:24|Sivert Høyem|Sleepwalking Man",
+"t": "2026-12-09T07:24:00+01:00",
+"artist": "Sivert Høyem",
+"title": "Sleepwalking Man"
+},
 {
 "id": "2026-12-09T07:16|Babybird|You're Gorgeous",
 "t": "2026-12-09T07:16:00+01:00",
@@ -8914,12 +8934,6 @@
 "t": "2026-12-02T07:42:00+01:00",
 "artist": "I Am Not A Band",
 "title": "Woody"
-},
-{
-"id": "2026-12-02T07:34|Angie McMahon|Slow Mover",
-"t": "2026-12-02T07:34:00+01:00",
-"artist": "Angie McMahon",
-"title": "Slow Mover"
 }
 ]
 }
