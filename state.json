@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-09T02:19:52.533565+01:00",
+"updated": "2026-12-09T05:41:12.349970+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-08T21:15:52.524881+01:00",
-"pruned": "2026-12-08",
+"synced": "2026-12-09T05:41:12.349970+01:00",
+"pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
 "2026-12-03": 140,
@@ -12,12 +12,41 @@
 "2026-12-05": 77,
 "2026-12-06": 106,
 "2026-12-07": 135,
-"2026-12-08": 138
+"2026-12-08": 138,
+"2026-12-09": 11
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnOqAzcO/nB6e16ARtMKjJTTlxWtC2",
+"snapshot": "AAAnQ/feIgwhMl1hfe+CUIKlr7dXFmob",
 "playlist": [
+[
+"2026-12-09T05:35|The Champs|Tequila",
+"spotify:track:26SIoj7ZPRTAPgQte0r32o"
+],
+[
+"2026-12-09T05:30|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
+],
+[
+"2026-12-09T05:24|Johnny Cash|If You Could Read My Mind",
+"spotify:track:0xTggtP2weZNXgY7s0dh2b"
+],
+[
+"2026-12-09T05:17|Hubbabubbaklubb|Mopedbart",
+"spotify:track:7xHxDE898j1kfvcWlRfQy5"
+],
+[
+"2026-12-09T05:10|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
+"spotify:track:6QTVocXJIT6QomBx2QuBBm"
+],
+[
+"2026-12-09T05:07|Phillip Boa And The Voodooclub|Fine Art In Silver",
+"spotify:track:7DPedGpgrMcexyd73hQlpN"
+],
+[
+"2026-12-09T05:03|Billy Nomates|Saboteur Forcefield",
+"spotify:track:0ukh87ug2zuyeFpUfzrP4Z"
+],
 [
 "2026-12-08T20:51|Dina Ögon|Det läcker",
 "spotify:track:6GffMzseDk8LgpRNFW9Hca"
@@ -3465,597 +3494,51 @@
 [
 "2026-12-02T05:44|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
 "spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
-],
-[
-"2026-12-02T05:39|All Them Witches|Elk.Blood.Heart (Edit)",
-"spotify:track:5PMpxJQfyrMPTfdEmyohky"
-],
-[
-"2026-12-02T05:33|Unknown Mortal Orchestra|Multi-Love",
-"spotify:track:1DbdyKFHjWRkmIRDru01vC"
-],
-[
-"2026-12-02T05:27|Sinkane|So It Goes (Radio Edit)",
-"spotify:track:54i5LZ6OJK5Qerml1Isb6o"
-],
-[
-"2026-12-02T05:24|Django Django feat. Self Esteem|Complete Me (Radio edit)",
-"spotify:track:4PLpEoutbbBKXQX4Ymkgvq"
-],
-[
-"2026-12-02T05:17|Massive Attack feat. Hope Sandoval|Paradise Circus",
-"spotify:track:2BndJYJQ17UcEeUFJP5JmY"
-],
-[
-"2026-12-02T05:12|Get Well Soon|Siri, What Ruined The West ?",
-"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
-],
-[
-"2026-12-02T05:07|Alicia Keys|Girlfriend",
-"spotify:track:40ZMTM45lMMhm1vBf7YMFK"
-],
-[
-"2026-12-02T05:03|Bombay Bicycle Club|I Can Hardly Speak",
-"spotify:track:6EX2dd9xt2fR9XcKwfN1Ld"
-],
-[
-"2026-12-01T20:53|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
-"spotify:track:63hixy83eOlSRb4JFnmnpg"
-],
-[
-"2026-12-01T20:41|Bootsy Collins & MC Lyte|I'm leavin' U (Gotta Go, Gotta Go)",
-"spotify:track:2PGVqY8eTk3iS20h6WiSlg"
-],
-[
-"2026-12-01T20:28|Ibeyi|Hurry Hurry",
-"spotify:track:4BGA7VW330Eu1kaFNi98cG"
-],
-[
-"2026-12-01T20:22|Killing Joke|Love Like Blood",
-"spotify:track:0SEfEDcVisRq8z4gU6r86b"
-],
-[
-"2026-12-01T20:20|Peki Momés|Ahşap Kutu",
-"spotify:track:0ldb6REGn8guDjkpA21tJx"
-],
-[
-"2026-12-01T20:05|The War On Drugs|Red Eyes",
-"spotify:track:3ZATMtNpzBKCLwE07hwgPc"
-],
-[
-"2026-12-01T19:56|Cassia|lovedrunk",
-"spotify:track:73HM4oXqEBDbeKn8GexF3c"
-],
-[
-"2026-12-01T19:54|Akryl|Porzellan",
-"spotify:track:7JaQ5mKkqxCH6TCzNPUQqU"
-],
-[
-"2026-12-01T19:31|Roisín Murphy|Murphy's Law",
-"spotify:track:4vPHYmIczB9quxzX6JxO5Q"
-],
-[
-"2026-12-01T19:27|Σtella|Belinda",
-"spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
-],
-[
-"2026-12-01T19:07|Keshavara|Oracular",
-"spotify:track:41sGSIiPi1QAYaL6nUWSDg"
-],
-[
-"2026-12-01T18:56|Wings|Jet",
-"spotify:track:4D40ZlFAWsvX7lua1Kablh"
-],
-[
-"2026-12-01T18:52|Elvis Costello|Welcome To The Working Week",
-"spotify:track:39rkLB2TEENIvhwAlRC5ae"
-],
-[
-"2026-12-01T18:49|Bonaparte|KiOSKO",
-"spotify:track:5seYGZRYuD3oPMxryJdvOk"
-],
-[
-"2026-12-01T18:46|Sana Sana Musica|Hay Que Volver",
-"spotify:track:28mufThIo9s1UELlx8Todx"
-],
-[
-"2026-12-01T18:43|Get Well Soon|One For The Workout (Radio Edit)",
-"spotify:track:75hl31r8NOhWe5CKsiEsce"
-],
-[
-"2026-12-01T18:33|Sam Fender feat. Olivia Dean|Rein Me In (Edit)",
-"spotify:track:7MZHqgTVTnN6xZGYAcEEAf"
-],
-[
-"2026-12-01T18:25|Agnes Obel|Laymelli (Edit)",
-"spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
-],
-[
-"2026-12-01T18:16|Ciara Lea|Feel It",
-"spotify:track:2pgT2k8GEnq6ITpy3lVJmi"
-],
-[
-"2026-12-01T18:05|Danger Mouse & Black Thought feat. Joey Bada$$, Russ & Dylan Cartlidge|Because",
-"spotify:track:3q3gOKM3jh26W5SKQUfDOh"
-],
-[
-"2026-12-01T17:56|Joan As Police Woman|The Magic",
-"spotify:track:5eWIgETGyudBE7BVNXXTRa"
-],
-[
-"2026-12-01T17:49|Tennis|Weight Of Desire",
-"spotify:track:40I3BSuc2L7HxRGwL5bB9S"
-],
-[
-"2026-12-01T17:46|SOFY|50/50",
-"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
-],
-[
-"2026-12-01T17:38|Future Islands|Ran",
-"spotify:track:7BTaDw9yXTknLItNtuZFgF"
-],
-[
-"2026-12-01T17:34|The Psychedelic Furs|Pretty In Pink",
-"spotify:track:3C7TTVCeSOSkNtuu01WrVi"
-],
-[
-"2026-12-01T17:23|Pom Poko|Champion",
-"spotify:track:2JCjiw3EWAiR3VCs4QrILe"
-],
-[
-"2026-12-01T17:14|Yard Act|Janey Said (Edit)",
-"spotify:track:0mV0B0SbcF6CMSdDyDNYpR"
-],
-[
-"2026-12-01T17:10|Bonobo|Expander (Radio Edit)",
-"spotify:track:046ebSoM0LeJEIlXTujdDB"
-],
-[
-"2026-12-01T17:06|Fad Gadget|Collapsing New People (Westbam Remix)",
-"spotify:track:1Gl6hl9aROxra536kT0Zz3"
-],
-[
-"2026-12-01T16:56|Anna F.|DNA",
-"spotify:track:2Pqxhhhl6R5PTTS7bhAjKG"
-],
-[
-"2026-12-01T16:50|Beck|Everybody's Gotta Learn Sometimes",
-"spotify:track:4oYfMQ6NDGHq0GcbICqsDw"
-],
-[
-"2026-12-01T16:46|Lola Young|Big Brown Eyes",
-"spotify:track:2eQotZtrNHzi38qge7CGXE"
-],
-[
-"2026-12-01T16:37|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"spotify:track:6QTVocXJIT6QomBx2QuBBm"
-],
-[
-"2026-12-01T16:35|Fleet Foxes|White Winter Hymnal",
-"spotify:track:1FrautEtRpRhBHaHgkFn6S"
-],
-[
-"2026-12-01T16:26|Grim104|Monstera",
-"spotify:track:3rSiXUS27EJxisY62sEqmJ"
-],
-[
-"2026-12-01T16:22|Rufus and Chaka Khan|Ain't Nobody",
-"spotify:track:00VBH1Dkc33mRGIFognJe6"
-],
-[
-"2026-12-01T16:19|Doja Cat|Paint The Town Red",
-"spotify:track:1Qdy3F7WUDXgdHvt3k0Xx7"
-],
-[
-"2026-12-01T16:10|Natalie Bergmann|White Oak (Kosta G. Remix)",
-"spotify:track:18PftHVAUSO5vTwdeRa7Lv"
-],
-[
-"2026-12-01T16:07|Calvin Harris feat. Pharrell Williams & Katy Perry|Feels",
-"spotify:track:6BaCraQ9xeLYg4Sb9TBT2X"
-],
-[
-"2026-12-01T15:57|Still Corners|A Kiss Before Dying",
-"spotify:track:1WSXieHimlAi2I3hG52aNP"
-],
-[
-"2026-12-01T15:52|Pet Shop Boys|Always On My Mind",
-"spotify:track:4Kr88522J5rlVaO9ZgCXGL"
-],
-[
-"2026-12-01T15:44|Andrew Collberg|Hi Hopes (Edit)",
-"spotify:track:1kjdZI17F6ONf5iluLS0in"
-],
-[
-"2026-12-01T15:31|Benjamin Gibbard & Tom Howe|Frightening Fishes",
-"spotify:track:51RsJySU0hYlm2AGDsnmWZ"
-],
-[
-"2026-12-01T15:24|Mittekill|Der Gönner",
-"spotify:track:4hs9EAQ8t9Ch4WrlnMG8ac"
-],
-[
-"2026-12-01T15:21|Barbarossa|Hide",
-"spotify:track:1aK0JgLdxk3WVZjOFY3yVL"
-],
-[
-"2026-12-01T15:18|Carla Bruni|Quelque chose",
-"spotify:track:45UVzUVdOmTXVkkaGp0eeG"
-],
-[
-"2026-12-01T15:09|Hot Chip feat. Beth Ditto|Me In Your Head (Radio Edit)",
-"spotify:track:7vQXPJFTVl9co8Fxqeb4yq"
-],
-[
-"2026-12-01T15:06|The Libertines|What Became Of The Likely Lads",
-"spotify:track:66LhZ5MlfjbARjdzMsH67M"
-],
-[
-"2026-12-01T14:55|Ela Minus|Broken",
-"spotify:track:3n4FkCfKlscDqYPMcTBdXm"
-],
-[
-"2026-12-01T14:48|Westbam Feat. Bernard Sumner|She Wants",
-"spotify:track:2bQGkC5o5tLsRvvzp9XYWA"
-],
-[
-"2026-12-01T14:42|Nichtseattle|Ich mit Brille",
-"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
-],
-[
-"2026-12-01T14:39|Genesis Owusu|Get Inspired",
-"spotify:track:4Og0uXMYqouN7xOQ7u8jiW"
-],
-[
-"2026-12-01T14:34|Ben Kweller|Falling",
-"spotify:track:4d3S0So0LosFUB0eadO3LY"
-],
-[
-"2026-12-01T14:31|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
-],
-[
-"2026-12-01T14:25|Banks & Steelz feat. Florence Welch|Wild Season",
-"spotify:track:78t31YeF2hp8grJskZUMQd"
-],
-[
-"2026-12-01T14:22|Jordan Rakei|Enemies",
-"spotify:track:0X9GwAax0c0HPe3iIoDVW6"
-],
-[
-"2026-12-01T14:19|Reyna Tropical|Conexión Ancestral",
-"spotify:track:66NoT1tpX8AzNQai4iUlVt"
-],
-[
-"2026-12-01T14:15|Queens Of The Stone Age|The Lost Art Of Keeping A Secret",
-"spotify:track:1RwDsaft1szD0FO3DVEtaT"
-],
-[
-"2026-12-01T14:05|José González|El Invento (Sofia Kourtesis Remix)",
-"spotify:track:0vPAplC4nNHPeRl5TcRL47"
-],
-[
-"2026-12-01T13:56|Ayele|Fractured (Radio Edit)",
-"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
-],
-[
-"2026-12-01T13:50|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
-"spotify:track:1BwI5snBaiYwICFPRYz12V"
-],
-[
-"2026-12-01T13:46|Twin Peaks|Dance Through It",
-"spotify:track:67h9LKpx4DPy0YYiR0O08n"
-],
-[
-"2026-12-01T13:42|Radiohead|No Surprises",
-"spotify:track:10nyNJ6zNy2YVYLrcwLccB"
-],
-[
-"2026-12-01T13:34|Mac DeMarco|The Way You 'd Love Her",
-"spotify:track:5LvnM6SBP1RUJEr9q3CJNn"
-],
-[
-"2026-12-01T13:30|The Big Moon|Barcelona (Edit)",
-"spotify:track:6V8IY1khSjXlgvG6mbIyXQ"
-],
-[
-"2026-12-01T13:25|The Avalanches feat. Karen O|Blue Shadows",
-"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
-],
-[
-"2026-12-01T13:08|Oskar Haag|Sailor and the Sea?",
-"spotify:track:2DZ8YYJHI1rmlq9W9snWcH"
-],
-[
-"2026-12-01T12:56|Beats International|Dub Be Good To Me (Just Be Good To Me)",
-"spotify:track:2egaUALV7H8XFfPI8EZDsr"
-],
-[
-"2026-12-01T12:46|Frank Spilker Gruppe|Es sieht gut aus",
-"spotify:track:0Xj5Z0jBgivfvbQyMl5HjM"
-],
-[
-"2026-12-01T12:44|Anderson .Paak & Cordae|A Good Day",
-"spotify:track:4CrnExkcZkg6Aek113hAWl"
-],
-[
-"2026-12-01T12:41|Arlo Parks|Too Good",
-"spotify:track:1HHIv96gVeVkoOBzQeH9d8"
-],
-[
-"2026-12-01T12:37|Gorillaz feat. De La Soul|Feel Good Inc.",
-"spotify:track:0d28khcov6AiegSCpG5TuT"
-],
-[
-"2026-12-01T12:29|The Beach Boys|Good Vibrations",
-"spotify:track:5t9KYe0Fhd5cW6UYT4qP8f"
-],
-[
-"2026-12-01T12:25|GusGus feat. VÖK|Higher",
-"spotify:track:4wRbwdXdHYs1qHSi9Un1pz"
-],
-[
-"2026-12-01T12:21|Joy Division|Transmission",
-"spotify:track:1Bq65xKgu0kjSUMUlfWyPl"
-],
-[
-"2026-12-01T12:19|Stereo Total|Die Frau in der Musik",
-"spotify:track:4GUImJYWLqz2XpYDRq503y"
-],
-[
-"2026-12-01T12:10|Sam Burton|I'm A Stranger",
-"spotify:track:4hAYraVhSzgMTdvftCcqKo"
-],
-[
-"2026-12-01T12:06|Alt-J|Breezeblocks",
-"spotify:track:5cztEUNyEVLr352T49bAyy"
-],
-[
-"2026-12-01T12:02|Overmono feat. Ruthven|Gem Lingo (ovr now)",
-"spotify:track:6dSqM0tWJPlchpmGrEwC1c"
-],
-[
-"2026-12-01T11:55|Kate Bush|King Of The Mountain",
-"spotify:track:09sbuqGCIGS6WdN6lzRNMg"
-],
-[
-"2026-12-01T11:49|Eilis Frawley|Taken, Never Erased",
-"spotify:track:5a3IV4xiA81Ucn98CHtJzb"
-],
-[
-"2026-12-01T11:34|Fontaines D.C.|Marianne",
-"spotify:track:69rHKcrQpYGfToPThOV1UB"
-],
-[
-"2026-12-01T11:31|Grace Ives|Lullaby",
-"spotify:track:1fTvkU6kdBi5PIvljWboKt"
-],
-[
-"2026-12-01T11:26|Hannah Jadagu|Curse",
-"spotify:track:7pQId23MVVM18bOPZ7v9qH"
-],
-[
-"2026-12-01T11:18|Kelela|the bridge (feat. PinkPantheress)",
-"spotify:track:4Og22Djtd18AVqNgijpLsX"
-],
-[
-"2026-12-01T11:09|Tyler Ballgame|For The First Time, Again",
-"spotify:track:3U6hRsB4wRDjsg2pEsJWhA"
-],
-[
-"2026-12-01T11:05|Nilüfer Yanya|Just A Western (Boy Harsher Remix)",
-"spotify:track:69GRL4Pmz6yxw3CUkaeP2A"
-],
-[
-"2026-12-01T10:56|Jonathan Bree|You're So Cool",
-"spotify:track:4LH6HkYPI5c5VxIcf0pUyv"
-],
-[
-"2026-12-01T10:49|Elbow|Open Arms",
-"spotify:track:3TYBV4u7ozeKBJju6UGGvq"
-],
-[
-"2026-12-01T10:45|Tom Waits|Temptation",
-"spotify:track:4HQC28jBkBbPz7rggcPMW8"
-],
-[
-"2026-12-01T10:34|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
-"spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
-],
-[
-"2026-12-01T10:30|Jamie T|Tallahassee",
-"spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
-],
-[
-"2026-12-01T10:24|Bat For Lashes|Kids In The Dark",
-"spotify:track:0z6iaUiuQqeCMHZtQ0ET66"
-],
-[
-"2026-12-01T10:21|Super Furry Animals|Juxtapozed With U",
-"spotify:track:250GQ4cfWW4Vq23MFSqxoH"
-],
-[
-"2026-12-01T10:05|Get Well Soon|Siri, What Ruined The West ?",
-"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
-],
-[
-"2026-12-01T09:57|Father John Misty|Mr. Tillman",
-"spotify:track:6wOk4I34MXPyqEfzoQZBNL"
-],
-[
-"2026-12-01T09:49|Queen feat. David Bowie|Under Pressure",
-"spotify:track:07o8jGcCmt8wUlYtvPefZs"
-],
-[
-"2026-12-01T09:46|Westbam & ML feat. The Beloved|Sky Is The Limit",
-"spotify:track:75NhbnULYj5KiqaoihGkm7"
-],
-[
-"2026-12-01T09:43|Austra|Bittersweet",
-"spotify:track:3pCriLGrMVAJ2JB3iISziX"
-],
-[
-"2026-12-01T09:34|Razorlight|Before I Fall To Pieces",
-"spotify:track:0Mz07VC8F7BD8lQoyDW0Ng"
-],
-[
-"2026-12-01T09:23|Aurora|All My Demons Greeting Me As A Friend",
-"spotify:track:5O1tikYb6HKrP5cxSQv0iV"
-],
-[
-"2026-12-01T09:17|Tame Impala|Dracula",
-"spotify:track:709ZIqPHyFOpx2QdjmeWAM"
-],
-[
-"2026-12-01T09:14|The Bird And The Bee|Again & again",
-"spotify:track:4UgRNSqERZ5ibpS8bY7L0B"
-],
-[
-"2026-12-01T09:06|Travis|Gaslight",
-"spotify:track:6i5RonwR52WwcSmVcyzhsy"
-],
-[
-"2026-12-01T08:58|Linka Moja|Men R Dogs",
-"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
-],
-[
-"2026-12-01T08:51|My Morning Jacket|Out In The Open",
-"spotify:track:2B4i9XxjtH8drx0CtJBFbS"
-],
-[
-"2026-12-01T08:45|Klee|Für Alle, die",
-"spotify:track:18EALdmGjJFvaPCmmVyOlT"
-],
-[
-"2026-12-01T08:35|Jamie xx|Dream Night",
-"spotify:track:2DewmibGFWxakcxvVyf2Tv"
-],
-[
-"2026-12-01T08:28|Sofi O|Breezin 4ever",
-"spotify:track:317uzShQHVqZ3aEseBTolK"
-],
-[
-"2026-12-01T08:24|Elvis Presley|Burning Love",
-"spotify:track:7zMUCLm1TN9o9JlLISztxO"
-],
-[
-"2026-12-01T08:21|Gudrun Gut|Garten (Edit)",
-"spotify:track:086jehGlNuvDfwtBS0VkEV"
-],
-[
-"2026-12-01T08:14|The Shins|Australia",
-"spotify:track:47TQjzeG4KI0XWWb0wkbri"
-],
-[
-"2026-12-01T08:07|Mark Ronson X RAYE|Suzanne (Radio Edit)",
-"spotify:track:3EL4YcUAmGkfTKXhS49Y3w"
-],
-[
-"2026-12-01T07:57|The Black Keys|This Is Nowhere",
-"spotify:track:7aQx06Jx3iA9pRdixCUADJ"
-],
-[
-"2026-12-01T07:52|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
-"spotify:track:5M8eNQ6wLYPT9D60hbcxVU"
-],
-[
-"2026-12-01T07:43|The Cranberries|When You're Gone",
-"spotify:track:2YhWMvoePeRIGG5m0yWQkZ"
-],
-[
-"2026-12-01T07:36|Vampire Weekend|A-Punk",
-"spotify:track:2DrGEaqoruCSn0FffWCf5O"
-],
-[
-"2026-12-01T07:28|Django Django|Cameos",
-"spotify:track:6q1og9CkTnFTTYqOSN9ed3"
-],
-[
-"2026-12-01T07:22|Jonathan Jeremiah|The Stars Are Out",
-"spotify:track:2WzUjUpe0a1So75rgTtIL2"
-],
-[
-"2026-12-01T07:17|Cake|I Will Survive",
-"spotify:track:4THrHKyBL0yaDDw9yg37Zk"
-],
-[
-"2026-12-01T07:13|Ibibio Sound Machine|Love",
-"spotify:track:0JGa4KrhqriWUuPcni3I8D"
-],
-[
-"2026-12-01T07:06|Pamela.|Better than Before",
-"spotify:track:30ewsn0jSF9Jme7Altrz9X"
-],
-[
-"2026-12-01T06:58|Seeed|Ticket",
-"spotify:track:4LpSundAJ1F7G1VFipCl42"
-],
-[
-"2026-12-01T06:50|The Strokes|Going Shopping",
-"spotify:track:4dUOhTTMy4ITIbNQKPKYFP"
-],
-[
-"2026-12-01T06:45|Doechii|Anxiety",
-"spotify:track:1musbempyJAw5gfSKZHXP9"
-],
-[
-"2026-12-01T06:35|Blur|The Narcissist",
-"spotify:track:35d93v9AXADp8Wc0qJ3mIo"
-],
-[
-"2026-12-01T06:25|Fuffifufzich|New Era",
-"spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
-],
-[
-"2026-12-01T06:18|Automatic|Shadowplay",
-"spotify:track:0pT1m2UpNBliUb6W7S7YzA"
-],
-[
-"2026-12-01T06:14|Adam Green|Emily",
-"spotify:track:2WlQZcqe4JMljW19msGH8S"
-],
-[
-"2026-12-01T06:06|Derya Yildirim & Grup Simsek|Cool Hand",
-"spotify:track:1UZkvUDW7lKf55MoXICwWX"
-],
-[
-"2026-12-01T05:56|Joy Crookes|Feet Don't Fail Me Now",
-"spotify:track:1GVkrFVc94CTjm9bdSmGjp"
-],
-[
-"2026-12-01T05:52|Dekker|Pick It Up, Put It Back",
-"spotify:track:0LhuToBNSlvYc4IwVJpYWH"
-],
-[
-"2026-12-01T05:48|Keshavara|Moondram Sevi",
-"spotify:track:0jpeIdUkge4S8dMS0nkZ6r"
-],
-[
-"2026-12-01T05:42|Emeli Sandé|One Of These Things First",
-"spotify:track:2zky2Ck2OuIY7ECEyC4KIH"
-],
-[
-"2026-12-01T05:33|Baxter Dury|I'm Not Your Dog",
-"spotify:track:0akzU7VdwCaGjDWZnvK1G1"
-],
-[
-"2026-12-01T05:25|Florence + The Machine|King",
-"spotify:track:1VSngtLdJhrlfHkLxTyOXK"
-],
-[
-"2026-12-01T05:19|Kaktus Einarsson feat. John Grant|Follow",
-"spotify:track:0bbPqdrMN94XmIlBQS21B3"
-],
-[
-"2026-12-01T05:13|Manic Street Preachers|If You Tolerate This Your Children Will Be Next",
-"spotify:track:2VmyLy2HQlkevZYboXHM5O"
-],
-[
-"2026-12-01T05:06|Flora Hibberd|Bowling Ball",
-"spotify:track:2Bqy2DIYw0DXkZj8gHTg2p"
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T05:35|The Champs|Tequila",
+"t": "2026-12-09T05:35:00+01:00",
+"artist": "The Champs",
+"title": "Tequila"
+},
+{
+"id": "2026-12-09T05:30|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"t": "2026-12-09T05:30:00+01:00",
+"artist": "Sassy 009 feat. Blood Orange",
+"title": "Tell Me (Jam City Remix) (Edit)"
+},
+{
+"id": "2026-12-09T05:24|Johnny Cash|If You Could Read My Mind",
+"t": "2026-12-09T05:24:00+01:00",
+"artist": "Johnny Cash",
+"title": "If You Could Read My Mind"
+},
+{
+"id": "2026-12-09T05:17|Hubbabubbaklubb|Mopedbart",
+"t": "2026-12-09T05:17:00+01:00",
+"artist": "Hubbabubbaklubb",
+"title": "Mopedbart"
+},
+{
+"id": "2026-12-09T05:10|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
+"t": "2026-12-09T05:10:00+01:00",
+"artist": "Ane Brun feat. Röyksopp",
+"title": "Eat The Fruit (Radio Edit)"
+},
+{
+"id": "2026-12-09T05:07|Phillip Boa And The Voodooclub|Fine Art In Silver",
+"t": "2026-12-09T05:07:00+01:00",
+"artist": "Phillip Boa And The Voodooclub",
+"title": "Fine Art In Silver"
+},
+{
+"id": "2026-12-09T05:03|Billy Nomates|Saboteur Forcefield",
+"t": "2026-12-09T05:03:00+01:00",
+"artist": "Billy Nomates",
+"title": "Saboteur Forcefield"
+},
 {
 "id": "2026-12-08T20:51|Dina Ögon|Det läcker",
 "t": "2026-12-08T20:51:00+01:00",
@@ -9377,54 +8860,6 @@
 "t": "2026-12-02T05:44:00+01:00",
 "artist": "Meshell Ndegeocello feat. Cat Power",
 "title": "Don’t You Want Me"
-},
-{
-"id": "2026-12-02T05:39|All Them Witches|Elk.Blood.Heart (Edit)",
-"t": "2026-12-02T05:39:00+01:00",
-"artist": "All Them Witches",
-"title": "Elk.Blood.Heart (Edit)"
-},
-{
-"id": "2026-12-02T05:33|Unknown Mortal Orchestra|Multi-Love",
-"t": "2026-12-02T05:33:00+01:00",
-"artist": "Unknown Mortal Orchestra",
-"title": "Multi-Love"
-},
-{
-"id": "2026-12-02T05:27|Sinkane|So It Goes (Radio Edit)",
-"t": "2026-12-02T05:27:00+01:00",
-"artist": "Sinkane",
-"title": "So It Goes (Radio Edit)"
-},
-{
-"id": "2026-12-02T05:24|Django Django feat. Self Esteem|Complete Me (Radio edit)",
-"t": "2026-12-02T05:24:00+01:00",
-"artist": "Django Django feat. Self Esteem",
-"title": "Complete Me (Radio edit)"
-},
-{
-"id": "2026-12-02T05:17|Massive Attack feat. Hope Sandoval|Paradise Circus",
-"t": "2026-12-02T05:17:00+01:00",
-"artist": "Massive Attack feat. Hope Sandoval",
-"title": "Paradise Circus"
-},
-{
-"id": "2026-12-02T05:12|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-02T05:12:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-02T05:07|Alicia Keys|Girlfriend",
-"t": "2026-12-02T05:07:00+01:00",
-"artist": "Alicia Keys",
-"title": "Girlfriend"
-},
-{
-"id": "2026-12-02T05:03|Bombay Bicycle Club|I Can Hardly Speak",
-"t": "2026-12-02T05:03:00+01:00",
-"artist": "Bombay Bicycle Club",
-"title": "I Can Hardly Speak"
 }
 ]
 }
