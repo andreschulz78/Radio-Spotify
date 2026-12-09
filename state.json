@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T20:36:41.378247+01:00",
+"updated": "2026-12-09T20:48:41.378618+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 124
+"2026-12-09": 125
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -4053,6 +4053,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T20:41|Jungle|Carry On",
+"t": "2026-12-09T20:41:00+01:00",
+"artist": "Jungle",
+"title": "Carry On"
+},
 {
 "id": "2026-12-09T20:30|Kelela|the bridge (feat. PinkPantheress)",
 "t": "2026-12-09T20:30:00+01:00",
@@ -9428,30 +9434,6 @@
 "t": "2026-12-02T20:51:00+01:00",
 "artist": "DJ Koze",
 "title": "Magical Boy (Remix)"
-},
-{
-"id": "2026-12-02T20:48|Joni Mitchell|Help Me",
-"t": "2026-12-02T20:48:00+01:00",
-"artist": "Joni Mitchell",
-"title": "Help Me"
-},
-{
-"id": "2026-12-02T20:45|Hannah Jadagu|Curse",
-"t": "2026-12-02T20:45:00+01:00",
-"artist": "Hannah Jadagu",
-"title": "Curse"
-},
-{
-"id": "2026-12-02T20:42|Deki Alem|Shadowman",
-"t": "2026-12-02T20:42:00+01:00",
-"artist": "Deki Alem",
-"title": "Shadowman"
-},
-{
-"id": "2026-12-02T20:39|Anna B Savage|Donegal",
-"t": "2026-12-02T20:39:00+01:00",
-"artist": "Anna B Savage",
-"title": "Donegal"
 }
 ]
 }
