@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T11:05:12.359960+01:00",
+"updated": "2026-12-09T11:17:12.360257+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T11:01:12.359852+01:00",
+"synced": "2026-12-09T11:17:12.360257+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,20 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 59
+"2026-12-09": 62
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnWbgbDryNdDfzuHJx2wzBRu+iObE5",
+"snapshot": "AAAnWlP8cepvgG5wlTdhbDOqDU2I/Mf/",
 "playlist": [
+[
+"2026-12-09T11:07|Jorja Smith|Don't Leave",
+"spotify:track:44kUOVs16iRf11YjO7aaRW"
+],
+[
+"2026-12-09T11:04|Louis Ottley|Jeffrey's Son",
+"spotify:track:0uWDR6hzMrPWhgBiT6J9Zs"
+],
 [
 "2026-12-09T10:56|Baxter Dury|Mr W4",
 "spotify:track:4lMutNwoqKN9Nu3OH4YoN5"
@@ -3681,6 +3689,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T11:07|Jorja Smith|Don't Leave",
+"t": "2026-12-09T11:07:00+01:00",
+"artist": "Jorja Smith",
+"title": "Don't Leave"
+},
+{
+"id": "2026-12-09T11:04|Louis Ottley|Jeffrey's Son",
+"t": "2026-12-09T11:04:00+01:00",
+"artist": "Louis Ottley",
+"title": "Jeffrey's Son"
+},
 {
 "id": "2026-12-09T10:56|Baxter Dury|Mr W4",
 "t": "2026-12-09T10:56:00+01:00",
@@ -9044,12 +9064,6 @@
 "t": "2026-12-02T11:18:00+01:00",
 "artist": "Carole King",
 "title": "Snow Queen"
-},
-{
-"id": "2026-12-02T11:09|Genesis Owusu|Human Again",
-"t": "2026-12-02T11:09:00+01:00",
-"artist": "Genesis Owusu",
-"title": "Human Again"
 }
 ]
 }
