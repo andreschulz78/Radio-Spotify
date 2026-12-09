@@ -465,7 +465,7 @@
 },
 "amy winehouse|you know i m no good": {
 "u": "spotify:track:4HcMhqgjLz8hcGuPBk9OT8",
-"d": "2026-11-03T00:03:16.597546+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "anda morts|freitag": {
 "u": "spotify:track:6ECGcosMr9Cfdj5ooUbmAI",
@@ -933,7 +933,7 @@
 },
 "babe rainbow|waterfall": {
 "u": "spotify:track:6b7xtvXFuODSbW4uq9IxBw",
-"d": "2026-12-05T00:00:08.283756+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "baby d|i need your love everybody s got to learn sometime": {
 "u": "spotify:track:11Qnqbqv6pvmcvS3te9BiK",
@@ -1021,7 +1021,7 @@
 },
 "bat for lashes|daniel": {
 "u": "spotify:track:3jgGvWC8icBVtEj0ZzCvBf",
-"d": "2026-11-23T02:33:34.244456+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "bat for lashes|kids in the dark": {
 "u": "spotify:track:0z6iaUiuQqeCMHZtQ0ET66",
@@ -1117,7 +1117,7 @@
 },
 "beatsteaks|milk honey": {
 "u": "spotify:track:6qZu2FTULDuBtzdLvaUfmE",
-"d": "2026-11-18T00:02:52.681681+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "beck|everybody s gotta learn sometimes": {
 "u": "spotify:track:4oYfMQ6NDGHq0GcbICqsDw",
@@ -1157,7 +1157,7 @@
 },
 "beirut|guericke s unicorn": {
 "u": "spotify:track:30P4n3zltqpxxCbeSijIcc",
-"d": "2026-12-02T00:01:58.788439+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "beirut|nantes": {
 "u": "spotify:track:1WBSFlSLyOZnSa8fj7a5yC",
@@ -1441,7 +1441,7 @@
 },
 "black pumas|colors": {
 "u": "spotify:track:7mzocQrHwKd19aLrjT3isS",
-"d": "2026-12-02T00:01:58.788439+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "black pumas|more than a love song radio edit": {
 "u": "spotify:track:75Bc1mWdIfftfh2qCYpNxA",
@@ -1501,7 +1501,7 @@
 },
 "blonde redhead feat david sylvian|messenger": {
 "u": "spotify:track:6cAbIQ5tachruXGBnXNuQ1",
-"d": "2026-11-25T02:33:22.476024+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "blonde redhead|silently": {
 "u": "spotify:track:60MjXOSuE6NQoxlOcEe4FW",
@@ -1965,7 +1965,7 @@
 },
 "caravan palace|miracle": {
 "u": "spotify:track:5uKKPK1HAdPL3y4CEQDL7q",
-"d": "2026-11-01T00:02:44.613186+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "cari cari|my grandma says we have no future": {
 "u": "spotify:track:594dZgtbD0x0VbahbWTqtA",
@@ -2313,7 +2313,7 @@
 },
 "courtney barnett|wonder": {
 "u": "spotify:track:5QraYxwAgy8LloNZeIiuQ5",
-"d": "2026-11-27T00:00:16.728311+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "courtney barnett|write a list of things to look forward to": {
 "u": "spotify:track:7vlcJzNIVdJIzJ4ayUqgDc",
@@ -2482,10 +2482,6 @@
 "dan mangan|about as helpful as you can be without being any help at all": {
 "u": "spotify:track:3N74seW1F0IOqUdZx1wWQW",
 "d": "2026-11-01T00:02:44.613186+01:00"
-},
-"dana feat erlend oye|specualtions": {
-"u": null,
-"d": "2026-12-08T21:11:52.524752+01:00"
 },
 "danger dan|das ist alles von der kunstfreiheit gedeckt": {
 "u": "spotify:track:4ioQKdmkdBTkqjhfHeu4YU",
@@ -2774,6 +2770,10 @@
 "dido|friends ash howes edit": {
 "u": "spotify:track:6rmbXPfK3n0bkLhITPf5BW",
 "d": "2026-11-11T00:01:59.827254+01:00"
+},
+"dido|take you home edit": {
+"u": "spotify:track:2Teqkpp47kTsqcuexRds5H",
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "die arzte|dinge von denen": {
 "u": "spotify:track:4NsGB4BSVYFxs0jNXBM3Xw",
@@ -3375,6 +3375,10 @@
 "u": "spotify:track:1fK4o91ATUTpvBCOZ2GKDh",
 "d": "2026-12-02T00:01:58.788439+01:00"
 },
+"elvis costello|the other side of summer": {
+"u": "spotify:track:3VhR30dvSeXRljtSxQ9Av7",
+"d": "2026-12-09T19:48:41.376904+01:00"
+},
 "elvis costello|watching the detectives": {
 "u": "spotify:track:7myeHBHEzHFpLv694oYqMe",
 "d": "2026-11-13T00:01:31.520817+01:00"
@@ -3833,7 +3837,7 @@
 },
 "florence the machine|buckle": {
 "u": "spotify:track:2Ea5Qh9ijEt8og1ZNBgqhR",
-"d": "2026-12-04T00:00:20.947920+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "florence the machine|free": {
 "u": "spotify:track:6k7vblX4M4TgEjPt6jLoHZ",
@@ -4705,7 +4709,7 @@
 },
 "henrik schwarz metropole orkestra feat ben westbeech|counter culture": {
 "u": "spotify:track:6WAYThm2Nrp0gaSqplrasb",
-"d": "2026-11-18T00:02:52.681681+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "herbie hancock|rockit": {
 "u": "spotify:track:2nWHzbBWBOePUvAImQv2So",
@@ -5417,7 +5421,7 @@
 },
 "joan baez|stones in the road": {
 "u": "spotify:track:3lPka7FKPQZwAA6dglWdfb",
-"d": "2026-11-25T02:33:22.476024+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "jochen distelmeyer|zuruck zu mir": {
 "u": "spotify:track:2UN3enIH2HNm6ELZeCNkvF",
@@ -5941,7 +5945,7 @@
 },
 "keane|everybody s changing": {
 "u": "spotify:track:2OfKkndS0V0ZhP5irwCHhy",
-"d": "2026-11-22T00:01:03.284133+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "keane|is it any wonder": {
 "u": "spotify:track:1GfZOkeGmN73OL5BM7p723",
@@ -7909,7 +7913,7 @@
 },
 "nick cave the bad seeds|nature boy": {
 "u": "spotify:track:6pmDHODsAiR8PZtlJZnJmC",
-"d": "2026-11-17T02:00:38.631113+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "nick cave the bad seeds|the weeping song": {
 "u": "spotify:track:5In3quENIQFUvUOorOlGoe",
@@ -8081,7 +8085,7 @@
 },
 "o olivier marguerit feat mina tindle|white flowers": {
 "u": "spotify:track:4LBhG05AmddsQKnDs3uOYY",
-"d": "2026-11-29T00:00:10.330423+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "oasis|go let it out": {
 "u": "spotify:track:550p36erUmJ1UFfmHH8eFp",
@@ -8161,7 +8165,7 @@
 },
 "oliver koletzki fran|hypnotized": {
 "u": "spotify:track:0V2GX0aukyZMt6nSMxfOJk",
-"d": "2026-11-25T02:33:22.476024+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "oliver koletzki|heart on hold": {
 "u": "spotify:track:7klqcPyFmka0E9aqTsul7t",
@@ -8645,7 +8649,7 @@
 },
 "pj harvey|the wheel": {
 "u": "spotify:track:6EVTgXDsDsa3rqUQiA6XQE",
-"d": "2026-11-24T00:03:22.726853+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "placebo|ashtray heart": {
 "u": "spotify:track:3FqGGjtL4tbZYa7IFd6kYN",
@@ -8966,6 +8970,10 @@
 "radiohead|karma police": {
 "u": "spotify:track:63OQupATfueTdZMWTxW03A",
 "d": "2026-11-08T00:00:23.879617+01:00"
+},
+"radiohead|knives out": {
+"u": "spotify:track:521OhfIeThXJKiTyz0m883",
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "radiohead|no surprises": {
 "u": "spotify:track:10nyNJ6zNy2YVYLrcwLccB",
@@ -10033,7 +10041,7 @@
 },
 "speech debelle|i m with it": {
 "u": "spotify:track:19GsZXMApaWxF9CLAeYZLz",
-"d": "2026-11-09T00:00:51.957349+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "spiller|groove jet if this ain t love": {
 "u": "spotify:track:0uZzV9dlrCuoOCLKVBEfxt",
@@ -11597,7 +11605,7 @@
 },
 "the the|slow emotion replay": {
 "u": "spotify:track:1qDJlpLzK9kvwV7fosIoFm",
-"d": "2026-11-18T00:02:52.681681+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "the the|the beat en generation": {
 "u": "spotify:track:4UuQYk4H88vLxVH2uW2QEy",
@@ -11789,7 +11797,7 @@
 },
 "tikhet|trouble is a state of mind": {
 "u": "spotify:track:5CGkv2xYLtHRrq5gbGlv4n",
-"d": "2026-11-30T00:03:41.168708+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "tilly and the wall|beat control": {
 "u": "spotify:track:47hvpJRIa0JrAvKgcpTxt9",
@@ -11921,7 +11929,7 @@
 },
 "toploader|dancing in the moonlight": {
 "u": "spotify:track:4Mpa0dhFsxzhcvDBMHsoBH",
-"d": "2026-10-29T00:02:55.368937+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "torfrock|pre lufthammer b b bernhard live": {
 "u": "spotify:track:1gLNV5LYL5tLVfOs4NPiUO",
@@ -12081,7 +12089,7 @@
 },
 "ttrruuces|sensations of cool": {
 "u": "spotify:track:2LDYJE4Xo4EG5ewhec5Kcr",
-"d": "2026-11-25T02:33:22.476024+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "tunde adebimpe|god knows": {
 "u": "spotify:track:1g9o6MNw8DQEFGmKQwbyYa",
@@ -12149,7 +12157,7 @@
 },
 "tycho feat paul banks|boundary rider radio edit": {
 "u": "spotify:track:5w9XvpOBv2FviDF7lSV5Kb",
-"d": "2026-11-13T00:01:31.520817+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "tyler ballgame|for the first time again": {
 "u": "spotify:track:3U6hRsB4wRDjsg2pEsJWhA",
@@ -12717,7 +12725,7 @@
 },
 "yazmin lacey|summer haze": {
 "u": "spotify:track:465QjZo1z1JAuLTTC7DnuK",
-"d": "2026-12-04T00:00:20.947920+01:00"
+"d": "2026-12-09T19:48:41.376904+01:00"
 },
 "yeah yeah yeahs|down boy": {
 "u": "spotify:track:60dhkkPtuzMGOdYgLJIpQD",
