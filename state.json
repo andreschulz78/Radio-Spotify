@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T05:53:12.350355+01:00",
+"updated": "2026-12-09T06:05:12.350700+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T05:41:12.349970+01:00",
+"synced": "2026-12-09T05:57:12.350470+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,28 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 12
+"2026-12-09": 13
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnQ/feIgwhMl1hfe+CUIKlr7dXFmob",
+"snapshot": "AAAnRPmcrmiXMVDJaozSQZBMnktwIG1i",
 "playlist": [
+[
+"2026-12-09T05:51|L'Rain|Elmyra (Edit)",
+"spotify:track:5pedzmyyKGTs8PV23dnvbc"
+],
+[
+"2026-12-09T05:47|Nightmares On Wax feat. LSK|70s 80s",
+"spotify:track:7rvkPmKDGZIKpEZH7CpqQe"
+],
+[
+"2026-12-09T05:41|Bleachers|the van",
+"spotify:track:4C2o68XUoLpjvncsNsgwjA"
+],
+[
+"2026-12-09T05:38|2raumwohnung|Lass die Pferde frei (Radio Edit)",
+"spotify:track:6iKF2dQJNLjEAvNjIYAreO"
+],
 [
 "2026-12-09T05:35|The Champs|Tequila",
 "spotify:track:26SIoj7ZPRTAPgQte0r32o"
@@ -3497,6 +3513,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T05:56|Still Blank|Ain't Quite Right (Edit)",
+"t": "2026-12-09T05:56:00+01:00",
+"artist": "Still Blank",
+"title": "Ain't Quite Right (Edit)"
+},
+{
+"id": "2026-12-09T05:51|L'Rain|Elmyra (Edit)",
+"t": "2026-12-09T05:51:00+01:00",
+"artist": "L'Rain",
+"title": "Elmyra (Edit)"
+},
 {
 "id": "2026-12-09T05:47|Nightmares On Wax feat. LSK|70s 80s",
 "t": "2026-12-09T05:47:00+01:00",
@@ -8854,18 +8882,6 @@
 "t": "2026-12-02T06:12:00+01:00",
 "artist": "Boy Harsher",
 "title": "Tough Luck (When You Don't Call)"
-},
-{
-"id": "2026-12-02T06:05|Feiertag & James Alexander Bright|It's Alright",
-"t": "2026-12-02T06:05:00+01:00",
-"artist": "Feiertag & James Alexander Bright",
-"title": "It's Alright"
-},
-{
-"id": "2026-12-02T05:55|L. L. Cool J|I Need Love",
-"t": "2026-12-02T05:55:00+01:00",
-"artist": "L. L. Cool J",
-"title": "I Need Love"
 }
 ]
 }
