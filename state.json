@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T06:29:12.351357+01:00",
+"updated": "2026-12-09T06:41:12.351698+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 15
+"2026-12-09": 16
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3533,6 +3533,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T06:34|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
+"t": "2026-12-09T06:34:00+01:00",
+"artist": "Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar",
+"title": "Orange County"
+},
+{
+"id": "2026-12-09T06:25|Moby|Why Does My Heart Feel So Bad",
+"t": "2026-12-09T06:25:00+01:00",
+"artist": "Moby",
+"title": "Why Does My Heart Feel So Bad"
+},
 {
 "id": "2026-12-09T06:21|The Big Moon|F.O.R.E.V.E.R",
 "t": "2026-12-09T06:21:00+01:00",
@@ -8896,12 +8908,6 @@
 "t": "2026-12-02T06:44:00+01:00",
 "artist": "Nneka",
 "title": "Yansh"
-},
-{
-"id": "2026-12-02T06:35|Hot Chip|Random Violence (Radio Edit)",
-"t": "2026-12-02T06:35:00+01:00",
-"artist": "Hot Chip",
-"title": "Random Violence (Radio Edit)"
 }
 ]
 }
