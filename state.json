@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T08:41:12.355342+01:00",
+"updated": "2026-12-09T08:53:12.355720+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T08:37:12.355232+01:00",
+"synced": "2026-12-09T08:53:12.355720+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,20 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 32
+"2026-12-09": 34
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnTwiRX2ITrEA4aLRYu9hL8ljPqb5+",
+"snapshot": "AAAnUIG5wZhqgOX1CQiWw0xdM5QlqGTs",
 "playlist": [
+[
+"2026-12-09T08:43|Christine And The Queens|Je disparais dans tes bras",
+"spotify:track:2P96XdauZc5DlJFtlFT9Rt"
+],
+[
+"2026-12-09T08:34|Sparkling & COMA|It Won't Be Like This Forever",
+"spotify:track:1w6NksiUfe5WNa5wZAJXYO"
+],
 [
 "2026-12-09T08:24|Groove Armada feat. Bryan Ferry|Shameless",
 "spotify:track:00ZEOjraE3jm7OAyTBg2BL"
@@ -3597,6 +3605,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T08:43|Christine And The Queens|Je disparais dans tes bras",
+"t": "2026-12-09T08:43:00+01:00",
+"artist": "Christine And The Queens",
+"title": "Je disparais dans tes bras"
+},
 {
 "id": "2026-12-09T08:34|Sparkling & COMA|It Won't Be Like This Forever",
 "t": "2026-12-09T08:34:00+01:00",
@@ -8960,18 +8974,6 @@
 "t": "2026-12-02T08:56:00+01:00",
 "artist": "Interpol",
 "title": "Fables"
-},
-{
-"id": "2026-12-02T08:48|Danger Dan|Dass es hier so schön ist",
-"t": "2026-12-02T08:48:00+01:00",
-"artist": "Danger Dan",
-"title": "Dass es hier so schön ist"
-},
-{
-"id": "2026-12-02T08:44|Cate Le Bon|Moderation",
-"t": "2026-12-02T08:44:00+01:00",
-"artist": "Cate Le Bon",
-"title": "Moderation"
 }
 ]
 }
