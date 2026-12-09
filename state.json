@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T20:00:41.377191+01:00",
+"updated": "2026-12-09T20:12:41.377532+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T19:48:41.376904+01:00",
+"synced": "2026-12-09T20:04:41.377305+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,20 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 76
+"2026-12-09": 95
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnWzhJmkOlfaXwdJw72FVB+GgG+w2Z",
+"snapshot": "AAAnZQDuYgoG7leum39wSenZoj9kFula",
 "playlist": [
+[
+"2026-12-09T19:54|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
+],
+[
+"2026-12-09T19:49|Sycoo, Flume, Chrome Sparks|Ripple",
+"spotify:track:0Xul1iN8b3j4uZlqCUssaP"
+],
 [
 "2026-12-09T19:41|Freedom Fry|She Fell In Love On The Dance Floor",
 "spotify:track:22uuH9uHRSdS2y2zvS5uEt"
@@ -48,8 +56,20 @@
 "spotify:track:3VhR30dvSeXRljtSxQ9Av7"
 ],
 [
+"2026-12-09T18:47|Beady Eye|Flick Of The Finger",
+"spotify:track:3JnCoJcz2aWFuGMDxWYG5d"
+],
+[
+"2026-12-09T18:42|Madison McFerrin|Alone On Christmas",
+"spotify:track:04ZIwjbUaPZzbni4Z5MTUq"
+],
+[
 "2026-12-09T18:39|Black Pumas|Colors",
 "spotify:track:7mzocQrHwKd19aLrjT3isS"
+],
+[
+"2026-12-09T18:33|Joel Sarakula|They Can't Catch Me",
+"spotify:track:3J8Snhu9gypPrKmxUveDXD"
 ],
 [
 "2026-12-09T18:25|Peki Momés|Ahşap Kutu",
@@ -62,6 +82,10 @@
 [
 "2026-12-09T18:13|Tikhet|Trouble Is A State Of Mind",
 "spotify:track:5CGkv2xYLtHRrq5gbGlv4n"
+],
+[
+"2026-12-09T18:07|Arcade Fire|Neighborhood No. 3",
+"spotify:track:0WZZJ0mDKIkLfL0710ssZt"
 ],
 [
 "2026-12-09T17:57|Tom Misch|Slow Tonight",
@@ -80,8 +104,16 @@
 "spotify:track:317uzShQHVqZ3aEseBTolK"
 ],
 [
+"2026-12-09T17:33|Blur|Coffee & TV",
+"spotify:track:2kCMEZWhULOYaqy4NU2JMy"
+],
+[
 "2026-12-09T17:28|Cassia|lovedrunk",
 "spotify:track:73HM4oXqEBDbeKn8GexF3c"
+],
+[
+"2026-12-09T17:23|The Church|Under The Milky Way",
+"spotify:track:1RCtHLyq1xIbgGMrYRrKJ2"
 ],
 [
 "2026-12-09T17:16|Bat For Lashes|Daniel",
@@ -120,12 +152,20 @@
 "spotify:track:7KdcqWI6cLahL9BZW2OQvV"
 ],
 [
+"2026-12-09T16:21|Jim Croce|Time In A Bottle",
+"spotify:track:7uWFUpGuEfmxYeymkV95jn"
+],
+[
 "2026-12-09T16:18|Henrik Schwarz & Metropole Orkestra feat. Ben Westbeech|Counter Culture",
 "spotify:track:6WAYThm2Nrp0gaSqplrasb"
 ],
 [
 "2026-12-09T16:08|Interpol|Iron City",
 "spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
+[
+"2026-12-09T16:05|Röyksopp|What Else Is There (Jacques LuCont Radio Mix)",
+"spotify:track:2cTOee6bTauDFK1QuDS1BD"
 ],
 [
 "2026-12-09T15:56|Nick Cave & The Bad Seeds|Nature Boy",
@@ -156,8 +196,20 @@
 "spotify:track:4b3EgGk2hdOQwBHvFQUTmJ"
 ],
 [
+"2026-12-09T15:05|Modern English|I Melt With You",
+"spotify:track:3xzRBn3ywzobJrc1efC7Sb"
+],
+[
+"2026-12-09T14:55|Red Hot Chili Peppers|Under The Bridge",
+"spotify:track:3d9DChrdc6BOeFsbrZ3Is0"
+],
+[
 "2026-12-09T14:48|Agnes Obel|Laymelli (Edit)",
 "spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
+],
+[
+"2026-12-09T14:45|Labrinth|Debris",
+"spotify:track:1tNCeieDWM4H5miALnbTbb"
 ],
 [
 "2026-12-09T14:40|Bleachers|Blood Brothers",
@@ -3925,6 +3977,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T20:05|Django Django|Cameos",
+"t": "2026-12-09T20:05:00+01:00",
+"artist": "Django Django",
+"title": "Cameos"
+},
+{
+"id": "2026-12-09T19:54|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"t": "2026-12-09T19:54:00+01:00",
+"artist": "Nightmares On Wax feat. Mozez",
+"title": "You Wish (Abbey Road Fuzz Gospel Version)"
+},
 {
 "id": "2026-12-09T19:49|Sycoo, Flume, Chrome Sparks|Ripple",
 "t": "2026-12-09T19:49:00+01:00",
