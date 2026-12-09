@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-09T09:53:12.357783+01:00",
+"updated": "2026-12-09T10:05:12.358126+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-09T09:41:12.357377+01:00",
+"synced": "2026-12-09T09:57:12.357920+01:00",
 "pruned": "2026-12-09",
 "calls": {
 "2026-12-02": 143,
@@ -13,12 +13,24 @@
 "2026-12-06": 106,
 "2026-12-07": 135,
 "2026-12-08": 138,
-"2026-12-09": 44
+"2026-12-09": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnU4+E4UuM6a9eFiA5D62kVGYRXd5v",
+"snapshot": "AAAnVLzc5y56isf5lv2CyY2IjiY5rtnM",
 "playlist": [
+[
+"2026-12-09T09:49|DÖF|Codo (... düse im Sauseschritt)",
+"spotify:track:21mfojxP3w6vEHC2TLLLk5"
+],
+[
+"2026-12-09T09:45|Lola Young|From Down Here (Radio Edit)",
+"spotify:track:7Hg7l5aOygIHuaNDVFp3ox"
+],
+[
+"2026-12-09T09:42|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
 [
 "2026-12-09T09:32|Inxs|Beautiful Girl",
 "spotify:track:4FtcubXLzT1821D5vLK9H8"
@@ -3633,6 +3645,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-09T09:57|Benny Sings & Clara Hill|On Christmas Morning",
+"t": "2026-12-09T09:57:00+01:00",
+"artist": "Benny Sings & Clara Hill",
+"title": "On Christmas Morning"
+},
+{
+"id": "2026-12-09T09:49|DÖF|Codo (... düse im Sauseschritt)",
+"t": "2026-12-09T09:49:00+01:00",
+"artist": "DÖF",
+"title": "Codo (... düse im Sauseschritt)"
+},
 {
 "id": "2026-12-09T09:45|Lola Young|From Down Here (Radio Edit)",
 "t": "2026-12-09T09:45:00+01:00",
@@ -8990,18 +9014,6 @@
 "t": "2026-12-02T10:09:00+01:00",
 "artist": "Alewya",
 "title": "Cairo FM"
-},
-{
-"id": "2026-12-02T10:05|Beirut|Postcards From Italy",
-"t": "2026-12-02T10:05:00+01:00",
-"artist": "Beirut",
-"title": "Postcards From Italy"
-},
-{
-"id": "2026-12-02T09:56|Σtella|Belinda",
-"t": "2026-12-02T09:56:00+01:00",
-"artist": "Σtella",
-"title": "Belinda"
 }
 ]
 }
