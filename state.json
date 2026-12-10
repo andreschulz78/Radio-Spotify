@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-10T13:23:35.928550+01:00",
+"updated": "2026-12-10T13:35:35.928846+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-10T13:11:35.928200+01:00",
+"synced": "2026-12-10T13:27:35.928661+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-03": 140,
@@ -13,12 +13,24 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 95
+"2026-12-10": 99
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnoWbML+1OTRVO1lZnzdxbf5YHpy3p",
+"snapshot": "AAAnoit6t+57y1K/KBnkwFgZwbx9oCPU",
 "playlist": [
+[
+"2026-12-10T13:22|Sugarplum Fairy|Sail Beyond Doubt",
+"spotify:track:6eprcwTh75PsbyPwV3CNfw"
+],
+[
+"2026-12-10T13:19|Django Django|Free From Gravity",
+"spotify:track:7AZJCTt7RODTrNKG9tF98s"
+],
+[
+"2026-12-10T13:13|CAVA|Mission",
+"spotify:track:6RWcg5hUokaUSCuWN9V14k"
+],
 [
 "2026-12-10T13:05|Tikhet|Burndowner",
 "spotify:track:76iRkapw7dHIlJhSoy7PCv"
@@ -3661,6 +3673,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T13:30|Wild Beasts|Alpha Female",
+"t": "2026-12-10T13:30:00+01:00",
+"artist": "Wild Beasts",
+"title": "Alpha Female"
+},
+{
+"id": "2026-12-10T13:25|Sana Sana Musica|Hay Que Volver",
+"t": "2026-12-10T13:25:00+01:00",
+"artist": "Sana Sana Musica",
+"title": "Hay Que Volver"
+},
+{
+"id": "2026-12-10T13:22|Sugarplum Fairy|Sail Beyond Doubt",
+"t": "2026-12-10T13:22:00+01:00",
+"artist": "Sugarplum Fairy",
+"title": "Sail Beyond Doubt"
+},
+{
+"id": "2026-12-10T13:19|Django Django|Free From Gravity",
+"t": "2026-12-10T13:19:00+01:00",
+"artist": "Django Django",
+"title": "Free From Gravity"
+},
 {
 "id": "2026-12-10T13:13|CAVA|Mission",
 "t": "2026-12-10T13:13:00+01:00",
@@ -9000,24 +9036,6 @@
 "t": "2026-12-03T13:38:00+01:00",
 "artist": "Levellers",
 "title": "What A Beautiful Day"
-},
-{
-"id": "2026-12-03T13:35|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-03T13:35:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-03T13:31|Dove Ellis|Heaven Has No Wings",
-"t": "2026-12-03T13:31:00+01:00",
-"artist": "Dove Ellis",
-"title": "Heaven Has No Wings"
-},
-{
-"id": "2026-12-03T13:26|Jamie T.|Power Over Men",
-"t": "2026-12-03T13:26:00+01:00",
-"artist": "Jamie T.",
-"title": "Power Over Men"
 }
 ]
 }
