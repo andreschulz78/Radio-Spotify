@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T10:47:35.924093+01:00",
+"updated": "2026-12-10T10:59:35.924408+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 59
+"2026-12-10": 60
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3541,6 +3541,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T10:49|Madonna|Danceteria",
+"t": "2026-12-10T10:49:00+01:00",
+"artist": "Madonna",
+"title": "Danceteria"
+},
+{
+"id": "2026-12-10T10:45|Marika Hackman|Slime",
+"t": "2026-12-10T10:45:00+01:00",
+"artist": "Marika Hackman",
+"title": "Slime"
+},
 {
 "id": "2026-12-10T10:34|Friedberg|Goodwife",
 "t": "2026-12-10T10:34:00+01:00",
@@ -8880,18 +8892,6 @@
 "t": "2026-12-03T11:05:00+01:00",
 "artist": "Gena feat. Liv.e, Karriem Riggins",
 "title": "Circlesz"
-},
-{
-"id": "2026-12-03T10:56|Mark Ronson & Anderson .Paak|Then There Were Two",
-"t": "2026-12-03T10:56:00+01:00",
-"artist": "Mark Ronson & Anderson .Paak",
-"title": "Then There Were Two"
-},
-{
-"id": "2026-12-03T10:49|Hot Chip|Random Violence (Radio Edit)",
-"t": "2026-12-03T10:49:00+01:00",
-"artist": "Hot Chip",
-"title": "Random Violence (Radio Edit)"
 }
 ]
 }
