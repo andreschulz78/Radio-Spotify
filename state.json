@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-10T12:59:35.927818+01:00",
+"updated": "2026-12-10T13:11:35.928200+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-10T12:55:35.927716+01:00",
+"synced": "2026-12-10T13:11:35.928200+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-03": 140,
@@ -13,12 +13,20 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 92
+"2026-12-10": 94
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnoN0kVkBiAxXsJBr2Lem9IdniotzU",
+"snapshot": "AAAnoWbML+1OTRVO1lZnzdxbf5YHpy3p",
 "playlist": [
+[
+"2026-12-10T13:05|Tikhet|Burndowner",
+"spotify:track:76iRkapw7dHIlJhSoy7PCv"
+],
+[
+"2026-12-10T12:54|The Rapture|How Deep Is Your Love (Radio Edit)",
+"spotify:track:4iaeUOZjvCwLLf61vpaaDl"
+],
 [
 "2026-12-10T12:51|Bronson feat. Lau.ra|Heart Attack",
 "spotify:track:4F8wogXmIgCXEsi1FK0gH4"
@@ -3653,6 +3661,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T13:05|Tikhet|Burndowner",
+"t": "2026-12-10T13:05:00+01:00",
+"artist": "Tikhet",
+"title": "Burndowner"
+},
+{
+"id": "2026-12-10T12:54|The Rapture|How Deep Is Your Love (Radio Edit)",
+"t": "2026-12-10T12:54:00+01:00",
+"artist": "The Rapture",
+"title": "How Deep Is Your Love (Radio Edit)"
+},
 {
 "id": "2026-12-10T12:51|Bronson feat. Lau.ra|Heart Attack",
 "t": "2026-12-10T12:51:00+01:00",
@@ -9010,18 +9030,6 @@
 "t": "2026-12-03T13:15:00+01:00",
 "artist": "Who Made Who",
 "title": "Space For Rent"
-},
-{
-"id": "2026-12-03T13:10|Alewya|Cairo FM",
-"t": "2026-12-03T13:10:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
-},
-{
-"id": "2026-12-03T13:06|Bombay Bicycle Club feat. Lucy Rose|Willow",
-"t": "2026-12-03T13:06:00+01:00",
-"artist": "Bombay Bicycle Club feat. Lucy Rose",
-"title": "Willow"
 }
 ]
 }
