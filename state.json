@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-10T12:47:35.927504+01:00",
+"updated": "2026-12-10T12:59:35.927818+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-10T12:39:35.927300+01:00",
+"synced": "2026-12-10T12:55:35.927716+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-03": 140,
@@ -13,12 +13,36 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 90
+"2026-12-10": 92
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnn+y2qFGCEkfHguABtRe6DxKOPtBB",
+"snapshot": "AAAnoN0kVkBiAxXsJBr2Lem9IdniotzU",
 "playlist": [
+[
+"2026-12-10T12:51|Bronson feat. Lau.ra|Heart Attack",
+"spotify:track:4F8wogXmIgCXEsi1FK0gH4"
+],
+[
+"2026-12-10T12:48|Lyn Collins|Think About It",
+"spotify:track:1kG2PZ8geznbDA8I6iWeDi"
+],
+[
+"2026-12-10T12:45|Jordan Rakei|Enemies",
+"spotify:track:0X9GwAax0c0HPe3iIoDVW6"
+],
+[
+"2026-12-10T12:42|Frank Ocean|Thinkin Bout You",
+"spotify:track:7ehvyx8K9ZRbOofjeUyIic"
+],
+[
+"2026-12-10T12:38|Prince Fatty & Shniece Mcmenamin & Horseman|The Model",
+"spotify:track:612AJpkCblWlBNMmm6D2pC"
+],
+[
+"2026-12-10T12:34|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
+],
 [
 "2026-12-10T12:30|Marlon Magnee|People Are Afraid",
 "spotify:track:4ARZSaY13oxocIbvHBKoLi"
@@ -3629,6 +3653,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T12:51|Bronson feat. Lau.ra|Heart Attack",
+"t": "2026-12-10T12:51:00+01:00",
+"artist": "Bronson feat. Lau.ra",
+"title": "Heart Attack"
+},
+{
+"id": "2026-12-10T12:48|Lyn Collins|Think About It",
+"t": "2026-12-10T12:48:00+01:00",
+"artist": "Lyn Collins",
+"title": "Think About It"
+},
+{
+"id": "2026-12-10T12:45|Jordan Rakei|Enemies",
+"t": "2026-12-10T12:45:00+01:00",
+"artist": "Jordan Rakei",
+"title": "Enemies"
+},
 {
 "id": "2026-12-10T12:42|Frank Ocean|Thinkin Bout You",
 "t": "2026-12-10T12:42:00+01:00",
@@ -8980,18 +9022,6 @@
 "t": "2026-12-03T13:06:00+01:00",
 "artist": "Bombay Bicycle Club feat. Lucy Rose",
 "title": "Willow"
-},
-{
-"id": "2026-12-03T12:56|Avalon Emerson|Eden",
-"t": "2026-12-03T12:56:00+01:00",
-"artist": "Avalon Emerson",
-"title": "Eden"
-},
-{
-"id": "2026-12-03T12:50|Michael Nau|When",
-"t": "2026-12-03T12:50:00+01:00",
-"artist": "Michael Nau",
-"title": "When"
 }
 ]
 }
