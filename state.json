@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-10T11:47:35.925922+01:00",
+"updated": "2026-12-10T11:59:35.926261+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-10T11:35:35.925558+01:00",
+"synced": "2026-12-10T11:51:35.926024+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-03": 140,
@@ -13,12 +13,24 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 73
+"2026-12-10": 80
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnmL7VgJUrtgsjkxBaJNM0ng9GXyr+",
+"snapshot": "AAAnmwCpyi1mLTztP0iIKp0FmmRvBBec",
 "playlist": [
+[
+"2026-12-10T11:46|Ebow feat. FAYIM|Club 1990",
+"spotify:track:6gc4rTPbCBj7r52kwSGucl"
+],
+[
+"2026-12-10T11:43|JGrrey feat. Bel Cobain|Take My Hand",
+"spotify:track:0i4SCqKHjbBrPjUX4RPRq3"
+],
+[
+"2026-12-10T11:35|Interpol|Iron City",
+"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
 [
 "2026-12-10T11:32|Au Revoir Simone|Shadows",
 "spotify:track:6fYp1iOmNJCsex8vZZ94R2"
@@ -1832,6 +1844,10 @@
 "spotify:track:5a3IV4xiA81Ucn98CHtJzb"
 ],
 [
+"2026-12-07T11:38|Crucchi Gang mit Francesco Wilking & Steine|È già domani",
+"spotify:track:5zWOyWM5Lrhy6kvkPnqAbk"
+],
+[
 "2026-12-07T11:35|Bonaparte|KiOSKO",
 "spotify:track:5seYGZRYuD3oPMxryJdvOk"
 ],
@@ -3476,10 +3492,6 @@
 "spotify:track:4uYwlMp841PLJmj1gJJwIq"
 ],
 [
-"2026-12-03T11:51|Jack White|I'm Shakin'",
-"spotify:track:07AjyDeE85pDr4Dj8BzgWB"
-],
-[
 "2026-12-03T11:48|Air|Alpha Beta Gaga",
 "spotify:track:2sNGaLOMBIkyVFPsQqPQdW"
 ],
@@ -3581,6 +3593,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T11:53|The Trashmen|Surfin' Bird",
+"t": "2026-12-10T11:53:00+01:00",
+"artist": "The Trashmen",
+"title": "Surfin' Bird"
+},
+{
+"id": "2026-12-10T11:50|Donna Blue|Solitaire",
+"t": "2026-12-10T11:50:00+01:00",
+"artist": "Donna Blue",
+"title": "Solitaire"
+},
+{
+"id": "2026-12-10T11:46|Ebow feat. FAYIM|Club 1990",
+"t": "2026-12-10T11:46:00+01:00",
+"artist": "Ebow feat. FAYIM",
+"title": "Club 1990"
+},
 {
 "id": "2026-12-10T11:43|JGrrey feat. Bel Cobain|Take My Hand",
 "t": "2026-12-10T11:43:00+01:00",
@@ -8920,24 +8950,6 @@
 "t": "2026-12-03T12:05:00+01:00",
 "artist": "Freedom Fry",
 "title": "She Fell In Love On The Dance Floor"
-},
-{
-"id": "2026-12-03T11:57|Bob Dylan|Lay Lady Lay",
-"t": "2026-12-03T11:57:00+01:00",
-"artist": "Bob Dylan",
-"title": "Lay Lady Lay"
-},
-{
-"id": "2026-12-03T11:51|Jack White|I'm Shakin'",
-"t": "2026-12-03T11:51:00+01:00",
-"artist": "Jack White",
-"title": "I'm Shakin'"
-},
-{
-"id": "2026-12-03T11:48|Air|Alpha Beta Gaga",
-"t": "2026-12-03T11:48:00+01:00",
-"artist": "Air",
-"title": "Alpha Beta Gaga"
 }
 ]
 }
