@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-10T10:59:35.924408+01:00",
+"updated": "2026-12-10T11:11:35.924716+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-10T10:47:35.924093+01:00",
+"synced": "2026-12-10T11:03:35.924525+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-03": 140,
@@ -13,12 +13,20 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 60
+"2026-12-10": 62
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnlSrOMckPFOmfg73eYLbgqCHyQAyS",
+"snapshot": "AAAnlgfE7RuT0TTPCMDwi25gvsaCA4rf",
 "playlist": [
+[
+"2026-12-10T10:49|Madonna|Danceteria",
+"spotify:track:6oFNBxTVpYNpNCRehH05Ly"
+],
+[
+"2026-12-10T10:45|Marika Hackman|Slime",
+"spotify:track:7H0own3zoXUsLiSd91pUNy"
+],
 [
 "2026-12-10T10:34|Friedberg|Goodwife",
 "spotify:track:1H89j9NLse1E0Kmjb3tzW6"
@@ -3541,6 +3549,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T11:05|Alexander IV feat. Cézanne|This Won't Do",
+"t": "2026-12-10T11:05:00+01:00",
+"artist": "Alexander IV feat. Cézanne",
+"title": "This Won't Do"
+},
+{
+"id": "2026-12-10T10:56|Phillip Boa And The Voodooclub|Standing Blinded On The Rooftops",
+"t": "2026-12-10T10:56:00+01:00",
+"artist": "Phillip Boa And The Voodooclub",
+"title": "Standing Blinded On The Rooftops"
+},
 {
 "id": "2026-12-10T10:49|Madonna|Danceteria",
 "t": "2026-12-10T10:49:00+01:00",
@@ -8880,18 +8900,6 @@
 "t": "2026-12-03T11:18:00+01:00",
 "artist": "Mirwais",
 "title": "Naive Song"
-},
-{
-"id": "2026-12-03T11:07|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"t": "2026-12-03T11:07:00+01:00",
-"artist": "Sassy 009 feat. Blood Orange",
-"title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-12-03T11:05|Gena feat. Liv.e, Karriem Riggins|Circlesz",
-"t": "2026-12-03T11:05:00+01:00",
-"artist": "Gena feat. Liv.e, Karriem Riggins",
-"title": "Circlesz"
 }
 ]
 }
