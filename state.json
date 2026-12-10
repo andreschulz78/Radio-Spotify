@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-10T10:11:35.923224+01:00",
+"updated": "2026-12-10T10:23:35.923516+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-10T09:59:35.922910+01:00",
+"synced": "2026-12-10T10:15:35.923344+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-03": 140,
@@ -13,12 +13,24 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 54
+"2026-12-10": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnkSnoQBbYZJLhNeVKS7z6KpIS0u5w",
+"snapshot": "AAAnkqId4KS3CBXOIy4PbGj7DrsX0Rxc",
 "playlist": [
+[
+"2026-12-10T10:08|Ex:Re|Sleep",
+"spotify:track:31hSy1c6SWABIV3W1LqjMz"
+],
+[
+"2026-12-10T10:05|The Dears|Whites Only Party",
+"spotify:track:4yGKLv21c2gx2uENVKoiAS"
+],
+[
+"2026-12-10T09:57|Kid Simius feat. L.O.U.|Don Juan Enterprise",
+"spotify:track:6VcQ2bjeRrZ020huahlrDQ"
+],
 [
 "2026-12-10T09:51|Jazzanova feat. Paul Randolph|I Human",
 "spotify:track:25lyFntIDq8jeZNGiP6r5l"
@@ -3509,6 +3521,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T10:16|Finley Quaye|Your Love Gets Sweeter",
+"t": "2026-12-10T10:16:00+01:00",
+"artist": "Finley Quaye",
+"title": "Your Love Gets Sweeter"
+},
+{
+"id": "2026-12-10T10:08|Ex:Re|Sleep",
+"t": "2026-12-10T10:08:00+01:00",
+"artist": "Ex:Re",
+"title": "Sleep"
+},
 {
 "id": "2026-12-10T10:05|The Dears|Whites Only Party",
 "t": "2026-12-10T10:05:00+01:00",
@@ -8842,18 +8866,6 @@
 "t": "2026-12-03T10:25:00+01:00",
 "artist": "Smidley feat. Lucy Dacus",
 "title": "Capstone"
-},
-{
-"id": "2026-12-03T10:21|Feder feat. Lyse|Goodbye",
-"t": "2026-12-03T10:21:00+01:00",
-"artist": "Feder feat. Lyse",
-"title": "Goodbye"
-},
-{
-"id": "2026-12-03T10:18|Pavement|Major Leagues",
-"t": "2026-12-03T10:18:00+01:00",
-"artist": "Pavement",
-"title": "Major Leagues"
 }
 ]
 }
