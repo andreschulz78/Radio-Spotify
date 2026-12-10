@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T09:11:35.921640+01:00",
+"updated": "2026-12-10T09:23:35.921966+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 13
+"2026-12-10": 22
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3437,6 +3437,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T09:17|The Prodigy|Firestarter",
+"t": "2026-12-10T09:17:00+01:00",
+"artist": "The Prodigy",
+"title": "Firestarter"
+},
+{
+"id": "2026-12-10T09:12|Benjamin Clementine|In Fact You Know You Gotto Go",
+"t": "2026-12-10T09:12:00+01:00",
+"artist": "Benjamin Clementine",
+"title": "In Fact You Know You Gotto Go"
+},
 {
 "id": "2026-12-10T09:04|Kronstad 23|Høytrykk",
 "t": "2026-12-10T09:04:00+01:00",
@@ -8770,24 +8782,6 @@
 "t": "2026-12-03T09:27:00+01:00",
 "artist": "Wallners",
 "title": "Movie Stars"
-},
-{
-"id": "2026-12-03T09:20|White Rabbits|Percussion Gun",
-"t": "2026-12-03T09:20:00+01:00",
-"artist": "White Rabbits",
-"title": "Percussion Gun"
-},
-{
-"id": "2026-12-03T09:17|Bonaparte|KiOSKO",
-"t": "2026-12-03T09:17:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
-},
-{
-"id": "2026-12-03T09:12|The Strokes|Razorblade",
-"t": "2026-12-03T09:12:00+01:00",
-"artist": "The Strokes",
-"title": "Razorblade"
 }
 ]
 }
