@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-10T12:35:35.927197+01:00",
+"updated": "2026-12-10T12:47:35.927504+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-10T12:23:35.926860+01:00",
+"synced": "2026-12-10T12:39:35.927300+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-03": 140,
@@ -13,12 +13,28 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 86
+"2026-12-10": 90
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnnU9OMyZ/MiZ/7R0SNubaqSLjazpM",
+"snapshot": "AAAnn+y2qFGCEkfHguABtRe6DxKOPtBB",
 "playlist": [
+[
+"2026-12-10T12:30|Marlon Magnee|People Are Afraid",
+"spotify:track:4ARZSaY13oxocIbvHBKoLi"
+],
+[
+"2026-12-10T12:24|Maggie Rogers|Alaska",
+"spotify:track:4HfLQJtVT1KiX1eVedDyTm"
+],
+[
+"2026-12-10T12:22|Bleachers|the van",
+"spotify:track:4C2o68XUoLpjvncsNsgwjA"
+],
+[
+"2026-12-10T12:20|Peki Momés|Ahşap Kutu",
+"spotify:track:0ldb6REGn8guDjkpA21tJx"
+],
 [
 "2026-12-10T12:16|The Strokes|Someday",
 "spotify:track:56NkIxSZZiMpFP5ZNSxtnT"
@@ -3484,10 +3500,6 @@
 "spotify:track:4UrmmXStaqiT5sSC7QO6HK"
 ],
 [
-"2026-12-03T12:39|Joy Wellboy|No Mistakes",
-"spotify:track:7osGs0KIjfW6KanrsVsUDp"
-],
-[
 "2026-12-03T12:36|Odd Beholder|Internet Famous",
 "spotify:track:50h9Bp3vYgDfv0852K2ZYJ"
 ],
@@ -3617,6 +3629,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T12:42|Frank Ocean|Thinkin Bout You",
+"t": "2026-12-10T12:42:00+01:00",
+"artist": "Frank Ocean",
+"title": "Thinkin Bout You"
+},
+{
+"id": "2026-12-10T12:38|Prince Fatty & Shniece Mcmenamin & Horseman|The Model",
+"t": "2026-12-10T12:38:00+01:00",
+"artist": "Prince Fatty & Shniece Mcmenamin & Horseman",
+"title": "The Model"
+},
+{
+"id": "2026-12-10T12:34|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"t": "2026-12-10T12:34:00+01:00",
+"artist": "Meshell Ndegeocello feat. Cat Power",
+"title": "Don’t You Want Me"
+},
 {
 "id": "2026-12-10T12:30|Marlon Magnee|People Are Afraid",
 "t": "2026-12-10T12:30:00+01:00",
@@ -8962,30 +8992,6 @@
 "t": "2026-12-03T12:50:00+01:00",
 "artist": "Michael Nau",
 "title": "When"
-},
-{
-"id": "2026-12-03T12:47|Leon Bridges|Talk it over",
-"t": "2026-12-03T12:47:00+01:00",
-"artist": "Leon Bridges",
-"title": "Talk it over"
-},
-{
-"id": "2026-12-03T12:44|Snow Patrol|Called Out In The Dark",
-"t": "2026-12-03T12:44:00+01:00",
-"artist": "Snow Patrol",
-"title": "Called Out In The Dark"
-},
-{
-"id": "2026-12-03T12:39|Joy Wellboy|No Mistakes",
-"t": "2026-12-03T12:39:00+01:00",
-"artist": "Joy Wellboy",
-"title": "No Mistakes"
-},
-{
-"id": "2026-12-03T12:36|Odd Beholder|Internet Famous",
-"t": "2026-12-03T12:36:00+01:00",
-"artist": "Odd Beholder",
-"title": "Internet Famous"
 }
 ]
 }
