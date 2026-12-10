@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-10T13:35:35.928846+01:00",
+"updated": "2026-12-10T13:47:35.929299+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-10T13:27:35.928661+01:00",
+"synced": "2026-12-10T13:43:35.929196+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-03": 140,
@@ -13,12 +13,24 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 99
+"2026-12-10": 102
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnoit6t+57y1K/KBnkwFgZwbx9oCPU",
+"snapshot": "AAAno19QGNklXKFXPbFBYRWAfwqTDzyj",
 "playlist": [
+[
+"2026-12-10T13:33|Fontaines D.C.|Marianne",
+"spotify:track:69rHKcrQpYGfToPThOV1UB"
+],
+[
+"2026-12-10T13:30|Wild Beasts|Alpha Female",
+"spotify:track:6krCPZW2iqaOYw4m48uwD2"
+],
+[
+"2026-12-10T13:25|Sana Sana Musica|Hay Que Volver",
+"spotify:track:28mufThIo9s1UELlx8Todx"
+],
 [
 "2026-12-10T13:22|Sugarplum Fairy|Sail Beyond Doubt",
 "spotify:track:6eprcwTh75PsbyPwV3CNfw"
@@ -3673,6 +3685,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T13:39|Manic Street Preachers|She Is Suffering",
+"t": "2026-12-10T13:39:00+01:00",
+"artist": "Manic Street Preachers",
+"title": "She Is Suffering"
+},
+{
+"id": "2026-12-10T13:33|Fontaines D.C.|Marianne",
+"t": "2026-12-10T13:33:00+01:00",
+"artist": "Fontaines D.C.",
+"title": "Marianne"
+},
 {
 "id": "2026-12-10T13:30|Wild Beasts|Alpha Female",
 "t": "2026-12-10T13:30:00+01:00",
@@ -9018,24 +9042,6 @@
 "t": "2026-12-03T13:48:00+01:00",
 "artist": "King Princess",
 "title": "Prophet"
-},
-{
-"id": "2026-12-03T13:45|AVEC|Granny",
-"t": "2026-12-03T13:45:00+01:00",
-"artist": "AVEC",
-"title": "Granny"
-},
-{
-"id": "2026-12-03T13:42|Elfi|A2",
-"t": "2026-12-03T13:42:00+01:00",
-"artist": "Elfi",
-"title": "A2"
-},
-{
-"id": "2026-12-03T13:38|Levellers|What A Beautiful Day",
-"t": "2026-12-03T13:38:00+01:00",
-"artist": "Levellers",
-"title": "What A Beautiful Day"
 }
 ]
 }
