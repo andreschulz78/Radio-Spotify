@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-10T13:47:35.929299+01:00",
+"updated": "2026-12-10T13:59:35.929600+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-10T13:43:35.929196+01:00",
+"synced": "2026-12-10T13:59:35.929600+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-03": 140,
@@ -13,12 +13,28 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 102
+"2026-12-10": 104
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAno19QGNklXKFXPbFBYRWAfwqTDzyj",
+"snapshot": "AAAnpDJFPua+QeHIKNilzKJlH/0eAhLV",
 "playlist": [
+[
+"2026-12-10T13:53|Adele|Water Under The Bridge",
+"spotify:track:2DRMuw0U0QbkVQxWxdJV3M"
+],
+[
+"2026-12-10T13:48|Apparat|Little Feet (Radio Edit)",
+"spotify:track:4urSQgCa5bJxrncJj6V68e"
+],
+[
+"2026-12-10T13:44|A$AP Rocky|Punk Rocky",
+"spotify:track:5FSvy2wYKnurBi0Nq3wR9F"
+],
+[
+"2026-12-10T13:39|Manic Street Preachers|She Is Suffering",
+"spotify:track:55ol0W7FtPHP3cC8qXm1xU"
+],
 [
 "2026-12-10T13:33|Fontaines D.C.|Marianne",
 "spotify:track:69rHKcrQpYGfToPThOV1UB"
@@ -3685,6 +3701,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T13:53|Adele|Water Under The Bridge",
+"t": "2026-12-10T13:53:00+01:00",
+"artist": "Adele",
+"title": "Water Under The Bridge"
+},
+{
+"id": "2026-12-10T13:48|Apparat|Little Feet (Radio Edit)",
+"t": "2026-12-10T13:48:00+01:00",
+"artist": "Apparat",
+"title": "Little Feet (Radio Edit)"
+},
+{
+"id": "2026-12-10T13:44|A$AP Rocky|Punk Rocky",
+"t": "2026-12-10T13:44:00+01:00",
+"artist": "A$AP Rocky",
+"title": "Punk Rocky"
+},
 {
 "id": "2026-12-10T13:39|Manic Street Preachers|She Is Suffering",
 "t": "2026-12-10T13:39:00+01:00",
@@ -9030,18 +9064,6 @@
 "t": "2026-12-03T14:05:00+01:00",
 "artist": "Pamela.",
 "title": "Better than Before"
-},
-{
-"id": "2026-12-03T13:55|U2|Hold Me, Thrill Me, Kiss Me, Kill Me",
-"t": "2026-12-03T13:55:00+01:00",
-"artist": "U2",
-"title": "Hold Me, Thrill Me, Kiss Me, Kill Me"
-},
-{
-"id": "2026-12-03T13:48|King Princess|Prophet",
-"t": "2026-12-03T13:48:00+01:00",
-"artist": "King Princess",
-"title": "Prophet"
 }
 ]
 }
