@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T09:59:35.922910+01:00",
+"updated": "2026-12-10T10:11:35.923224+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 51
+"2026-12-10": 54
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3509,6 +3509,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-10T10:05|The Dears|Whites Only Party",
+"t": "2026-12-10T10:05:00+01:00",
+"artist": "The Dears",
+"title": "Whites Only Party"
+},
+{
+"id": "2026-12-10T09:57|Kid Simius feat. L.O.U.|Don Juan Enterprise",
+"t": "2026-12-10T09:57:00+01:00",
+"artist": "Kid Simius feat. L.O.U.",
+"title": "Don Juan Enterprise"
+},
 {
 "id": "2026-12-10T09:51|Jazzanova feat. Paul Randolph|I Human",
 "t": "2026-12-10T09:51:00+01:00",
@@ -8842,18 +8854,6 @@
 "t": "2026-12-03T10:18:00+01:00",
 "artist": "Pavement",
 "title": "Major Leagues"
-},
-{
-"id": "2026-12-03T10:08|Emiliana Torrini|Me And Armini (Mr. Dan's Magic Typewriter Remix)",
-"t": "2026-12-03T10:08:00+01:00",
-"artist": "Emiliana Torrini",
-"title": "Me And Armini (Mr. Dan's Magic Typewriter Remix)"
-},
-{
-"id": "2026-12-03T10:05|Anderson .Paak & Cordae|A Good Day",
-"t": "2026-12-03T10:05:00+01:00",
-"artist": "Anderson .Paak & Cordae",
-"title": "A Good Day"
 }
 ]
 }
