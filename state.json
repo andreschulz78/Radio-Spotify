@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T19:34:04.781634+01:00",
+"updated": "2026-12-11T19:46:04.782070+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T19:30:04.781504+01:00",
+"synced": "2026-12-11T19:46:04.782070+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,16 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 76
+"2026-12-11": 84
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn3Ft8qXbHKt772L2mq4O9h7AetXMW",
+"snapshot": "AAAn3wMUMzxObimmvqHr7/628ueJudaW",
 "playlist": [
+[
+"2026-12-11T19:35|Prince feat. Maceo Parker|Pass The Peas_Alphabetstreet",
+"spotify:track:0rYb5OpyF8XeCo7CfbzGc7"
+],
 [
 "2026-12-11T19:06|Tele|Mario",
 "spotify:track:0zDJqxp8e8qJK3QoLceLZA"
@@ -324,12 +328,24 @@
 "spotify:track:3XY1xxFHeGHDDt33V6GoE2"
 ],
 [
+"2026-12-11T09:17|The Cardigans|Sick And Tired",
+"spotify:track:7j9fKMVeHPgW19Ezm3Betw"
+],
+[
 "2026-12-11T09:13|Sylvan Esso|Right to Left",
 "spotify:track:78xiuouD9dMXKXGKdDnjqB"
 ],
 [
 "2026-12-11T09:05|White Lies|Am I Really Going To Die (Edit)",
 "spotify:track:0nhDAyyzpyDLdk531WAAs9"
+],
+[
+"2026-12-11T08:57|Pip Millett|Tomorrow Will Come",
+"spotify:track:02KMMixYbU0GrNxlqzZibF"
+],
+[
+"2026-12-11T08:50|Todd Terje|Delorean Dynamite",
+"spotify:track:1hgKK1QcEwF7WKqToo8VOX"
 ],
 [
 "2026-12-11T08:43|The Big Moon|F.O.R.E.V.E.R",
@@ -3969,6 +3985,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T19:35|Prince feat. Maceo Parker|Pass The Peas_Alphabetstreet",
+"t": "2026-12-11T19:35:00+01:00",
+"artist": "Prince feat. Maceo Parker",
+"title": "Pass The Peas_Alphabetstreet"
+},
 {
 "id": "2026-12-11T19:28|GIB IBAN feat Retrogott|Ohne Ahnung",
 "t": "2026-12-11T19:28:00+01:00",
