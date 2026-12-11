@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T04:55:45.932891+01:00",
+"updated": "2026-12-11T05:07:45.933219+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T04:03:45.931368+01:00",
+"synced": "2026-12-11T05:07:45.933219+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -12,12 +12,16 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 164
+"2026-12-10": 166
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnv9O30XUHcaHB87i4Y/9jdS6hVUQx",
+"snapshot": "AAAnwJl8lTzoeeSLOLepVG+iTO53fmXa",
 "playlist": [
+[
+"2026-12-11T05:03|Chinese American Bear|Dance Dance Dance (Edit)",
+"spotify:track:3Ct3ro3LnsTHjeRVPNSG5s"
+],
 [
 "2026-12-10T20:52|Girl Ray|Everybody's Saying That",
 "spotify:track:66zUar4P0lb9jZFtsJXwSw"
@@ -3516,6 +3520,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T05:03|Chinese American Bear|Dance Dance Dance (Edit)",
+"t": "2026-12-11T05:03:00+01:00",
+"artist": "Chinese American Bear",
+"title": "Dance Dance Dance (Edit)"
+},
 {
 "id": "2026-12-10T20:52|Girl Ray|Everybody's Saying That",
 "t": "2026-12-10T20:52:00+01:00",
