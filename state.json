@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T19:58:04.782468+01:00",
+"updated": "2026-12-11T20:10:04.782854+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T19:46:04.782070+01:00",
+"synced": "2026-12-11T20:02:04.782623+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,20 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 84
+"2026-12-11": 89
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn3wMUMzxObimmvqHr7/628ueJudaW",
+"snapshot": "AAAn4P5YWqcFnoSUbsesicc7UJVVAcf0",
 "playlist": [
+[
+"2026-12-11T19:56|Cream|Sunshine Of Your Love",
+"spotify:track:2K2M0TcglCRLLpFOzKeFZA"
+],
+[
+"2026-12-11T19:47|Die Ärzte|Schrei nach Liebe",
+"spotify:track:4P4PHxZQ1FcwQKKnfEPsAZ"
+],
 [
 "2026-12-11T19:35|Prince feat. Maceo Parker|Pass The Peas_Alphabetstreet",
 "spotify:track:0rYb5OpyF8XeCo7CfbzGc7"
@@ -3985,6 +3993,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T20:05|The Drifters|White Christmas",
+"t": "2026-12-11T20:05:00+01:00",
+"artist": "The Drifters",
+"title": "White Christmas"
+},
+{
+"id": "2026-12-11T19:56|Cream|Sunshine Of Your Love",
+"t": "2026-12-11T19:56:00+01:00",
+"artist": "Cream",
+"title": "Sunshine Of Your Love"
+},
 {
 "id": "2026-12-11T19:47|Die Ärzte|Schrei nach Liebe",
 "t": "2026-12-11T19:47:00+01:00",
