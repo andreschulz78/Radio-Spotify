@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T22:10:04.786452+01:00",
+"updated": "2026-12-11T22:22:04.786801+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 113
+"2026-12-11": 114
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -4041,6 +4041,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T22:11|Wanda|Salbei",
+"t": "2026-12-11T22:11:00+01:00",
+"artist": "Wanda",
+"title": "Salbei"
+},
 {
 "id": "2026-12-11T22:03|The Strokes|Dine N'Dash",
 "t": "2026-12-11T22:03:00+01:00",
@@ -9452,12 +9458,6 @@
 "t": "2026-12-04T22:27:00+01:00",
 "artist": "Purple Pilgrims",
 "title": "Universal Love"
-},
-{
-"id": "2026-12-04T22:19|Purple Pilgrims|Wherever You Go, There You Are",
-"t": "2026-12-04T22:19:00+01:00",
-"artist": "Purple Pilgrims",
-"title": "Wherever You Go, There You Are"
 }
 ]
 }
