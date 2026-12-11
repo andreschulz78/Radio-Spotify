@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T08:31:45.939062+01:00",
+"updated": "2026-12-11T18:58:04.780473+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T08:19:45.938778+01:00",
+"synced": "2026-12-11T18:58:04.780473+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,244 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 31
+"2026-12-11": 35
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnzeDNCHu6hT57DpaYa0OWZHjQlfAk",
+"snapshot": "AAAnzoIj4USHRKX9UsMHeDdwkWfE7pDO",
 "playlist": [
+[
+"2026-12-11T17:56|Norah Jones|Running",
+"spotify:track:1TX83ZAjBcPPch8iy0aNve"
+],
+[
+"2026-12-11T16:56|Aldous Harding|Tick Tock",
+"spotify:track:0Q7tKJdvKx6yyJ8qSf6elE"
+],
+[
+"2026-12-11T16:53|Apparat|Little Feet (Radio Edit)",
+"spotify:track:4urSQgCa5bJxrncJj6V68e"
+],
+[
+"2026-12-11T16:50|Neil Young|Transformer Man",
+"spotify:track:3lxGdt9j3BSW9ZXVQ7TYd1"
+],
+[
+"2026-12-11T16:46|Fontaines D.C.|Marianne",
+"spotify:track:69rHKcrQpYGfToPThOV1UB"
+],
+[
+"2026-12-11T16:33|Ibibio Sound Machine|Love",
+"spotify:track:0JGa4KrhqriWUuPcni3I8D"
+],
+[
+"2026-12-11T16:10|Cocteau Twins|Lorelei",
+"spotify:track:1ZnXuijpwEBjhNxpEnb8WH"
+],
+[
+"2026-12-11T15:55|Benjamin Clementine|In Fact You Know You Gotto Go",
+"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
+],
+[
+"2026-12-11T15:53|Anderson .Paak & Cordae|A Good Day",
+"spotify:track:4CrnExkcZkg6Aek113hAWl"
+],
+[
+"2026-12-11T15:46|BICEP feat. SOARR|Air (Radio Edit)",
+"spotify:track:2infXICqVSUM3bbGSOgFOY"
+],
+[
+"2026-12-11T15:35|James Blake|When We’re Older",
+"spotify:track:4CbNIghDw41H5KwCHvJ6dc"
+],
+[
+"2026-12-11T15:30|Agar Agar|The Visit",
+"spotify:track:7uorVKGYszFPnTSooMpIOL"
+],
+[
+"2026-12-11T15:23|GusGus feat. VÖK|Higher",
+"spotify:track:4wRbwdXdHYs1qHSi9Un1pz"
+],
+[
+"2026-12-11T15:19|Talk Talk|Dum Dum Girl",
+"spotify:track:4QeaktgSB7T5m9dap9gTDZ"
+],
+[
+"2026-12-11T15:05|SOFY|50/50",
+"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
+],
+[
+"2026-12-11T14:58|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
+[
+"2026-12-11T14:55|Bonobo|Shokoufeh",
+"spotify:track:5cZ6iDczIvnNezs5sqdgU8"
+],
+[
+"2026-12-11T14:48|Novelist feat. Jorja Smith|Answered Prayer",
+"spotify:track:2Vbujfub1FKFLN8QuZuVBB"
+],
+[
+"2026-12-11T14:45|Getdown Services|Get Back Jamie",
+"spotify:track:6hvHhfgN7zC0m0FTELFGr2"
+],
+[
+"2026-12-11T14:33|Sofia Portanet|I Trust",
+"spotify:track:2lZCNtNMwJHwzH0isGB2TT"
+],
+[
+"2026-12-11T14:30|Dido|Friends (Ash Howes Edit)",
+"spotify:track:6rmbXPfK3n0bkLhITPf5BW"
+],
+[
+"2026-12-11T14:23|Still Blank|Ain't Quite Right (Edit)",
+"spotify:track:5nWOtBZtVpDEhPBhDZzudd"
+],
+[
+"2026-12-11T14:15|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
+[
+"2026-12-11T14:11|JJerome87|Green Velvet",
+"spotify:track:4tYeJ03pfClYTXqhao6PJf"
+],
+[
+"2026-12-11T13:58|Grace Jones|Pull Up To The Bumper",
+"spotify:track:653Fi3bqMxQQQmjw72ur6G"
+],
+[
+"2026-12-11T13:54|Agnes Obel|Laymelli (Edit)",
+"spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
+],
+[
+"2026-12-11T13:33|Steve Lacy|Show You Me",
+"spotify:track:4f50UTC41M2Ah5itifSGE5"
+],
+[
+"2026-12-11T13:27|Die Sauna|ich liebe dich",
+"spotify:track:6hlw9o1GgUSSummPTKacU0"
+],
+[
+"2026-12-11T13:05|Amanda Blank|DJ",
+"spotify:track:6630jJm4hZc35rtcj8SxIc"
+],
+[
+"2026-12-11T12:57|Mac DeMarco|The Way You 'd Love Her",
+"spotify:track:5LvnM6SBP1RUJEr9q3CJNn"
+],
+[
+"2026-12-11T12:32|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"spotify:track:18PftHVAUSO5vTwdeRa7Lv"
+],
+[
+"2026-12-11T12:28|Parquet Courts|Dust",
+"spotify:track:0nrKYNsFnzS5URc1vVdra5"
+],
+[
+"2026-12-11T12:21|They Might Be Giants|Birdhouse In Your Soul",
+"spotify:track:6pmuu4qSz2WrtGkBjUfyuz"
+],
+[
+"2026-12-11T12:18|Jungle|The Wave",
+"spotify:track:6Ln44Up5lBxNgCsaLoXY6W"
+],
+[
+"2026-12-11T12:08|Zaho De Sagazan|Je rêve",
+"spotify:track:62a6sd4PYyhAI8egd5kHHB"
+],
+[
+"2026-12-11T11:57|Keshavara|Oracular",
+"spotify:track:41sGSIiPi1QAYaL6nUWSDg"
+],
+[
+"2026-12-11T11:49|Yard Act|You're Gonna Need A Little Music",
+"spotify:track:43KS2LpjMVkvJdprLaoQxQ"
+],
+[
+"2026-12-11T11:43|Erika De Casier|Delusional",
+"spotify:track:6M5Y8sn5cXePK58bH1WKon"
+],
+[
+"2026-12-11T11:26|Boy Harsher|Tough Luck (When You Don't Call)",
+"spotify:track:109AVLNWp2BnTXTzF4j6XE"
+],
+[
+"2026-12-11T11:18|Harry Styles|Aperture",
+"spotify:track:45Z3m6yazmAi4jZuW0tzW0"
+],
+[
+"2026-12-11T11:09|Austra|Bittersweet",
+"spotify:track:3pCriLGrMVAJ2JB3iISziX"
+],
+[
+"2026-12-11T10:56|UFOs|UFO (Radio Edit)",
+"spotify:track:7pA7CZIJUpcD5X0QpLlESx"
+],
+[
+"2026-12-11T10:49|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
+[
+"2026-12-11T10:33|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-12-11T10:26|The Postal Service|Such Great Heights",
+"spotify:track:4G21jWo0Cm6lOIUNnZ2mUI"
+],
+[
+"2026-12-11T10:24|Anthea|Run",
+"spotify:track:5q6UJFWsjGjJUw33MkcZcn"
+],
+[
+"2026-12-11T10:19|Beck|It Ends Right Here",
+"spotify:track:3PmyDf7Zu4vveCnayueVYX"
+],
+[
+"2026-12-11T10:05|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
+],
+[
+"2026-12-11T09:45|Drangsal|Allan Align",
+"spotify:track:0HuYCUvf1iU7pL0niNBN9j"
+],
+[
+"2026-12-11T09:34|Erobique feat. Luis Baltes|Salut Les Copines! (Single Edit)",
+"spotify:track:7jLBzj4MQ9BULdgjXqxZOW"
+],
+[
+"2026-12-11T09:25|Get Well Soon|Siri, What Ruined The West ?",
+"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
+],
+[
+"2026-12-11T09:13|Sylvan Esso|Right to Left",
+"spotify:track:78xiuouD9dMXKXGKdDnjqB"
+],
+[
+"2026-12-11T09:05|White Lies|Am I Really Going To Die (Edit)",
+"spotify:track:0nhDAyyzpyDLdk531WAAs9"
+],
+[
+"2026-12-11T08:43|The Big Moon|F.O.R.E.V.E.R",
+"spotify:track:0UaPOdi1O83vr1oTXaGqgx"
+],
+[
+"2026-12-11T08:35|Kelela|the bridge (feat. PinkPantheress)",
+"spotify:track:4Og22Djtd18AVqNgijpLsX"
+],
+[
+"2026-12-11T08:26|NxWorries & Knxwledge feat. Anderson .Paak|Everybody Gets Down",
+"spotify:track:0Z3YRaL0NvDgPdhTQTnqip"
+],
+[
+"2026-12-11T08:19|Au Suisse|Thing",
+"spotify:track:7l545aXmPhATRYdxNMXO80"
+],
+[
+"2026-12-11T08:15|The Ark|One Of Us",
+"spotify:track:1aEh3BhX6uUXWBY5Io5hH5"
+],
 [
 "2026-12-11T08:06|Moonlight Breakfast|If Not Now, Then When?!",
 "spotify:track:7rqjXsHITwfxR5XoKIGsaJ"
@@ -3637,6 +3869,492 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T17:56|Norah Jones|Running",
+"t": "2026-12-11T17:56:00+01:00",
+"artist": "Norah Jones",
+"title": "Running"
+},
+{
+"id": "2026-12-11T16:56|Aldous Harding|Tick Tock",
+"t": "2026-12-11T16:56:00+01:00",
+"artist": "Aldous Harding",
+"title": "Tick Tock"
+},
+{
+"id": "2026-12-11T16:53|Apparat|Little Feet (Radio Edit)",
+"t": "2026-12-11T16:53:00+01:00",
+"artist": "Apparat",
+"title": "Little Feet (Radio Edit)"
+},
+{
+"id": "2026-12-11T16:50|Neil Young|Transformer Man",
+"t": "2026-12-11T16:50:00+01:00",
+"artist": "Neil Young",
+"title": "Transformer Man"
+},
+{
+"id": "2026-12-11T16:46|Fontaines D.C.|Marianne",
+"t": "2026-12-11T16:46:00+01:00",
+"artist": "Fontaines D.C.",
+"title": "Marianne"
+},
+{
+"id": "2026-12-11T16:33|Ibibio Sound Machine|Love",
+"t": "2026-12-11T16:33:00+01:00",
+"artist": "Ibibio Sound Machine",
+"title": "Love"
+},
+{
+"id": "2026-12-11T16:24|Matilda Mann|Hell",
+"t": "2026-12-11T16:24:00+01:00",
+"artist": "Matilda Mann",
+"title": "Hell"
+},
+{
+"id": "2026-12-11T16:21|Efterklang|Living Other Lives (Radio Edit)",
+"t": "2026-12-11T16:21:00+01:00",
+"artist": "Efterklang",
+"title": "Living Other Lives (Radio Edit)"
+},
+{
+"id": "2026-12-11T16:10|Cocteau Twins|Lorelei",
+"t": "2026-12-11T16:10:00+01:00",
+"artist": "Cocteau Twins",
+"title": "Lorelei"
+},
+{
+"id": "2026-12-11T16:04|Mollono.Bass, Kuoko|No Silence",
+"t": "2026-12-11T16:04:00+01:00",
+"artist": "Mollono.Bass, Kuoko",
+"title": "No Silence"
+},
+{
+"id": "2026-12-11T15:55|Benjamin Clementine|In Fact You Know You Gotto Go",
+"t": "2026-12-11T15:55:00+01:00",
+"artist": "Benjamin Clementine",
+"title": "In Fact You Know You Gotto Go"
+},
+{
+"id": "2026-12-11T15:53|Anderson .Paak & Cordae|A Good Day",
+"t": "2026-12-11T15:53:00+01:00",
+"artist": "Anderson .Paak & Cordae",
+"title": "A Good Day"
+},
+{
+"id": "2026-12-11T15:46|BICEP feat. SOARR|Air (Radio Edit)",
+"t": "2026-12-11T15:46:00+01:00",
+"artist": "BICEP feat. SOARR",
+"title": "Air (Radio Edit)"
+},
+{
+"id": "2026-12-11T15:35|James Blake|When We’re Older",
+"t": "2026-12-11T15:35:00+01:00",
+"artist": "James Blake",
+"title": "When We’re Older"
+},
+{
+"id": "2026-12-11T15:30|Agar Agar|The Visit",
+"t": "2026-12-11T15:30:00+01:00",
+"artist": "Agar Agar",
+"title": "The Visit"
+},
+{
+"id": "2026-12-11T15:23|GusGus feat. VÖK|Higher",
+"t": "2026-12-11T15:23:00+01:00",
+"artist": "GusGus feat. VÖK",
+"title": "Higher"
+},
+{
+"id": "2026-12-11T15:19|Talk Talk|Dum Dum Girl",
+"t": "2026-12-11T15:19:00+01:00",
+"artist": "Talk Talk",
+"title": "Dum Dum Girl"
+},
+{
+"id": "2026-12-11T15:08|Lily Allen|Littlest Things",
+"t": "2026-12-11T15:08:00+01:00",
+"artist": "Lily Allen",
+"title": "Littlest Things"
+},
+{
+"id": "2026-12-11T15:05|SOFY|50/50",
+"t": "2026-12-11T15:05:00+01:00",
+"artist": "SOFY",
+"title": "50/50"
+},
+{
+"id": "2026-12-11T14:58|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2026-12-11T14:58:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
+{
+"id": "2026-12-11T14:55|Bonobo|Shokoufeh",
+"t": "2026-12-11T14:55:00+01:00",
+"artist": "Bonobo",
+"title": "Shokoufeh"
+},
+{
+"id": "2026-12-11T14:48|Novelist feat. Jorja Smith|Answered Prayer",
+"t": "2026-12-11T14:48:00+01:00",
+"artist": "Novelist feat. Jorja Smith",
+"title": "Answered Prayer"
+},
+{
+"id": "2026-12-11T14:45|Getdown Services|Get Back Jamie",
+"t": "2026-12-11T14:45:00+01:00",
+"artist": "Getdown Services",
+"title": "Get Back Jamie"
+},
+{
+"id": "2026-12-11T14:33|Sofia Portanet|I Trust",
+"t": "2026-12-11T14:33:00+01:00",
+"artist": "Sofia Portanet",
+"title": "I Trust"
+},
+{
+"id": "2026-12-11T14:30|Dido|Friends (Ash Howes Edit)",
+"t": "2026-12-11T14:30:00+01:00",
+"artist": "Dido",
+"title": "Friends (Ash Howes Edit)"
+},
+{
+"id": "2026-12-11T14:26|Little Boots|Meddle",
+"t": "2026-12-11T14:26:00+01:00",
+"artist": "Little Boots",
+"title": "Meddle"
+},
+{
+"id": "2026-12-11T14:23|Still Blank|Ain't Quite Right (Edit)",
+"t": "2026-12-11T14:23:00+01:00",
+"artist": "Still Blank",
+"title": "Ain't Quite Right (Edit)"
+},
+{
+"id": "2026-12-11T14:15|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2026-12-11T14:15:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
+{
+"id": "2026-12-11T14:11|JJerome87|Green Velvet",
+"t": "2026-12-11T14:11:00+01:00",
+"artist": "JJerome87",
+"title": "Green Velvet"
+},
+{
+"id": "2026-12-11T14:05|Underworld|Two Months Off",
+"t": "2026-12-11T14:05:00+01:00",
+"artist": "Underworld",
+"title": "Two Months Off"
+},
+{
+"id": "2026-12-11T13:58|Grace Jones|Pull Up To The Bumper",
+"t": "2026-12-11T13:58:00+01:00",
+"artist": "Grace Jones",
+"title": "Pull Up To The Bumper"
+},
+{
+"id": "2026-12-11T13:54|Agnes Obel|Laymelli (Edit)",
+"t": "2026-12-11T13:54:00+01:00",
+"artist": "Agnes Obel",
+"title": "Laymelli (Edit)"
+},
+{
+"id": "2026-12-11T13:47|Arkells|Ballad Of Hugo Chavez",
+"t": "2026-12-11T13:47:00+01:00",
+"artist": "Arkells",
+"title": "Ballad Of Hugo Chavez"
+},
+{
+"id": "2026-12-11T13:44|Σtella|Omorfo Mou",
+"t": "2026-12-11T13:44:00+01:00",
+"artist": "Σtella",
+"title": "Omorfo Mou"
+},
+{
+"id": "2026-12-11T13:37|The KVB|Unité",
+"t": "2026-12-11T13:37:00+01:00",
+"artist": "The KVB",
+"title": "Unité"
+},
+{
+"id": "2026-12-11T13:33|Steve Lacy|Show You Me",
+"t": "2026-12-11T13:33:00+01:00",
+"artist": "Steve Lacy",
+"title": "Show You Me"
+},
+{
+"id": "2026-12-11T13:27|Die Sauna|ich liebe dich",
+"t": "2026-12-11T13:27:00+01:00",
+"artist": "Die Sauna",
+"title": "ich liebe dich"
+},
+{
+"id": "2026-12-11T13:24|El Michels Affair|Lavender Buds",
+"t": "2026-12-11T13:24:00+01:00",
+"artist": "El Michels Affair",
+"title": "Lavender Buds"
+},
+{
+"id": "2026-12-11T13:11|Ideal|Keine Heimat",
+"t": "2026-12-11T13:11:00+01:00",
+"artist": "Ideal",
+"title": "Keine Heimat"
+},
+{
+"id": "2026-12-11T13:05|Amanda Blank|DJ",
+"t": "2026-12-11T13:05:00+01:00",
+"artist": "Amanda Blank",
+"title": "DJ"
+},
+{
+"id": "2026-12-11T12:57|Mac DeMarco|The Way You 'd Love Her",
+"t": "2026-12-11T12:57:00+01:00",
+"artist": "Mac DeMarco",
+"title": "The Way You 'd Love Her"
+},
+{
+"id": "2026-12-11T12:50|Julia Jacklin|I Was Neon",
+"t": "2026-12-11T12:50:00+01:00",
+"artist": "Julia Jacklin",
+"title": "I Was Neon"
+},
+{
+"id": "2026-12-11T12:40|The National|England",
+"t": "2026-12-11T12:40:00+01:00",
+"artist": "The National",
+"title": "England"
+},
+{
+"id": "2026-12-11T12:32|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"t": "2026-12-11T12:32:00+01:00",
+"artist": "Natalie Bergmann",
+"title": "White Oak (Kosta G. Remix)"
+},
+{
+"id": "2026-12-11T12:28|Parquet Courts|Dust",
+"t": "2026-12-11T12:28:00+01:00",
+"artist": "Parquet Courts",
+"title": "Dust"
+},
+{
+"id": "2026-12-11T12:21|They Might Be Giants|Birdhouse In Your Soul",
+"t": "2026-12-11T12:21:00+01:00",
+"artist": "They Might Be Giants",
+"title": "Birdhouse In Your Soul"
+},
+{
+"id": "2026-12-11T12:18|Jungle|The Wave",
+"t": "2026-12-11T12:18:00+01:00",
+"artist": "Jungle",
+"title": "The Wave"
+},
+{
+"id": "2026-12-11T12:08|Zaho De Sagazan|Je rêve",
+"t": "2026-12-11T12:08:00+01:00",
+"artist": "Zaho De Sagazan",
+"title": "Je rêve"
+},
+{
+"id": "2026-12-11T11:57|Keshavara|Oracular",
+"t": "2026-12-11T11:57:00+01:00",
+"artist": "Keshavara",
+"title": "Oracular"
+},
+{
+"id": "2026-12-11T11:49|Yard Act|You're Gonna Need A Little Music",
+"t": "2026-12-11T11:49:00+01:00",
+"artist": "Yard Act",
+"title": "You're Gonna Need A Little Music"
+},
+{
+"id": "2026-12-11T11:43|Erika De Casier|Delusional",
+"t": "2026-12-11T11:43:00+01:00",
+"artist": "Erika De Casier",
+"title": "Delusional"
+},
+{
+"id": "2026-12-11T11:40|Paul Simon|50 Ways To Leave Your Lover",
+"t": "2026-12-11T11:40:00+01:00",
+"artist": "Paul Simon",
+"title": "50 Ways To Leave Your Lover"
+},
+{
+"id": "2026-12-11T11:35|Laura Lee & the Jettes|Glutamat",
+"t": "2026-12-11T11:35:00+01:00",
+"artist": "Laura Lee & the Jettes",
+"title": "Glutamat"
+},
+{
+"id": "2026-12-11T11:32|Future Islands|For Sure",
+"t": "2026-12-11T11:32:00+01:00",
+"artist": "Future Islands",
+"title": "For Sure"
+},
+{
+"id": "2026-12-11T11:26|Boy Harsher|Tough Luck (When You Don't Call)",
+"t": "2026-12-11T11:26:00+01:00",
+"artist": "Boy Harsher",
+"title": "Tough Luck (When You Don't Call)"
+},
+{
+"id": "2026-12-11T11:18|Harry Styles|Aperture",
+"t": "2026-12-11T11:18:00+01:00",
+"artist": "Harry Styles",
+"title": "Aperture"
+},
+{
+"id": "2026-12-11T11:09|Austra|Bittersweet",
+"t": "2026-12-11T11:09:00+01:00",
+"artist": "Austra",
+"title": "Bittersweet"
+},
+{
+"id": "2026-12-11T10:56|UFOs|UFO (Radio Edit)",
+"t": "2026-12-11T10:56:00+01:00",
+"artist": "UFOs",
+"title": "UFO (Radio Edit)"
+},
+{
+"id": "2026-12-11T10:49|Ayele|Fractured (Radio Edit)",
+"t": "2026-12-11T10:49:00+01:00",
+"artist": "Ayele",
+"title": "Fractured (Radio Edit)"
+},
+{
+"id": "2026-12-11T10:43|The Arcs|Outta My Mind",
+"t": "2026-12-11T10:43:00+01:00",
+"artist": "The Arcs",
+"title": "Outta My Mind"
+},
+{
+"id": "2026-12-11T10:40|Christine And The Queens|A Day In The Water (Radio Edit)",
+"t": "2026-12-11T10:40:00+01:00",
+"artist": "Christine And The Queens",
+"title": "A Day In The Water (Radio Edit)"
+},
+{
+"id": "2026-12-11T10:33|Bonaparte|KiOSKO",
+"t": "2026-12-11T10:33:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
+{
+"id": "2026-12-11T10:26|The Postal Service|Such Great Heights",
+"t": "2026-12-11T10:26:00+01:00",
+"artist": "The Postal Service",
+"title": "Such Great Heights"
+},
+{
+"id": "2026-12-11T10:24|Anthea|Run",
+"t": "2026-12-11T10:24:00+01:00",
+"artist": "Anthea",
+"title": "Run"
+},
+{
+"id": "2026-12-11T10:19|Beck|It Ends Right Here",
+"t": "2026-12-11T10:19:00+01:00",
+"artist": "Beck",
+"title": "It Ends Right Here"
+},
+{
+"id": "2026-12-11T10:15|Lykke Li|Dance, Dance, Dance",
+"t": "2026-12-11T10:15:00+01:00",
+"artist": "Lykke Li",
+"title": "Dance, Dance, Dance"
+},
+{
+"id": "2026-12-11T10:08|Loyle Carner|Damselfly",
+"t": "2026-12-11T10:08:00+01:00",
+"artist": "Loyle Carner",
+"title": "Damselfly"
+},
+{
+"id": "2026-12-11T10:05|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"t": "2026-12-11T10:05:00+01:00",
+"artist": "Sassy 009 feat. Blood Orange",
+"title": "Tell Me (Jam City Remix) (Edit)"
+},
+{
+"id": "2026-12-11T09:56|Jean-Michel Jarre|Equinoxe Part 5",
+"t": "2026-12-11T09:56:00+01:00",
+"artist": "Jean-Michel Jarre",
+"title": "Equinoxe Part 5"
+},
+{
+"id": "2026-12-11T09:48|Vera Sola|The Line",
+"t": "2026-12-11T09:48:00+01:00",
+"artist": "Vera Sola",
+"title": "The Line"
+},
+{
+"id": "2026-12-11T09:45|Drangsal|Allan Align",
+"t": "2026-12-11T09:45:00+01:00",
+"artist": "Drangsal",
+"title": "Allan Align"
+},
+{
+"id": "2026-12-11T09:41|Tash Sultana|Pretty Lady",
+"t": "2026-12-11T09:41:00+01:00",
+"artist": "Tash Sultana",
+"title": "Pretty Lady"
+},
+{
+"id": "2026-12-11T09:34|Erobique feat. Luis Baltes|Salut Les Copines! (Single Edit)",
+"t": "2026-12-11T09:34:00+01:00",
+"artist": "Erobique feat. Luis Baltes",
+"title": "Salut Les Copines! (Single Edit)"
+},
+{
+"id": "2026-12-11T09:25|Get Well Soon|Siri, What Ruined The West ?",
+"t": "2026-12-11T09:25:00+01:00",
+"artist": "Get Well Soon",
+"title": "Siri, What Ruined The West ?"
+},
+{
+"id": "2026-12-11T09:17|The Cardigans|Sick And Tired",
+"t": "2026-12-11T09:17:00+01:00",
+"artist": "The Cardigans",
+"title": "Sick And Tired"
+},
+{
+"id": "2026-12-11T09:13|Sylvan Esso|Right to Left",
+"t": "2026-12-11T09:13:00+01:00",
+"artist": "Sylvan Esso",
+"title": "Right to Left"
+},
+{
+"id": "2026-12-11T09:05|White Lies|Am I Really Going To Die (Edit)",
+"t": "2026-12-11T09:05:00+01:00",
+"artist": "White Lies",
+"title": "Am I Really Going To Die (Edit)"
+},
+{
+"id": "2026-12-11T08:57|Pip Millett|Tomorrow Will Come",
+"t": "2026-12-11T08:57:00+01:00",
+"artist": "Pip Millett",
+"title": "Tomorrow Will Come"
+},
+{
+"id": "2026-12-11T08:50|Todd Terje|Delorean Dynamite",
+"t": "2026-12-11T08:50:00+01:00",
+"artist": "Todd Terje",
+"title": "Delorean Dynamite"
+},
+{
+"id": "2026-12-11T08:43|The Big Moon|F.O.R.E.V.E.R",
+"t": "2026-12-11T08:43:00+01:00",
+"artist": "The Big Moon",
+"title": "F.O.R.E.V.E.R"
+},
+{
+"id": "2026-12-11T08:35|Kelela|the bridge (feat. PinkPantheress)",
+"t": "2026-12-11T08:35:00+01:00",
+"artist": "Kelela",
+"title": "the bridge (feat. PinkPantheress)"
+},
 {
 "id": "2026-12-11T08:26|NxWorries & Knxwledge feat. Anderson .Paak|Everybody Gets Down",
 "t": "2026-12-11T08:26:00+01:00",
@@ -8514,498 +9232,6 @@
 "t": "2026-12-04T21:04:00+01:00",
 "artist": "Lisa O'Neill",
 "title": "Paddy"
-},
-{
-"id": "2026-12-04T18:54|White Light; Bogaert, Jo|I want you to know me",
-"t": "2026-12-04T18:54:00+01:00",
-"artist": "White Light; Bogaert, Jo",
-"title": "I want you to know me"
-},
-{
-"id": "2026-12-04T17:57|Django Django|Cameos",
-"t": "2026-12-04T17:57:00+01:00",
-"artist": "Django Django",
-"title": "Cameos"
-},
-{
-"id": "2026-12-04T16:57|Boards of Canada|Roygbiv",
-"t": "2026-12-04T16:57:00+01:00",
-"artist": "Boards of Canada",
-"title": "Roygbiv"
-},
-{
-"id": "2026-12-04T16:48|Hannah Jadagu|Curse",
-"t": "2026-12-04T16:48:00+01:00",
-"artist": "Hannah Jadagu",
-"title": "Curse"
-},
-{
-"id": "2026-12-04T16:42|Nichtseattle|Ich mit Brille",
-"t": "2026-12-04T16:42:00+01:00",
-"artist": "Nichtseattle",
-"title": "Ich mit Brille"
-},
-{
-"id": "2026-12-04T16:31|Neal Francis|Hide",
-"t": "2026-12-04T16:31:00+01:00",
-"artist": "Neal Francis",
-"title": "Hide"
-},
-{
-"id": "2026-12-04T16:26|Grace Cummings|I'm Not Crazy",
-"t": "2026-12-04T16:26:00+01:00",
-"artist": "Grace Cummings",
-"title": "I'm Not Crazy"
-},
-{
-"id": "2026-12-04T16:22|Teitur|Sara",
-"t": "2026-12-04T16:22:00+01:00",
-"artist": "Teitur",
-"title": "Sara"
-},
-{
-"id": "2026-12-04T16:19|CÓPAíNS feat. Tessa Rose Jackson|Paris, Minuit",
-"t": "2026-12-04T16:19:00+01:00",
-"artist": "CÓPAíNS feat. Tessa Rose Jackson",
-"title": "Paris, Minuit"
-},
-{
-"id": "2026-12-04T16:10|Lael Neale|Electricity",
-"t": "2026-12-04T16:10:00+01:00",
-"artist": "Lael Neale",
-"title": "Electricity"
-},
-{
-"id": "2026-12-04T16:06|Andy Lewis & Paul Weller|Are You Trying To Be Lonely",
-"t": "2026-12-04T16:06:00+01:00",
-"artist": "Andy Lewis & Paul Weller",
-"title": "Are You Trying To Be Lonely"
-},
-{
-"id": "2026-12-04T15:56|The Notwist|How the Story Ends",
-"t": "2026-12-04T15:56:00+01:00",
-"artist": "The Notwist",
-"title": "How the Story Ends"
-},
-{
-"id": "2026-12-04T15:52|Nilüfer Yanya|The Dealer",
-"t": "2026-12-04T15:52:00+01:00",
-"artist": "Nilüfer Yanya",
-"title": "The Dealer"
-},
-{
-"id": "2026-12-04T15:44|Yard Act|Janey Said (Edit)",
-"t": "2026-12-04T15:44:00+01:00",
-"artist": "Yard Act",
-"title": "Janey Said (Edit)"
-},
-{
-"id": "2026-12-04T15:41|Robyn|Konichiwa Bitches",
-"t": "2026-12-04T15:41:00+01:00",
-"artist": "Robyn",
-"title": "Konichiwa Bitches"
-},
-{
-"id": "2026-12-04T15:32|Tom Misch|Slow Tonight",
-"t": "2026-12-04T15:32:00+01:00",
-"artist": "Tom Misch",
-"title": "Slow Tonight"
-},
-{
-"id": "2026-12-04T15:25|Agnes Obel|Laymelli (Edit)",
-"t": "2026-12-04T15:25:00+01:00",
-"artist": "Agnes Obel",
-"title": "Laymelli (Edit)"
-},
-{
-"id": "2026-12-04T15:21|Beirut|Nantes",
-"t": "2026-12-04T15:21:00+01:00",
-"artist": "Beirut",
-"title": "Nantes"
-},
-{
-"id": "2026-12-04T15:08|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
-"t": "2026-12-04T15:08:00+01:00",
-"artist": "DJ Seinfeld feat. TS Graye",
-"title": "U Can't Come Home (Radio Edit)"
-},
-{
-"id": "2026-12-04T15:04|JJerome87|Green Velvet",
-"t": "2026-12-04T15:04:00+01:00",
-"artist": "JJerome87",
-"title": "Green Velvet"
-},
-{
-"id": "2026-12-04T14:56|Fionn Regan|Your love is Like Wine (Solstice Mix)",
-"t": "2026-12-04T14:56:00+01:00",
-"artist": "Fionn Regan",
-"title": "Your love is Like Wine (Solstice Mix)"
-},
-{
-"id": "2026-12-04T14:52|Ayele|Fractured (Radio Edit)",
-"t": "2026-12-04T14:52:00+01:00",
-"artist": "Ayele",
-"title": "Fractured (Radio Edit)"
-},
-{
-"id": "2026-12-04T14:46|Beach House|Once Twice Melody (Radio Edit)",
-"t": "2026-12-04T14:46:00+01:00",
-"artist": "Beach House",
-"title": "Once Twice Melody (Radio Edit)"
-},
-{
-"id": "2026-12-04T14:43|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
-"t": "2026-12-04T14:43:00+01:00",
-"artist": "Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson",
-"title": "Rush"
-},
-{
-"id": "2026-12-04T14:40|Ladyhawke|Walk Away",
-"t": "2026-12-04T14:40:00+01:00",
-"artist": "Ladyhawke",
-"title": "Walk Away"
-},
-{
-"id": "2026-12-04T14:30|Teenage Fanclub|Sparky's Dream",
-"t": "2026-12-04T14:30:00+01:00",
-"artist": "Teenage Fanclub",
-"title": "Sparky's Dream"
-},
-{
-"id": "2026-12-04T14:28|Tuvaband|Im Safely Passing in Time",
-"t": "2026-12-04T14:28:00+01:00",
-"artist": "Tuvaband",
-"title": "Im Safely Passing in Time"
-},
-{
-"id": "2026-12-04T14:24|D'Angelo and The Vanguard|The Door",
-"t": "2026-12-04T14:24:00+01:00",
-"artist": "D'Angelo and The Vanguard",
-"title": "The Door"
-},
-{
-"id": "2026-12-04T14:20|D’Leesa|Healer",
-"t": "2026-12-04T14:20:00+01:00",
-"artist": "D’Leesa",
-"title": "Healer"
-},
-{
-"id": "2026-12-04T14:10|Σtella|Belinda",
-"t": "2026-12-04T14:10:00+01:00",
-"artist": "Σtella",
-"title": "Belinda"
-},
-{
-"id": "2026-12-04T14:05|Joe Goddard feat. Barrie|Moments Die (Radio Edit)",
-"t": "2026-12-04T14:05:00+01:00",
-"artist": "Joe Goddard feat. Barrie",
-"title": "Moments Die (Radio Edit)"
-},
-{
-"id": "2026-12-04T13:57|Kelela|the bridge (feat. PinkPantheress)",
-"t": "2026-12-04T13:57:00+01:00",
-"artist": "Kelela",
-"title": "the bridge (feat. PinkPantheress)"
-},
-{
-"id": "2026-12-04T13:53|Mother Soki|Much Cry, Little Wool",
-"t": "2026-12-04T13:53:00+01:00",
-"artist": "Mother Soki",
-"title": "Much Cry, Little Wool"
-},
-{
-"id": "2026-12-04T13:46|Panic At The Disco|Nine In The Afternoon",
-"t": "2026-12-04T13:46:00+01:00",
-"artist": "Panic At The Disco",
-"title": "Nine In The Afternoon"
-},
-{
-"id": "2026-12-04T13:42|Stefanie Schrank|Shapeshifter (Edit)",
-"t": "2026-12-04T13:42:00+01:00",
-"artist": "Stefanie Schrank",
-"title": "Shapeshifter (Edit)"
-},
-{
-"id": "2026-12-04T13:30|My Morning Jacket|Penny For Your Thoughts",
-"t": "2026-12-04T13:30:00+01:00",
-"artist": "My Morning Jacket",
-"title": "Penny For Your Thoughts"
-},
-{
-"id": "2026-12-04T13:23|J.Bernardt|Love Is On My Mind",
-"t": "2026-12-04T13:23:00+01:00",
-"artist": "J.Bernardt",
-"title": "Love Is On My Mind"
-},
-{
-"id": "2026-12-04T13:10|The Beloved|The sun rising",
-"t": "2026-12-04T13:10:00+01:00",
-"artist": "The Beloved",
-"title": "The sun rising"
-},
-{
-"id": "2026-12-04T13:06|Mitski|Stay Soft",
-"t": "2026-12-04T13:06:00+01:00",
-"artist": "Mitski",
-"title": "Stay Soft"
-},
-{
-"id": "2026-12-04T12:57|Jamila Woods feat. Saba|Practice",
-"t": "2026-12-04T12:57:00+01:00",
-"artist": "Jamila Woods feat. Saba",
-"title": "Practice"
-},
-{
-"id": "2026-12-04T12:49|Dramas|Mess",
-"t": "2026-12-04T12:49:00+01:00",
-"artist": "Dramas",
-"title": "Mess"
-},
-{
-"id": "2026-12-04T12:45|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
-"t": "2026-12-04T12:45:00+01:00",
-"artist": "Shari Vari, Helena Ratka, Sophia Kennedy",
-"title": "Fluch"
-},
-{
-"id": "2026-12-04T12:36|Kaktus Einarsson feat. Damon Albarn|Gumbri",
-"t": "2026-12-04T12:36:00+01:00",
-"artist": "Kaktus Einarsson feat. Damon Albarn",
-"title": "Gumbri"
-},
-{
-"id": "2026-12-04T12:31|Ibeyi|Hurry Hurry",
-"t": "2026-12-04T12:31:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
-},
-{
-"id": "2026-12-04T12:25|Placebo|Every You Every Me",
-"t": "2026-12-04T12:25:00+01:00",
-"artist": "Placebo",
-"title": "Every You Every Me"
-},
-{
-"id": "2026-12-04T12:18|Ane Brun|Two In This Story",
-"t": "2026-12-04T12:18:00+01:00",
-"artist": "Ane Brun",
-"title": "Two In This Story"
-},
-{
-"id": "2026-12-04T12:13|Ane Brun|Two In This Story",
-"t": "2026-12-04T12:13:00+01:00",
-"artist": "Ane Brun",
-"title": "Two In This Story"
-},
-{
-"id": "2026-12-04T12:11|Benjamin Clementine|In Fact You Know You Gotto Go",
-"t": "2026-12-04T12:11:00+01:00",
-"artist": "Benjamin Clementine",
-"title": "In Fact You Know You Gotto Go"
-},
-{
-"id": "2026-12-04T12:05|Haim|Home",
-"t": "2026-12-04T12:05:00+01:00",
-"artist": "Haim",
-"title": "Home"
-},
-{
-"id": "2026-12-04T11:57|Keane|Spiralling",
-"t": "2026-12-04T11:57:00+01:00",
-"artist": "Keane",
-"title": "Spiralling"
-},
-{
-"id": "2026-12-04T11:50|Moonlight Breakfast|If Not Now, Then When?!",
-"t": "2026-12-04T11:50:00+01:00",
-"artist": "Moonlight Breakfast",
-"title": "If Not Now, Then When?!"
-},
-{
-"id": "2026-12-04T11:46|Moglii|Crush",
-"t": "2026-12-04T11:46:00+01:00",
-"artist": "Moglii",
-"title": "Crush"
-},
-{
-"id": "2026-12-04T11:39|Novelist feat. Jorja Smith|Answered Prayer",
-"t": "2026-12-04T11:39:00+01:00",
-"artist": "Novelist feat. Jorja Smith",
-"title": "Answered Prayer"
-},
-{
-"id": "2026-12-04T11:33|Noah & The Whale|Blue Skies",
-"t": "2026-12-04T11:33:00+01:00",
-"artist": "Noah & The Whale",
-"title": "Blue Skies"
-},
-{
-"id": "2026-12-04T11:27|Billy Nomates|Blue Bones (Radio Edit)",
-"t": "2026-12-04T11:27:00+01:00",
-"artist": "Billy Nomates",
-"title": "Blue Bones (Radio Edit)"
-},
-{
-"id": "2026-12-04T11:23|Florence + The Machine|Free",
-"t": "2026-12-04T11:23:00+01:00",
-"artist": "Florence + The Machine",
-"title": "Free"
-},
-{
-"id": "2026-12-04T11:15|Barry Can't Swim; Erick the Architect|5432!",
-"t": "2026-12-04T11:15:00+01:00",
-"artist": "Barry Can't Swim; Erick the Architect",
-"title": "5432!"
-},
-{
-"id": "2026-12-04T11:06|Tunng|Dark Heart",
-"t": "2026-12-04T11:06:00+01:00",
-"artist": "Tunng",
-"title": "Dark Heart"
-},
-{
-"id": "2026-12-04T10:57|Biig Piig|Don't Turn Around",
-"t": "2026-12-04T10:57:00+01:00",
-"artist": "Biig Piig",
-"title": "Don't Turn Around"
-},
-{
-"id": "2026-12-04T10:52|Kings Of Leon|Wasted Time",
-"t": "2026-12-04T10:52:00+01:00",
-"artist": "Kings Of Leon",
-"title": "Wasted Time"
-},
-{
-"id": "2026-12-04T10:50|Sofi O|Breezin 4ever",
-"t": "2026-12-04T10:50:00+01:00",
-"artist": "Sofi O",
-"title": "Breezin 4ever"
-},
-{
-"id": "2026-12-04T10:46|Slut|For The Soul There Is No Hospital",
-"t": "2026-12-04T10:46:00+01:00",
-"artist": "Slut",
-"title": "For The Soul There Is No Hospital"
-},
-{
-"id": "2026-12-04T10:36|The Avalanches feat. Karen O|Blue Shadows",
-"t": "2026-12-04T10:36:00+01:00",
-"artist": "The Avalanches feat. Karen O",
-"title": "Blue Shadows"
-},
-{
-"id": "2026-12-04T10:33|Jamie T|Hippodrome",
-"t": "2026-12-04T10:33:00+01:00",
-"artist": "Jamie T",
-"title": "Hippodrome"
-},
-{
-"id": "2026-12-04T10:24|Aurora|All My Demons Greeting Me As A Friend",
-"t": "2026-12-04T10:24:00+01:00",
-"artist": "Aurora",
-"title": "All My Demons Greeting Me As A Friend"
-},
-{
-"id": "2026-12-04T10:19|Adriano Celentano|Svalutation",
-"t": "2026-12-04T10:19:00+01:00",
-"artist": "Adriano Celentano",
-"title": "Svalutation"
-},
-{
-"id": "2026-12-04T10:16|Julia Jacklin|You Were Right",
-"t": "2026-12-04T10:16:00+01:00",
-"artist": "Julia Jacklin",
-"title": "You Were Right"
-},
-{
-"id": "2026-12-04T10:13|Tocotronic|Digital ist besser",
-"t": "2026-12-04T10:13:00+01:00",
-"artist": "Tocotronic",
-"title": "Digital ist besser"
-},
-{
-"id": "2026-12-04T10:06|Overmono feat. Ruthven|Gem Lingo (ovr now)",
-"t": "2026-12-04T10:06:00+01:00",
-"artist": "Overmono feat. Ruthven",
-"title": "Gem Lingo (ovr now)"
-},
-{
-"id": "2026-12-04T09:57|Liz Lawrence|None Of My Friends",
-"t": "2026-12-04T09:57:00+01:00",
-"artist": "Liz Lawrence",
-"title": "None Of My Friends"
-},
-{
-"id": "2026-12-04T09:50|John Maus|The Combine",
-"t": "2026-12-04T09:50:00+01:00",
-"artist": "John Maus",
-"title": "The Combine"
-},
-{
-"id": "2026-12-04T09:47|Mystery Jets feat. Laura Marling|Young Love",
-"t": "2026-12-04T09:47:00+01:00",
-"artist": "Mystery Jets feat. Laura Marling",
-"title": "Young Love"
-},
-{
-"id": "2026-12-04T09:40|Kruder & Dorfmeister starring Valerie Etienne|Play With Me",
-"t": "2026-12-04T09:40:00+01:00",
-"artist": "Kruder & Dorfmeister starring Valerie Etienne",
-"title": "Play With Me"
-},
-{
-"id": "2026-12-04T09:34|Tyler, The Creator|I Don't Love You Anymore",
-"t": "2026-12-04T09:34:00+01:00",
-"artist": "Tyler, The Creator",
-"title": "I Don't Love You Anymore"
-},
-{
-"id": "2026-12-04T09:27|Elvis Costello|Welcome To The Working Week",
-"t": "2026-12-04T09:27:00+01:00",
-"artist": "Elvis Costello",
-"title": "Welcome To The Working Week"
-},
-{
-"id": "2026-12-04T09:20|The KVB|World On Fire",
-"t": "2026-12-04T09:20:00+01:00",
-"artist": "The KVB",
-"title": "World On Fire"
-},
-{
-"id": "2026-12-04T09:15|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-12-04T09:15:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
-},
-{
-"id": "2026-12-04T09:06|The War on Drugs|I Don't Live Here Anymore (Radio Edit)",
-"t": "2026-12-04T09:06:00+01:00",
-"artist": "The War on Drugs",
-"title": "I Don't Live Here Anymore (Radio Edit)"
-},
-{
-"id": "2026-12-04T08:56|Ilgen-Nur|In My Head",
-"t": "2026-12-04T08:56:00+01:00",
-"artist": "Ilgen-Nur",
-"title": "In My Head"
-},
-{
-"id": "2026-12-04T08:49|Stella Donnelly|Laying Low",
-"t": "2026-12-04T08:49:00+01:00",
-"artist": "Stella Donnelly",
-"title": "Laying Low"
-},
-{
-"id": "2026-12-04T08:43|Sinkane|So It Goes (Radio Edit)",
-"t": "2026-12-04T08:43:00+01:00",
-"artist": "Sinkane",
-"title": "So It Goes (Radio Edit)"
-},
-{
-"id": "2026-12-04T08:35|Phoebe Bridgers|Kyoto",
-"t": "2026-12-04T08:35:00+01:00",
-"artist": "Phoebe Bridgers",
-"title": "Kyoto"
 }
 ]
 }
