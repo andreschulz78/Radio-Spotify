@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T05:07:45.933219+01:00",
+"updated": "2026-12-11T05:19:45.933587+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -12,7 +12,7 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 166
+"2026-12-10": 168
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3520,6 +3520,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T05:10|Joshua Idehen|Could Be Forever",
+"t": "2026-12-11T05:10:00+01:00",
+"artist": "Joshua Idehen",
+"title": "Could Be Forever"
+},
+{
+"id": "2026-12-11T05:06|Manfred Mann's Earth Band|Blinded By The Light",
+"t": "2026-12-11T05:06:00+01:00",
+"artist": "Manfred Mann's Earth Band",
+"title": "Blinded By The Light"
+},
 {
 "id": "2026-12-11T05:03|Chinese American Bear|Dance Dance Dance (Edit)",
 "t": "2026-12-11T05:03:00+01:00",
@@ -8865,24 +8877,6 @@
 "t": "2026-12-04T05:23:00+01:00",
 "artist": "Dirty Nice",
 "title": "This Is Gonna Hurt"
-},
-{
-"id": "2026-12-04T05:17|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-04T05:17:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-04T05:14|Alexander IV & IYAMAH|About Us",
-"t": "2026-12-04T05:14:00+01:00",
-"artist": "Alexander IV & IYAMAH",
-"title": "About Us"
-},
-{
-"id": "2026-12-04T05:08|Oracle Sisters|Marseille",
-"t": "2026-12-04T05:08:00+01:00",
-"artist": "Oracle Sisters",
-"title": "Marseille"
 }
 ]
 }
