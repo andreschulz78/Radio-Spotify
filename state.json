@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T06:31:45.935753+01:00",
+"updated": "2026-12-11T06:43:45.936060+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T06:27:45.935636+01:00",
+"synced": "2026-12-11T06:43:45.936060+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,20 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 12
+"2026-12-11": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnxm/HVZlh9GwdpO12Brfnh/le6szb",
+"snapshot": "AAAnx+AhldTXyeWzz2ZaFHOHP5R0jqkg",
 "playlist": [
+[
+"2026-12-11T06:34|The Strokes|Threat Of Joy",
+"spotify:track:37ZgsOy8t4vMnGtMExr6ah"
+],
+[
+"2026-12-11T06:26|Wilco|Outtasite (Outta Mind)",
+"spotify:track:0rDsAUGk9wZjU2JmDt0phU"
+],
 [
 "2026-12-11T06:17|Interpol|Iron City",
 "spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
@@ -3573,6 +3581,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T06:34|The Strokes|Threat Of Joy",
+"t": "2026-12-11T06:34:00+01:00",
+"artist": "The Strokes",
+"title": "Threat Of Joy"
+},
 {
 "id": "2026-12-11T06:26|Wilco|Outtasite (Outta Mind)",
 "t": "2026-12-11T06:26:00+01:00",
@@ -8930,12 +8944,6 @@
 "t": "2026-12-04T06:44:00+01:00",
 "artist": "Andreya Casablanca",
 "title": "Talk About It"
-},
-{
-"id": "2026-12-04T06:34|Keshavara|Moondram Sevi",
-"t": "2026-12-04T06:34:00+01:00",
-"artist": "Keshavara",
-"title": "Moondram Sevi"
 }
 ]
 }
