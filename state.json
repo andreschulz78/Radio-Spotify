@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T21:58:04.786143+01:00",
+"updated": "2026-12-11T22:10:04.786452+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T21:54:04.786023+01:00",
+"synced": "2026-12-11T22:10:04.786452+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,24 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 109
+"2026-12-11": 113
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn6P9PViR6N02Ea3sm091XN+GPjk+6",
+"snapshot": "AAAn6aQIrFUizMDOfxQQt+m+SsyeYfJj",
 "playlist": [
+[
+"2026-12-11T22:03|The Strokes|Dine N'Dash",
+"spotify:track:22a006OJm48zH87SkPpSVx"
+],
+[
+"2026-12-11T21:55|Bilderbuch|Mehr als Fair",
+"spotify:track:6PtHzGToRdPVKfNz51qBnH"
+],
+[
+"2026-12-11T21:48|Phoebe Bridgers|Bobby",
+"spotify:track:6TSHGfV9E66qCNu4UP6xZu"
+],
 [
 "2026-12-11T21:42|Olivia Rodrigo|the cure",
 "spotify:track:4EoJ151oQ5jY48z4RhSE96"
@@ -4029,6 +4041,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T22:03|The Strokes|Dine N'Dash",
+"t": "2026-12-11T22:03:00+01:00",
+"artist": "The Strokes",
+"title": "Dine N'Dash"
+},
+{
+"id": "2026-12-11T21:55|Bilderbuch|Mehr als Fair",
+"t": "2026-12-11T21:55:00+01:00",
+"artist": "Bilderbuch",
+"title": "Mehr als Fair"
+},
 {
 "id": "2026-12-11T21:48|Phoebe Bridgers|Bobby",
 "t": "2026-12-11T21:48:00+01:00",
@@ -9434,18 +9458,6 @@
 "t": "2026-12-04T22:19:00+01:00",
 "artist": "Purple Pilgrims",
 "title": "Wherever You Go, There You Are"
-},
-{
-"id": "2026-12-04T22:09|Purple Pilgrims|Outside",
-"t": "2026-12-04T22:09:00+01:00",
-"artist": "Purple Pilgrims",
-"title": "Outside"
-},
-{
-"id": "2026-12-04T22:03|Aki Traar|Yeah Right",
-"t": "2026-12-04T22:03:00+01:00",
-"artist": "Aki Traar",
-"title": "Yeah Right"
 }
 ]
 }
