@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T20:46:04.783999+01:00",
+"updated": "2026-12-11T20:58:04.784361+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T20:34:04.783601+01:00",
+"synced": "2026-12-11T20:50:04.784106+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,16 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 95
+"2026-12-11": 96
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn4t3MRryWjof589Vh8w65iPAacVTB",
+"snapshot": "AAAn474z6uBz39ooVDTMH2IAvnInyT/w",
 "playlist": [
+[
+"2026-12-11T20:30|Tom Waits|Clap Hands",
+"spotify:track:3SUkxshYcHlPPFCUVFTjQr"
+],
 [
 "2026-12-11T20:18|Agnes Obel|Laymelli",
 "spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
