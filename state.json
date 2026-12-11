@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T19:10:04.780890+01:00",
+"updated": "2026-12-11T19:22:04.781265+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T18:58:04.780473+01:00",
+"synced": "2026-12-11T19:14:04.781042+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,20 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 44
+"2026-12-11": 61
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnzoIj4USHRKX9UsMHeDdwkWfE7pDO",
+"snapshot": "AAAn1nL5YWeTiln5awQSeD5QmyeYatf/",
 "playlist": [
+[
+"2026-12-11T19:06|Tele|Mario",
+"spotify:track:0zDJqxp8e8qJK3QoLceLZA"
+],
+[
+"2026-12-11T18:56|MorMor feat. Celeste|Like Heaven",
+"spotify:track:5pZGuhprytXKB7QRMul3jq"
+],
 [
 "2026-12-11T17:56|Norah Jones|Running",
 "spotify:track:1TX83ZAjBcPPch8iy0aNve"
@@ -44,8 +52,20 @@
 "spotify:track:0JGa4KrhqriWUuPcni3I8D"
 ],
 [
+"2026-12-11T16:24|Matilda Mann|Hell",
+"spotify:track:3DC8V0NDZ8h06R9xQhi0AH"
+],
+[
+"2026-12-11T16:21|Efterklang|Living Other Lives (Radio Edit)",
+"spotify:track:1fqWXs6BIbYHdMjfjGsdMN"
+],
+[
 "2026-12-11T16:10|Cocteau Twins|Lorelei",
 "spotify:track:1ZnXuijpwEBjhNxpEnb8WH"
+],
+[
+"2026-12-11T16:04|Mollono.Bass, Kuoko|No Silence",
+"spotify:track:7nnmHpkG3RClY0QGxcwdlM"
 ],
 [
 "2026-12-11T15:55|Benjamin Clementine|In Fact You Know You Gotto Go",
@@ -76,6 +96,10 @@
 "spotify:track:4QeaktgSB7T5m9dap9gTDZ"
 ],
 [
+"2026-12-11T15:08|Lily Allen|Littlest Things",
+"spotify:track:3Ah7nOXSkbkejpI2yWKzSF"
+],
+[
 "2026-12-11T15:05|SOFY|50/50",
 "spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
 ],
@@ -104,6 +128,10 @@
 "spotify:track:6rmbXPfK3n0bkLhITPf5BW"
 ],
 [
+"2026-12-11T14:26|Little Boots|Meddle",
+"spotify:track:2niEOpi8jIYY8f8EjvJs3w"
+],
+[
 "2026-12-11T14:23|Still Blank|Ain't Quite Right (Edit)",
 "spotify:track:5nWOtBZtVpDEhPBhDZzudd"
 ],
@@ -116,6 +144,10 @@
 "spotify:track:4tYeJ03pfClYTXqhao6PJf"
 ],
 [
+"2026-12-11T14:05|Underworld|Two Months Off",
+"spotify:track:4zI0wuANmj9DNkBOgXU5Wh"
+],
+[
 "2026-12-11T13:58|Grace Jones|Pull Up To The Bumper",
 "spotify:track:653Fi3bqMxQQQmjw72ur6G"
 ],
@@ -124,12 +156,32 @@
 "spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
 ],
 [
+"2026-12-11T13:47|Arkells|Ballad Of Hugo Chavez",
+"spotify:track:5ka2K4gFxCwSQ7g6gm0fXP"
+],
+[
+"2026-12-11T13:44|Σtella|Omorfo Mou",
+"spotify:track:4KOhnlI6HqciJJYZILjylB"
+],
+[
+"2026-12-11T13:37|The KVB|Unité",
+"spotify:track:64nvshVVeURzW4vGMPjlwa"
+],
+[
 "2026-12-11T13:33|Steve Lacy|Show You Me",
 "spotify:track:4f50UTC41M2Ah5itifSGE5"
 ],
 [
 "2026-12-11T13:27|Die Sauna|ich liebe dich",
 "spotify:track:6hlw9o1GgUSSummPTKacU0"
+],
+[
+"2026-12-11T13:24|El Michels Affair|Lavender Buds",
+"spotify:track:3755f0ihUO09qh3dg7AH5A"
+],
+[
+"2026-12-11T13:11|Ideal|Keine Heimat",
+"spotify:track:5UCag2l5Kc3NdWTeWGPN4i"
 ],
 [
 "2026-12-11T13:05|Amanda Blank|DJ",
