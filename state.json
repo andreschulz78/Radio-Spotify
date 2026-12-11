@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T06:55:45.936507+01:00",
+"updated": "2026-12-11T07:07:45.936834+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T06:43:45.936060+01:00",
+"synced": "2026-12-11T06:59:45.936595+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,20 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 15
+"2026-12-11": 17
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnx+AhldTXyeWzz2ZaFHOHP5R0jqkg",
+"snapshot": "AAAnyKCHoQ4o2CDmRRHpWECAG5zOK5Tc",
 "playlist": [
+[
+"2026-12-11T06:48|Don McLean|American Pie (Part 1)",
+"spotify:track:1fDsrQ23eTAVFElUMaf38X"
+],
+[
+"2026-12-11T06:41|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
+],
 [
 "2026-12-11T06:34|The Strokes|Threat Of Joy",
 "spotify:track:37ZgsOy8t4vMnGtMExr6ah"
@@ -3581,6 +3589,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T06:55|Ela Minus|They Told Us It Was Hard, But They Were Wrong",
+"t": "2026-12-11T06:55:00+01:00",
+"artist": "Ela Minus",
+"title": "They Told Us It Was Hard, But They Were Wrong"
+},
 {
 "id": "2026-12-11T06:48|Don McLean|American Pie (Part 1)",
 "t": "2026-12-11T06:48:00+01:00",
@@ -8926,18 +8940,6 @@
 "t": "2026-12-04T07:14:00+01:00",
 "artist": "Alicia Keys",
 "title": "Love Looks Better"
-},
-{
-"id": "2026-12-04T07:06|EL VY|Return To The Moon",
-"t": "2026-12-04T07:06:00+01:00",
-"artist": "EL VY",
-"title": "Return To The Moon"
-},
-{
-"id": "2026-12-04T06:58|Jorja Smith|Don't Leave",
-"t": "2026-12-04T06:58:00+01:00",
-"artist": "Jorja Smith",
-"title": "Don't Leave"
 }
 ]
 }
