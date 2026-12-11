@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T22:46:04.787549+01:00",
+"updated": "2026-12-11T22:58:04.787924+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T22:42:04.787426+01:00",
+"synced": "2026-12-11T22:58:04.787924+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,20 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 120
+"2026-12-11": 122
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn6ymou0ZgYlaPVCeDEeWFrdwPNf3o",
+"snapshot": "AAAn7A4QgqixbNMLTvQfanZ4NzgxrwB6",
 "playlist": [
+[
+"2026-12-11T22:48|Ian Noe|Jukebox Blues (for Blaze Foley)",
+"spotify:track:4CTACBpkE6v7e6G6llSICV"
+],
+[
+"2026-12-11T22:39|The Notwist|Teeth",
+"spotify:track:1aCnl0wugK5y38bcSyOcij"
+],
 [
 "2026-12-11T22:34|@|Autosmile",
 "spotify:track:1PHrBvmkSIsbmRJflFYODX"
@@ -4057,6 +4065,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T22:48|Ian Noe|Jukebox Blues (for Blaze Foley)",
+"t": "2026-12-11T22:48:00+01:00",
+"artist": "Ian Noe",
+"title": "Jukebox Blues (for Blaze Foley)"
+},
 {
 "id": "2026-12-11T22:39|The Notwist|Teeth",
 "t": "2026-12-11T22:39:00+01:00",
@@ -9474,12 +9488,6 @@
 "t": "2026-12-05T06:03:00+01:00",
 "artist": "Hazel English",
 "title": "Wake UP!"
-},
-{
-"id": "2026-12-04T22:51|Damon Locks & D-Composed|Dont Recede feat. Monique Golding",
-"t": "2026-12-04T22:51:00+01:00",
-"artist": "Damon Locks & D-Composed",
-"title": "Dont Recede feat. Monique Golding"
 }
 ]
 }
