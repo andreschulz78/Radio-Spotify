@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T21:10:04.784697+01:00",
+"updated": "2026-12-11T21:22:04.785077+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T21:06:04.784587+01:00",
+"synced": "2026-12-11T21:22:04.785077+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,20 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 99
+"2026-12-11": 103
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn5Barwg0mEWc9QacFNoYRHs0mVp4C",
+"snapshot": "AAAn5qVSlYcJmQyixPNg7Xbmg3ONvv5n",
 "playlist": [
+[
+"2026-12-11T21:13|Endless Wellness|So allein sollen wir nie wieder sein",
+"spotify:track:6lOKE1M6tRXFuFDG04PEuO"
+],
+[
+"2026-12-11T21:04|The Rolling Stones|Rough And Twisted",
+"spotify:track:1ilnthAuHvDnqO5rshz0Wy"
+],
 [
 "2026-12-11T20:55|Grover Washington Jr.|Winelight",
 "spotify:track:0nN2D5xwVtLrgUw0TIQ5CI"
@@ -3544,10 +3552,6 @@
 "spotify:track:6WH65OEVmVFzoM26KOANgq"
 ],
 [
-"2026-12-04T21:22|Helene Fischer|AN MEINER SEITE",
-"spotify:track:2eCov3IL9WM18dOtIHJ5dy"
-],
-[
 "2026-12-04T21:11|Helene Fischer|WAS HAST DU MIT MIR GEMACHT",
 "spotify:track:7ez3IUR4Zk7GKVzMcFhsxH"
 ],
@@ -4009,6 +4013,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T21:13|Endless Wellness|So allein sollen wir nie wieder sein",
+"t": "2026-12-11T21:13:00+01:00",
+"artist": "Endless Wellness",
+"title": "So allein sollen wir nie wieder sein"
+},
+{
+"id": "2026-12-11T21:04|The Rolling Stones|Rough And Twisted",
+"t": "2026-12-11T21:04:00+01:00",
+"artist": "The Rolling Stones",
+"title": "Rough And Twisted"
+},
 {
 "id": "2026-12-11T20:55|Grover Washington Jr.|Winelight",
 "t": "2026-12-11T20:55:00+01:00",
@@ -9414,18 +9430,6 @@
 "t": "2026-12-04T21:30:00+01:00",
 "artist": "Helene Fischer",
 "title": "BERÜHR MICH"
-},
-{
-"id": "2026-12-04T21:22|Helene Fischer|AN MEINER SEITE",
-"t": "2026-12-04T21:22:00+01:00",
-"artist": "Helene Fischer",
-"title": "AN MEINER SEITE"
-},
-{
-"id": "2026-12-04T21:11|Helene Fischer|WAS HAST DU MIT MIR GEMACHT",
-"t": "2026-12-04T21:11:00+01:00",
-"artist": "Helene Fischer",
-"title": "WAS HAST DU MIT MIR GEMACHT"
 }
 ]
 }
