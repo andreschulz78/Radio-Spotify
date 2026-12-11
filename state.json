@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T21:46:04.785752+01:00",
+"updated": "2026-12-11T21:58:04.786143+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T21:38:04.785539+01:00",
+"synced": "2026-12-11T21:54:04.786023+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,20 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 108
+"2026-12-11": 109
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn59Apxd7+KhBGXMLRlefQaVDYl+ox",
+"snapshot": "AAAn6P9PViR6N02Ea3sm091XN+GPjk+6",
 "playlist": [
+[
+"2026-12-11T21:42|Olivia Rodrigo|the cure",
+"spotify:track:4EoJ151oQ5jY48z4RhSE96"
+],
+[
+"2026-12-11T21:34|BTS|Merry Go Roung",
+"spotify:track:3VegC0PZiHjGxb80DER8XU"
+],
 [
 "2026-12-11T21:26|Slayyyter|DANCE",
 "spotify:track:5rfOARz6QO73wPATyMtQQZ"
@@ -4021,6 +4029,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T21:48|Phoebe Bridgers|Bobby",
+"t": "2026-12-11T21:48:00+01:00",
+"artist": "Phoebe Bridgers",
+"title": "Bobby"
+},
 {
 "id": "2026-12-11T21:42|Olivia Rodrigo|the cure",
 "t": "2026-12-11T21:42:00+01:00",
@@ -9432,24 +9446,6 @@
 "t": "2026-12-04T22:03:00+01:00",
 "artist": "Aki Traar",
 "title": "Yeah Right"
-},
-{
-"id": "2026-12-04T21:56|IFULKI|Lighter",
-"t": "2026-12-04T21:56:00+01:00",
-"artist": "IFULKI",
-"title": "Lighter"
-},
-{
-"id": "2026-12-04T21:53|Jarak Qaribak|Malek El-Gharam (King of Love)",
-"t": "2026-12-04T21:53:00+01:00",
-"artist": "Jarak Qaribak",
-"title": "Malek El-Gharam (King of Love)"
-},
-{
-"id": "2026-12-04T21:47|Jarak Qaribak|Ya Hala Bid-Dayf (Welcome, Dear Guest) (feat. Zeina)",
-"t": "2026-12-04T21:47:00+01:00",
-"artist": "Jarak Qaribak",
-"title": "Ya Hala Bid-Dayf (Welcome, Dear Guest) (feat. Zeina)"
 }
 ]
 }
