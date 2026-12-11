@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T03:07:45.929691+01:00",
+"updated": "2026-12-11T03:19:45.930047+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T02:55:45.929310+01:00",
+"synced": "2026-12-11T03:11:45.929812+01:00",
 "pruned": "2026-12-10",
 "calls": {
 "2026-12-04": 162,
@@ -12,11 +12,11 @@
 "2026-12-07": 135,
 "2026-12-08": 138,
 "2026-12-09": 131,
-"2026-12-10": 125
+"2026-12-10": 143
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnqVC53elZLV34CtYlNMPwf2DHmgZn",
+"snapshot": "AAAnsgpiuCLdi0/87AlBn5bQ0n6609+s",
 "playlist": [
 [
 "2026-12-10T20:52|Girl Ray|Everybody's Saying That",
@@ -71,6 +71,10 @@
 "spotify:track:6ugu9WpCEHXmns0PiqYTU1"
 ],
 [
+"2026-12-10T18:56|Beirut|The Tern",
+"spotify:track:7EcVoZPkdxpnTCCt8pblwK"
+],
+[
 "2026-12-10T18:50|Austra|Lose It",
 "spotify:track:4xi9OcyjMfvBdQ6JvNnk8D"
 ],
@@ -83,6 +87,14 @@
 "spotify:track:0LhuToBNSlvYc4IwVJpYWH"
 ],
 [
+"2026-12-10T18:35|Astrud Gilberto|Fly me to the moon",
+"spotify:track:7ilc2TB1RZXbQJyFs5qCiC"
+],
+[
+"2026-12-10T18:26|Mew|The Zookeeper's Boy",
+"spotify:track:7JStBs94N7qNBzWPPauYnk"
+],
+[
 "2026-12-10T18:20|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
 "spotify:track:1pDiRrLro0tlhsPSexB3Zv"
 ],
@@ -91,28 +103,64 @@
 "spotify:track:4dyx5SzxPPaD8xQIid5Wjj"
 ],
 [
+"2026-12-10T18:09|Der Assistent|Was kostet die Welt",
+"spotify:track:7sSsBMnk5DMC47Rkpa7cQs"
+],
+[
 "2026-12-10T18:06|Band Of Skulls|We're Alive",
 "spotify:track:2UAkEjYSrOg66DYvZxnf34"
+],
+[
+"2026-12-10T17:55|Queen|Radio Ga Ga",
+"spotify:track:6N717o83wbmahFGUqkjQj7"
 ],
 [
 "2026-12-10T17:48|Anderson .Paak|Celebrate",
 "spotify:track:1zlclNkERGFrCxznXOgkD3"
 ],
 [
+"2026-12-10T17:38|Boy Harsher|Give Me A Reason",
+"spotify:track:5cNu1CYH1X6CkaSE0YLlaK"
+],
+[
+"2026-12-10T17:35|The Black Keys|Fever",
+"spotify:track:4MzGM692jKGkNSQ7qzeTaJ"
+],
+[
+"2026-12-10T17:27|K-OS|Sunday Morning",
+"spotify:track:1f4KruoEH3LOR2SLhCyF3Y"
+],
+[
 "2026-12-10T17:16|John Grant|Pale Green Ghosts",
 "spotify:track:3shc9OgNJggFfyS0TdHheA"
+],
+[
+"2026-12-10T17:12|Counting Crows|Mr. Jones",
+"spotify:track:775moiHFrYKJf6QathlMAR"
 ],
 [
 "2026-12-10T17:08|The Avalanches feat. Karen O|Blue Shadows",
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
 ],
 [
+"2026-12-10T17:04|Of Monsters And Men|Visitor",
+"spotify:track:0z3Sa7vtRfn4ywaHzZzBLK"
+],
+[
 "2026-12-10T16:55|Sam Burton|I'm A Stranger",
 "spotify:track:4hAYraVhSzgMTdvftCcqKo"
 ],
 [
+"2026-12-10T16:49|The Blue Boy feat. Marlena Shaw|Remember Me",
+"spotify:track:6N0vC9ogNCPH7vpMDFMGzy"
+],
+[
 "2026-12-10T16:45|Wallners|Movie Stars",
 "spotify:track:7xesRbRs3O1MLOgWqMSN7a"
+],
+[
+"2026-12-10T16:34|Albertine Sarges|Girl Missing",
+"spotify:track:0V2mGfIASLZDWVTGC3zMAc"
 ],
 [
 "2026-12-10T16:21|Barry Can't Swim; Erick the Architect|5432!",
