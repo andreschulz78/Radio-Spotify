@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T07:55:45.938150+01:00",
+"updated": "2026-12-11T08:07:45.938518+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T07:47:45.937971+01:00",
+"synced": "2026-12-11T08:03:45.938403+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,24 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 26
+"2026-12-11": 27
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAny1tidKlTDJluGRS/2TSoUg8wLtki",
+"snapshot": "AAAnzONqZ8L9OS06xJCRB1F0E12UTluD",
 "playlist": [
+[
+"2026-12-11T07:57|Aurora|All My Demons Greeting Me As A Friend",
+"spotify:track:5O1tikYb6HKrP5cxSQv0iV"
+],
+[
+"2026-12-11T07:51|Der Assistent|Was kostet die Welt",
+"spotify:track:7sSsBMnk5DMC47Rkpa7cQs"
+],
+[
+"2026-12-11T07:47|Louis Ottley|Jeffrey's Son",
+"spotify:track:0uWDR6hzMrPWhgBiT6J9Zs"
+],
 [
 "2026-12-11T07:42|Phoebe Bridgers|Bobby",
 "spotify:track:6TSHGfV9E66qCNu4UP6xZu"
@@ -3621,6 +3633,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T07:57|Aurora|All My Demons Greeting Me As A Friend",
+"t": "2026-12-11T07:57:00+01:00",
+"artist": "Aurora",
+"title": "All My Demons Greeting Me As A Friend"
+},
 {
 "id": "2026-12-11T07:51|Der Assistent|Was kostet die Welt",
 "t": "2026-12-11T07:51:00+01:00",
@@ -8978,18 +8996,6 @@
 "t": "2026-12-04T08:14:00+01:00",
 "artist": "UFOs",
 "title": "UFO (Radio Edit)"
-},
-{
-"id": "2026-12-04T08:06|Alewya|Cairo FM",
-"t": "2026-12-04T08:06:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
-},
-{
-"id": "2026-12-04T07:56|Poliça|Wandering Star",
-"t": "2026-12-04T07:56:00+01:00",
-"artist": "Poliça",
-"title": "Wandering Star"
 }
 ]
 }
