@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T20:58:04.784361+01:00",
+"updated": "2026-12-11T21:10:04.784697+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T20:50:04.784106+01:00",
+"synced": "2026-12-11T21:06:04.784587+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,16 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 96
+"2026-12-11": 99
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn474z6uBz39ooVDTMH2IAvnInyT/w",
+"snapshot": "AAAn5Barwg0mEWc9QacFNoYRHs0mVp4C",
 "playlist": [
+[
+"2026-12-11T20:55|Grover Washington Jr.|Winelight",
+"spotify:track:0nN2D5xwVtLrgUw0TIQ5CI"
+],
 [
 "2026-12-11T20:30|Tom Waits|Clap Hands",
 "spotify:track:3SUkxshYcHlPPFCUVFTjQr"
@@ -4005,6 +4009,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T20:55|Grover Washington Jr.|Winelight",
+"t": "2026-12-11T20:55:00+01:00",
+"artist": "Grover Washington Jr.",
+"title": "Winelight"
+},
 {
 "id": "2026-12-11T20:30|Tom Waits|Clap Hands",
 "t": "2026-12-11T20:30:00+01:00",
@@ -9416,12 +9426,6 @@
 "t": "2026-12-04T21:11:00+01:00",
 "artist": "Helene Fischer",
 "title": "WAS HAST DU MIT MIR GEMACHT"
-},
-{
-"id": "2026-12-04T21:04|Lisa O'Neill|Paddy",
-"t": "2026-12-04T21:04:00+01:00",
-"artist": "Lisa O'Neill",
-"title": "Paddy"
 }
 ]
 }
