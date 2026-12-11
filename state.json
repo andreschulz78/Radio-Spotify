@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T06:07:45.935044+01:00",
+"updated": "2026-12-11T06:19:45.935431+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T05:55:45.934676+01:00",
+"synced": "2026-12-11T06:11:45.935221+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,12 +13,20 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 7
+"2026-12-11": 10
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAnxEyO/qZhtCbyEL4/ky7afaaJyOR4",
+"snapshot": "AAAnxStTs/+Y16OhdgMLdR8HJ40GJF87",
 "playlist": [
+[
+"2026-12-11T06:05|Real Estate|Had To Hear",
+"spotify:track:4IAE7M8Qw88f59W0uqNujJ"
+],
+[
+"2026-12-11T05:56|Sophie Hunger|Alpha venom",
+"spotify:track:7kPNFnV1HQCqJkjTm1bOFe"
+],
 [
 "2026-12-11T05:51|Thievery Corporation|Depth Of My Soul",
 "spotify:track:7BdrM0LUppJl9uqCWnT0Zq"
@@ -3557,6 +3565,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T06:13|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
+"t": "2026-12-11T06:13:00+01:00",
+"artist": "Shari Vari, Helena Ratka, Sophia Kennedy",
+"title": "Fluch"
+},
+{
+"id": "2026-12-11T06:05|Real Estate|Had To Hear",
+"t": "2026-12-11T06:05:00+01:00",
+"artist": "Real Estate",
+"title": "Had To Hear"
+},
 {
 "id": "2026-12-11T05:56|Sophie Hunger|Alpha venom",
 "t": "2026-12-11T05:56:00+01:00",
@@ -8902,18 +8922,6 @@
 "t": "2026-12-04T06:25:00+01:00",
 "artist": "Bonobo",
 "title": "Shokoufeh"
-},
-{
-"id": "2026-12-04T06:16|Still Corners|Mystery Road",
-"t": "2026-12-04T06:16:00+01:00",
-"artist": "Still Corners",
-"title": "Mystery Road"
-},
-{
-"id": "2026-12-04T06:12|Tikhet|Burndowner",
-"t": "2026-12-04T06:12:00+01:00",
-"artist": "Tikhet",
-"title": "Burndowner"
 }
 ]
 }
