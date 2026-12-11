@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T08:19:45.938778+01:00",
+"updated": "2026-12-11T08:31:45.939062+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 29
+"2026-12-11": 31
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3637,6 +3637,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T08:26|NxWorries & Knxwledge feat. Anderson .Paak|Everybody Gets Down",
+"t": "2026-12-11T08:26:00+01:00",
+"artist": "NxWorries & Knxwledge feat. Anderson .Paak",
+"title": "Everybody Gets Down"
+},
+{
+"id": "2026-12-11T08:19|Au Suisse|Thing",
+"t": "2026-12-11T08:19:00+01:00",
+"artist": "Au Suisse",
+"title": "Thing"
+},
+{
+"id": "2026-12-11T08:15|The Ark|One Of Us",
+"t": "2026-12-11T08:15:00+01:00",
+"artist": "The Ark",
+"title": "One Of Us"
+},
 {
 "id": "2026-12-11T08:06|Moonlight Breakfast|If Not Now, Then When?!",
 "t": "2026-12-11T08:06:00+01:00",
@@ -8988,12 +9006,6 @@
 "t": "2026-12-04T08:35:00+01:00",
 "artist": "Phoebe Bridgers",
 "title": "Kyoto"
-},
-{
-"id": "2026-12-04T08:25|BICEP feat. SOARR|Air (Radio Edit)",
-"t": "2026-12-04T08:25:00+01:00",
-"artist": "BICEP feat. SOARR",
-"title": "Air (Radio Edit)"
 }
 ]
 }
