@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T19:22:04.781265+01:00",
+"updated": "2026-12-11T19:34:04.781634+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-11T19:14:04.781042+01:00",
+"synced": "2026-12-11T19:30:04.781504+01:00",
 "pruned": "2026-12-11",
 "calls": {
 "2026-12-04": 162,
@@ -13,11 +13,11 @@
 "2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
-"2026-12-11": 61
+"2026-12-11": 76
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn1nL5YWeTiln5awQSeD5QmyeYatf/",
+"snapshot": "AAAn3Ft8qXbHKt772L2mq4O9h7AetXMW",
 "playlist": [
 [
 "2026-12-11T19:06|Tele|Mario",
@@ -192,6 +192,14 @@
 "spotify:track:5LvnM6SBP1RUJEr9q3CJNn"
 ],
 [
+"2026-12-11T12:50|Julia Jacklin|I Was Neon",
+"spotify:track:65ikIJChIrHvha8l4zqP5P"
+],
+[
+"2026-12-11T12:40|The National|England",
+"spotify:track:1z5E84ZZQP5o0k00oqpt13"
+],
+[
 "2026-12-11T12:32|Natalie Bergmann|White Oak (Kosta G. Remix)",
 "spotify:track:18PftHVAUSO5vTwdeRa7Lv"
 ],
@@ -224,6 +232,18 @@
 "spotify:track:6M5Y8sn5cXePK58bH1WKon"
 ],
 [
+"2026-12-11T11:40|Paul Simon|50 Ways To Leave Your Lover",
+"spotify:track:6Qb7gtV6Q4MnUjSbkFcopl"
+],
+[
+"2026-12-11T11:35|Laura Lee & the Jettes|Glutamat",
+"spotify:track:3FA7Ar7sZpSRpS0hHoicHD"
+],
+[
+"2026-12-11T11:32|Future Islands|For Sure",
+"spotify:track:6xTEMxB5SOqwpIeP69r7QY"
+],
+[
 "2026-12-11T11:26|Boy Harsher|Tough Luck (When You Don't Call)",
 "spotify:track:109AVLNWp2BnTXTzF4j6XE"
 ],
@@ -244,6 +264,14 @@
 "spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
 ],
 [
+"2026-12-11T10:43|The Arcs|Outta My Mind",
+"spotify:track:4cgDk0IjwdG8w1ArIaqdpq"
+],
+[
+"2026-12-11T10:40|Christine And The Queens|A Day In The Water (Radio Edit)",
+"spotify:track:5GGLwBHZvoiub0mYt5OUSt"
+],
+[
 "2026-12-11T10:33|Bonaparte|KiOSKO",
 "spotify:track:5seYGZRYuD3oPMxryJdvOk"
 ],
@@ -260,12 +288,32 @@
 "spotify:track:3PmyDf7Zu4vveCnayueVYX"
 ],
 [
+"2026-12-11T10:15|Lykke Li|Dance, Dance, Dance",
+"spotify:track:68s9Rkn9dyuonMXZXkKvWo"
+],
+[
+"2026-12-11T10:08|Loyle Carner|Damselfly",
+"spotify:track:32sBVB5HmrwJ6e9g0S2BRL"
+],
+[
 "2026-12-11T10:05|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
 "spotify:track:1pDiRrLro0tlhsPSexB3Zv"
 ],
 [
+"2026-12-11T09:56|Jean-Michel Jarre|Equinoxe Part 5",
+"spotify:track:7b8Oh5XiT72EWTIdyjjPX6"
+],
+[
+"2026-12-11T09:48|Vera Sola|The Line",
+"spotify:track:7Fh4JmQpYJhDtbRjIQWPra"
+],
+[
 "2026-12-11T09:45|Drangsal|Allan Align",
 "spotify:track:0HuYCUvf1iU7pL0niNBN9j"
+],
+[
+"2026-12-11T09:41|Tash Sultana|Pretty Lady",
+"spotify:track:6XDIGKP7TQ1GLedtCtfshM"
 ],
 [
 "2026-12-11T09:34|Erobique feat. Luis Baltes|Salut Les Copines! (Single Edit)",
@@ -3921,6 +3969,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-11T19:28|GIB IBAN feat Retrogott|Ohne Ahnung",
+"t": "2026-12-11T19:28:00+01:00",
+"artist": "GIB IBAN feat Retrogott",
+"title": "Ohne Ahnung"
+},
 {
 "id": "2026-12-11T19:06|Tele|Mario",
 "t": "2026-12-11T19:06:00+01:00",
