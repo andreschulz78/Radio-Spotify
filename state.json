@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-12T11:47:16.040963+01:00",
+"updated": "2026-12-12T11:59:16.041368+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-12T11:43:16.040777+01:00",
+"synced": "2026-12-12T11:59:16.041368+01:00",
 "pruned": "2026-12-12",
 "calls": {
 "2026-12-05": 77,
@@ -13,12 +13,24 @@
 "2026-12-09": 131,
 "2026-12-10": 170,
 "2026-12-11": 122,
-"2026-12-12": 48
+"2026-12-12": 49
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoArt7c6gyljJ0NMKTGvZ11L2cesEW",
+"snapshot": "AAAoA0oFbFsLNcXKo2a+t0t9lsjt08O4",
 "playlist": [
+[
+"2026-12-12T11:52|Deki Alem|Mr Man",
+"spotify:track:37zztHh0JkdPuOYGzkLYKo"
+],
+[
+"2026-12-12T11:50|Bonobo feat. Joy Crookes|Always on Your Side",
+"spotify:track:6jJTpzMquQLVuUkM2vVEIF"
+],
+[
+"2026-12-12T11:45|Bicep|Glue",
+"spotify:track:5ZYAufbhkzyhLxk0u2uLqj"
+],
 [
 "2026-12-12T11:34|Toto|Georgy porgy",
 "spotify:track:5jQcJ2st6yHWhUBjoDoZPH"
@@ -3653,6 +3665,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-12T11:52|Deki Alem|Mr Man",
+"t": "2026-12-12T11:52:00+01:00",
+"artist": "Deki Alem",
+"title": "Mr Man"
+},
+{
+"id": "2026-12-12T11:50|Bonobo feat. Joy Crookes|Always on Your Side",
+"t": "2026-12-12T11:50:00+01:00",
+"artist": "Bonobo feat. Joy Crookes",
+"title": "Always on Your Side"
+},
+{
+"id": "2026-12-12T11:45|Bicep|Glue",
+"t": "2026-12-12T11:45:00+01:00",
+"artist": "Bicep",
+"title": "Glue"
+},
 {
 "id": "2026-12-12T11:34|Toto|Georgy porgy",
 "t": "2026-12-12T11:34:00+01:00",
@@ -9088,24 +9118,6 @@
 "t": "2026-12-05T13:57:00+01:00",
 "artist": "Devendra Banhart",
 "title": "Für Hildegard von Bingen"
-},
-{
-"id": "2026-12-05T11:57|Daft Punk|Voyager",
-"t": "2026-12-05T11:57:00+01:00",
-"artist": "Daft Punk",
-"title": "Voyager"
-},
-{
-"id": "2026-12-05T11:50|Grace Cummings|I'm Not Crazy",
-"t": "2026-12-05T11:50:00+01:00",
-"artist": "Grace Cummings",
-"title": "I'm Not Crazy"
-},
-{
-"id": "2026-12-05T11:48|Beck|It Ends Right Here",
-"t": "2026-12-05T11:48:00+01:00",
-"artist": "Beck",
-"title": "It Ends Right Here"
 }
 ]
 }
