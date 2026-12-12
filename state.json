@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-12T10:47:16.039118+01:00",
+"updated": "2026-12-12T10:59:16.039420+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-12T10:39:16.038908+01:00",
+"synced": "2026-12-12T10:55:16.039323+01:00",
 "pruned": "2026-12-12",
 "calls": {
 "2026-12-05": 77,
@@ -13,12 +13,28 @@
 "2026-12-09": 131,
 "2026-12-10": 170,
 "2026-12-11": 122,
-"2026-12-12": 39
+"2026-12-12": 41
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAn/oHIGM5OsAPhiX2WXonPdoa3EKp2",
+"snapshot": "AAAn/6JiC0iQq6BSy7lMFKyjzMRothCV",
 "playlist": [
+[
+"2026-12-12T10:50|Nilüfer Yanya|Kneel",
+"spotify:track:3zHlu8zTCOQ2R6nobGogKJ"
+],
+[
+"2026-12-12T10:47|Sam Burton|I'm A Stranger",
+"spotify:track:4hAYraVhSzgMTdvftCcqKo"
+],
+[
+"2026-12-12T10:44|Jim Croce|It Doesn't Have To Be That Way",
+"spotify:track:58DWD18uEN8ajLu4TNcuHD"
+],
+[
+"2026-12-12T10:35|M.I.A.|Jimmy",
+"spotify:track:60r0mEqH580d1kYWGeEpwM"
+],
 [
 "2026-12-12T10:31|TSHA feat. Ingrid Witt|Drive",
 "spotify:track:4I95FgYJkKw8HKrEli1WY2"
@@ -3605,6 +3621,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-12T10:50|Nilüfer Yanya|Kneel",
+"t": "2026-12-12T10:50:00+01:00",
+"artist": "Nilüfer Yanya",
+"title": "Kneel"
+},
+{
+"id": "2026-12-12T10:47|Sam Burton|I'm A Stranger",
+"t": "2026-12-12T10:47:00+01:00",
+"artist": "Sam Burton",
+"title": "I'm A Stranger"
+},
+{
+"id": "2026-12-12T10:44|Jim Croce|It Doesn't Have To Be That Way",
+"t": "2026-12-12T10:44:00+01:00",
+"artist": "Jim Croce",
+"title": "It Doesn't Have To Be That Way"
+},
 {
 "id": "2026-12-12T10:35|M.I.A.|Jimmy",
 "t": "2026-12-12T10:35:00+01:00",
@@ -9040,18 +9074,6 @@
 "t": "2026-12-05T11:05:00+01:00",
 "artist": "Methyl Ethel",
 "title": "Scream Whole"
-},
-{
-"id": "2026-12-05T10:56|Night Beats|New Day",
-"t": "2026-12-05T10:56:00+01:00",
-"artist": "Night Beats",
-"title": "New Day"
-},
-{
-"id": "2026-12-05T10:49|Tikhet|Burndowner",
-"t": "2026-12-05T10:49:00+01:00",
-"artist": "Tikhet",
-"title": "Burndowner"
 }
 ]
 }
