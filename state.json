@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-12T11:23:16.040172+01:00",
+"updated": "2026-12-12T11:35:16.040523+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-12T11:11:16.039809+01:00",
+"synced": "2026-12-12T11:27:16.040290+01:00",
 "pruned": "2026-12-12",
 "calls": {
 "2026-12-05": 77,
@@ -13,12 +13,20 @@
 "2026-12-09": 131,
 "2026-12-10": 170,
 "2026-12-11": 122,
-"2026-12-12": 43
+"2026-12-12": 46
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoADYCVpJwU12eh1MlNWXH2E+Xg4q/",
+"snapshot": "AAAoAZ7VE0Nl95n8oAVFBclX65Ac1h4i",
 "playlist": [
+[
+"2026-12-12T11:18|Lou Reed|Perfect Day",
+"spotify:track:4TOMI010Sd4ZAX4aZ5TS85"
+],
+[
+"2026-12-12T11:09|Django Django|Year Of The Snake",
+"spotify:track:6PyPvKLOukrS1ZJhxPvtDt"
+],
 [
 "2026-12-12T11:06|Damien Jurado|Lon Bella",
 "spotify:track:1FYaR4XJKg3NHAc8v4UUzd"
@@ -3629,6 +3637,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-12T11:31|Alewya|Cairo FM",
+"t": "2026-12-12T11:31:00+01:00",
+"artist": "Alewya",
+"title": "Cairo FM"
+},
+{
+"id": "2026-12-12T11:26|Donkey Kid|Goldmine",
+"t": "2026-12-12T11:26:00+01:00",
+"artist": "Donkey Kid",
+"title": "Goldmine"
+},
+{
+"id": "2026-12-12T11:22|Little Dragon|Ritual Union",
+"t": "2026-12-12T11:22:00+01:00",
+"artist": "Little Dragon",
+"title": "Ritual Union"
+},
+{
+"id": "2026-12-12T11:18|Lou Reed|Perfect Day",
+"t": "2026-12-12T11:18:00+01:00",
+"artist": "Lou Reed",
+"title": "Perfect Day"
+},
 {
 "id": "2026-12-12T11:09|Django Django|Year Of The Snake",
 "t": "2026-12-12T11:09:00+01:00",
@@ -9058,24 +9090,6 @@
 "t": "2026-12-05T11:45:00+01:00",
 "artist": "Peki Momés",
 "title": "Ahşap Kutu"
-},
-{
-"id": "2026-12-05T11:35|Crosby, Stills & Nash|Dark Star",
-"t": "2026-12-05T11:35:00+01:00",
-"artist": "Crosby, Stills & Nash",
-"title": "Dark Star"
-},
-{
-"id": "2026-12-05T11:31|Warpaint|Common Blue",
-"t": "2026-12-05T11:31:00+01:00",
-"artist": "Warpaint",
-"title": "Common Blue"
-},
-{
-"id": "2026-12-05T11:26|The Liminianas feat. Laurent Garnier|Saul",
-"t": "2026-12-05T11:26:00+01:00",
-"artist": "The Liminianas feat. Laurent Garnier",
-"title": "Saul"
 }
 ]
 }
