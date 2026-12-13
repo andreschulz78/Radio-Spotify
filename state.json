@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T06:40:41.438029+01:00",
+"updated": "2026-12-13T06:52:41.438398+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
-"2026-12-13": 8
+"2026-12-13": 10
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3641,6 +3641,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-13T06:45|Supertramp|Goodbye Stranger",
+"t": "2026-12-13T06:45:00+01:00",
+"artist": "Supertramp",
+"title": "Goodbye Stranger"
+},
+{
+"id": "2026-12-13T06:41|Wallners|Movie Stars",
+"t": "2026-12-13T06:41:00+01:00",
+"artist": "Wallners",
+"title": "Movie Stars"
+},
 {
 "id": "2026-12-13T06:36|Space feat. Cerys Matthews|The Ballad Of Tom Jones",
 "t": "2026-12-13T06:36:00+01:00",
@@ -9082,24 +9094,6 @@
 "t": "2026-12-06T06:56:00+01:00",
 "artist": "Jamie xx",
 "title": "Dream Night"
-},
-{
-"id": "2026-12-06T06:51|Steve Lacy|Show You Me",
-"t": "2026-12-06T06:51:00+01:00",
-"artist": "Steve Lacy",
-"title": "Show You Me"
-},
-{
-"id": "2026-12-06T06:47|Fontaines D.C.|Marianne",
-"t": "2026-12-06T06:47:00+01:00",
-"artist": "Fontaines D.C.",
-"title": "Marianne"
-},
-{
-"id": "2026-12-06T06:44|Ella Eyre|Kintsugi",
-"t": "2026-12-06T06:44:00+01:00",
-"artist": "Ella Eyre",
-"title": "Kintsugi"
 }
 ]
 }
