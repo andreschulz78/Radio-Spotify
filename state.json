@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-13T18:09:35.677508+01:00",
+"updated": "2026-12-13T18:21:35.677834+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-13T16:13:35.674089+01:00",
+"synced": "2026-12-13T18:13:35.677621+01:00",
 "pruned": "2026-12-13",
 "calls": {
 "2026-12-06": 106,
@@ -13,12 +13,16 @@
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
-"2026-12-13": 43
+"2026-12-13": 46
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoIgFk0nERaZ00kinArx5AL1bM3BOt",
+"snapshot": "AAAoI4A8jLldUQCQ52Hd9XKohIhp8L6A",
 "playlist": [
+[
+"2026-12-13T18:05|Joan As Police Woman|Holy City",
+"spotify:track:45jTkoVU4JglkUeZNfSfkG"
+],
 [
 "2026-12-13T11:53|SBTRKT feat. Toro y Moi|Days Go By (Radio Edit)",
 "spotify:track:0IngWDycujRx7MPYCqImO0"
@@ -3849,6 +3853,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-13T18:12|Springsteen, Bruce|Santa claus is coming to town",
+"t": "2026-12-13T18:12:00+01:00",
+"artist": "Springsteen, Bruce",
+"title": "Santa claus is coming to town"
+},
+{
+"id": "2026-12-13T18:05|Joan As Police Woman|Holy City",
+"t": "2026-12-13T18:05:00+01:00",
+"artist": "Joan As Police Woman",
+"title": "Holy City"
+},
 {
 "id": "2026-12-13T11:53|SBTRKT feat. Toro y Moi|Days Go By (Radio Edit)",
 "t": "2026-12-13T11:53:00+01:00",
