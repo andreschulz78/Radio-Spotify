@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-13T06:16:41.437306+01:00",
+"updated": "2026-12-13T06:28:41.437686+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-13T06:08:41.437084+01:00",
+"synced": "2026-12-13T06:24:41.437528+01:00",
 "pruned": "2026-12-13",
 "calls": {
 "2026-12-06": 106,
@@ -13,12 +13,24 @@
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
-"2026-12-13": 4
+"2026-12-13": 6
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoEPM6oM1nyeq98o7Jt5VSHMMRc434",
+"snapshot": "AAAoEZTD7Q3n/cVsgjiLs7eB1Zfqtjts",
 "playlist": [
+[
+"2026-12-13T06:15|AGASSI|The Whole Shebang",
+"spotify:track:4KeFVLb7EQN0JFDo91QdLt"
+],
+[
+"2026-12-13T06:11|Wax Poetic feat. Norah Jones|Tell Me",
+"spotify:track:37tRe3gfk9R92q9hiH5c7F"
+],
+[
+"2026-12-13T06:07|Hot Chip|Boy From School",
+"spotify:track:1L8H6AuK4TaMmolSL0N0mR"
+],
 [
 "2026-12-13T06:03|Django Django|Cameos",
 "spotify:track:6q1og9CkTnFTTYqOSN9ed3"
@@ -3609,6 +3621,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-13T06:20|Boy & Bear|Feeding Line",
+"t": "2026-12-13T06:20:00+01:00",
+"artist": "Boy & Bear",
+"title": "Feeding Line"
+},
+{
+"id": "2026-12-13T06:15|AGASSI|The Whole Shebang",
+"t": "2026-12-13T06:15:00+01:00",
+"artist": "AGASSI",
+"title": "The Whole Shebang"
+},
 {
 "id": "2026-12-13T06:11|Wax Poetic feat. Norah Jones|Tell Me",
 "t": "2026-12-13T06:11:00+01:00",
@@ -9050,24 +9074,6 @@
 "t": "2026-12-06T06:31:00+01:00",
 "artist": "Gorillaz",
 "title": "Baby Queen"
-},
-{
-"id": "2026-12-06T06:26|Grim104|Monstera",
-"t": "2026-12-06T06:26:00+01:00",
-"artist": "Grim104",
-"title": "Monstera"
-},
-{
-"id": "2026-12-06T06:23|Odd Beholder|Internet Famous",
-"t": "2026-12-06T06:23:00+01:00",
-"artist": "Odd Beholder",
-"title": "Internet Famous"
-},
-{
-"id": "2026-12-06T06:17|Donkey Kid|Goldmine",
-"t": "2026-12-06T06:17:00+01:00",
-"artist": "Donkey Kid",
-"title": "Goldmine"
 }
 ]
 }
