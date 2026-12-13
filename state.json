@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-13T18:57:35.678850+01:00",
+"updated": "2026-12-13T19:09:35.679189+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-13T18:45:35.678519+01:00",
+"synced": "2026-12-13T19:01:35.678964+01:00",
 "pruned": "2026-12-13",
 "calls": {
 "2026-12-06": 106,
@@ -13,12 +13,16 @@
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
-"2026-12-13": 50
+"2026-12-13": 52
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoJeiCcjYvrRrYPx95xCpMio5yLTZT",
+"snapshot": "AAAoJlz7x+saqbIpneLkHb6HCRROHR7F",
 "playlist": [
+[
+"2026-12-13T18:54|Friedberg|Goodwife",
+"spotify:track:1H89j9NLse1E0Kmjb3tzW6"
+],
 [
 "2026-12-13T18:34|Black Pumas|Christmas will really be Christmas",
 "spotify:track:3WyMCTjH0P4wKJHWAcAKbC"
@@ -3865,6 +3869,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-13T18:57|Big Fox|Final Call",
+"t": "2026-12-13T18:57:00+01:00",
+"artist": "Big Fox",
+"title": "Final Call"
+},
+{
+"id": "2026-12-13T18:54|Friedberg|Goodwife",
+"t": "2026-12-13T18:54:00+01:00",
+"artist": "Friedberg",
+"title": "Goodwife"
+},
 {
 "id": "2026-12-13T18:44|Stevens, Sufjan; Dessner, Bryce; Muhly, Nico|Mercury",
 "t": "2026-12-13T18:44:00+01:00",
