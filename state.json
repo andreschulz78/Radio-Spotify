@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-13T18:21:35.677834+01:00",
+"updated": "2026-12-13T18:33:35.678177+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-13T18:13:35.677621+01:00",
+"synced": "2026-12-13T18:29:35.678062+01:00",
 "pruned": "2026-12-13",
 "calls": {
 "2026-12-06": 106,
@@ -13,12 +13,16 @@
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
-"2026-12-13": 46
+"2026-12-13": 47
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoI4A8jLldUQCQ52Hd9XKohIhp8L6A",
+"snapshot": "AAAoJMvJNeOtmT1Oe9N4WYWhiTbZaptd",
 "playlist": [
+[
+"2026-12-13T18:12|Springsteen, Bruce|Santa claus is coming to town",
+"spotify:track:6s2wpWPFPAgKg2LXxi1Oee"
+],
 [
 "2026-12-13T18:05|Joan As Police Woman|Holy City",
 "spotify:track:45jTkoVU4JglkUeZNfSfkG"
