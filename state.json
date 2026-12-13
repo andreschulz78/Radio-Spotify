@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-13T16:09:35.673965+01:00",
+"updated": "2026-12-13T16:21:35.674367+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-13T15:57:35.673659+01:00",
+"synced": "2026-12-13T16:13:35.674089+01:00",
 "pruned": "2026-12-13",
 "calls": {
 "2026-12-06": 106,
@@ -13,11 +13,11 @@
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
-"2026-12-13": 38
+"2026-12-13": 43
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoHT6Q54Bj1dKZ/RNHYyKOjHqDbioP",
+"snapshot": "AAAoIgFk0nERaZ00kinArx5AL1bM3BOt",
 "playlist": [
 [
 "2026-12-13T11:53|SBTRKT feat. Toro y Moi|Days Go By (Radio Edit)",
@@ -60,6 +60,10 @@
 "spotify:track:2Y4hGtm2AwkE0zge2CrqB8"
 ],
 [
+"2026-12-13T10:56|The Pogues & Kirsty MacCall|Fairytale Of New York",
+"spotify:track:3VTNVsTTu05dmTsVFrmGpK"
+],
+[
 "2026-12-13T10:52|Dope Lemon|Streets Of Your Town",
 "spotify:track:0SgJzBROysSAqSWZfWzfeH"
 ],
@@ -70,6 +74,10 @@
 [
 "2026-12-13T10:41|Fuffifufzich|New Era",
 "spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
+],
+[
+"2026-12-13T10:36|Iggy Pop feat. Kate Pierson|Candy",
+"spotify:track:6sFpmdsk4UDMcDWdy4T1Kc"
 ],
 [
 "2026-12-13T10:32|Bleachers|the van",
@@ -88,6 +96,10 @@
 "spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
 ],
 [
+"2026-12-13T10:04|Young Rebel Set|If I Was",
+"spotify:track:6FXJCimqNhAZCB9xxt6LRE"
+],
+[
 "2026-12-13T09:56|Natalie Bergmann|White Oak (Kosta G. Remix)",
 "spotify:track:18PftHVAUSO5vTwdeRa7Lv"
 ],
@@ -100,12 +112,24 @@
 "spotify:track:6jJTpzMquQLVuUkM2vVEIF"
 ],
 [
+"2026-12-13T09:32|Keane|Crystal Ball",
+"spotify:track:2YGe1fNuEyQ8tZWh66D5xD"
+],
+[
+"2026-12-13T09:25|Róisín Murphy|CooCool (Radio Edit)",
+"spotify:track:4gD3gzr1a3le2loMWJ9083"
+],
+[
 "2026-12-13T09:15|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
 "spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
 ],
 [
 "2026-12-13T09:11|Caribou|Can't Do Without You",
 "spotify:track:35p0Z5yZDogaXoWXhMVEv4"
+],
+[
+"2026-12-13T09:04|Miike Snow|A Horse Is Not A Home",
+"spotify:track:4xsleuuszl0QiLHW7nsa3m"
 ],
 [
 "2026-12-13T08:56|Chris Rea|Driving home for Christmas",
