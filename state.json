@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-13T03:52:41.433075+01:00",
+"updated": "2026-12-13T04:04:41.433420+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-12T13:07:16.043549+01:00",
-"pruned": "2026-12-12",
+"synced": "2026-12-13T04:00:41.433317+01:00",
+"pruned": "2026-12-13",
 "calls": {
 "2026-12-06": 106,
 "2026-12-07": 135,
@@ -12,11 +12,11 @@
 "2026-12-09": 131,
 "2026-12-10": 170,
 "2026-12-11": 122,
-"2026-12-12": 58
+"2026-12-12": 68
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoBgM0dghdWheurKWY+QHW8R9AXmH+",
+"snapshot": "AAAoD1JKqrqVFmhl6Ew979jimlSZM9OY",
 "playlist": [
 [
 "2026-12-12T12:56|Talk Talk|Talk Talk",
@@ -3601,78 +3601,6 @@
 [
 "2026-12-06T06:03|Jungle|Carry On",
 "spotify:track:5qx7XFScCKSzEaxzlubxa2"
-],
-[
-"2026-12-05T13:57|Devendra Banhart|Für Hildegard von Bingen",
-"spotify:track:2CG6feguaKMR3C4zCMjDNR"
-],
-[
-"2026-12-05T11:57|Daft Punk|Voyager",
-"spotify:track:7cMFjxhbXBpOlais7KMF3j"
-],
-[
-"2026-12-05T11:50|Grace Cummings|I'm Not Crazy",
-"spotify:track:70QaE9UJ2uTVwC4IGS6yvU"
-],
-[
-"2026-12-05T11:48|Beck|It Ends Right Here",
-"spotify:track:3PmyDf7Zu4vveCnayueVYX"
-],
-[
-"2026-12-05T11:45|Peki Momés|Ahşap Kutu",
-"spotify:track:0ldb6REGn8guDjkpA21tJx"
-],
-[
-"2026-12-05T11:35|Crosby, Stills & Nash|Dark Star",
-"spotify:track:40lm5PFVQopOYaIXmyWNS9"
-],
-[
-"2026-12-05T11:31|Warpaint|Common Blue",
-"spotify:track:4ywML3rFjamKeKg1GE689X"
-],
-[
-"2026-12-05T11:26|The Liminianas feat. Laurent Garnier|Saul",
-"spotify:track:4VVPMtMYnIanTBIN7c39VH"
-],
-[
-"2026-12-05T11:23|Mother Soki|Thicken",
-"spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
-],
-[
-"2026-12-05T11:19|Shelby Lynne|Leavin'",
-"spotify:track:6cctbsRJCa8PH3soOD4AJP"
-],
-[
-"2026-12-05T11:09|Moby (vs. Princess Superstar)|Jam For The Ladies",
-"spotify:track:39jGgrWshWdUNERwV1dilS"
-],
-[
-"2026-12-05T11:05|Methyl Ethel|Scream Whole",
-"spotify:track:4pyYNLVSzkJzTd66tP7Taz"
-],
-[
-"2026-12-05T10:56|Night Beats|New Day",
-"spotify:track:7D1LcKSVLyDWoIbM7VbIIB"
-],
-[
-"2026-12-05T10:49|Tikhet|Burndowner",
-"spotify:track:76iRkapw7dHIlJhSoy7PCv"
-],
-[
-"2026-12-05T10:46|Yndling|Time Time Time (I'm in the Palm of Your Hand)",
-"spotify:track:02UC3kQj8XFMqW1oeVo9xD"
-],
-[
-"2026-12-05T10:35|Tame Impala|Feels Like We Only Go Backwards",
-"spotify:track:0LtOwyZoSNZKJWHqjzADpW"
-],
-[
-"2026-12-05T10:31|Gotan Project|Diferente",
-"spotify:track:7vN00JiGhgYIzE49aeHM21"
-],
-[
-"2026-12-05T10:25|Timmy Thomas|Why Can't We Live Together",
-"spotify:track:722E6CPY8biq4sUnf40u6Y"
 ]
 ],
 "entries": [
