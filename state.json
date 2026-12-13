@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-13T19:45:35.680139+01:00",
+"updated": "2026-12-13T19:57:35.680483+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-13T19:33:35.679837+01:00",
+"synced": "2026-12-13T19:49:35.680256+01:00",
 "pruned": "2026-12-13",
 "calls": {
 "2026-12-06": 106,
@@ -13,12 +13,24 @@
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
-"2026-12-13": 60
+"2026-12-13": 62
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoKEJ5tob23bwblF8m7oosr35Tlwa+",
+"snapshot": "AAAoKWKywGyMSDmyK754DesGsVtLQ7ON",
 "playlist": [
+[
+"2026-12-13T19:39|The Police|Every Little Thing She Does Is Magic",
+"spotify:track:44aTAUBF0g6sMkMNE8I5kd"
+],
+[
+"2026-12-13T19:35|Badly Drawn Boy|Donna & Blitzen",
+"spotify:track:1EDDDVccqt7QymhQAaqSOr"
+],
+[
+"2026-12-13T19:27|The Cure|A strange day",
+"spotify:track:51Lm3XgSlfE3A71oirxSFx"
+],
 [
 "2026-12-13T19:25|Oscar Anton|Bye Bye (Radio Edit)",
 "spotify:track:02q60trEKaNAa9oZbGFBW0"
@@ -3885,6 +3897,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-13T19:52|Depeche Mode|Ghosts Again (Radio Edit)",
+"t": "2026-12-13T19:52:00+01:00",
+"artist": "Depeche Mode",
+"title": "Ghosts Again (Radio Edit)"
+},
 {
 "id": "2026-12-13T19:39|The Police|Every Little Thing She Does Is Magic",
 "t": "2026-12-13T19:39:00+01:00",
