@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T18:45:35.678519+01:00",
+"updated": "2026-12-13T18:57:35.678850+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
-"2026-12-13": 49
+"2026-12-13": 50
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3865,6 +3865,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-13T18:44|Stevens, Sufjan; Dessner, Bryce; Muhly, Nico|Mercury",
+"t": "2026-12-13T18:44:00+01:00",
+"artist": "Stevens, Sufjan; Dessner, Bryce; Muhly, Nico",
+"title": "Mercury"
+},
 {
 "id": "2026-12-13T18:34|Black Pumas|Christmas will really be Christmas",
 "t": "2026-12-13T18:34:00+01:00",
