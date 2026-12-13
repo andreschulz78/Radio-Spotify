@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-13T06:52:41.438398+01:00",
+"updated": "2026-12-13T07:04:41.438823+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-13T06:40:41.438029+01:00",
+"synced": "2026-12-13T06:56:41.438547+01:00",
 "pruned": "2026-12-13",
 "calls": {
 "2026-12-06": 106,
@@ -13,12 +13,24 @@
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
-"2026-12-13": 10
+"2026-12-13": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoEuOZ5U9/fW1OsGPplN84K3j1w9jI",
+"snapshot": "AAAoFDep4vBwGD60KVLCOSv67FIxVdsg",
 "playlist": [
+[
+"2026-12-13T06:51|Lola Young|From Down Here (Radio Edit)",
+"spotify:track:7Hg7l5aOygIHuaNDVFp3ox"
+],
+[
+"2026-12-13T06:45|Supertramp|Goodbye Stranger",
+"spotify:track:67oyFnjJnn78fZP9KjeZx0"
+],
+[
+"2026-12-13T06:41|Wallners|Movie Stars",
+"spotify:track:7xesRbRs3O1MLOgWqMSN7a"
+],
 [
 "2026-12-13T06:36|Space feat. Cerys Matthews|The Ballad Of Tom Jones",
 "spotify:track:2xgZAMyvMwEQwN24w603lV"
@@ -3584,10 +3596,6 @@
 "spotify:track:6uVjT0gK5Bgy37K9zAXMSK"
 ],
 [
-"2026-12-06T06:56|Jamie xx|Dream Night",
-"spotify:track:2DewmibGFWxakcxvVyf2Tv"
-],
-[
 "2026-12-06T06:51|Steve Lacy|Show You Me",
 "spotify:track:4f50UTC41M2Ah5itifSGE5"
 ],
@@ -3641,6 +3649,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-13T06:56|Coldplay|Viva La Vida",
+"t": "2026-12-13T06:56:00+01:00",
+"artist": "Coldplay",
+"title": "Viva La Vida"
+},
+{
+"id": "2026-12-13T06:51|Lola Young|From Down Here (Radio Edit)",
+"t": "2026-12-13T06:51:00+01:00",
+"artist": "Lola Young",
+"title": "From Down Here (Radio Edit)"
+},
 {
 "id": "2026-12-13T06:45|Supertramp|Goodbye Stranger",
 "t": "2026-12-13T06:45:00+01:00",
@@ -9082,18 +9102,6 @@
 "t": "2026-12-06T07:08:00+01:00",
 "artist": "Mother Soki",
 "title": "Much Cry, Little Wool"
-},
-{
-"id": "2026-12-06T07:04|Jamiroquai|Canned Heat",
-"t": "2026-12-06T07:04:00+01:00",
-"artist": "Jamiroquai",
-"title": "Canned Heat"
-},
-{
-"id": "2026-12-06T06:56|Jamie xx|Dream Night",
-"t": "2026-12-06T06:56:00+01:00",
-"artist": "Jamie xx",
-"title": "Dream Night"
 }
 ]
 }
