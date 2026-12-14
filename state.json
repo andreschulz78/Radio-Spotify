@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T11:46:18.535763+01:00",
+"updated": "2026-12-14T11:58:18.536090+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T11:38:18.535539+01:00",
+"synced": "2026-12-14T11:54:18.535973+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,16 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 66
+"2026-12-14": 68
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoSxq73vV/03cEM6igqC63TLXTRHxZ",
+"snapshot": "AAAoTHzerFdxfCG98KMxjpo77tB0wSXF",
 "playlist": [
+[
+"2026-12-14T11:34|Yalta Club|Fallen",
+"spotify:track:2eoezfbsHHEBe3iSHZn19T"
+],
 [
 "2026-12-14T11:30|The National|Bloodbuzz Ohio",
 "spotify:track:2Blycsrr8vNds6eKZpdPao"
@@ -3757,6 +3761,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T11:49|Jamie T|Tallahassee",
+"t": "2026-12-14T11:49:00+01:00",
+"artist": "Jamie T",
+"title": "Tallahassee"
+},
 {
 "id": "2026-12-14T11:34|Yalta Club|Fallen",
 "t": "2026-12-14T11:34:00+01:00",
@@ -9156,24 +9166,6 @@
 "t": "2026-12-07T12:05:00+01:00",
 "artist": "SOFY",
 "title": "50/50"
-},
-{
-"id": "2026-12-07T11:57|Phoenix feat. Ezra Koenig|Tonight (Radio Edit)",
-"t": "2026-12-07T11:57:00+01:00",
-"artist": "Phoenix feat. Ezra Koenig",
-"title": "Tonight (Radio Edit)"
-},
-{
-"id": "2026-12-07T11:51|Anderson .Paak & Cordae|A Good Day",
-"t": "2026-12-07T11:51:00+01:00",
-"artist": "Anderson .Paak & Cordae",
-"title": "A Good Day"
-},
-{
-"id": "2026-12-07T11:49|Eilis Frawley|Taken, Never Erased",
-"t": "2026-12-07T11:49:00+01:00",
-"artist": "Eilis Frawley",
-"title": "Taken, Never Erased"
 }
 ]
 }
