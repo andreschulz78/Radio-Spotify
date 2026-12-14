@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T00:41:49.837244+01:00",
+"updated": "2026-12-15T00:53:49.837498+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T00:33:49.837051+01:00",
+"synced": "2026-12-15T00:49:49.837406+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-08": 138,
@@ -12,11 +12,11 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 103
+"2026-12-14": 121
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoVns2ubqVLpyVju+Ut/1Z9kZXAeRe",
+"snapshot": "AAAoXt8lAzLe0jPf/vX7vfNhfmChYSl7",
 "playlist": [
 [
 "2026-12-14T20:50|Milonaut|Confined Love",
@@ -179,6 +179,10 @@
 "spotify:track:0oeHRzQz4LdmLwswRaAffx"
 ],
 [
+"2026-12-14T15:45|The Black Seeds|Hypnotized Again",
+"spotify:track:3sRN8pfygT39hfpZMtLX5m"
+],
+[
 "2026-12-14T15:31|Lola Young|Flicker Of Light",
 "spotify:track:3etbPFMXnAuShtcImz4UXW"
 ],
@@ -203,8 +207,20 @@
 "spotify:track:1fZWCdpLnT98Lf5DeGkMSB"
 ],
 [
+"2026-12-14T14:56|AnnenMayKantereit|Barfuß am Klavier",
+"spotify:track:4kr64ggr6ALZGxnkGdhK7b"
+],
+[
+"2026-12-14T14:50|The Damned|New Rose",
+"spotify:track:3Mpiu7WHNGSIMxn1oe03U3"
+],
+[
 "2026-12-14T14:45|Agnes Obel|Laymelli (Edit)",
 "spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
+],
+[
+"2026-12-14T14:41|Stateless|Prism No. 1",
+"spotify:track:3BrZf22aGdl4i3TypQoPua"
 ],
 [
 "2026-12-14T14:30|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
@@ -215,12 +231,32 @@
 "spotify:track:7pQId23MVVM18bOPZ7v9qH"
 ],
 [
+"2026-12-14T14:23|Hot Chip|Melody Of Love (Edit)",
+"spotify:track:6Ecwy66SsqlfXVdsMWF6IJ"
+],
+[
 "2026-12-14T14:20|Barry Can't Swim; Erick the Architect|5432!",
 "spotify:track:6ognsNkoRGcvG1qD5wkzWx"
 ],
 [
+"2026-12-14T14:16|Smoke City|Underwater Love (Radio Edit)",
+"spotify:track:1vahbgf2hkAjBvYRtIo09F"
+],
+[
+"2026-12-14T14:10|Miike Snow|Burial",
+"spotify:track:2iOILk0yZ0z663Y00NBdbx"
+],
+[
 "2026-12-14T14:05|Andrew Collberg|Hi Hopes (Edit)",
 "spotify:track:1kjdZI17F6ONf5iluLS0in"
+],
+[
+"2026-12-14T13:57|Jamiroquai|Too Young To Die",
+"spotify:track:3toXFhdNpH0Cs5vQkTrHQ3"
+],
+[
+"2026-12-14T13:52|Juniore|Un Jour Ou L'Autre",
+"spotify:track:3W8N69LLTZU7zvq8ylkdvD"
 ],
 [
 "2026-12-14T13:48|Sylvan Esso|Right to Left",
@@ -229,6 +265,10 @@
 [
 "2026-12-14T13:44|Σtella|Belinda",
 "spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
+],
+[
+"2026-12-14T13:41|Pete Josef|Utopia (Radio Edit)",
+"spotify:track:5Ud5UdC4hS4L1KvG4Kwi7N"
 ],
 [
 "2026-12-14T13:35|Kate Bush|Wild Man",
@@ -253,6 +293,10 @@
 [
 "2026-12-14T13:17|SOFY|50/50",
 "spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
+],
+[
+"2026-12-14T13:10|Fai Baba|Veränderet",
+"spotify:track:1c7X9IGq5RL1fLYJeVZaC9"
 ],
 [
 "2026-12-14T13:06|CATT|No One Ever Tells You (Edit)",
