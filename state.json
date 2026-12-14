@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T09:58:18.532452+01:00",
+"updated": "2026-12-14T10:10:18.532807+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T09:46:18.532120+01:00",
+"synced": "2026-12-14T10:02:18.532586+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,24 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 47
+"2026-12-14": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoQW1Ysf/Id7JHBCunY1Vq3pmiab1k",
+"snapshot": "AAAoQj/kQJRAPlFDPgQbeYIJuxdOvWLi",
 "playlist": [
+[
+"2026-12-14T09:57|Elfi|A2",
+"spotify:track:4AX1PLLr5l0HxhktmFSEk3"
+],
+[
+"2026-12-14T09:52|TLC|No Scrubs",
+"spotify:track:3NpsJc5SOINskuK3z08Q9C"
+],
+[
+"2026-12-14T09:47|Arctic Monkeys|Opening Night",
+"spotify:track:7HXzuAd8UNJj2yCAS0NWbB"
+],
 [
 "2026-12-14T09:43|The Killers|Mr. Brightside",
 "spotify:track:003vvx7Niy0yvhvHt4a68B"
@@ -3689,6 +3701,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T09:57|Elfi|A2",
+"t": "2026-12-14T09:57:00+01:00",
+"artist": "Elfi",
+"title": "A2"
+},
 {
 "id": "2026-12-14T09:52|TLC|No Scrubs",
 "t": "2026-12-14T09:52:00+01:00",
@@ -9106,18 +9124,6 @@
 "t": "2026-12-07T10:15:00+01:00",
 "artist": "Smidley feat. Lucy Dacus",
 "title": "Capstone"
-},
-{
-"id": "2026-12-07T10:08|Louis Armstrong|What A Wonderful World (The Orb Remix)",
-"t": "2026-12-07T10:08:00+01:00",
-"artist": "Louis Armstrong",
-"title": "What A Wonderful World (The Orb Remix)"
-},
-{
-"id": "2026-12-07T10:05|Hayden James|Just A Lover",
-"t": "2026-12-07T10:05:00+01:00",
-"artist": "Hayden James",
-"title": "Just A Lover"
 }
 ]
 }
