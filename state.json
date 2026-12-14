@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T11:10:18.534732+01:00",
+"updated": "2026-12-14T11:22:18.535033+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T11:06:18.534586+01:00",
+"synced": "2026-12-14T11:22:18.535033+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,24 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 58
+"2026-12-14": 61
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoRxgBrlPb4F0faWKezhbZGf3HHvKL",
+"snapshot": "AAAoSayFaz2nvvziknC/72NMfEymrfTm",
 "playlist": [
+[
+"2026-12-14T11:14|Ken Boothe|Is It Because I'm Black?",
+"spotify:track:42n9sdpcZOG1KfRFs6sCbL"
+],
+[
+"2026-12-14T11:09|Sam Burton|I'm A Stranger",
+"spotify:track:4hAYraVhSzgMTdvftCcqKo"
+],
+[
+"2026-12-14T11:06|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
 [
 "2026-12-14T10:56|Asian Dub Foundation feat. Sinéad O'Connor|1000 Mirrors",
 "spotify:track:7H0TaixANBP2DRJXHP0EbT"
@@ -3568,10 +3580,6 @@
 "spotify:track:6twiVe7YH62G7fmYsYRpwN"
 ],
 [
-"2026-12-07T11:22|Loma|Going Out",
-"spotify:track:1Fb4bA8ZHQdEM5XKncwnF8"
-],
-[
 "2026-12-07T11:17|Nichtseattle|Ich mit Brille",
 "spotify:track:1C0Lpji3kKe7rZie1LC4bx"
 ],
@@ -3741,6 +3749,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T11:14|Ken Boothe|Is It Because I'm Black?",
+"t": "2026-12-14T11:14:00+01:00",
+"artist": "Ken Boothe",
+"title": "Is It Because I'm Black?"
+},
+{
+"id": "2026-12-14T11:09|Sam Burton|I'm A Stranger",
+"t": "2026-12-14T11:09:00+01:00",
+"artist": "Sam Burton",
+"title": "I'm A Stranger"
+},
 {
 "id": "2026-12-14T11:06|Ibeyi|Hurry Hurry",
 "t": "2026-12-14T11:06:00+01:00",
@@ -9152,24 +9172,6 @@
 "t": "2026-12-07T11:26:00+01:00",
 "artist": "Crooked Colours",
 "title": "Come Back To You"
-},
-{
-"id": "2026-12-07T11:22|Loma|Going Out",
-"t": "2026-12-07T11:22:00+01:00",
-"artist": "Loma",
-"title": "Going Out"
-},
-{
-"id": "2026-12-07T11:17|Nichtseattle|Ich mit Brille",
-"t": "2026-12-07T11:17:00+01:00",
-"artist": "Nichtseattle",
-"title": "Ich mit Brille"
-},
-{
-"id": "2026-12-07T11:13|Fleetwood Mac|Tusk",
-"t": "2026-12-07T11:13:00+01:00",
-"artist": "Fleetwood Mac",
-"title": "Tusk"
 }
 ]
 }
