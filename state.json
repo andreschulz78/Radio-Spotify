@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T07:34:18.528358+01:00",
+"updated": "2026-12-14T07:46:18.528657+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T07:22:18.527999+01:00",
+"synced": "2026-12-14T07:38:18.528456+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,16 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 22
+"2026-12-14": 25
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoNzzFymCtX7oX9hdroxeZPrv12xvx",
+"snapshot": "AAAoOO1aEsLOTLi2WrfJeeNPnc3qoUnk",
 "playlist": [
+[
+"2026-12-14T07:25|Robert Palmer|Johnny And Mary",
+"spotify:track:0ldTcpmFsxEASGiBBIfVLW"
+],
 [
 "2026-12-14T07:17|Emma-Jean Thackray|Save Me",
 "spotify:track:6cyceLjnnc8JzkhhqGTbGz"
@@ -3617,6 +3621,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T07:42|Toad The Wet Sprocket|Walk On The Ocean",
+"t": "2026-12-14T07:42:00+01:00",
+"artist": "Toad The Wet Sprocket",
+"title": "Walk On The Ocean"
+},
+{
+"id": "2026-12-14T07:35|Peki Momés|Ahşap Kutu",
+"t": "2026-12-14T07:35:00+01:00",
+"artist": "Peki Momés",
+"title": "Ahşap Kutu"
+},
 {
 "id": "2026-12-14T07:25|Robert Palmer|Johnny And Mary",
 "t": "2026-12-14T07:25:00+01:00",
@@ -9034,18 +9050,6 @@
 "t": "2026-12-07T07:48:00+01:00",
 "artist": "Hannah Jadagu",
 "title": "Curse"
-},
-{
-"id": "2026-12-07T07:43|Suede|Animal Nitrate",
-"t": "2026-12-07T07:43:00+01:00",
-"artist": "Suede",
-"title": "Animal Nitrate"
-},
-{
-"id": "2026-12-07T07:35|Automatic|Mercury",
-"t": "2026-12-07T07:35:00+01:00",
-"artist": "Automatic",
-"title": "Mercury"
 }
 ]
 }
