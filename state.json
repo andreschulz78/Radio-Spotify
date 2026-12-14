@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T08:34:18.529951+01:00",
+"updated": "2026-12-14T08:46:18.530419+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T08:26:18.529768+01:00",
+"synced": "2026-12-14T08:42:18.530199+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,20 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 32
+"2026-12-14": 35
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoO5LCBcPjMUdePB9cxeY2NCPRmc30",
+"snapshot": "AAAoPduMcc5vo8z/Ua0rPHTGRGdiSW6L",
 "playlist": [
+[
+"2026-12-14T08:35|Glass Animals|Life Itself",
+"spotify:track:32zkKx35Et6A515oZKxDkD"
+],
+[
+"2026-12-14T08:26|Danger Mouse & Daniele Luppi|Season's Trees",
+"spotify:track:1EIvMRhClzMkbJHZAd1Aqa"
+],
 [
 "2026-12-14T08:19|Roxy Music|Angel Eyes",
 "spotify:track:4KpVPbaqNrEl3ppkOzVsYm"
@@ -3580,10 +3588,6 @@
 "spotify:track:63hixy83eOlSRb4JFnmnpg"
 ],
 [
-"2026-12-07T08:42|Tanita Tikaram|Twist In My Sobriety",
-"spotify:track:651In9fY9BregQWY0cF7l2"
-],
-[
 "2026-12-07T08:34|Andrew Collberg|Hi Hopes (Edit)",
 "spotify:track:1kjdZI17F6ONf5iluLS0in"
 ],
@@ -3649,6 +3653,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T08:35|Glass Animals|Life Itself",
+"t": "2026-12-14T08:35:00+01:00",
+"artist": "Glass Animals",
+"title": "Life Itself"
+},
 {
 "id": "2026-12-14T08:26|Danger Mouse & Daniele Luppi|Season's Trees",
 "t": "2026-12-14T08:26:00+01:00",
@@ -9078,12 +9088,6 @@
 "t": "2026-12-07T08:49:00+01:00",
 "artist": "The Flaming Lips",
 "title": "God Will Control The Werewolves (Radio Edit)"
-},
-{
-"id": "2026-12-07T08:42|Tanita Tikaram|Twist In My Sobriety",
-"t": "2026-12-07T08:42:00+01:00",
-"artist": "Tanita Tikaram",
-"title": "Twist In My Sobriety"
 }
 ]
 }
