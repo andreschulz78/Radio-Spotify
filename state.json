@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T08:46:18.530419+01:00",
+"updated": "2026-12-14T08:58:18.530730+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T08:42:18.530199+01:00",
+"synced": "2026-12-14T08:58:18.530730+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,20 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 35
+"2026-12-14": 36
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoPduMcc5vo8z/Ua0rPHTGRGdiSW6L",
+"snapshot": "AAAoPgwfuzunhihHa4T/8ZkDHtC35n66",
 "playlist": [
+[
+"2026-12-14T08:49|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-12-14T08:43|Nightbus|Angles Mortz",
+"spotify:track:5XvRng3X26Q3oGMEoFKsWo"
+],
 [
 "2026-12-14T08:35|Glass Animals|Life Itself",
 "spotify:track:32zkKx35Et6A515oZKxDkD"
@@ -3653,6 +3661,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T08:49|Bonaparte|KiOSKO",
+"t": "2026-12-14T08:49:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
+{
+"id": "2026-12-14T08:43|Nightbus|Angles Mortz",
+"t": "2026-12-14T08:43:00+01:00",
+"artist": "Nightbus",
+"title": "Angles Mortz"
+},
 {
 "id": "2026-12-14T08:35|Glass Animals|Life Itself",
 "t": "2026-12-14T08:35:00+01:00",
@@ -9076,18 +9096,6 @@
 "t": "2026-12-07T09:05:00+01:00",
 "artist": "Gruff Rhys",
 "title": "Bad Friend"
-},
-{
-"id": "2026-12-07T08:57|Peki Momés|Ahşap Kutu",
-"t": "2026-12-07T08:57:00+01:00",
-"artist": "Peki Momés",
-"title": "Ahşap Kutu"
-},
-{
-"id": "2026-12-07T08:49|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
-"t": "2026-12-07T08:49:00+01:00",
-"artist": "The Flaming Lips",
-"title": "God Will Control The Werewolves (Radio Edit)"
 }
 ]
 }
