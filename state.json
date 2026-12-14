@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T00:29:49.836950+01:00",
+"updated": "2026-12-15T00:41:49.837244+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T00:17:49.836628+01:00",
+"synced": "2026-12-15T00:33:49.837051+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-08": 138,
@@ -12,11 +12,11 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 83
+"2026-12-14": 103
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoToPanrAxVRF0/9+1OY9CYBoSZpdL",
+"snapshot": "AAAoVns2ubqVLpyVju+Ut/1Z9kZXAeRe",
 "playlist": [
 [
 "2026-12-14T20:50|Milonaut|Confined Love",
@@ -43,8 +43,20 @@
 "spotify:track:1bPs9oNEaAEUYfCL7tH79W"
 ],
 [
+"2026-12-14T19:54|Patent Ochsner|Scharlachrot",
+"spotify:track:5cVLwMN92to9eYLPxbH2Fj"
+],
+[
+"2026-12-14T19:39|Rrose & Bob Ostertag|Wack",
+"spotify:track:2g824TrBjfnWpo2gQIBD7v"
+],
+[
 "2026-12-14T19:25|Bombay Bicycle Club|Shuffle",
 "spotify:track:4yYvWFUWMaKMXtoJKJnmZk"
+],
+[
+"2026-12-14T19:07|Weezer|The First Noel",
+"spotify:track:0GLbQ9xEY5QmmwAau4bX2h"
 ],
 [
 "2026-12-14T18:57|Leon Bridges|Talk it over",
@@ -53,6 +65,10 @@
 [
 "2026-12-14T18:51|Jim James|Come Again",
 "spotify:track:6S3Ao3HkuLpHffHWL8oRsz"
+],
+[
+"2026-12-14T18:47|Villagers|Summer's Song",
+"spotify:track:3ILvrNAnpGlBW440GMq9th"
 ],
 [
 "2026-12-14T18:38|UFOs|UFO (Radio Edit)",
@@ -71,6 +87,10 @@
 "spotify:track:317uzShQHVqZ3aEseBTolK"
 ],
 [
+"2026-12-14T18:20|Nightmares On Wax|Environment",
+"spotify:track:3QcY4t0w7yHlCh6FiuEx5Z"
+],
+[
 "2026-12-14T18:16|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
 "spotify:track:6QTVocXJIT6QomBx2QuBBm"
 ],
@@ -87,8 +107,24 @@
 "spotify:track:7xesRbRs3O1MLOgWqMSN7a"
 ],
 [
+"2026-12-14T17:50|The Temper Trap|Love Lost",
+"spotify:track:1HkowL1y4k4aLEUt5yF9wT"
+],
+[
+"2026-12-14T17:47|Patti Smith|Redondo Beach",
+"spotify:track:14NLKVg17AHF8Xr7sfxpv3"
+],
+[
+"2026-12-14T17:37|LIARS|Big Appetite (Edit)",
+"spotify:track:4XPlKxzm2My7efFgFbsomR"
+],
+[
 "2026-12-14T17:33|The Avalanches feat. Karen O|Blue Shadows",
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
+[
+"2026-12-14T17:25|The Farm|All Together Now (Radio Edit)",
+"spotify:track:3tZNQuI4cTiXEtc91u2vJC"
 ],
 [
 "2026-12-14T17:17|Ayele|Fractured (Radio Edit)",
@@ -115,6 +151,10 @@
 "spotify:track:5pedzmyyKGTs8PV23dnvbc"
 ],
 [
+"2026-12-14T16:33|2Pac feat. Dr. Dre & Roger Troutman|California Love",
+"spotify:track:4DLVB91nzswc4wD7EchmXs"
+],
+[
 "2026-12-14T16:23|Curtis Mayfield|Move On Up",
 "spotify:track:01gDLZsi0j5fWC28FLPNO8"
 ],
@@ -133,6 +173,10 @@
 [
 "2026-12-14T15:56|Ásgeir|Against The Current",
 "spotify:track:5udQbIlHLaD6QRDJmv0bjX"
+],
+[
+"2026-12-14T15:51|Loyle Carner, Benjamin Zephaniah|hopefully",
+"spotify:track:0oeHRzQz4LdmLwswRaAffx"
 ],
 [
 "2026-12-14T15:31|Lola Young|Flicker Of Light",
