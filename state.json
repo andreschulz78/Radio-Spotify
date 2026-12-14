@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T07:46:18.528657+01:00",
+"updated": "2026-12-14T07:58:18.528970+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T07:38:18.528456+01:00",
+"synced": "2026-12-14T07:54:18.528863+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,24 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 25
+"2026-12-14": 27
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoOO1aEsLOTLi2WrfJeeNPnc3qoUnk",
+"snapshot": "AAAoObIB1YwjjzK9OY1zWYhmlxo28g+8",
 "playlist": [
+[
+"2026-12-14T07:45|Madison McFerrin|(Please Don't) Leave Me Now",
+"spotify:track:0FsApA1lcgdcUHFlwEnTfE"
+],
+[
+"2026-12-14T07:42|Toad The Wet Sprocket|Walk On The Ocean",
+"spotify:track:5LDnsxHwb2SuWG2Pe7O6Fd"
+],
+[
+"2026-12-14T07:35|Peki Momés|Ahşap Kutu",
+"spotify:track:0ldb6REGn8guDjkpA21tJx"
+],
 [
 "2026-12-14T07:25|Robert Palmer|Johnny And Mary",
 "spotify:track:0ldTcpmFsxEASGiBBIfVLW"
@@ -3621,6 +3633,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T07:50|Lee Majors|Unknown Stuntman (Ein Colt für alle Fälle)",
+"t": "2026-12-14T07:50:00+01:00",
+"artist": "Lee Majors",
+"title": "Unknown Stuntman (Ein Colt für alle Fälle)"
+},
+{
+"id": "2026-12-14T07:48|Lee Majors|Unknown Stuntman (Ein Colt für alle Fälle)",
+"t": "2026-12-14T07:48:00+01:00",
+"artist": "Lee Majors",
+"title": "Unknown Stuntman (Ein Colt für alle Fälle)"
+},
+{
+"id": "2026-12-14T07:45|Madison McFerrin|(Please Don't) Leave Me Now",
+"t": "2026-12-14T07:45:00+01:00",
+"artist": "Madison McFerrin",
+"title": "(Please Don't) Leave Me Now"
+},
 {
 "id": "2026-12-14T07:42|Toad The Wet Sprocket|Walk On The Ocean",
 "t": "2026-12-14T07:42:00+01:00",
@@ -9038,18 +9068,6 @@
 "t": "2026-12-07T08:05:00+01:00",
 "artist": "Leon Bridges",
 "title": "Talk it over"
-},
-{
-"id": "2026-12-07T07:55|Planningtorock feat. Romy|The One",
-"t": "2026-12-07T07:55:00+01:00",
-"artist": "Planningtorock feat. Romy",
-"title": "The One"
-},
-{
-"id": "2026-12-07T07:48|Hannah Jadagu|Curse",
-"t": "2026-12-07T07:48:00+01:00",
-"artist": "Hannah Jadagu",
-"title": "Curse"
 }
 ]
 }
