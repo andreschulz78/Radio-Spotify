@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T06:46:18.526941+01:00",
+"updated": "2026-12-14T06:58:18.527272+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T06:34:18.526640+01:00",
+"synced": "2026-12-14T06:50:18.527044+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,20 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 16
+"2026-12-14": 18
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoM5v6vTfeJM1g+l4t5/v2hFK88fl4",
+"snapshot": "AAAoNXqXgyi7BJ/2OVV3OP8CafBXmgLS",
 "playlist": [
+[
+"2026-12-14T06:43|Ary|Higher",
+"spotify:track:5YaEGBOxcEHYY4o0SLJ6AR"
+],
+[
+"2026-12-14T06:35|Aurora|All My Demons Greeting Me As A Friend",
+"spotify:track:5O1tikYb6HKrP5cxSQv0iV"
+],
 [
 "2026-12-14T06:26|Mother Soki|Much Cry, Little Wool",
 "spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
@@ -70,6 +78,10 @@
 [
 "2026-12-14T05:18|Tom Misch|Slow Tonight",
 "spotify:track:7cpoZVJlz9euhcgUfQBMRL"
+],
+[
+"2026-12-14T05:13|Artful Dodger and Romina Johnson|Movin' Too Fast",
+"spotify:track:0ba7hLQYM4CZ6Y8wmQ7iUt"
 ],
 [
 "2026-12-14T05:07|Otto von Bismarck|Leichtes Spiel",
@@ -3585,6 +3597,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T06:49|Coma|Start/Stop/Rewind",
+"t": "2026-12-14T06:49:00+01:00",
+"artist": "Coma",
+"title": "Start/Stop/Rewind"
+},
+{
+"id": "2026-12-14T06:43|Ary|Higher",
+"t": "2026-12-14T06:43:00+01:00",
+"artist": "Ary",
+"title": "Higher"
+},
 {
 "id": "2026-12-14T06:35|Aurora|All My Demons Greeting Me As A Friend",
 "t": "2026-12-14T06:35:00+01:00",
@@ -8996,18 +9020,6 @@
 "t": "2026-12-07T07:05:00+01:00",
 "artist": "Overmono feat. Ruthven",
 "title": "Gem Lingo (ovr now)"
-},
-{
-"id": "2026-12-07T06:55|De La Soul featuring Chaka Khan|All Good?",
-"t": "2026-12-07T06:55:00+01:00",
-"artist": "De La Soul featuring Chaka Khan",
-"title": "All Good?"
-},
-{
-"id": "2026-12-07T06:48|Spoon|Silver Girl",
-"t": "2026-12-07T06:48:00+01:00",
-"artist": "Spoon",
-"title": "Silver Girl"
 }
 ]
 }
