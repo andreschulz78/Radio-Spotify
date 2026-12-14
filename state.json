@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T10:10:18.532807+01:00",
+"updated": "2026-12-14T10:22:18.533160+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T10:02:18.532586+01:00",
+"synced": "2026-12-14T10:18:18.533051+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,20 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 48
+"2026-12-14": 50
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoQj/kQJRAPlFDPgQbeYIJuxdOvWLi",
+"snapshot": "AAAoQz0Zk9CtFn++oGBL8EPoskmMRHsq",
 "playlist": [
+[
+"2026-12-14T10:09|Metronomy|The Look",
+"spotify:track:0ssgRdOcmC8rojsfAvdvFN"
+],
+[
+"2026-12-14T10:06|Alewya|Cairo FM",
+"spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
 [
 "2026-12-14T09:57|Elfi|A2",
 "spotify:track:4AX1PLLr5l0HxhktmFSEk3"
@@ -3701,6 +3709,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T10:16|MGMT|Congratulations",
+"t": "2026-12-14T10:16:00+01:00",
+"artist": "MGMT",
+"title": "Congratulations"
+},
+{
+"id": "2026-12-14T10:09|Metronomy|The Look",
+"t": "2026-12-14T10:09:00+01:00",
+"artist": "Metronomy",
+"title": "The Look"
+},
+{
+"id": "2026-12-14T10:06|Alewya|Cairo FM",
+"t": "2026-12-14T10:06:00+01:00",
+"artist": "Alewya",
+"title": "Cairo FM"
+},
 {
 "id": "2026-12-14T09:57|Elfi|A2",
 "t": "2026-12-14T09:57:00+01:00",
@@ -9106,24 +9132,6 @@
 "t": "2026-12-07T10:25:00+01:00",
 "artist": "Ane Brun feat. Röyksopp",
 "title": "Eat The Fruit (Radio Edit)"
-},
-{
-"id": "2026-12-07T10:22|Grandmaster Flash & The Furious Five|The Message",
-"t": "2026-12-07T10:22:00+01:00",
-"artist": "Grandmaster Flash & The Furious Five",
-"title": "The Message"
-},
-{
-"id": "2026-12-07T10:19|Boy Harsher|Tough Luck (When You Don't Call)",
-"t": "2026-12-07T10:19:00+01:00",
-"artist": "Boy Harsher",
-"title": "Tough Luck (When You Don't Call)"
-},
-{
-"id": "2026-12-07T10:15|Smidley feat. Lucy Dacus|Capstone",
-"t": "2026-12-07T10:15:00+01:00",
-"artist": "Smidley feat. Lucy Dacus",
-"title": "Capstone"
 }
 ]
 }
