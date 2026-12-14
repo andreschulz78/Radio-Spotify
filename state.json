@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T07:10:18.527611+01:00",
+"updated": "2026-12-14T07:22:18.527999+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T07:06:18.527507+01:00",
+"synced": "2026-12-14T07:22:18.527999+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,24 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 20
+"2026-12-14": 21
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoNiRBo4ke1dXi1NzPG2/SPZzWTmpY",
+"snapshot": "AAAoNzzFymCtX7oX9hdroxeZPrv12xvx",
 "playlist": [
+[
+"2026-12-14T07:17|Emma-Jean Thackray|Save Me",
+"spotify:track:6cyceLjnnc8JzkhhqGTbGz"
+],
+[
+"2026-12-14T07:13|The Boxer Rebellion|Weapon",
+"spotify:track:4B9s7eNq4bbBki4pRz7HRG"
+],
+[
+"2026-12-14T07:07|Bleachers|the van",
+"spotify:track:4C2o68XUoLpjvncsNsgwjA"
+],
 [
 "2026-12-14T06:56|Edwin Starr|War",
 "spotify:track:4ZEEcEMGjkWOfZNBcIB9yE"
@@ -3605,6 +3617,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T07:17|Emma-Jean Thackray|Save Me",
+"t": "2026-12-14T07:17:00+01:00",
+"artist": "Emma-Jean Thackray",
+"title": "Save Me"
+},
+{
+"id": "2026-12-14T07:13|The Boxer Rebellion|Weapon",
+"t": "2026-12-14T07:13:00+01:00",
+"artist": "The Boxer Rebellion",
+"title": "Weapon"
+},
+{
+"id": "2026-12-14T07:07|Bleachers|the van",
+"t": "2026-12-14T07:07:00+01:00",
+"artist": "Bleachers",
+"title": "the van"
+},
 {
 "id": "2026-12-14T06:56|Edwin Starr|War",
 "t": "2026-12-14T06:56:00+01:00",
@@ -9016,18 +9046,6 @@
 "t": "2026-12-07T07:26:00+01:00",
 "artist": "Dekker",
 "title": "Pick It Up, Put It Back"
-},
-{
-"id": "2026-12-07T07:17|Natalie Bergmann|White Oak (Kosta G. Remix)",
-"t": "2026-12-07T07:17:00+01:00",
-"artist": "Natalie Bergmann",
-"title": "White Oak (Kosta G. Remix)"
-},
-{
-"id": "2026-12-07T07:13|Bangles|Walk Like An Egyptian",
-"t": "2026-12-07T07:13:00+01:00",
-"artist": "Bangles",
-"title": "Walk Like An Egyptian"
 }
 ]
 }
