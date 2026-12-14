@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-14T06:58:18.527272+01:00",
+"updated": "2026-12-14T07:10:18.527611+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-14T06:50:18.527044+01:00",
+"synced": "2026-12-14T07:06:18.527507+01:00",
 "pruned": "2026-12-14",
 "calls": {
 "2026-12-07": 135,
@@ -13,12 +13,20 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 18
+"2026-12-14": 20
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoNXqXgyi7BJ/2OVV3OP8CafBXmgLS",
+"snapshot": "AAAoNiRBo4ke1dXi1NzPG2/SPZzWTmpY",
 "playlist": [
+[
+"2026-12-14T06:56|Edwin Starr|War",
+"spotify:track:4ZEEcEMGjkWOfZNBcIB9yE"
+],
+[
+"2026-12-14T06:49|Coma|Start/Stop/Rewind",
+"spotify:track:11L3mSwEwt7AJ39jh4Crbd"
+],
 [
 "2026-12-14T06:43|Ary|Higher",
 "spotify:track:5YaEGBOxcEHYY4o0SLJ6AR"
@@ -3597,6 +3605,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-14T06:56|Edwin Starr|War",
+"t": "2026-12-14T06:56:00+01:00",
+"artist": "Edwin Starr",
+"title": "War"
+},
 {
 "id": "2026-12-14T06:49|Coma|Start/Stop/Rewind",
 "t": "2026-12-14T06:49:00+01:00",
@@ -9014,12 +9028,6 @@
 "t": "2026-12-07T07:13:00+01:00",
 "artist": "Bangles",
 "title": "Walk Like An Egyptian"
-},
-{
-"id": "2026-12-07T07:05|Overmono feat. Ruthven|Gem Lingo (ovr now)",
-"t": "2026-12-07T07:05:00+01:00",
-"artist": "Overmono feat. Ruthven",
-"title": "Gem Lingo (ovr now)"
 }
 ]
 }
