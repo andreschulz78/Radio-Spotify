@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T21:58:59.187608+01:00",
+"updated": "2026-12-15T22:10:59.187995+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T21:54:59.187483+01:00",
+"synced": "2026-12-15T22:10:59.187995+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,20 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 130
+"2026-12-15": 133
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAonkMA/4gsgvwIlueTPJDfUWgzdevH",
+"snapshot": "AAAon/BjUxYyE8Ms6cXTizXHpBMjxCFJ",
 "playlist": [
+[
+"2026-12-15T21:55|Shola Ama|You might need somebody",
+"spotify:track:24IFYP3J99HK3aB6xG5jtP"
+],
+[
+"2026-12-15T21:51|Stelvio Cipriani|Emphasis",
+"spotify:track:01AZNeB0xebSftRphNrXBy"
+],
 [
 "2026-12-15T21:46|Jacqueline Taieb|Le Coeur au bout des Doigts",
 "spotify:track:6SfLHjKD666UfI5PFHGxnN"
@@ -4217,6 +4225,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T21:55|Shola Ama|You might need somebody",
+"t": "2026-12-15T21:55:00+01:00",
+"artist": "Shola Ama",
+"title": "You might need somebody"
+},
 {
 "id": "2026-12-15T21:51|Stelvio Cipriani|Emphasis",
 "t": "2026-12-15T21:51:00+01:00",
