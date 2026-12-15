@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T21:46:59.187207+01:00",
+"updated": "2026-12-15T21:58:59.187608+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T21:38:59.186964+01:00",
+"synced": "2026-12-15T21:54:59.187483+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,24 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 127
+"2026-12-15": 130
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAonZNRhz/2VcLBa/X+sOUKhijWWCgp",
+"snapshot": "AAAonkMA/4gsgvwIlueTPJDfUWgzdevH",
 "playlist": [
+[
+"2026-12-15T21:46|Jacqueline Taieb|Le Coeur au bout des Doigts",
+"spotify:track:6SfLHjKD666UfI5PFHGxnN"
+],
+[
+"2026-12-15T21:40|Who Made Who|Inside World",
+"spotify:track:02Uguhe4KmfrvUB7u5EDAf"
+],
+[
+"2026-12-15T21:35|Abelardo Barroso y la Orquesta Sensación|Cero Codazos Cero Cabezazos",
+"spotify:track:5GDdxqs4sJqHgENyETDb79"
+],
 [
 "2026-12-15T21:26|Karl die Große|Linien aus Kreide",
 "spotify:track:4pnRx6zyHFcbBeuhjyUOfc"
@@ -4205,6 +4217,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T21:51|Stelvio Cipriani|Emphasis",
+"t": "2026-12-15T21:51:00+01:00",
+"artist": "Stelvio Cipriani",
+"title": "Emphasis"
+},
+{
+"id": "2026-12-15T21:46|Jacqueline Taieb|Le Coeur au bout des Doigts",
+"t": "2026-12-15T21:46:00+01:00",
+"artist": "Jacqueline Taieb",
+"title": "Le Coeur au bout des Doigts"
+},
 {
 "id": "2026-12-15T21:40|Who Made Who|Inside World",
 "t": "2026-12-15T21:40:00+01:00",
