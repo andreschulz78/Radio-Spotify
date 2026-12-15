@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T22:22:59.188376+01:00",
+"updated": "2026-12-15T22:34:59.188704+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T22:10:59.187995+01:00",
+"synced": "2026-12-15T22:26:59.188500+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,20 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 134
+"2026-12-15": 138
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAon/BjUxYyE8Ms6cXTizXHpBMjxCFJ",
+"snapshot": "AAAooDT687JlY1Jg7ARnxDAEp9+GTQu6",
 "playlist": [
+[
+"2026-12-15T22:17|Lee Dorsey|Give It Up",
+"spotify:track:4dUOAFN1Yk2TuslROwZcdX"
+],
+[
+"2026-12-15T22:09|Jerry Reed|You Took All The Ramblin' Out Of Me",
+"spotify:track:3LDSZ5lqXUv62tuKlNCgJf"
+],
 [
 "2026-12-15T21:55|Shola Ama|You might need somebody",
 "spotify:track:24IFYP3J99HK3aB6xG5jtP"
@@ -4225,6 +4233,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T22:33|Dionne Warwick|Do You Know The Way To San Jose",
+"t": "2026-12-15T22:33:00+01:00",
+"artist": "Dionne Warwick",
+"title": "Do You Know The Way To San Jose"
+},
+{
+"id": "2026-12-15T22:26|Flo & Eddie|Keep It Warm",
+"t": "2026-12-15T22:26:00+01:00",
+"artist": "Flo & Eddie",
+"title": "Keep It Warm"
+},
+{
+"id": "2026-12-15T22:17|Lee Dorsey|Give It Up",
+"t": "2026-12-15T22:17:00+01:00",
+"artist": "Lee Dorsey",
+"title": "Give It Up"
+},
 {
 "id": "2026-12-15T22:09|Jerry Reed|You Took All The Ramblin' Out Of Me",
 "t": "2026-12-15T22:09:00+01:00",
