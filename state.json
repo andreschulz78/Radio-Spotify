@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T21:34:59.186857+01:00",
+"updated": "2026-12-15T21:46:59.187207+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T21:22:59.186476+01:00",
+"synced": "2026-12-15T21:38:59.186964+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,20 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 124
+"2026-12-15": 127
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAonJyErcC5ekxWCrFV9CnoSuXVR6mU",
+"snapshot": "AAAonZNRhz/2VcLBa/X+sOUKhijWWCgp",
 "playlist": [
+[
+"2026-12-15T21:26|Karl die Große|Linien aus Kreide",
+"spotify:track:4pnRx6zyHFcbBeuhjyUOfc"
+],
+[
+"2026-12-15T21:18|Pokey LaFarge|My Baby Loves Me",
+"spotify:track:3oBDO2dRQg47wMR2z789Vq"
+],
 [
 "2026-12-15T21:13|Shawn Lee|Ride of the valkyries",
 "spotify:track:1ZbyFrXLfyb9BzwwQG0E93"
@@ -4197,6 +4205,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T21:40|Who Made Who|Inside World",
+"t": "2026-12-15T21:40:00+01:00",
+"artist": "Who Made Who",
+"title": "Inside World"
+},
+{
+"id": "2026-12-15T21:35|Abelardo Barroso y la Orquesta Sensación|Cero Codazos Cero Cabezazos",
+"t": "2026-12-15T21:35:00+01:00",
+"artist": "Abelardo Barroso y la Orquesta Sensación",
+"title": "Cero Codazos Cero Cabezazos"
+},
 {
 "id": "2026-12-15T21:26|Karl die Große|Linien aus Kreide",
 "t": "2026-12-15T21:26:00+01:00",
