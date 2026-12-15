@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T18:34:59.181523+01:00",
+"updated": "2026-12-15T18:46:59.181828+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T18:30:59.181407+01:00",
+"synced": "2026-12-15T18:46:59.181828+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,24 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 55
+"2026-12-15": 75
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAof8Gwl+EZN8XDuJv2vfQnOXL3LXX3",
+"snapshot": "AAAoioSGIR8v5hDRm5MJUdpDUUXwwaa+",
 "playlist": [
+[
+"2026-12-15T18:42|Automatic|Shadowplay",
+"spotify:track:0pT1m2UpNBliUb6W7S7YzA"
+],
+[
+"2026-12-15T18:37|My Baby|A Dream I Dream",
+"spotify:track:5NYvv9fU7GtnjH5EsuC7lM"
+],
+[
+"2026-12-15T18:33|Austra|Math Equation",
+"spotify:track:2r6yEYmV8vu1pjVHmKEr0f"
+],
 [
 "2026-12-15T18:26|The Checks|Tired From Sleeping",
 "spotify:track:4qn0kzsWbkao39RLulce9C"
@@ -284,6 +296,10 @@
 "spotify:track:39rdOcmqMFRCoxaFLSXB00"
 ],
 [
+"2026-12-15T12:17|Regina Spektor|Hotel Song",
+"spotify:track:2AqmtgKAp7scMFisn3j6ma"
+],
+[
 "2026-12-15T12:09|Genesis Owusu|Human Again",
 "spotify:track:3uP7jqdt4haiuL4acLhrDY"
 ],
@@ -292,16 +308,32 @@
 "spotify:track:2dM1rq6xGHlip9nrZXWlWP"
 ],
 [
+"2026-12-15T11:56|Cat Power|3,6,9",
+"spotify:track:1oxgTbs9x1kePEpFHEmjRG"
+],
+[
 "2026-12-15T11:50|Japan|Quiet Life",
 "spotify:track:7GTcfdzY73zsDINXbBzV7B"
+],
+[
+"2026-12-15T11:47|Jessy Lanza|Midnight Ontario",
+"spotify:track:48nqH1x4YIQsoQz2pooVf3"
 ],
 [
 "2026-12-15T11:36|Yard Act|Janey Said (Edit)",
 "spotify:track:0mV0B0SbcF6CMSdDyDNYpR"
 ],
 [
+"2026-12-15T11:32|Lauren Faith|Feels",
+"spotify:track:5FXmAHG6ZId4Oio1y48XYu"
+],
+[
 "2026-12-15T11:27|Leon Bridges|Light The Way",
 "spotify:track:3G1hTUddM2diIyYA0yy9kS"
+],
+[
+"2026-12-15T11:21|Laura Marling|Goodbye England (Covered In Snow)",
+"spotify:track:7KMd4njKt3hOh2T2IC0Zzn"
 ],
 [
 "2026-12-15T11:18|Django Django feat. Self Esteem|Complete Me (Radio edit)",
@@ -312,12 +344,20 @@
 "spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
 ],
 [
+"2026-12-15T10:57|54 Ultra|Turnaround",
+"spotify:track:3CaslR7DULHhYM6OXhxFL5"
+],
+[
 "2026-12-15T10:51|Dirty Nice|This Is Gonna Hurt",
 "spotify:track:46HVIOMbE5dabV45fjJewz"
 ],
 [
 "2026-12-15T10:38|Andreya Casablanca|Talk About It",
 "spotify:track:4No5JekPpCEwyomn8q25k0"
+],
+[
+"2026-12-15T10:28|All Saints|Black Coffee",
+"spotify:track:3P7zrhrKVlF7God1xz8mhk"
 ],
 [
 "2026-12-15T10:24|Jim James|Come Again",
@@ -332,6 +372,10 @@
 "spotify:track:24IHKK4RZRa5WYOEigkp5h"
 ],
 [
+"2026-12-15T10:05|Oliver Koletzki feat. Felix Raphael|Synesthesia",
+"spotify:track:0MMLqubVtxNIiOqrxjMil2"
+],
+[
 "2026-12-15T09:56|Suzanne Vega|Frank & Ava",
 "spotify:track:7Md7yQtdlpW5nGghntHOEo"
 ],
@@ -340,8 +384,20 @@
 "spotify:track:4tYeJ03pfClYTXqhao6PJf"
 ],
 [
+"2026-12-15T09:46|Blood Orange|Vivid light",
+"spotify:track:5AvrkGFKSu7Hj66y7BPiBE"
+],
+[
+"2026-12-15T09:38|Yaya Bey|Meet Me In Brooklyn",
+"spotify:track:6QkOMriITXf0oqpga33HnP"
+],
+[
 "2026-12-15T09:34|Overmono feat. Ruthven|Gem Lingo (ovr now)",
 "spotify:track:6dSqM0tWJPlchpmGrEwC1c"
+],
+[
+"2026-12-15T09:27|Jenny Hval|The Artist Is Absent (89 Seconds Rewrite)",
+"spotify:track:2ukYn5UsXjyaTskqf8x9Xe"
 ],
 [
 "2026-12-15T09:20|Fontaines D.C.|Marianne",
@@ -4041,6 +4097,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T18:42|Automatic|Shadowplay",
+"t": "2026-12-15T18:42:00+01:00",
+"artist": "Automatic",
+"title": "Shadowplay"
+},
+{
+"id": "2026-12-15T18:37|My Baby|A Dream I Dream",
+"t": "2026-12-15T18:37:00+01:00",
+"artist": "My Baby",
+"title": "A Dream I Dream"
+},
+{
+"id": "2026-12-15T18:33|Austra|Math Equation",
+"t": "2026-12-15T18:33:00+01:00",
+"artist": "Austra",
+"title": "Math Equation"
+},
 {
 "id": "2026-12-15T18:26|The Checks|Tired From Sleeping",
 "t": "2026-12-15T18:26:00+01:00",
@@ -9422,18 +9496,6 @@
 "t": "2026-12-08T18:48:00+01:00",
 "artist": "Monty Python",
 "title": "Always Look On The Bright Side Of Life"
-},
-{
-"id": "2026-12-08T18:42|The Streets|Blinded By The Lights",
-"t": "2026-12-08T18:42:00+01:00",
-"artist": "The Streets",
-"title": "Blinded By The Lights"
-},
-{
-"id": "2026-12-08T18:35|Bonobo feat. Joy Crookes|Always on Your Side",
-"t": "2026-12-08T18:35:00+01:00",
-"artist": "Bonobo feat. Joy Crookes",
-"title": "Always on Your Side"
 }
 ]
 }
