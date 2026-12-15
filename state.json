@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T18:22:59.181156+01:00",
+"updated": "2026-12-15T18:34:59.181523+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T18:14:59.180932+01:00",
+"synced": "2026-12-15T18:30:59.181407+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,28 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 38
+"2026-12-15": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAodzuJrw7hB0Cia8mxtgJI9DNrZa+A",
+"snapshot": "AAAof8Gwl+EZN8XDuJv2vfQnOXL3LXX3",
 "playlist": [
+[
+"2026-12-15T18:26|The Checks|Tired From Sleeping",
+"spotify:track:4qn0kzsWbkao39RLulce9C"
+],
+[
+"2026-12-15T18:21|Tame Impala|Afterthought",
+"spotify:track:4LqkSEGv7SpGzruiSTkfL5"
+],
+[
+"2026-12-15T18:19|Lydmor & Bon Homme|Things We Do For Love",
+"spotify:track:7KlskNeNUcJKjdQfMSspvH"
+],
+[
+"2026-12-15T18:09|Boy Harsher|Tough Luck (When You Don't Call)",
+"spotify:track:109AVLNWp2BnTXTzF4j6XE"
+],
 [
 "2026-12-15T18:05|Death Cab For Cutie|Crooked Teeth",
 "spotify:track:4Qmm1kIX3RO1DKdsYQbLK0"
@@ -168,6 +184,14 @@
 "spotify:track:5WiVqnjVzB9tNXqeSKZgxH"
 ],
 [
+"2026-12-15T14:20|James Blake|Vincent",
+"spotify:track:0hQkqM37pYkOuWDDoxk3Ce"
+],
+[
+"2026-12-15T14:09|Jamie xx|Treat Each Other Right",
+"spotify:track:52GJf3163rfoCtjOvCe85K"
+],
+[
 "2026-12-15T14:06|Keshavara|Oracular",
 "spotify:track:41sGSIiPi1QAYaL6nUWSDg"
 ],
@@ -178,6 +202,10 @@
 [
 "2026-12-15T13:51|The Teskey Brothers|Never Tear Us Apart",
 "spotify:track:69f9M3HycGvWEApwjD4Jp1"
+],
+[
+"2026-12-15T13:50|Inxs|Never Tear Us Apart",
+"spotify:track:1GjbTNFImFrjFsNdleDe78"
 ],
 [
 "2026-12-15T13:46|Skeleten|Deep Scene",
@@ -196,16 +224,40 @@
 "spotify:track:5O1tikYb6HKrP5cxSQv0iV"
 ],
 [
+"2026-12-15T13:24|The Strokes|The Modern Age",
+"spotify:track:1EsgUWQsxGBwnu3NATDjiU"
+],
+[
 "2026-12-15T13:20|Flora Hibberd|Bowling Ball",
 "spotify:track:2Bqy2DIYw0DXkZj8gHTg2p"
+],
+[
+"2026-12-15T13:17|Tyler, The Creator|Sucka Free",
+"spotify:track:7DIMKlmJ0CL6eROkbptoqi"
+],
+[
+"2026-12-15T13:08|Lana Del Rey feat. The Weeknd|Lust For Life",
+"spotify:track:2Q4LPFmpHNY8c8gEkaM9yy"
 ],
 [
 "2026-12-15T13:05|Get Well Soon|Siri, What Ruined The West ?",
 "spotify:track:3XY1xxFHeGHDDt33V6GoE2"
 ],
 [
+"2026-12-15T12:57|The Electric Soft Parade|There's A Silence",
+"spotify:track:5arFrb1ksr95B3bJfNePbN"
+],
+[
+"2026-12-15T12:51|The Beach Boys|The Warmth Of The Sun",
+"spotify:track:1HFtTn1sIJhkV6mtY8ax2Z"
+],
+[
 "2026-12-15T12:48|Bonobo feat. Joy Crookes|Always on Your Side",
 "spotify:track:6jJTpzMquQLVuUkM2vVEIF"
+],
+[
+"2026-12-15T12:44|Flavien Berger|Brutalisme",
+"spotify:track:3YWHx3itWMuEsxrixra6kN"
 ],
 [
 "2026-12-15T12:42|Gena feat. Liv.e, Karriem Riggins|Circlesz",
@@ -226,6 +278,10 @@
 [
 "2026-12-15T12:25|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
 "spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
+],
+[
+"2026-12-15T12:20|Lie Ning|Echo",
+"spotify:track:39rdOcmqMFRCoxaFLSXB00"
 ],
 [
 "2026-12-15T12:09|Genesis Owusu|Human Again",
@@ -3985,6 +4041,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T18:26|The Checks|Tired From Sleeping",
+"t": "2026-12-15T18:26:00+01:00",
+"artist": "The Checks",
+"title": "Tired From Sleeping"
+},
+{
+"id": "2026-12-15T18:21|Tame Impala|Afterthought",
+"t": "2026-12-15T18:21:00+01:00",
+"artist": "Tame Impala",
+"title": "Afterthought"
+},
+{
+"id": "2026-12-15T18:19|Lydmor & Bon Homme|Things We Do For Love",
+"t": "2026-12-15T18:19:00+01:00",
+"artist": "Lydmor & Bon Homme",
+"title": "Things We Do For Love"
+},
 {
 "id": "2026-12-15T18:09|Boy Harsher|Tough Luck (When You Don't Call)",
 "t": "2026-12-15T18:09:00+01:00",
@@ -9360,18 +9434,6 @@
 "t": "2026-12-08T18:35:00+01:00",
 "artist": "Bonobo feat. Joy Crookes",
 "title": "Always on Your Side"
-},
-{
-"id": "2026-12-08T18:32|Gene|As Good As It Gets",
-"t": "2026-12-08T18:32:00+01:00",
-"artist": "Gene",
-"title": "As Good As It Gets"
-},
-{
-"id": "2026-12-08T18:23|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
-"t": "2026-12-08T18:23:00+01:00",
-"artist": "Shari Vari, Helena Ratka, Sophia Kennedy",
-"title": "Fluch"
 }
 ]
 }
