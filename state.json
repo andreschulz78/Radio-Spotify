@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T05:41:49.844968+01:00",
+"updated": "2026-12-15T05:53:49.845338+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T05:29:49.844642+01:00",
+"synced": "2026-12-15T05:45:49.845105+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,24 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 2
+"2026-12-15": 6
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAobTjT9niObw8ozKIkQ7kdAERyfjTg",
+"snapshot": "AAAob+LlawS846d/akpJkS6dwAog91/i",
 "playlist": [
+[
+"2026-12-15T05:41|De La Soul feat. Snoop Dogg|Pain",
+"spotify:track:3ue6A245rRfSP5NFhtexax"
+],
+[
+"2026-12-15T05:38|Mega City Four|Miles Apart",
+"spotify:track:3Wx7fKzU1cx74pZe6pyiq3"
+],
+[
+"2026-12-15T05:26|The Kinks|Come Dancing",
+"spotify:track:1M0J45ZSv6qNaBSbGCIcGV"
+],
 [
 "2026-12-15T05:23|Foxwarren|Listen2me",
 "spotify:track:29WWHCuzU0OCWTfiBKbOm1"
@@ -3580,10 +3592,6 @@
 "spotify:track:6mGw0kI6UXjzEaPatrD818"
 ],
 [
-"2026-12-08T05:45|Philipp Johann Thimm|Have You Ever (feat. KOKA)",
-"spotify:track:4W2O5dHVnDH6suuhh0PjAS"
-],
-[
 "2026-12-08T05:42|Frances Forever|Space Girl",
 "spotify:track:5JNot6ITMQC5cnDLyVemYh"
 ],
@@ -3617,6 +3625,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T05:44|Laura Lee & the Jettes|Glutamat",
+"t": "2026-12-15T05:44:00+01:00",
+"artist": "Laura Lee & the Jettes",
+"title": "Glutamat"
+},
+{
+"id": "2026-12-15T05:41|De La Soul feat. Snoop Dogg|Pain",
+"t": "2026-12-15T05:41:00+01:00",
+"artist": "De La Soul feat. Snoop Dogg",
+"title": "Pain"
+},
+{
+"id": "2026-12-15T05:38|Mega City Four|Miles Apart",
+"t": "2026-12-15T05:38:00+01:00",
+"artist": "Mega City Four",
+"title": "Miles Apart"
+},
 {
 "id": "2026-12-15T05:32|Franz Ferdinand|Matinee",
 "t": "2026-12-15T05:32:00+01:00",
@@ -9028,30 +9054,6 @@
 "t": "2026-12-08T05:57:00+01:00",
 "artist": "Sam Fender",
 "title": "Will we talk?"
-},
-{
-"id": "2026-12-08T05:52|Austra|Bittersweet",
-"t": "2026-12-08T05:52:00+01:00",
-"artist": "Austra",
-"title": "Bittersweet"
-},
-{
-"id": "2026-12-08T05:50|The Dead 60s|Ghostfaced Killer",
-"t": "2026-12-08T05:50:00+01:00",
-"artist": "The Dead 60s",
-"title": "Ghostfaced Killer"
-},
-{
-"id": "2026-12-08T05:45|Philipp Johann Thimm|Have You Ever (feat. KOKA)",
-"t": "2026-12-08T05:45:00+01:00",
-"artist": "Philipp Johann Thimm",
-"title": "Have You Ever (feat. KOKA)"
-},
-{
-"id": "2026-12-08T05:42|Frances Forever|Space Girl",
-"t": "2026-12-08T05:42:00+01:00",
-"artist": "Frances Forever",
-"title": "Space Girl"
 }
 ]
 }
