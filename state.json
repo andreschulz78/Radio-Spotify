@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T20:58:59.185740+01:00",
+"updated": "2026-12-15T21:10:59.186076+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T20:50:59.185511+01:00",
+"synced": "2026-12-15T21:06:59.185963+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,24 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 116
+"2026-12-15": 120
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAomp456I4tihj8EVxLDRde5wnpWODx",
+"snapshot": "AAAom5kqx4W4L3TUv0RBHCT/HMYcOoZ/",
 "playlist": [
+[
+"2026-12-15T20:55|Télépopmusik|Breathe",
+"spotify:track:7rHmT1Ks5CPA2xEWpGQ19T"
+],
+[
+"2026-12-15T20:52|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-12-15T20:50|Headjet|Wehrpflicht",
+"spotify:track:3VzgtyXhnXkQmhedPYJcif"
+],
 [
 "2026-12-15T20:46|Beck|It Ends Right Here",
 "spotify:track:3PmyDf7Zu4vveCnayueVYX"
@@ -4177,6 +4189,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T21:05|Al Bano & Romina Power|Ci sarà",
+"t": "2026-12-15T21:05:00+01:00",
+"artist": "Al Bano & Romina Power",
+"title": "Ci sarà"
+},
+{
+"id": "2026-12-15T20:55|Télépopmusik|Breathe",
+"t": "2026-12-15T20:55:00+01:00",
+"artist": "Télépopmusik",
+"title": "Breathe"
+},
 {
 "id": "2026-12-15T20:52|Bonaparte|KiOSKO",
 "t": "2026-12-15T20:52:00+01:00",
