@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T19:58:59.183963+01:00",
+"updated": "2026-12-15T20:10:59.184309+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T19:42:59.183480+01:00",
+"synced": "2026-12-15T20:02:59.184075+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,16 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 106
+"2026-12-15": 111
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoljywOSagPdIT1ONJJJA4TygI6+1g",
+"snapshot": "AAAolyp/kl2nRnjUGaAyBd7Zbp4A6a/M",
 "playlist": [
+[
+"2026-12-15T19:57|Duo Stiehler/Luciaciu|Stille Stadt",
+"spotify:track:0dBQ5Mh7VF6ipe0szC9s2B"
+],
 [
 "2026-12-15T19:32|Alin Coen|Immer noch da",
 "spotify:track:3M7TUkr6s8HNsd9gZMU2LN"
@@ -4161,6 +4165,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T20:06|Jill Scott feat. Trombone Shorty|Be Great",
+"t": "2026-12-15T20:06:00+01:00",
+"artist": "Jill Scott feat. Trombone Shorty",
+"title": "Be Great"
+},
+{
+"id": "2026-12-15T19:57|Duo Stiehler/Luciaciu|Stille Stadt",
+"t": "2026-12-15T19:57:00+01:00",
+"artist": "Duo Stiehler/Luciaciu",
+"title": "Stille Stadt"
+},
 {
 "id": "2026-12-15T19:32|Alin Coen|Immer noch da",
 "t": "2026-12-15T19:32:00+01:00",
@@ -9542,12 +9558,6 @@
 "t": "2026-12-08T20:15:00+01:00",
 "artist": "Akryl",
 "title": "Porzellan"
-},
-{
-"id": "2026-12-08T20:04|Tunde Adebimpe|God Knows",
-"t": "2026-12-08T20:04:00+01:00",
-"artist": "Tunde Adebimpe",
-"title": "God Knows"
 }
 ]
 }
