@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T18:10:59.180817+01:00",
+"updated": "2026-12-15T18:22:59.181156+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T17:58:59.180470+01:00",
+"synced": "2026-12-15T18:14:59.180932+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,20 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 21
+"2026-12-15": 38
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAocHorKUxjqCOIEJFlpoW4ZuD5g+W1",
+"snapshot": "AAAodzuJrw7hB0Cia8mxtgJI9DNrZa+A",
 "playlist": [
+[
+"2026-12-15T18:05|Death Cab For Cutie|Crooked Teeth",
+"spotify:track:4Qmm1kIX3RO1DKdsYQbLK0"
+],
+[
+"2026-12-15T17:56|Pet Shop Boys|Opportunities (Let's Make Lots Of Money)",
+"spotify:track:4jgdKiZhbD6BlVMhCf4NJH"
+],
 [
 "2026-12-15T17:51|Eilis Frawley|Taken, Never Erased",
 "spotify:track:5a3IV4xiA81Ucn98CHtJzb"
@@ -72,6 +80,10 @@
 "spotify:track:036QOmnlr52hgeH1WmQ5OB"
 ],
 [
+"2026-12-15T16:37|Lucy Park|Only Ever",
+"spotify:track:6pFHqQE6VJnkG5TtBFIaXj"
+],
+[
 "2026-12-15T16:34|Beach Fossils|Seconds",
 "spotify:track:1tObJybm96JPKfR56vTh7m"
 ],
@@ -84,6 +96,10 @@
 "spotify:track:6jWOYnJiHYG2BU9GM17mvJ"
 ],
 [
+"2026-12-15T16:19|Ami Warning feat. Fatoni|War dabei",
+"spotify:track:467TBxcDXq34o85onMX2CH"
+],
+[
 "2026-12-15T16:10|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
 "spotify:track:1pDiRrLro0tlhsPSexB3Zv"
 ],
@@ -92,12 +108,24 @@
 "spotify:track:5gHhuKBjZQn4xUjWSUQooU"
 ],
 [
+"2026-12-15T15:58|Mine|90 Grad",
+"spotify:track:7jTdymRHtN5TE8I3HuVzji"
+],
+[
 "2026-12-15T15:52|Donkey Kid|Goldmine",
 "spotify:track:69FHTmDAbvdCOlRqV49R3L"
 ],
 [
 "2026-12-15T15:50|Vince Staples|Tulsa, OK",
 "spotify:track:4lyK8sT0dLpxSBv14wtVet"
+],
+[
+"2026-12-15T15:43|Eurythmics|Here Comes The Rain Again",
+"spotify:track:78RIER8V6EhrqVPOBi2GYa"
+],
+[
+"2026-12-15T15:28|Nilüfer Yanya|Anotherlife",
+"spotify:track:4ydCaKmqhbTPCMl7tb8TnR"
 ],
 [
 "2026-12-15T15:22|Kelela|the bridge (feat. PinkPantheress)",
@@ -112,8 +140,28 @@
 "spotify:track:2awKRozZvZ0ZZ8Z2un8DNf"
 ],
 [
+"2026-12-15T15:05|Orchestral Manoeuvres In The Dark (OMD)|Sailing On The Seven Seas",
+"spotify:track:30R6QDPKZCeepPj3hSmQvp"
+],
+[
+"2026-12-15T14:56|Billie Eilish|No Time To Die",
+"spotify:track:73SpzrcaHk0RQPFP73vqVR"
+],
+[
 "2026-12-15T14:51|Alewya|Cairo FM",
 "spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
+[
+"2026-12-15T14:46|Swans|Blind",
+"spotify:track:2kZlsp8Ag7sOmAa22b9QxR"
+],
+[
+"2026-12-15T14:34|Mark Pritchard & Thom Yorke|This Conversation Is Missing Your Voice (Radio Edit)",
+"spotify:track:2RdS9Z3WqmQnIOXDIzVfa5"
+],
+[
+"2026-12-15T14:31|Saya Gray|Lie Down.. (Radio Edit)",
+"spotify:track:68XQUzPx5J3irT3WzUpJRp"
 ],
 [
 "2026-12-15T14:25|Gabriels|Break It",
@@ -3937,6 +3985,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T18:09|Boy Harsher|Tough Luck (When You Don't Call)",
+"t": "2026-12-15T18:09:00+01:00",
+"artist": "Boy Harsher",
+"title": "Tough Luck (When You Don't Call)"
+},
 {
 "id": "2026-12-15T18:05|Death Cab For Cutie|Crooked Teeth",
 "t": "2026-12-15T18:05:00+01:00",
@@ -9318,18 +9372,6 @@
 "t": "2026-12-08T18:23:00+01:00",
 "artist": "Shari Vari, Helena Ratka, Sophia Kennedy",
 "title": "Fluch"
-},
-{
-"id": "2026-12-08T18:19|BADBADNOTGOOD & Little Dragon|Tried",
-"t": "2026-12-08T18:19:00+01:00",
-"artist": "BADBADNOTGOOD & Little Dragon",
-"title": "Tried"
-},
-{
-"id": "2026-12-08T18:15|Keinemusik feat. Rampa &ME and Adam Port|Say What (feat. Chuala)",
-"t": "2026-12-08T18:15:00+01:00",
-"artist": "Keinemusik feat. Rampa &ME and Adam Port",
-"title": "Say What (feat. Chuala)"
 }
 ]
 }
