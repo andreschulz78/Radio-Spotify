@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T05:17:49.844363+01:00",
+"updated": "2026-12-15T05:29:49.844642+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T05:13:49.844257+01:00",
+"synced": "2026-12-15T05:29:49.844642+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -12,12 +12,28 @@
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
-"2026-12-14": 145
+"2026-12-14": 147
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAobB38OR/EwR07b5/vu1pcc+w9vJPy",
+"snapshot": "AAAobTjT9niObw8ozKIkQ7kdAERyfjTg",
 "playlist": [
+[
+"2026-12-15T05:23|Foxwarren|Listen2me",
+"spotify:track:29WWHCuzU0OCWTfiBKbOm1"
+],
+[
+"2026-12-15T05:16|Peter Fox|Tilt !",
+"spotify:track:2MG43BjnZcOxPGmMq2W58C"
+],
+[
+"2026-12-15T05:12|Ibibio Sound Machine|Love",
+"spotify:track:0JGa4KrhqriWUuPcni3I8D"
+],
+[
+"2026-12-15T05:06|Modern Modern Life|Orbit",
+"spotify:track:76JrDwcnbm9sy1n4l0Zapo"
+],
 [
 "2026-12-15T05:03|Dekker|Pick It Up, Put It Back",
 "spotify:track:0LhuToBNSlvYc4IwVJpYWH"
@@ -3600,6 +3616,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T05:23|Foxwarren|Listen2me",
+"t": "2026-12-15T05:23:00+01:00",
+"artist": "Foxwarren",
+"title": "Listen2me"
+},
+{
+"id": "2026-12-15T05:16|Peter Fox|Tilt !",
+"t": "2026-12-15T05:16:00+01:00",
+"artist": "Peter Fox",
+"title": "Tilt !"
+},
 {
 "id": "2026-12-15T05:12|Ibibio Sound Machine|Love",
 "t": "2026-12-15T05:12:00+01:00",
@@ -9023,24 +9051,6 @@
 "t": "2026-12-08T05:31:00+01:00",
 "artist": "Ezra Furman",
 "title": "Teddy I'm Ready"
-},
-{
-"id": "2026-12-08T05:26|Jack Beauregard|You Drew A Line",
-"t": "2026-12-08T05:26:00+01:00",
-"artist": "Jack Beauregard",
-"title": "You Drew A Line"
-},
-{
-"id": "2026-12-08T05:23|Brandt Brauer Frick feat. Sophie Hunger|This feeling (Radio Edit)",
-"t": "2026-12-08T05:23:00+01:00",
-"artist": "Brandt Brauer Frick feat. Sophie Hunger",
-"title": "This feeling (Radio Edit)"
-},
-{
-"id": "2026-12-08T05:18|King Gizzard & The Lizard Wizard|Bone",
-"t": "2026-12-08T05:18:00+01:00",
-"artist": "King Gizzard & The Lizard Wizard",
-"title": "Bone"
 }
 ]
 }
