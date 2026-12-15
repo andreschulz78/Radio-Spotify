@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T18:58:59.182209+01:00",
+"updated": "2026-12-15T19:10:59.182545+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T18:46:59.181828+01:00",
+"synced": "2026-12-15T19:02:59.182321+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,20 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 86
+"2026-12-15": 102
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoioSGIR8v5hDRm5MJUdpDUUXwwaa+",
+"snapshot": "AAAolNCzE46AL1wQIyJZO95pAluBEcmP",
 "playlist": [
+[
+"2026-12-15T18:50|Nichtseattle|Ich mit Brille",
+"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
+],
+[
+"2026-12-15T18:46|Rachel Chinouriri|All I Ever Asked",
+"spotify:track:1b8fcmDn8hsidpls6dJ6og"
+],
 [
 "2026-12-15T18:42|Automatic|Shadowplay",
 "spotify:track:0pT1m2UpNBliUb6W7S7YzA"
@@ -408,6 +416,14 @@
 "spotify:track:6QTVocXJIT6QomBx2QuBBm"
 ],
 [
+"2026-12-15T09:06|Vampire Weekend|Horchata",
+"spotify:track:4224tsPgiIlzm5p8n83Bon"
+],
+[
+"2026-12-15T08:56|Tom Misch feat. Loyle Carner|Crazy Dream",
+"spotify:track:4x2PnUoTIoP8DeJwFlW1wv"
+],
+[
 "2026-12-15T08:49|Die Sauna|ich liebe dich",
 "spotify:track:6hlw9o1GgUSSummPTKacU0"
 ],
@@ -416,8 +432,16 @@
 "spotify:track:0T3vTM8KUAwGMukdAhNVj2"
 ],
 [
+"2026-12-15T08:35|Joshua Idehen|It Always Was",
+"spotify:track:70RnHM8LkHb01drKirYcm2"
+],
+[
 "2026-12-15T08:26|Yndling|Time Time Time (I'm in the Palm of Your Hand)",
 "spotify:track:02UC3kQj8XFMqW1oeVo9xD"
+],
+[
+"2026-12-15T08:23|PJ Harvey|The Community Of Hope",
+"spotify:track:1rHlc3clkZmCryFhGoRRXB"
 ],
 [
 "2026-12-15T08:18|Jamie T|Tallahassee",
@@ -432,8 +456,16 @@
 "spotify:track:68fiDbfk2EIVbDY89KmtXO"
 ],
 [
+"2026-12-15T07:56|Smerz|Feisty",
+"spotify:track:7Laa4tXNvO1QC63Qac53Gp"
+],
+[
 "2026-12-15T07:51|Dream Boat|Real!",
 "spotify:track:1yxpRDrcK5ExwNiThPa9Uh"
+],
+[
+"2026-12-15T07:47|Perfume Genius|Normal Song",
+"spotify:track:6RNzAJwQ0v61Z0emjsrJu0"
 ],
 [
 "2026-12-15T07:37|Ibeyi|Hurry Hurry",
@@ -442,6 +474,14 @@
 [
 "2026-12-15T07:34|Angel Olsen|Forgiven/Forgotten",
 "spotify:track:20UtnbIYnaXcmP6mNWvknV"
+],
+[
+"2026-12-15T07:26|London Grammar|Strong",
+"spotify:track:6k1I9gABiasGZiWWAosAEb"
+],
+[
+"2026-12-15T07:17|Coldplay|Politik",
+"spotify:track:0u35Dpz37TY2M2j20RUdMf"
 ],
 [
 "2026-12-15T07:13|Amindi|Green House",
@@ -456,6 +496,10 @@
 "spotify:track:0n63xAny4NjxRNgKnboEp8"
 ],
 [
+"2026-12-15T06:49|Ellen Allien|Sun The Rain",
+"spotify:track:1Ygk8qJlSNf5vqnrpG8ZtE"
+],
+[
 "2026-12-15T06:46|Fuffifufzich|New Era",
 "spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
 ],
@@ -468,8 +512,16 @@
 "spotify:track:0X9GwAax0c0HPe3iIoDVW6"
 ],
 [
+"2026-12-15T06:27|Sébastien Tellier|Divine",
+"spotify:track:22CSPB3vkWZzEaTOrpa5Fe"
+],
+[
 "2026-12-15T06:24|Suki Waterhouse|Blackout Drunk",
 "spotify:track:0PyN8JswfA5otVomw09V5Q"
+],
+[
+"2026-12-15T06:19|Homeboy Sandman|Do Your Own Thing",
+"spotify:track:6bgfYlHaDeBUqbglft3PbD"
 ],
 [
 "2026-12-15T06:14|Benjamin Clementine|In Fact You Know You Gotto Go",
@@ -4097,6 +4149,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T18:57|Dirty Projectors|What Is The Time",
+"t": "2026-12-15T18:57:00+01:00",
+"artist": "Dirty Projectors",
+"title": "What Is The Time"
+},
 {
 "id": "2026-12-15T18:50|Nichtseattle|Ich mit Brille",
 "t": "2026-12-15T18:50:00+01:00",
@@ -9484,12 +9542,6 @@
 "t": "2026-12-08T19:28:00+01:00",
 "artist": "Divorce",
 "title": "Antarctica"
-},
-{
-"id": "2026-12-08T19:06|New German Cinema|Water Drops",
-"t": "2026-12-08T19:06:00+01:00",
-"artist": "New German Cinema",
-"title": "Water Drops"
 }
 ]
 }
