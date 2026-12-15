@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-15T22:34:59.188704+01:00",
+"updated": "2026-12-15T22:46:59.189071+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T22:26:59.188500+01:00",
+"synced": "2026-12-15T22:42:59.188942+01:00",
 "pruned": "2026-12-15",
 "calls": {
 "2026-12-08": 138,
@@ -13,12 +13,20 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 138
+"2026-12-15": 140
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAooDT687JlY1Jg7ARnxDAEp9+GTQu6",
+"snapshot": "AAAoocYPCv39pd0X9lUjbaiFTINq+PZX",
 "playlist": [
+[
+"2026-12-15T22:33|Dionne Warwick|Do You Know The Way To San Jose",
+"spotify:track:1YIWYzMq84I46LmgX1vpye"
+],
+[
+"2026-12-15T22:26|Flo & Eddie|Keep It Warm",
+"spotify:track:0LoMT7TGL2p2n1TFx1cNRT"
+],
 [
 "2026-12-15T22:17|Lee Dorsey|Give It Up",
 "spotify:track:4dUOAFN1Yk2TuslROwZcdX"
@@ -4233,6 +4241,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T22:39|Hildegard Knef|Von nun an ging's bergab",
+"t": "2026-12-15T22:39:00+01:00",
+"artist": "Hildegard Knef",
+"title": "Von nun an ging's bergab"
+},
 {
 "id": "2026-12-15T22:33|Dionne Warwick|Do You Know The Way To San Jose",
 "t": "2026-12-15T22:33:00+01:00",
