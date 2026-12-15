@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T18:46:59.181828+01:00",
+"updated": "2026-12-15T18:58:59.182209+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 75
+"2026-12-15": 86
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -4097,6 +4097,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-15T18:50|Nichtseattle|Ich mit Brille",
+"t": "2026-12-15T18:50:00+01:00",
+"artist": "Nichtseattle",
+"title": "Ich mit Brille"
+},
+{
+"id": "2026-12-15T18:46|Rachel Chinouriri|All I Ever Asked",
+"t": "2026-12-15T18:46:00+01:00",
+"artist": "Rachel Chinouriri",
+"title": "All I Ever Asked"
+},
 {
 "id": "2026-12-15T18:42|Automatic|Shadowplay",
 "t": "2026-12-15T18:42:00+01:00",
@@ -9478,24 +9490,6 @@
 "t": "2026-12-08T19:06:00+01:00",
 "artist": "New German Cinema",
 "title": "Water Drops"
-},
-{
-"id": "2026-12-08T18:57|Jim James|Come Again",
-"t": "2026-12-08T18:57:00+01:00",
-"artist": "Jim James",
-"title": "Come Again"
-},
-{
-"id": "2026-12-08T18:51|New Order|Restless",
-"t": "2026-12-08T18:51:00+01:00",
-"artist": "New Order",
-"title": "Restless"
-},
-{
-"id": "2026-12-08T18:48|Monty Python|Always Look On The Bright Side Of Life",
-"t": "2026-12-08T18:48:00+01:00",
-"artist": "Monty Python",
-"title": "Always Look On The Bright Side Of Life"
 }
 ]
 }
