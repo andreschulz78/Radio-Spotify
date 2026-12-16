@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T13:58:20.621556+01:00",
+"updated": "2026-12-16T14:10:20.621847+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T13:46:20.621269+01:00",
+"synced": "2026-12-16T14:02:20.621661+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,24 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 66
+"2026-12-16": 67
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoxdflZ73WGlTML6fuwEKMbHad0AX6",
+"snapshot": "AAAoxuMCEyuJqkcN7V/jb6mOjc/lp5Ji",
 "playlist": [
+[
+"2026-12-16T13:56|Odd Beholder|Internet Famous",
+"spotify:track:50h9Bp3vYgDfv0852K2ZYJ"
+],
+[
+"2026-12-16T13:49|Philipp Johann Thimm|Have You Ever (feat. KOKA)",
+"spotify:track:4W2O5dHVnDH6suuhh0PjAS"
+],
+[
+"2026-12-16T13:45|Angie Stone|Wish I Didn't Miss You",
+"spotify:track:3tZm76otWH20xzJC7icHCk"
+],
 [
 "2026-12-16T13:42|Blonde Redhead|Snowman (Radio Edit)",
 "spotify:track:6lDkK9SaKn11NR439ryM3j"
@@ -3837,6 +3849,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T14:05|Leon Bridges|Light The Way",
+"t": "2026-12-16T14:05:00+01:00",
+"artist": "Leon Bridges",
+"title": "Light The Way"
+},
+{
+"id": "2026-12-16T13:56|Odd Beholder|Internet Famous",
+"t": "2026-12-16T13:56:00+01:00",
+"artist": "Odd Beholder",
+"title": "Internet Famous"
+},
 {
 "id": "2026-12-16T13:49|Philipp Johann Thimm|Have You Ever (feat. KOKA)",
 "t": "2026-12-16T13:49:00+01:00",
@@ -9344,18 +9368,6 @@
 "t": "2026-12-09T14:15:00+01:00",
 "artist": "Marinero",
 "title": "Nuestra Victoria"
-},
-{
-"id": "2026-12-09T14:07|Boy Harsher|Tough Luck (When You Don't Call)",
-"t": "2026-12-09T14:07:00+01:00",
-"artist": "Boy Harsher",
-"title": "Tough Luck (When You Don't Call)"
-},
-{
-"id": "2026-12-09T14:04|Beatsteaks|Milk & Honey",
-"t": "2026-12-09T14:04:00+01:00",
-"artist": "Beatsteaks",
-"title": "Milk & Honey"
 }
 ]
 }
