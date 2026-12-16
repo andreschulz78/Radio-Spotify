@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T10:46:20.616668+01:00",
+"updated": "2026-12-16T10:58:20.616919+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T10:34:20.616229+01:00",
+"synced": "2026-12-16T10:50:20.616757+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,28 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 37
+"2026-12-16": 38
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAouAl17TigpN4Ex0nYJh+WuYXzdPVS",
+"snapshot": "AAAouek1nU7B1Y6h0V+A0kAKR7/MefSr",
 "playlist": [
+[
+"2026-12-16T10:47|Jamie Drake|Easy Target",
+"spotify:track:0IlQJgTcFIRGdnrzNvu1cN"
+],
+[
+"2026-12-16T10:43|Kelis & André 3000|Millionaire",
+"spotify:track:5dAauIxGC3TyZRGIsOwWDu"
+],
+[
+"2026-12-16T10:33|Mother Soki|Much Cry, Little Wool",
+"spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
+],
+[
+"2026-12-16T10:31|Portugal. The Man feat. Edgar Winter|Champ (Edit)",
+"spotify:track:3OHYElP3QCFKfnReFTZ2nw"
+],
 [
 "2026-12-16T10:24|Crowded House|Weather With You",
 "spotify:track:6tXnRSvuNgOq4QcxpIN54r"
@@ -3693,6 +3709,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T10:49|Hard-Fi|Watch Me Fall Apart",
+"t": "2026-12-16T10:49:00+01:00",
+"artist": "Hard-Fi",
+"title": "Watch Me Fall Apart"
+},
+{
+"id": "2026-12-16T10:47|Jamie Drake|Easy Target",
+"t": "2026-12-16T10:47:00+01:00",
+"artist": "Jamie Drake",
+"title": "Easy Target"
+},
 {
 "id": "2026-12-16T10:43|Kelis & André 3000|Millionaire",
 "t": "2026-12-16T10:43:00+01:00",
@@ -9188,18 +9216,6 @@
 "t": "2026-12-09T11:04:00+01:00",
 "artist": "Louis Ottley",
 "title": "Jeffrey's Son"
-},
-{
-"id": "2026-12-09T10:56|Baxter Dury|Mr W4",
-"t": "2026-12-09T10:56:00+01:00",
-"artist": "Baxter Dury",
-"title": "Mr W4"
-},
-{
-"id": "2026-12-09T10:51|Element Of Crime|Unscharf mit Katze",
-"t": "2026-12-09T10:51:00+01:00",
-"artist": "Element Of Crime",
-"title": "Unscharf mit Katze"
 }
 ]
 }
