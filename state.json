@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T20:15:03.386369+01:00",
+"updated": "2026-12-16T20:27:03.386661+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T20:07:03.386170+01:00",
+"synced": "2026-12-16T20:23:03.386543+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,16 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 91
+"2026-12-16": 93
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAozmGoAfh5gpQCC3dpZ9J5NlzN1pgu",
+"snapshot": "AAAozyi1CO6fBBkkjc5wcsbAqZaXuMAV",
 "playlist": [
+[
+"2026-12-16T20:06|Vampire Weekend|Houston Dubai",
+"spotify:track:12Fpw64lbhzYT5pRSleG4V"
+],
 [
 "2026-12-16T19:57|Gener8ion & Yung Lean|STORM II",
 "spotify:track:75kRRY9tR1RsymoFSbTFJB"
@@ -4045,6 +4049,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T20:19|James Newton|North Star",
+"t": "2026-12-16T20:19:00+01:00",
+"artist": "James Newton",
+"title": "North Star"
+},
 {
 "id": "2026-12-16T20:06|Vampire Weekend|Houston Dubai",
 "t": "2026-12-16T20:06:00+01:00",
@@ -9516,18 +9526,6 @@
 "t": "2026-12-09T20:30:00+01:00",
 "artist": "Kelela",
 "title": "the bridge (feat. PinkPantheress)"
-},
-{
-"id": "2026-12-09T20:26|Dekker|Pick It Up, Put It Back",
-"t": "2026-12-09T20:26:00+01:00",
-"artist": "Dekker",
-"title": "Pick It Up, Put It Back"
-},
-{
-"id": "2026-12-09T20:16|Alan Braxe feat. Annie|Never Coming Back",
-"t": "2026-12-09T20:16:00+01:00",
-"artist": "Alan Braxe feat. Annie",
-"title": "Never Coming Back"
 }
 ]
 }
