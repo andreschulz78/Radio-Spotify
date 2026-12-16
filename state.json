@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T09:46:20.615122+01:00",
+"updated": "2026-12-16T09:58:20.615413+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 30
+"2026-12-16": 32
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3665,6 +3665,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T09:51|Alexander IV & IYAMAH|About Us",
+"t": "2026-12-16T09:51:00+01:00",
+"artist": "Alexander IV & IYAMAH",
+"title": "About Us"
+},
+{
+"id": "2026-12-16T09:47|Nia Archives|Dance With Me 2nite",
+"t": "2026-12-16T09:47:00+01:00",
+"artist": "Nia Archives",
+"title": "Dance With Me 2nite"
+},
 {
 "id": "2026-12-16T09:43|Caribou|Never Come Back",
 "t": "2026-12-16T09:43:00+01:00",
@@ -9154,18 +9166,6 @@
 "t": "2026-12-09T10:05:00+01:00",
 "artist": "Die Ärzte",
 "title": "Schrei nach Liebe"
-},
-{
-"id": "2026-12-09T09:57|Benny Sings & Clara Hill|On Christmas Morning",
-"t": "2026-12-09T09:57:00+01:00",
-"artist": "Benny Sings & Clara Hill",
-"title": "On Christmas Morning"
-},
-{
-"id": "2026-12-09T09:49|DÖF|Codo (... düse im Sauseschritt)",
-"t": "2026-12-09T09:49:00+01:00",
-"artist": "DÖF",
-"title": "Codo (... düse im Sauseschritt)"
 }
 ]
 }
