@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T11:10:20.617192+01:00",
+"updated": "2026-12-16T11:22:20.617495+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T11:06:20.617111+01:00",
+"synced": "2026-12-16T11:22:20.617495+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,20 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 40
+"2026-12-16": 41
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAounY3bECqHK2d/vPtNoOLC1a3GO3P",
+"snapshot": "AAAouxdzGa5+KEotSssDfCAiZ/W3caba",
 "playlist": [
+[
+"2026-12-16T11:10|Interpol|Iron City",
+"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
+[
+"2026-12-16T11:06|DJ Koze|Spiralen (Radio Edit)",
+"spotify:track:03ra0kWWPT8fW3sy6onMfc"
+],
 [
 "2026-12-16T10:56|Fat Freddy's Drop|Razor",
 "spotify:track:0Cle7prnUTByLVOladGFXB"
@@ -3717,6 +3725,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T11:10|Interpol|Iron City",
+"t": "2026-12-16T11:10:00+01:00",
+"artist": "Interpol",
+"title": "Iron City"
+},
 {
 "id": "2026-12-16T11:06|DJ Koze|Spiralen (Radio Edit)",
 "t": "2026-12-16T11:06:00+01:00",
@@ -9206,24 +9220,6 @@
 "t": "2026-12-09T11:24:00+01:00",
 "artist": "Tuvaband",
 "title": "Im Safely Passing in Time"
-},
-{
-"id": "2026-12-09T11:21|Leon Bridges|Talk it over",
-"t": "2026-12-09T11:21:00+01:00",
-"artist": "Leon Bridges",
-"title": "Talk it over"
-},
-{
-"id": "2026-12-09T11:18|The Specials|Vote For Me",
-"t": "2026-12-09T11:18:00+01:00",
-"artist": "The Specials",
-"title": "Vote For Me"
-},
-{
-"id": "2026-12-09T11:15|Frank Zappa|Bobby Brown",
-"t": "2026-12-09T11:15:00+01:00",
-"artist": "Frank Zappa",
-"title": "Bobby Brown"
 }
 ]
 }
