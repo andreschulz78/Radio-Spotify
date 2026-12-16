@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T09:34:20.614832+01:00",
+"updated": "2026-12-16T09:46:20.615122+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T09:30:20.614742+01:00",
+"synced": "2026-12-16T09:46:20.615122+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,24 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 29
+"2026-12-16": 30
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAos5FhDtqC5S+sdT5cmNHnYhrhkbiR",
+"snapshot": "AAAotHVr7b3waREel0IsU3i0SJAB6QIe",
 "playlist": [
+[
+"2026-12-16T09:43|Caribou|Never Come Back",
+"spotify:track:0Ej6OBBtMvhjaJvtt1vtUt"
+],
+[
+"2026-12-16T09:35|Tikhet|Burndowner",
+"spotify:track:76iRkapw7dHIlJhSoy7PCv"
+],
+[
+"2026-12-16T09:28|Novelist feat. Jorja Smith|Answered Prayer",
+"spotify:track:2Vbujfub1FKFLN8QuZuVBB"
+],
 [
 "2026-12-16T09:21|Bill Withers|Ain't no sunshine",
 "spotify:track:1k1Bqnv2R0uJXQN4u6LKYt"
@@ -3653,6 +3665,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T09:43|Caribou|Never Come Back",
+"t": "2026-12-16T09:43:00+01:00",
+"artist": "Caribou",
+"title": "Never Come Back"
+},
+{
+"id": "2026-12-16T09:35|Tikhet|Burndowner",
+"t": "2026-12-16T09:35:00+01:00",
+"artist": "Tikhet",
+"title": "Burndowner"
+},
+{
+"id": "2026-12-16T09:28|Novelist feat. Jorja Smith|Answered Prayer",
+"t": "2026-12-16T09:28:00+01:00",
+"artist": "Novelist feat. Jorja Smith",
+"title": "Answered Prayer"
+},
 {
 "id": "2026-12-16T09:21|Bill Withers|Ain't no sunshine",
 "t": "2026-12-16T09:21:00+01:00",
@@ -9136,18 +9166,6 @@
 "t": "2026-12-09T09:49:00+01:00",
 "artist": "DÖF",
 "title": "Codo (... düse im Sauseschritt)"
-},
-{
-"id": "2026-12-09T09:45|Lola Young|From Down Here (Radio Edit)",
-"t": "2026-12-09T09:45:00+01:00",
-"artist": "Lola Young",
-"title": "From Down Here (Radio Edit)"
-},
-{
-"id": "2026-12-09T09:42|The Avalanches feat. Karen O|Blue Shadows",
-"t": "2026-12-09T09:42:00+01:00",
-"artist": "The Avalanches feat. Karen O",
-"title": "Blue Shadows"
 }
 ]
 }
