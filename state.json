@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T11:34:20.617745+01:00",
+"updated": "2026-12-16T11:46:20.618005+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T11:22:20.617495+01:00",
+"synced": "2026-12-16T11:38:20.617828+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,28 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 42
+"2026-12-16": 46
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAouxdzGa5+KEotSssDfCAiZ/W3caba",
+"snapshot": "AAAovaOgFtCx9174UpGaO7gaBEZVP8vd",
 "playlist": [
+[
+"2026-12-16T11:32|The Afghan Whigs|Algiers",
+"spotify:track:4S12gt45KpuVAMfcgQzbyn"
+],
+[
+"2026-12-16T11:29|Pip Millett|Tomorrow Will Come",
+"spotify:track:02KMMixYbU0GrNxlqzZibF"
+],
+[
+"2026-12-16T11:25|Peter Licht|Candy Käsemann",
+"spotify:track:1MXbggFEESz2XgbD14RMMr"
+],
+[
+"2026-12-16T11:20|Kate Bush|Eat The Music",
+"spotify:track:4A6kLgbOgzR6a1n4VzYKLS"
+],
 [
 "2026-12-16T11:10|Interpol|Iron City",
 "spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
@@ -3616,10 +3632,6 @@
 "spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
 ],
 [
-"2026-12-09T11:38|Barbra Streisand|Woman In Love",
-"spotify:track:1pTGc8pwyo6xtgXBKCBcFn"
-],
-[
 "2026-12-09T11:35|Stereophonics|Do Ya Feel My Love? (Radio Edit)",
 "spotify:track:71yaja3Nl0E9zIypl7H4QZ"
 ],
@@ -3725,6 +3737,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T11:43|Tracey Thorn|Tinsel and lights",
+"t": "2026-12-16T11:43:00+01:00",
+"artist": "Tracey Thorn",
+"title": "Tinsel and lights"
+},
+{
+"id": "2026-12-16T11:36|Fatboy Slim|That Old Pair Of Jeans",
+"t": "2026-12-16T11:36:00+01:00",
+"artist": "Fatboy Slim",
+"title": "That Old Pair Of Jeans"
+},
+{
+"id": "2026-12-16T11:32|The Afghan Whigs|Algiers",
+"t": "2026-12-16T11:32:00+01:00",
+"artist": "The Afghan Whigs",
+"title": "Algiers"
+},
+{
+"id": "2026-12-16T11:29|Pip Millett|Tomorrow Will Come",
+"t": "2026-12-16T11:29:00+01:00",
+"artist": "Pip Millett",
+"title": "Tomorrow Will Come"
+},
 {
 "id": "2026-12-16T11:25|Peter Licht|Candy Käsemann",
 "t": "2026-12-16T11:25:00+01:00",
@@ -9196,24 +9232,6 @@
 "t": "2026-12-09T11:50:00+01:00",
 "artist": "Florence + The Machine",
 "title": "Buckle"
-},
-{
-"id": "2026-12-09T11:43|Jamie T|Tallahassee",
-"t": "2026-12-09T11:43:00+01:00",
-"artist": "Jamie T",
-"title": "Tallahassee"
-},
-{
-"id": "2026-12-09T11:38|Barbra Streisand|Woman In Love",
-"t": "2026-12-09T11:38:00+01:00",
-"artist": "Barbra Streisand",
-"title": "Woman In Love"
-},
-{
-"id": "2026-12-09T11:35|Stereophonics|Do Ya Feel My Love? (Radio Edit)",
-"t": "2026-12-09T11:35:00+01:00",
-"artist": "Stereophonics",
-"title": "Do Ya Feel My Love? (Radio Edit)"
 }
 ]
 }
