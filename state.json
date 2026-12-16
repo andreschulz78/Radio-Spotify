@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T09:10:20.614234+01:00",
+"updated": "2026-12-16T09:22:20.614507+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T08:58:20.613945+01:00",
+"synced": "2026-12-16T09:14:20.614324+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,20 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 21
+"2026-12-16": 28
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAorC32KvQciK4CgVFwpTbnFXOY2EnG",
+"snapshot": "AAAosjzDEpUm4+vuqPnq8BXSWDggFths",
 "playlist": [
+[
+"2026-12-16T09:06|Crystal Fighters|You & I",
+"spotify:track:4D2CqMnr9gFmN20Bj8BDBK"
+],
+[
+"2026-12-16T08:57|Lizzo|About damn time",
+"spotify:track:4a3D8glGZxhlJfOs1Czc3c"
+],
 [
 "2026-12-16T08:52|Sana Sana Musica|Hay Que Volver",
 "spotify:track:28mufThIo9s1UELlx8Todx"
@@ -76,6 +84,10 @@
 "spotify:track:61rputyFcUsC1ldct1OKRr"
 ],
 [
+"2026-12-16T07:16|Tears For Fears|Sowing The Seeds Of Love",
+"spotify:track:62vx6uOYO7PrqKqKTKg9RY"
+],
+[
 "2026-12-16T07:13|Keshavara|Oracular",
 "spotify:track:41sGSIiPi1QAYaL6nUWSDg"
 ],
@@ -86,6 +98,14 @@
 [
 "2026-12-16T06:56|Röyksopp|Here She Comes Again",
 "spotify:track:74yc92Sz8uASKnWdLmls6w"
+],
+[
+"2026-12-16T06:49|Sinéad O'Connor|Throw Down Your Arms",
+"spotify:track:219LlqVl857t7N0nmNjh57"
+],
+[
+"2026-12-16T06:43|Tame Impala|Let It Happen (Radio Edit)",
+"spotify:track:2X485T9Z5Ly0xyaghN73ed"
 ],
 [
 "2026-12-16T06:35|The Drums feat. Mareux|It Didn't Matter",
@@ -112,12 +132,24 @@
 "spotify:track:7KdcqWI6cLahL9BZW2OQvV"
 ],
 [
+"2026-12-16T05:57|Death Cab For Cutie|Fall On Me",
+"spotify:track:5Q3n03P0U2IqEECicSgzUj"
+],
+[
+"2026-12-16T05:53|Queen|Another One Bites The Dust",
+"spotify:track:4vLuIN4IdbwC0diGJxHZct"
+],
+[
 "2026-12-16T05:49|Bonobo feat. Joy Crookes|Always on Your Side",
 "spotify:track:6jJTpzMquQLVuUkM2vVEIF"
 ],
 [
 "2026-12-16T05:43|Jim James|Come Again",
 "spotify:track:6S3Ao3HkuLpHffHWL8oRsz"
+],
+[
+"2026-12-16T05:40|Sufjan Stevens|That Was The Worst Christmas Ever!",
+"spotify:track:6iabiOyIuzZ96Tk6KyYCRp"
 ],
 [
 "2026-12-16T05:33|Villagers|Mountain Out Of A Molehill",
@@ -138,6 +170,10 @@
 [
 "2026-12-16T05:15|Freedom Fry|She Fell In Love On The Dance Floor",
 "spotify:track:22uuH9uHRSdS2y2zvS5uEt"
+],
+[
+"2026-12-16T05:07|Arcade Fire|Headlights Look Like Diamonds",
+"spotify:track:0iQHsP6xlKApuYgVF761YR"
 ],
 [
 "2026-12-16T05:03|Leon Bridges|Talk it over",
@@ -3609,6 +3645,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T09:15|Aurora|All My Demons Greeting Me As A Friend",
+"t": "2026-12-16T09:15:00+01:00",
+"artist": "Aurora",
+"title": "All My Demons Greeting Me As A Friend"
+},
 {
 "id": "2026-12-16T09:06|Crystal Fighters|You & I",
 "t": "2026-12-16T09:06:00+01:00",
@@ -9104,18 +9146,6 @@
 "t": "2026-12-09T09:23:00+01:00",
 "artist": "Django Django",
 "title": "Reflections"
-},
-{
-"id": "2026-12-09T09:16|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
-"t": "2026-12-09T09:16:00+01:00",
-"artist": "Meshell Ndegeocello feat. Cat Power",
-"title": "Don’t You Want Me"
-},
-{
-"id": "2026-12-09T09:11|The Cure|A Forest",
-"t": "2026-12-09T09:11:00+01:00",
-"artist": "The Cure",
-"title": "A Forest"
 }
 ]
 }
