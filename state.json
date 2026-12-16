@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T13:10:20.620111+01:00",
+"updated": "2026-12-16T13:22:20.620421+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T12:58:20.619812+01:00",
+"synced": "2026-12-16T13:14:20.620220+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,16 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 58
+"2026-12-16": 60
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAowksEL0skdy/18I+97C9V1ouz1cz4",
+"snapshot": "AAAow0XHu1xFHtn+JpB/zLWEVo5YE5pI",
 "playlist": [
+[
+"2026-12-16T13:05|Joan As Police Woman|Long For Ruin",
+"spotify:track:6EOzMtv8jbgN85FSRmAd5q"
+],
 [
 "2026-12-16T12:50|The Avalanches feat. Karen O|Blue Shadows",
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
@@ -3801,6 +3805,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T13:17|Fuffifufzich|New Era",
+"t": "2026-12-16T13:17:00+01:00",
+"artist": "Fuffifufzich",
+"title": "New Era"
+},
+{
+"id": "2026-12-16T13:09|Bleachers|the van",
+"t": "2026-12-16T13:09:00+01:00",
+"artist": "Bleachers",
+"title": "the van"
+},
 {
 "id": "2026-12-16T13:05|Joan As Police Woman|Long For Ruin",
 "t": "2026-12-16T13:05:00+01:00",
@@ -9296,18 +9312,6 @@
 "t": "2026-12-09T13:25:00+01:00",
 "artist": "Toploader",
 "title": "Dancing In The Moonlight"
-},
-{
-"id": "2026-12-09T13:19|Bonaparte|KiOSKO",
-"t": "2026-12-09T13:19:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
-},
-{
-"id": "2026-12-09T13:13|KABEAUSHÉ|I DON’T NEED YOU, SO YOU COULD TELL ME IF I’M GUD",
-"t": "2026-12-09T13:13:00+01:00",
-"artist": "KABEAUSHÉ",
-"title": "I DON’T NEED YOU, SO YOU COULD TELL ME IF I’M GUD"
 }
 ]
 }
