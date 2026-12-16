@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T10:22:20.615956+01:00",
+"updated": "2026-12-16T10:34:20.616229+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T10:18:20.615865+01:00",
+"synced": "2026-12-16T10:34:20.616229+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,24 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 36
+"2026-12-16": 37
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAotwK92zk2qWOXLfzNw27AonPoKUQM",
+"snapshot": "AAAouAl17TigpN4Ex0nYJh+WuYXzdPVS",
 "playlist": [
+[
+"2026-12-16T10:24|Crowded House|Weather With You",
+"spotify:track:6tXnRSvuNgOq4QcxpIN54r"
+],
+[
+"2026-12-16T10:22|Homeboy Sandman|Do Your Own Thing",
+"spotify:track:6bgfYlHaDeBUqbglft3PbD"
+],
+[
+"2026-12-16T10:18|Haerts|Shivering",
+"spotify:track:26d1lKf05IlwtICVew4cbc"
+],
 [
 "2026-12-16T10:09|Nick Mulvey|Brother To You",
 "spotify:track:0u9keTpHsXa73izEri7AJV"
@@ -3681,6 +3693,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T10:24|Crowded House|Weather With You",
+"t": "2026-12-16T10:24:00+01:00",
+"artist": "Crowded House",
+"title": "Weather With You"
+},
+{
+"id": "2026-12-16T10:22|Homeboy Sandman|Do Your Own Thing",
+"t": "2026-12-16T10:22:00+01:00",
+"artist": "Homeboy Sandman",
+"title": "Do Your Own Thing"
+},
+{
+"id": "2026-12-16T10:18|Haerts|Shivering",
+"t": "2026-12-16T10:18:00+01:00",
+"artist": "Haerts",
+"title": "Shivering"
+},
 {
 "id": "2026-12-16T10:09|Nick Mulvey|Brother To You",
 "t": "2026-12-16T10:09:00+01:00",
@@ -9164,18 +9194,6 @@
 "t": "2026-12-09T10:37:00+01:00",
 "artist": "Ibibio Sound Machine",
 "title": "Love"
-},
-{
-"id": "2026-12-09T10:31|The Smiths|How Soon Is Now",
-"t": "2026-12-09T10:31:00+01:00",
-"artist": "The Smiths",
-"title": "How Soon Is Now"
-},
-{
-"id": "2026-12-09T10:25|J.Bernardt|Love Is On My Mind",
-"t": "2026-12-09T10:25:00+01:00",
-"artist": "J.Bernardt",
-"title": "Love Is On My Mind"
 }
 ]
 }
