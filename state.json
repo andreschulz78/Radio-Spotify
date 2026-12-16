@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T14:10:20.621847+01:00",
+"updated": "2026-12-16T14:22:20.622292+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T14:02:20.621661+01:00",
+"synced": "2026-12-16T14:18:20.622029+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,20 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 67
+"2026-12-16": 71
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoxuMCEyuJqkcN7V/jb6mOjc/lp5Ji",
+"snapshot": "AAAoxxuKZYEzEEi52e7EgW2z+cFoRIX0",
 "playlist": [
+[
+"2026-12-16T14:08|Primal Scream|Country Girl",
+"spotify:track:2k1ITEDrXY9QHHvyC5APqo"
+],
+[
+"2026-12-16T14:05|Leon Bridges|Light The Way",
+"spotify:track:3G1hTUddM2diIyYA0yy9kS"
+],
 [
 "2026-12-16T13:56|Odd Beholder|Internet Famous",
 "spotify:track:50h9Bp3vYgDfv0852K2ZYJ"
@@ -3849,6 +3857,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T14:15|Arlo Parks|2SIDED",
+"t": "2026-12-16T14:15:00+01:00",
+"artist": "Arlo Parks",
+"title": "2SIDED"
+},
+{
+"id": "2026-12-16T14:08|Primal Scream|Country Girl",
+"t": "2026-12-16T14:08:00+01:00",
+"artist": "Primal Scream",
+"title": "Country Girl"
+},
 {
 "id": "2026-12-16T14:05|Leon Bridges|Light The Way",
 "t": "2026-12-16T14:05:00+01:00",
@@ -9356,18 +9376,6 @@
 "t": "2026-12-09T14:23:00+01:00",
 "artist": "Keane",
 "title": "Everybody's Changing"
-},
-{
-"id": "2026-12-09T14:20|Bear's Den|Christmas, hopefully",
-"t": "2026-12-09T14:20:00+01:00",
-"artist": "Bear's Den",
-"title": "Christmas, hopefully"
-},
-{
-"id": "2026-12-09T14:15|Marinero|Nuestra Victoria",
-"t": "2026-12-09T14:15:00+01:00",
-"artist": "Marinero",
-"title": "Nuestra Victoria"
 }
 ]
 }
