@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T13:34:20.620777+01:00",
+"updated": "2026-12-16T13:46:20.621269+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T13:30:20.620688+01:00",
+"synced": "2026-12-16T13:46:20.621269+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,24 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 63
+"2026-12-16": 65
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoxKuDVKqmGhe6m7WRLJeAMnUscIfs",
+"snapshot": "AAAoxdflZ73WGlTML6fuwEKMbHad0AX6",
 "playlist": [
+[
+"2026-12-16T13:42|Blonde Redhead|Snowman (Radio Edit)",
+"spotify:track:6lDkK9SaKn11NR439ryM3j"
+],
+[
+"2026-12-16T13:37|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
+[
+"2026-12-16T13:33|Pet Shop Boys|Leaving",
+"spotify:track:2qZkP9SiLJUiaS7JSpIwWO"
+],
 [
 "2026-12-16T13:27|Boxed In|All Your Love Is Gone",
 "spotify:track:0bovAjfm8j2FzZCLWcYLNC"
@@ -3825,6 +3837,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T13:42|Blonde Redhead|Snowman (Radio Edit)",
+"t": "2026-12-16T13:42:00+01:00",
+"artist": "Blonde Redhead",
+"title": "Snowman (Radio Edit)"
+},
+{
+"id": "2026-12-16T13:37|Ibeyi|Hurry Hurry",
+"t": "2026-12-16T13:37:00+01:00",
+"artist": "Ibeyi",
+"title": "Hurry Hurry"
+},
+{
+"id": "2026-12-16T13:33|Pet Shop Boys|Leaving",
+"t": "2026-12-16T13:33:00+01:00",
+"artist": "Pet Shop Boys",
+"title": "Leaving"
+},
 {
 "id": "2026-12-16T13:27|Boxed In|All Your Love Is Gone",
 "t": "2026-12-16T13:27:00+01:00",
@@ -9326,18 +9356,6 @@
 "t": "2026-12-09T13:47:00+01:00",
 "artist": "Beirut",
 "title": "Guericke's Unicorn"
-},
-{
-"id": "2026-12-09T13:44|Akryl|Porzellan",
-"t": "2026-12-09T13:44:00+01:00",
-"artist": "Akryl",
-"title": "Porzellan"
-},
-{
-"id": "2026-12-09T13:35|Dekker|Maybe October",
-"t": "2026-12-09T13:35:00+01:00",
-"artist": "Dekker",
-"title": "Maybe October"
 }
 ]
 }
