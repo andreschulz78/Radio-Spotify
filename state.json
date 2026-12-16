@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T10:58:20.616919+01:00",
+"updated": "2026-12-16T11:10:20.617192+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T10:50:20.616757+01:00",
+"synced": "2026-12-16T11:06:20.617111+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,20 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 38
+"2026-12-16": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAouek1nU7B1Y6h0V+A0kAKR7/MefSr",
+"snapshot": "AAAounY3bECqHK2d/vPtNoOLC1a3GO3P",
 "playlist": [
+[
+"2026-12-16T10:56|Fat Freddy's Drop|Razor",
+"spotify:track:0Cle7prnUTByLVOladGFXB"
+],
+[
+"2026-12-16T10:49|Hard-Fi|Watch Me Fall Apart",
+"spotify:track:2VS8gTvQiyhZP2wxis4Xjo"
+],
 [
 "2026-12-16T10:47|Jamie Drake|Easy Target",
 "spotify:track:0IlQJgTcFIRGdnrzNvu1cN"
@@ -3709,6 +3717,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T11:06|DJ Koze|Spiralen (Radio Edit)",
+"t": "2026-12-16T11:06:00+01:00",
+"artist": "DJ Koze",
+"title": "Spiralen (Radio Edit)"
+},
+{
+"id": "2026-12-16T10:56|Fat Freddy's Drop|Razor",
+"t": "2026-12-16T10:56:00+01:00",
+"artist": "Fat Freddy's Drop",
+"title": "Razor"
+},
 {
 "id": "2026-12-16T10:49|Hard-Fi|Watch Me Fall Apart",
 "t": "2026-12-16T10:49:00+01:00",
@@ -9204,18 +9224,6 @@
 "t": "2026-12-09T11:15:00+01:00",
 "artist": "Frank Zappa",
 "title": "Bobby Brown"
-},
-{
-"id": "2026-12-09T11:07|Jorja Smith|Don't Leave",
-"t": "2026-12-09T11:07:00+01:00",
-"artist": "Jorja Smith",
-"title": "Don't Leave"
-},
-{
-"id": "2026-12-09T11:04|Louis Ottley|Jeffrey's Son",
-"t": "2026-12-09T11:04:00+01:00",
-"artist": "Louis Ottley",
-"title": "Jeffrey's Son"
 }
 ]
 }
