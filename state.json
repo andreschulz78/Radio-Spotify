@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T09:58:20.615413+01:00",
+"updated": "2026-12-16T10:10:20.615674+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T09:46:20.615122+01:00",
+"synced": "2026-12-16T10:02:20.615509+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,24 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 32
+"2026-12-16": 34
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAotHVr7b3waREel0IsU3i0SJAB6QIe",
+"snapshot": "AAAotUNRYvg9p2/ErhVoDmMT7L/aAj6H",
 "playlist": [
+[
+"2026-12-16T09:57|Nichtseattle|Sind die Lichter angezündet",
+"spotify:track:3ziN1WBvXpiB452CPecAhO"
+],
+[
+"2026-12-16T09:51|Alexander IV & IYAMAH|About Us",
+"spotify:track:0c3tXpFKZilDSR3yAphPZt"
+],
+[
+"2026-12-16T09:47|Nia Archives|Dance With Me 2nite",
+"spotify:track:1KFA6N3qVExAhxpjT7AiSA"
+],
 [
 "2026-12-16T09:43|Caribou|Never Come Back",
 "spotify:track:0Ej6OBBtMvhjaJvtt1vtUt"
@@ -3665,6 +3677,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T10:06|Donkey Kid|Goldmine",
+"t": "2026-12-16T10:06:00+01:00",
+"artist": "Donkey Kid",
+"title": "Goldmine"
+},
+{
+"id": "2026-12-16T09:57|Nichtseattle|Sind die Lichter angezündet",
+"t": "2026-12-16T09:57:00+01:00",
+"artist": "Nichtseattle",
+"title": "Sind die Lichter angezündet"
+},
 {
 "id": "2026-12-16T09:51|Alexander IV & IYAMAH|About Us",
 "t": "2026-12-16T09:51:00+01:00",
@@ -9154,18 +9178,6 @@
 "t": "2026-12-09T10:18:00+01:00",
 "artist": "Bananafishbones",
 "title": "Come To Sin"
-},
-{
-"id": "2026-12-09T10:10|Fontaines D.C.|Bug",
-"t": "2026-12-09T10:10:00+01:00",
-"artist": "Fontaines D.C.",
-"title": "Bug"
-},
-{
-"id": "2026-12-09T10:05|Die Ärzte|Schrei nach Liebe",
-"t": "2026-12-09T10:05:00+01:00",
-"artist": "Die Ärzte",
-"title": "Schrei nach Liebe"
 }
 ]
 }
