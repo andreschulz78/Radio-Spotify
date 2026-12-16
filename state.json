@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-16T12:46:20.619479+01:00",
+"updated": "2026-12-16T12:58:20.619812+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-16T12:42:20.619367+01:00",
+"synced": "2026-12-16T12:58:20.619812+01:00",
 "pruned": "2026-12-16",
 "calls": {
 "2026-12-09": 131,
@@ -13,12 +13,28 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 54
+"2026-12-16": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAowd9gSoe2zTFDt81+bPpeF7T9eGOZ",
+"snapshot": "AAAowksEL0skdy/18I+97C9V1ouz1cz4",
 "playlist": [
+[
+"2026-12-16T12:50|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
+[
+"2026-12-16T12:46|Alice Costelloe|How Can I",
+"spotify:track:6ev5ii9Zpk67XEhdNTtY5z"
+],
+[
+"2026-12-16T12:41|Tracy Chapman|Fast Car",
+"spotify:track:2M9ro2krNb7nr7HSprkEgo"
+],
+[
+"2026-12-16T12:38|Ethan Gold|Pretty girls",
+"spotify:track:5TqWDDrbWLUXRzBJfnuZpw"
+],
 [
 "2026-12-16T12:34|OY|Le Jour Sans Peur Arrive",
 "spotify:track:2awKRozZvZ0ZZ8Z2un8DNf"
@@ -3785,6 +3801,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T12:50|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2026-12-16T12:50:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
+{
+"id": "2026-12-16T12:46|Alice Costelloe|How Can I",
+"t": "2026-12-16T12:46:00+01:00",
+"artist": "Alice Costelloe",
+"title": "How Can I"
+},
 {
 "id": "2026-12-16T12:41|Tracy Chapman|Fast Car",
 "t": "2026-12-16T12:41:00+01:00",
@@ -9280,18 +9308,6 @@
 "t": "2026-12-09T13:03:00+01:00",
 "artist": "Kasabian",
 "title": "Where Did All The Love Go"
-},
-{
-"id": "2026-12-09T12:52|Kate Bush|Wuthering Heights",
-"t": "2026-12-09T12:52:00+01:00",
-"artist": "Kate Bush",
-"title": "Wuthering Heights"
-},
-{
-"id": "2026-12-09T12:48|The Drums feat. Mareux|It Didn't Matter",
-"t": "2026-12-09T12:48:00+01:00",
-"artist": "The Drums feat. Mareux",
-"title": "It Didn't Matter"
 }
 ]
 }
