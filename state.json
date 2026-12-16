@@ -1,24 +1,148 @@
 {
-"updated": "2026-12-15T23:34:59.190543+01:00",
+"updated": "2026-12-16T08:58:20.613945+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-15T23:14:59.189947+01:00",
-"pruned": "2026-12-15",
+"synced": "2026-12-16T08:58:20.613945+01:00",
+"pruned": "2026-12-16",
 "calls": {
-"2026-12-08": 138,
 "2026-12-09": 131,
 "2026-12-10": 170,
 "2026-12-11": 122,
 "2026-12-12": 68,
 "2026-12-13": 63,
 "2026-12-14": 147,
-"2026-12-15": 147
+"2026-12-15": 147,
+"2026-12-16": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAoo8PjQnVKzud7djxDtYLjaCVZDxKB",
+"snapshot": "AAAorC32KvQciK4CgVFwpTbnFXOY2EnG",
 "playlist": [
+[
+"2026-12-16T08:52|Sana Sana Musica|Hay Que Volver",
+"spotify:track:28mufThIo9s1UELlx8Todx"
+],
+[
+"2026-12-16T08:49|Ben Watt|Nathaniel",
+"spotify:track:7bpTKSgPClJZfgkjg2N0E8"
+],
+[
+"2026-12-16T08:42|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"spotify:track:18PftHVAUSO5vTwdeRa7Lv"
+],
+[
+"2026-12-16T08:33|Slut|For The Soul There Is No Hospital",
+"spotify:track:5mnuzWflnGcWcPVzmUfNcP"
+],
+[
+"2026-12-16T08:25|Alewya|Cairo FM",
+"spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
+[
+"2026-12-16T08:19|Tenfold Loadstar|Sun And Rain",
+"spotify:track:1WBqiEds0U9boc79hVbYhE"
+],
+[
+"2026-12-16T08:14|Peter Fox|Tilt !",
+"spotify:track:2MG43BjnZcOxPGmMq2W58C"
+],
+[
+"2026-12-16T08:06|Get Well Soon|Siri, What Ruined The West ?",
+"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
+],
+[
+"2026-12-16T07:56|Matilda Mann|Just Because",
+"spotify:track:6h6WgFMpWYbqekmeaXuaRl"
+],
+[
+"2026-12-16T07:50|Sam Burton|I'm A Stranger",
+"spotify:track:4hAYraVhSzgMTdvftCcqKo"
+],
+[
+"2026-12-16T07:45|Burt Bacherach|The Bell, That Couldn't Jingle",
+"spotify:track:26k3VN3rclJTjQjcEVLDyy"
+],
+[
+"2026-12-16T07:42|Wallners|Movie Stars",
+"spotify:track:7xesRbRs3O1MLOgWqMSN7a"
+],
+[
+"2026-12-16T07:34|The War On Drugs|Holding On",
+"spotify:track:6NAdmQrhewwTFamz3FMpOL"
+],
+[
+"2026-12-16T07:25|Zaho de Sagazan|Modern Love",
+"spotify:track:61rputyFcUsC1ldct1OKRr"
+],
+[
+"2026-12-16T07:13|Keshavara|Oracular",
+"spotify:track:41sGSIiPi1QAYaL6nUWSDg"
+],
+[
+"2026-12-16T07:05|Lola Young|From Down Here (Radio Edit)",
+"spotify:track:7Hg7l5aOygIHuaNDVFp3ox"
+],
+[
+"2026-12-16T06:56|Röyksopp|Here She Comes Again",
+"spotify:track:74yc92Sz8uASKnWdLmls6w"
+],
+[
+"2026-12-16T06:35|The Drums feat. Mareux|It Didn't Matter",
+"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
+[
+"2026-12-16T06:28|Black Pumas|Christmas will really be Christmas",
+"spotify:track:3WyMCTjH0P4wKJHWAcAKbC"
+],
+[
+"2026-12-16T06:24|Sohn|Artifice",
+"spotify:track:5FdeKWbwhnjsGmIxkeRJ7t"
+],
+[
+"2026-12-16T06:18|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
+[
+"2026-12-16T06:15|Viagra Boys|Uno II",
+"spotify:track:2CHdkhVS2Nh0fIEdzpokC7"
+],
+[
+"2026-12-16T06:06|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"spotify:track:7KdcqWI6cLahL9BZW2OQvV"
+],
+[
+"2026-12-16T05:49|Bonobo feat. Joy Crookes|Always on Your Side",
+"spotify:track:6jJTpzMquQLVuUkM2vVEIF"
+],
+[
+"2026-12-16T05:43|Jim James|Come Again",
+"spotify:track:6S3Ao3HkuLpHffHWL8oRsz"
+],
+[
+"2026-12-16T05:33|Villagers|Mountain Out Of A Molehill",
+"spotify:track:6XiREk9KhKOGI2iRS6ltAb"
+],
+[
+"2026-12-16T05:28|Bilderbuch|Baby Junkie",
+"spotify:track:1bPs9oNEaAEUYfCL7tH79W"
+],
+[
+"2026-12-16T05:25|Mono|Life in Mono",
+"spotify:track:6zlg5Q1DgsIyj4z4BWinIr"
+],
+[
+"2026-12-16T05:19|Fionn Regan|Your love is Like Wine (Solstice Mix)",
+"spotify:track:5R3ReFp3QKhrEqA6q3vQ1E"
+],
+[
+"2026-12-16T05:15|Freedom Fry|She Fell In Love On The Dance Floor",
+"spotify:track:22uuH9uHRSdS2y2zvS5uEt"
+],
+[
+"2026-12-16T05:03|Leon Bridges|Talk it over",
+"spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
+],
 [
 "2026-12-15T22:56|Fania All Stars und Ray Barretto|Right On",
 "spotify:track:4V0PNNaNA9PgFC3zVlw8no"
@@ -3482,781 +3606,237 @@
 [
 "2026-12-09T09:03|Keshavara|Oracular",
 "spotify:track:41sGSIiPi1QAYaL6nUWSDg"
-],
-[
-"2026-12-09T08:55|Peter Gabriel|I/O (Bright-Side Mix)",
-"spotify:track:7w8qp6c2SHz0mvLlBdQ7ZN"
-],
-[
-"2026-12-09T08:49|Eilis Frawley|Taken, Never Erased",
-"spotify:track:5a3IV4xiA81Ucn98CHtJzb"
-],
-[
-"2026-12-09T08:43|Christine And The Queens|Je disparais dans tes bras",
-"spotify:track:2P96XdauZc5DlJFtlFT9Rt"
-],
-[
-"2026-12-09T08:34|Sparkling & COMA|It Won't Be Like This Forever",
-"spotify:track:1w6NksiUfe5WNa5wZAJXYO"
-],
-[
-"2026-12-09T08:24|Groove Armada feat. Bryan Ferry|Shameless",
-"spotify:track:00ZEOjraE3jm7OAyTBg2BL"
-],
-[
-"2026-12-09T08:16|The War On Drugs|Under The Pressure",
-"spotify:track:5j58jhAFzAy0keSuQYsQBn"
-],
-[
-"2026-12-09T08:12|Natalie Jane Hill|Never Left Me",
-"spotify:track:5mYV6uf5S0ChjFoLJWUJHI"
-],
-[
-"2026-12-09T08:04|Alewya|Cairo FM",
-"spotify:track:6v7hCIRoJkuYShT0wls1gD"
-],
-[
-"2026-12-09T07:54|Tom Petty & The Heartbreakers|Mary Jane's Last Dance",
-"spotify:track:5vWYy1yFWK4sWfglIzQE4N"
-],
-[
-"2026-12-09T07:47|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
-"spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
-],
-[
-"2026-12-09T07:44|Two Medicine|Gold",
-"spotify:track:37eL0FpbKc4KyNerD1L9Vw"
-],
-[
-"2026-12-09T07:37|Linka Moja|Men R Dogs",
-"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
-],
-[
-"2026-12-09T07:33|Jona Lewie|Stop The Cavalry",
-"spotify:track:2bPQuniBB9x0fRtxDly0kr"
-],
-[
-"2026-12-09T07:24|Sivert Høyem|Sleepwalking Man",
-"spotify:track:0wn4T3IxuOj3rKgbDzSEac"
-],
-[
-"2026-12-09T07:16|Babybird|You're Gorgeous",
-"spotify:track:4rPoJUEsbj9f1ExAjORKLR"
-],
-[
-"2026-12-09T07:11|Tikhet|Burndowner",
-"spotify:track:76iRkapw7dHIlJhSoy7PCv"
-],
-[
-"2026-12-09T07:05|Phoenix|After Midnight",
-"spotify:track:21rpBPAlXAvBavvu5kCQzs"
-],
-[
-"2026-12-09T06:55|Depeche Mode|Walking In My Shoes",
-"spotify:track:6mvasNlRdy8SzPcl3yet2H"
-],
-[
-"2026-12-09T06:48|Public Service Broadcasting|Everest",
-"spotify:track:41DZLsCZhgluaV2BWjFHWS"
-],
-[
-"2026-12-09T06:42|Flora Hibberd|Bowling Ball",
-"spotify:track:2Bqy2DIYw0DXkZj8gHTg2p"
-],
-[
-"2026-12-09T06:34|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
-"spotify:track:5l4Gq3UC0dHKSExIf5xD9N"
-],
-[
-"2026-12-09T06:25|Moby|Why Does My Heart Feel So Bad",
-"spotify:track:15700OlZdhy9MsnkcvImuX"
-],
-[
-"2026-12-09T06:21|The Big Moon|F.O.R.E.V.E.R",
-"spotify:track:0UaPOdi1O83vr1oTXaGqgx"
-],
-[
-"2026-12-09T06:15|Empire Of The Sun|Walking On A Dream",
-"spotify:track:5oOKU4RiAMyqUoOKICb92j"
-],
-[
-"2026-12-09T06:12|Tracey Thorn|Maybe This Christmas",
-"spotify:track:57fmGdDOZKPI1uFIymlXNH"
-],
-[
-"2026-12-09T06:05|Get Well Soon|Siri, What Ruined The West ?",
-"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
-],
-[
-"2026-12-09T05:56|Still Blank|Ain't Quite Right (Edit)",
-"spotify:track:5nWOtBZtVpDEhPBhDZzudd"
-],
-[
-"2026-12-09T05:51|L'Rain|Elmyra (Edit)",
-"spotify:track:5pedzmyyKGTs8PV23dnvbc"
-],
-[
-"2026-12-09T05:47|Nightmares On Wax feat. LSK|70s 80s",
-"spotify:track:7rvkPmKDGZIKpEZH7CpqQe"
-],
-[
-"2026-12-09T05:41|Bleachers|the van",
-"spotify:track:4C2o68XUoLpjvncsNsgwjA"
-],
-[
-"2026-12-09T05:38|2raumwohnung|Lass die Pferde frei (Radio Edit)",
-"spotify:track:6iKF2dQJNLjEAvNjIYAreO"
-],
-[
-"2026-12-09T05:35|The Champs|Tequila",
-"spotify:track:26SIoj7ZPRTAPgQte0r32o"
-],
-[
-"2026-12-09T05:30|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
-],
-[
-"2026-12-09T05:24|Johnny Cash|If You Could Read My Mind",
-"spotify:track:0xTggtP2weZNXgY7s0dh2b"
-],
-[
-"2026-12-09T05:17|Hubbabubbaklubb|Mopedbart",
-"spotify:track:7xHxDE898j1kfvcWlRfQy5"
-],
-[
-"2026-12-09T05:10|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"spotify:track:6QTVocXJIT6QomBx2QuBBm"
-],
-[
-"2026-12-09T05:07|Phillip Boa And The Voodooclub|Fine Art In Silver",
-"spotify:track:7DPedGpgrMcexyd73hQlpN"
-],
-[
-"2026-12-09T05:03|Billy Nomates|Saboteur Forcefield",
-"spotify:track:0ukh87ug2zuyeFpUfzrP4Z"
-],
-[
-"2026-12-08T20:51|Dina Ögon|Det läcker",
-"spotify:track:6GffMzseDk8LgpRNFW9Hca"
-],
-[
-"2026-12-08T20:46|Nichtseattle|Ich mit Brille",
-"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
-],
-[
-"2026-12-08T20:42|Modeselektor|IWUDLYK",
-"spotify:track:0ETCwiSL7d6N9Wg4jJn5Gz"
-],
-[
-"2026-12-08T20:30|Anderson .Paak & Cordae|A Good Day",
-"spotify:track:4CrnExkcZkg6Aek113hAWl"
-],
-[
-"2026-12-08T20:27|Q. Lazzarus|Goodbye Horses",
-"spotify:track:7I5eQZFdlPV8LZWH2FeqaW"
-],
-[
-"2026-12-08T20:15|Akryl|Porzellan",
-"spotify:track:7JaQ5mKkqxCH6TCzNPUQqU"
-],
-[
-"2026-12-08T20:04|Tunde Adebimpe|God Knows",
-"spotify:track:1g9o6MNw8DQEFGmKQwbyYa"
-],
-[
-"2026-12-08T19:56|Gena feat. Liv.e, Karriem Riggins|Circlesz",
-"spotify:track:5jFt1do9B6cGoM0vhErWHO"
-],
-[
-"2026-12-08T19:28|Divorce|Antarctica",
-"spotify:track:0XMpYsWmc3s0ajUP3rij75"
-],
-[
-"2026-12-08T19:06|New German Cinema|Water Drops",
-"spotify:track:65SwobxDwUigYvd91PIAuF"
-],
-[
-"2026-12-08T18:57|Jim James|Come Again",
-"spotify:track:6S3Ao3HkuLpHffHWL8oRsz"
-],
-[
-"2026-12-08T18:51|New Order|Restless",
-"spotify:track:4yMAaPNlGMKNRO35hWBLtn"
-],
-[
-"2026-12-08T18:48|Monty Python|Always Look On The Bright Side Of Life",
-"spotify:track:6eHuj3HhZ4jS9nyNVV03ET"
-],
-[
-"2026-12-08T18:42|The Streets|Blinded By The Lights",
-"spotify:track:6DoenX36UcAKSp6wR9UKxM"
-],
-[
-"2026-12-08T18:35|Bonobo feat. Joy Crookes|Always on Your Side",
-"spotify:track:6jJTpzMquQLVuUkM2vVEIF"
-],
-[
-"2026-12-08T18:32|Gene|As Good As It Gets",
-"spotify:track:52tVIUFl9WVC9o0GBJILRM"
-],
-[
-"2026-12-08T18:23|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
-"spotify:track:7yoMPzWspldzHkGNhTGEgw"
-],
-[
-"2026-12-08T18:19|BADBADNOTGOOD & Little Dragon|Tried",
-"spotify:track:6N6uS2xx4ryb8zy3aqGpZO"
-],
-[
-"2026-12-08T18:15|Keinemusik feat. Rampa &ME and Adam Port|Say What (feat. Chuala)",
-"spotify:track:73YTJNeXISV9QHMG82ZrwP"
-],
-[
-"2026-12-08T18:10|Sam Burton|I'm A Stranger",
-"spotify:track:4hAYraVhSzgMTdvftCcqKo"
-],
-[
-"2026-12-08T18:06|Underworld|I Exhale",
-"spotify:track:3WnWo6h5N9tQi23hh14Yr6"
-],
-[
-"2026-12-08T17:57|James|Just Like Fred Astaire",
-"spotify:track:2AWmDgoeU8L8PXPVniYtHp"
-],
-[
-"2026-12-08T17:50|Steve Lacy|Show You Me",
-"spotify:track:4f50UTC41M2Ah5itifSGE5"
-],
-[
-"2026-12-08T17:47|Fuffifufzich|New Era",
-"spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
-],
-[
-"2026-12-08T17:37|Elderbrook & Bob Moses|Inner light",
-"spotify:track:40tPP3K10yMZxwnT65REKj"
-],
-[
-"2026-12-08T17:33|Dino|Call Me",
-"spotify:track:3f8I8HeQfXNwmzuCtyVsS6"
-],
-[
-"2026-12-08T17:24|The War On Drugs|Who's That",
-"spotify:track:2YPP52aPZiFUxTmbQTUiR6"
-],
-[
-"2026-12-08T17:19|This Mortal Coil|Song To The Siren",
-"spotify:track:26uVYNtKahTAcZMDWiuBnt"
-],
-[
-"2026-12-08T17:14|Ibeyi|Hurry Hurry",
-"spotify:track:4BGA7VW330Eu1kaFNi98cG"
-],
-[
-"2026-12-08T17:05|Pulp|Spike Island (Radio Edit)",
-"spotify:track:6g6DnHs3W4U6qMERbKwpDd"
-],
-[
-"2026-12-08T16:58|Pavement|Gold Soundz",
-"spotify:track:3QVtDnXU5zqGWxWDFBMiDj"
-],
-[
-"2026-12-08T16:51|Hayley Williams|Simmer",
-"spotify:track:6PfRYKXnJAM0Wpvmh4mHId"
-],
-[
-"2026-12-08T16:48|SOFY|50/50",
-"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
-],
-[
-"2026-12-08T16:39|Smoke Fairies|We've Seen Birds",
-"spotify:track:0LvG0gnI1TGz63UQ89Am2v"
-],
-[
-"2026-12-08T16:34|Beck|Up All Night",
-"spotify:track:28AgTOIZke8nitD0NNeb3G"
-],
-[
-"2026-12-08T16:25|Ayele|Fractured (Radio Edit)",
-"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
-],
-[
-"2026-12-08T16:22|Norah Jones|Flipside",
-"spotify:track:5Ps9XMq4PDMDCNnp4JfYiI"
-],
-[
-"2026-12-08T16:18|Billy Nomates|The Test",
-"spotify:track:5MCtwpg6FCHEM8gFb0erM1"
-],
-[
-"2026-12-08T16:09|Loyle Carner|About Time",
-"spotify:track:36nAARGAPFW5omo7C9euJ9"
-],
-[
-"2026-12-08T16:05|Lenny Kravitz|It Ain't Over 'til It's Over",
-"spotify:track:6VnpKLtfNH4Dk09YSGPSyR"
-],
-[
-"2026-12-08T15:58|Linka Moja|Men R Dogs",
-"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
-],
-[
-"2026-12-08T15:52|Family Of The Year|Hero",
-"spotify:track:19xhBi0lstzdMrCRGx4SQb"
-],
-[
-"2026-12-08T15:45|Jamie T|Tallahassee",
-"spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
-],
-[
-"2026-12-08T15:30|Little Simz|Heart on fire",
-"spotify:track:5OJUTZS9QE2qem6FDsEnOM"
-],
-[
-"2026-12-08T15:23|Monaco|What do you want from me",
-"spotify:track:3H097K41pskob32JipdXzK"
-],
-[
-"2026-12-08T15:20|Lola Young|Flicker Of Light",
-"spotify:track:3etbPFMXnAuShtcImz4UXW"
-],
-[
-"2026-12-08T15:16|The Specials|Racist Friend",
-"spotify:track:6v9e9xCba1kKewtfp8XlKK"
-],
-[
-"2026-12-08T15:12|Can|Vitamin C",
-"spotify:track:1dAVbMR2ts2HOztGTwqkNC"
-],
-[
-"2026-12-08T15:07|Sylvan Esso|Right to Left",
-"spotify:track:78xiuouD9dMXKXGKdDnjqB"
-],
-[
-"2026-12-08T15:05|The Black Keys|The Night Before",
-"spotify:track:4kawArrYyru9uT0phHxWKt"
-],
-[
-"2026-12-08T14:57|The Weather Station|Window",
-"spotify:track:0ytUz2JhGYQhN9d4oYyU2o"
-],
-[
-"2026-12-08T14:51|Friedberg|Goodwife",
-"spotify:track:1H89j9NLse1E0Kmjb3tzW6"
-],
-[
-"2026-12-08T14:46|R.E.M.|Everybody Hurts",
-"spotify:track:6PypGyiu0Y2lCDBN1XZEnP"
-],
-[
-"2026-12-08T14:42|Spliff|Carbonara",
-"spotify:track:2FjORVPL2w8GtJucvZGCXq"
-],
-[
-"2026-12-08T14:35|The Divine Comedy|A Lady Of A Certain Age",
-"spotify:track:1R8uTKKZTWnHRkkpFWcJfd"
-],
-[
-"2026-12-08T14:31|Kelela|the bridge (feat. PinkPantheress)",
-"spotify:track:4Og22Djtd18AVqNgijpLsX"
-],
-[
-"2026-12-08T14:25|Poliça|Carlines",
-"spotify:track:3yuU8d8ckQ1SeLNSynIurJ"
-],
-[
-"2026-12-08T14:22|Toro y Moi feat. Kenny Beats|Daria",
-"spotify:track:2tkgYtgyl5CVafEr8ev25S"
-],
-[
-"2026-12-08T14:17|Nichtseattle|Meine Ladies",
-"spotify:track:2KzhbaZMPr8G4oOAS1jnvu"
-],
-[
-"2026-12-08T14:13|Headjet|Wehrpflicht",
-"spotify:track:3VzgtyXhnXkQmhedPYJcif"
-],
-[
-"2026-12-08T14:08|Ibibio Sound Machine|Love",
-"spotify:track:0JGa4KrhqriWUuPcni3I8D"
-],
-[
-"2026-12-08T14:04|Travis|Love Will Come Through",
-"spotify:track:2izfjg0fdiyy7DJvYwHwvL"
-],
-[
-"2026-12-08T13:54|Santigold|Disparate Youth",
-"spotify:track:7d23MhPFE9eB3U8DPRirnL"
-],
-[
-"2026-12-08T13:47|Andrew Collberg|Hi Hopes (Edit)",
-"spotify:track:1kjdZI17F6ONf5iluLS0in"
-],
-[
-"2026-12-08T13:44|Wallners|Movie Stars",
-"spotify:track:7xesRbRs3O1MLOgWqMSN7a"
-],
-[
-"2026-12-08T13:39|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
-"spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
-],
-[
-"2026-12-08T13:32|Marika Hackman|Driving Under Stars",
-"spotify:track:0HotR5MIbpuG5FJs1pqhZ5"
-],
-[
-"2026-12-08T13:29|Roxy Music|All I want is you",
-"spotify:track:1egCIlK7j1ioz15rh3BYHN"
-],
-[
-"2026-12-08T13:25|Alexandra Savior|Can't Help Myself",
-"spotify:track:7gsgDKsnLvCRZdtaEmYE0K"
-],
-[
-"2026-12-08T13:19|The Black Crowes|Thorn In My Pride",
-"spotify:track:4VDfpqLKbbuMMRIl14LLTg"
-],
-[
-"2026-12-08T13:08|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
-],
-[
-"2026-12-08T13:04|Durand Jones & The Indications|Love Will Work It Out (feat. Aaron Frazer)",
-"spotify:track:4bQhGIHwo1ZpixP9MudUbV"
-],
-[
-"2026-12-08T12:52|Kraftwerk|Computer Liebe",
-"spotify:track:5pedJwft0AMPUNkbEkQZbV"
-],
-[
-"2026-12-08T12:48|Rufus Wainwright|The One You Love",
-"spotify:track:0QdSaA288xAm07GNHoB68f"
-],
-[
-"2026-12-08T12:45|Hachiku|Tell Your Friends You Love Them",
-"spotify:track:74oyRCs3YL9LvMiwpy8dXA"
-],
-[
-"2026-12-08T12:41|The Psychedelic Furs|Love My Way",
-"spotify:track:1mqytV5qZcmzG6MgvJCpkQ"
-],
-[
-"2026-12-08T12:38|Investment|Parlament der Liebe",
-"spotify:track:2uAnFzznAc1F2lJvYHkbPo"
-],
-[
-"2026-12-08T12:34|Rihanna|Love On The Brain",
-"spotify:track:31adnbEEiHwy6DDQ82F3HP"
-],
-[
-"2026-12-08T12:30|Labi Siffre|It Must Be Love",
-"spotify:track:3deMnlcpVp0FneW9DNCzWr"
-],
-[
-"2026-12-08T12:27|James Blake|I Had a Dream She Took My Hand",
-"spotify:track:2hUOnJj6B7938kFBcPO6l5"
-],
-[
-"2026-12-08T12:23|Tony Allen feat. Damon Albarn|Go Back",
-"spotify:track:1GcFxbll8l5Vv9y7nrRHJ0"
-],
-[
-"2026-12-08T12:20|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
-"spotify:track:5M8eNQ6wLYPT9D60hbcxVU"
-],
-[
-"2026-12-08T12:16|Shirley Bassey, awayTEAM|Where Do I Begin (Love Story)",
-"spotify:track:74cTLzttRYdy798wjmudYR"
-],
-[
-"2026-12-08T12:09|2raumwohnung|Lass die Pferde frei (Radio Edit)",
-"spotify:track:6iKF2dQJNLjEAvNjIYAreO"
-],
-[
-"2026-12-08T12:05|Ex:Re|Radio Station",
-"spotify:track:2ixKxWKW6ejtIVr5gm00K7"
-],
-[
-"2026-12-08T11:56|Antony Szmierek|Seminal (Edit)",
-"spotify:track:3E4Tw3ilp8Ms4a5hHWsIxO"
-],
-[
-"2026-12-08T11:50|A Fine Frenzy|Almost Lover",
-"spotify:track:71ehTADpxs85ULrZgSEKCy"
-],
-[
-"2026-12-08T11:47|Robert Plant|Go Your Way",
-"spotify:track:6vRdTDgYo6orKSdGADLr7I"
-],
-[
-"2026-12-08T11:45|Madanii|Dast",
-"spotify:track:5SSr4HGGR8XtEbpV9tDPHx"
-],
-[
-"2026-12-08T11:40|International Music|Farbiges Licht",
-"spotify:track:10OPQ40W9JMm7IWdYNcDNK"
-],
-[
-"2026-12-08T11:33|A.G. Sully|Psyche",
-"spotify:track:58EdbjtDOhgX3T1IoHGt5N"
-],
-[
-"2026-12-08T11:31|Cake|Perhaps, Perhaps, Perhaps",
-"spotify:track:0EzT2QizrC4PqT0iQilP1A"
-],
-[
-"2026-12-08T11:27|Agoria feat. Madison McFerrin|Getaway",
-"spotify:track:01RRBsQy5Me5wNeVEIprPU"
-],
-[
-"2026-12-08T11:23|Benjamin Clementine|In Fact You Know You Gotto Go",
-"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
-],
-[
-"2026-12-08T11:16|Bob Dylan|Like A Rolling Stone",
-"spotify:track:6W6VdR6GvDExlTEZhO2bsy"
-],
-[
-"2026-12-08T11:07|Bat For Lashes|Kids In The Dark",
-"spotify:track:0z6iaUiuQqeCMHZtQ0ET66"
-],
-[
-"2026-12-08T11:05|Young Franco w/ EARTHGANG & Jafunk|Lose Control",
-"spotify:track:6xl52ErKTebAhTyH01MiE1"
-],
-[
-"2026-12-08T10:55|Bowie, David|Panic in Detroit",
-"spotify:track:39H1xVrwxDjeIzq4WMYIod"
-],
-[
-"2026-12-08T10:48|Kitt Philippa|Fahrenheit",
-"spotify:track:0EOd7cD5jdzQfE1PE50ogX"
-],
-[
-"2026-12-08T10:46|Mother's Cake|Love Your Smell",
-"spotify:track:7ushCmTr07sfa7zKAKkf70"
-],
-[
-"2026-12-08T10:34|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
-"spotify:track:1BwI5snBaiYwICFPRYz12V"
-],
-[
-"2026-12-08T10:31|Lykke Li|Lucky Again",
-"spotify:track:0n63xAny4NjxRNgKnboEp8"
-],
-[
-"2026-12-08T10:26|Aimee Mann|Goose Snow Cone",
-"spotify:track:5kTijym0sA9x4j1oOYPbp7"
-],
-[
-"2026-12-08T10:22|Del Tha Funkee Homosapien|Mistadobalina",
-"spotify:track:2ECYtCiyC3zLvFTybWv75p"
-],
-[
-"2026-12-08T10:18|Phoebe Bridgers|Lost Boys (Radio Edit)",
-"spotify:track:2Rbkkd9pKlLtBOhsp5NmSI"
-],
-[
-"2026-12-08T10:08|Mother Soki|Thicken",
-"spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
-],
-[
-"2026-12-08T10:05|Pharell Williams|Happy",
-"spotify:track:60nZcImufyMA1MKQY3dcCH"
-],
-[
-"2026-12-08T09:55|Odd Beholder|Your Emancipation",
-"spotify:track:1uLBaUVurwbtHnyAlD7ExO"
-],
-[
-"2026-12-08T09:48|Interpol|Iron City",
-"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
-],
-[
-"2026-12-08T09:44|Valerie June|Smile",
-"spotify:track:5MOHiX0uAj555wbYJyBnDy"
-],
-[
-"2026-12-08T09:41|Faithless|I Need Someone (Edit)",
-"spotify:track:45XlgoqQuVQdyVmPGXDb5b"
-],
-[
-"2026-12-08T09:33|Stereo Total|Liebe zu dritt",
-"spotify:track:3zOD4xLGEacfjxPfhagpnB"
-],
-[
-"2026-12-08T09:24|Missy Elliott feat. Da Brat|Sock It 2 Me",
-"spotify:track:08bn759cPYICtUPoYx29P0"
-],
-[
-"2026-12-08T09:17|Distelmeyer, Jochen|Lass uns Liebe sein",
-"spotify:track:1zXowdbol2sMKZWnQmrFYl"
-],
-[
-"2026-12-08T09:13|Grace Ives|Trouble",
-"spotify:track:3IU8gx0FlYarKKA4TOgraH"
-],
-[
-"2026-12-08T09:06|Twin Shadow|Dominoes",
-"spotify:track:5cgK6Kvd1rLMqLbZIwytnh"
-],
-[
-"2026-12-08T08:56|J.Bernardt|Love Is On My Mind",
-"spotify:track:4LuP3veDBkqnyLQvgDQpJb"
-],
-[
-"2026-12-08T08:51|Surfer Blood|Karen",
-"spotify:track:476w9l5qS1SJ3VPjjhth8S"
-],
-[
-"2026-12-08T08:47|Sind|Karlshorst",
-"spotify:track:61F7z17davG8NNT3dKoB5f"
-],
-[
-"2026-12-08T08:41|Fuffifufzich|Lack Again",
-"spotify:track:0csuheZz5qd87BbKZjJgTe"
-],
-[
-"2026-12-08T08:34|The Raconteurs|Shine The Light On Me",
-"spotify:track:3cbi23uR7cLGHAUDXM04AF"
-],
-[
-"2026-12-08T08:27|Everything But The Girl|Nothing Left To Lose (Radio Edit)",
-"spotify:track:5vOJiVTXCpHmARNkh5fCY7"
-],
-[
-"2026-12-08T08:22|Foo Fighters|Walking After You",
-"spotify:track:7pS2OVdIWviLpz5GOtJLzz"
-],
-[
-"2026-12-08T08:19|Jordan Rakei|Enemies",
-"spotify:track:0X9GwAax0c0HPe3iIoDVW6"
-],
-[
-"2026-12-08T08:14|Erobique feat. Jacques Palminger|Wann strahlst du?",
-"spotify:track:1xvoRMwEtSBrIVZlB7TEuz"
-],
-[
-"2026-12-08T08:05|WhoMadeWho|Dynasty (Roosevelt Remix)",
-"spotify:track:3Nyq1p7jw2nHUXsCKBHQkF"
-],
-[
-"2026-12-08T07:56|Lianne La Havas|What You Don't Do",
-"spotify:track:7tW7OLTN04K9bhPP9ZimKR"
-],
-[
-"2026-12-08T07:50|Gabriels|Break It",
-"spotify:track:5WiVqnjVzB9tNXqeSKZgxH"
-],
-[
-"2026-12-08T07:44|Fontaines D.C. & ROSALIA|Where Is Gone?",
-"spotify:track:6ZH1yeWUf3Xp2XO0EZk91i"
-],
-[
-"2026-12-08T07:39|The Strokes|You Only Live Once",
-"spotify:track:4fPBB44eDH71YohayI4eKV"
-],
-[
-"2026-12-08T07:31|EFEU|Diskothek",
-"spotify:track:1VNiHPbmxF9TtqLFAxgVb4"
-],
-[
-"2026-12-08T07:22|The Waitresses|Christmas Wrapping (Album Version)",
-"spotify:track:1OOJJFWkBmmZoedGsy1LRY"
-],
-[
-"2026-12-08T07:15|Peter Doherty & Frédéric Lo|You Can’t Keep It From Me Forever",
-"spotify:track:2l8j0MVvaz0bPvMRp9PTWz"
-],
-[
-"2026-12-08T07:11|Fionn Regan|Your love is Like Wine (Solstice Mix)",
-"spotify:track:5R3ReFp3QKhrEqA6q3vQ1E"
-],
-[
-"2026-12-08T07:05|Nation of Language|Spare Me The Decision",
-"spotify:track:055hvmkl2KJAg0o3wMJXrF"
-],
-[
-"2026-12-08T06:56|Paul Kalkbrenner|Sky And Sand",
-"spotify:track:3ZSqMer9RLSglvi18bWXYV"
-],
-[
-"2026-12-08T06:49|Leon Bridges|Light The Way",
-"spotify:track:3G1hTUddM2diIyYA0yy9kS"
-],
-[
-"2026-12-08T06:38|Nichtseattle|Ich mit Brille",
-"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
-],
-[
-"2026-12-08T06:33|Madonna feat. Justin Timberlake|Four Minutes",
-"spotify:track:3BLQrC76YB29r1Z5hNJbti"
-],
-[
-"2026-12-08T06:24|Caribou|Our Love",
-"spotify:track:1YRaT9ueREhjYsugJpbgl2"
-],
-[
-"2026-12-08T06:21|Kaktus Einarsson feat. John Grant|Follow",
-"spotify:track:0bbPqdrMN94XmIlBQS21B3"
-],
-[
-"2026-12-08T06:15|The Housemartins|The People Who Grinned Themselves To Death",
-"spotify:track:22FlWTEMiHy7FxumVcPdck"
-],
-[
-"2026-12-08T06:11|My Morning Jacket|Time Waited",
-"spotify:track:3dEUbj4PIm3Ci1V7acL1EI"
-],
-[
-"2026-12-08T06:04|Laura Lee & the Jettes|Cloud Stripping",
-"spotify:track:4mcH6gFj4qmp6k4QXraCV2"
-],
-[
-"2026-12-08T05:57|Sam Fender|Will we talk?",
-"spotify:track:65GPm8Zn3n78BCqitmbNL9"
-],
-[
-"2026-12-08T05:52|Austra|Bittersweet",
-"spotify:track:3pCriLGrMVAJ2JB3iISziX"
-],
-[
-"2026-12-08T05:50|The Dead 60s|Ghostfaced Killer",
-"spotify:track:6mGw0kI6UXjzEaPatrD818"
-],
-[
-"2026-12-08T05:42|Frances Forever|Space Girl",
-"spotify:track:5JNot6ITMQC5cnDLyVemYh"
-],
-[
-"2026-12-08T05:37|Elmo & Patsy|Grandma Got Run Over By A Reindeer",
-"spotify:track:49iHYFjT5yO6WEw6KerX9o"
-],
-[
-"2026-12-08T05:31|Ezra Furman|Teddy I'm Ready",
-"spotify:track:0zcOxTB85kTxcKOuskMMK1"
-],
-[
-"2026-12-08T05:26|Jack Beauregard|You Drew A Line",
-"spotify:track:3KPjpxbbTDLWHMfWCTPFXe"
-],
-[
-"2026-12-08T05:23|Brandt Brauer Frick feat. Sophie Hunger|This feeling (Radio Edit)",
-"spotify:track:5KpJFmh58kmirXTkC5zwZQ"
-],
-[
-"2026-12-08T05:12|Sonic Youth|Reena",
-"spotify:track:5Hfo4j3E3jYSSFDIjvZDwB"
-],
-[
-"2026-12-08T05:08|Tyler Ballgame|I Believe In Love",
-"spotify:track:6AtEQ14ER32D5Fk8QzIp3t"
-],
-[
-"2026-12-08T05:03|Boy Harsher|Tough Luck (When You Don't Call)",
-"spotify:track:109AVLNWp2BnTXTzF4j6XE"
 ]
 ],
 "entries": [
+{
+"id": "2026-12-16T08:52|Sana Sana Musica|Hay Que Volver",
+"t": "2026-12-16T08:52:00+01:00",
+"artist": "Sana Sana Musica",
+"title": "Hay Que Volver"
+},
+{
+"id": "2026-12-16T08:49|Ben Watt|Nathaniel",
+"t": "2026-12-16T08:49:00+01:00",
+"artist": "Ben Watt",
+"title": "Nathaniel"
+},
+{
+"id": "2026-12-16T08:42|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"t": "2026-12-16T08:42:00+01:00",
+"artist": "Natalie Bergmann",
+"title": "White Oak (Kosta G. Remix)"
+},
+{
+"id": "2026-12-16T08:33|Slut|For The Soul There Is No Hospital",
+"t": "2026-12-16T08:33:00+01:00",
+"artist": "Slut",
+"title": "For The Soul There Is No Hospital"
+},
+{
+"id": "2026-12-16T08:25|Alewya|Cairo FM",
+"t": "2026-12-16T08:25:00+01:00",
+"artist": "Alewya",
+"title": "Cairo FM"
+},
+{
+"id": "2026-12-16T08:19|Tenfold Loadstar|Sun And Rain",
+"t": "2026-12-16T08:19:00+01:00",
+"artist": "Tenfold Loadstar",
+"title": "Sun And Rain"
+},
+{
+"id": "2026-12-16T08:14|Peter Fox|Tilt !",
+"t": "2026-12-16T08:14:00+01:00",
+"artist": "Peter Fox",
+"title": "Tilt !"
+},
+{
+"id": "2026-12-16T08:06|Get Well Soon|Siri, What Ruined The West ?",
+"t": "2026-12-16T08:06:00+01:00",
+"artist": "Get Well Soon",
+"title": "Siri, What Ruined The West ?"
+},
+{
+"id": "2026-12-16T07:56|Matilda Mann|Just Because",
+"t": "2026-12-16T07:56:00+01:00",
+"artist": "Matilda Mann",
+"title": "Just Because"
+},
+{
+"id": "2026-12-16T07:50|Sam Burton|I'm A Stranger",
+"t": "2026-12-16T07:50:00+01:00",
+"artist": "Sam Burton",
+"title": "I'm A Stranger"
+},
+{
+"id": "2026-12-16T07:45|Burt Bacherach|The Bell, That Couldn't Jingle",
+"t": "2026-12-16T07:45:00+01:00",
+"artist": "Burt Bacherach",
+"title": "The Bell, That Couldn't Jingle"
+},
+{
+"id": "2026-12-16T07:42|Wallners|Movie Stars",
+"t": "2026-12-16T07:42:00+01:00",
+"artist": "Wallners",
+"title": "Movie Stars"
+},
+{
+"id": "2026-12-16T07:34|The War On Drugs|Holding On",
+"t": "2026-12-16T07:34:00+01:00",
+"artist": "The War On Drugs",
+"title": "Holding On"
+},
+{
+"id": "2026-12-16T07:25|Zaho de Sagazan|Modern Love",
+"t": "2026-12-16T07:25:00+01:00",
+"artist": "Zaho de Sagazan",
+"title": "Modern Love"
+},
+{
+"id": "2026-12-16T07:16|Tears For Fears|Sowing The Seeds Of Love",
+"t": "2026-12-16T07:16:00+01:00",
+"artist": "Tears For Fears",
+"title": "Sowing The Seeds Of Love"
+},
+{
+"id": "2026-12-16T07:13|Keshavara|Oracular",
+"t": "2026-12-16T07:13:00+01:00",
+"artist": "Keshavara",
+"title": "Oracular"
+},
+{
+"id": "2026-12-16T07:05|Lola Young|From Down Here (Radio Edit)",
+"t": "2026-12-16T07:05:00+01:00",
+"artist": "Lola Young",
+"title": "From Down Here (Radio Edit)"
+},
+{
+"id": "2026-12-16T06:56|Röyksopp|Here She Comes Again",
+"t": "2026-12-16T06:56:00+01:00",
+"artist": "Röyksopp",
+"title": "Here She Comes Again"
+},
+{
+"id": "2026-12-16T06:49|Sinéad O'Connor|Throw Down Your Arms",
+"t": "2026-12-16T06:49:00+01:00",
+"artist": "Sinéad O'Connor",
+"title": "Throw Down Your Arms"
+},
+{
+"id": "2026-12-16T06:43|Tame Impala|Let It Happen (Radio Edit)",
+"t": "2026-12-16T06:43:00+01:00",
+"artist": "Tame Impala",
+"title": "Let It Happen (Radio Edit)"
+},
+{
+"id": "2026-12-16T06:35|The Drums feat. Mareux|It Didn't Matter",
+"t": "2026-12-16T06:35:00+01:00",
+"artist": "The Drums feat. Mareux",
+"title": "It Didn't Matter"
+},
+{
+"id": "2026-12-16T06:28|Black Pumas|Christmas will really be Christmas",
+"t": "2026-12-16T06:28:00+01:00",
+"artist": "Black Pumas",
+"title": "Christmas will really be Christmas"
+},
+{
+"id": "2026-12-16T06:24|Sohn|Artifice",
+"t": "2026-12-16T06:24:00+01:00",
+"artist": "Sohn",
+"title": "Artifice"
+},
+{
+"id": "2026-12-16T06:18|Ayele|Fractured (Radio Edit)",
+"t": "2026-12-16T06:18:00+01:00",
+"artist": "Ayele",
+"title": "Fractured (Radio Edit)"
+},
+{
+"id": "2026-12-16T06:15|Viagra Boys|Uno II",
+"t": "2026-12-16T06:15:00+01:00",
+"artist": "Viagra Boys",
+"title": "Uno II"
+},
+{
+"id": "2026-12-16T06:06|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"t": "2026-12-16T06:06:00+01:00",
+"artist": "INNENRÄUME",
+"title": "Zwischen den Spuren (Radio Edit)"
+},
+{
+"id": "2026-12-16T05:57|Death Cab For Cutie|Fall On Me",
+"t": "2026-12-16T05:57:00+01:00",
+"artist": "Death Cab For Cutie",
+"title": "Fall On Me"
+},
+{
+"id": "2026-12-16T05:53|Queen|Another One Bites The Dust",
+"t": "2026-12-16T05:53:00+01:00",
+"artist": "Queen",
+"title": "Another One Bites The Dust"
+},
+{
+"id": "2026-12-16T05:49|Bonobo feat. Joy Crookes|Always on Your Side",
+"t": "2026-12-16T05:49:00+01:00",
+"artist": "Bonobo feat. Joy Crookes",
+"title": "Always on Your Side"
+},
+{
+"id": "2026-12-16T05:43|Jim James|Come Again",
+"t": "2026-12-16T05:43:00+01:00",
+"artist": "Jim James",
+"title": "Come Again"
+},
+{
+"id": "2026-12-16T05:40|Sufjan Stevens|That Was The Worst Christmas Ever!",
+"t": "2026-12-16T05:40:00+01:00",
+"artist": "Sufjan Stevens",
+"title": "That Was The Worst Christmas Ever!"
+},
+{
+"id": "2026-12-16T05:33|Villagers|Mountain Out Of A Molehill",
+"t": "2026-12-16T05:33:00+01:00",
+"artist": "Villagers",
+"title": "Mountain Out Of A Molehill"
+},
+{
+"id": "2026-12-16T05:28|Bilderbuch|Baby Junkie",
+"t": "2026-12-16T05:28:00+01:00",
+"artist": "Bilderbuch",
+"title": "Baby Junkie"
+},
+{
+"id": "2026-12-16T05:25|Mono|Life in Mono",
+"t": "2026-12-16T05:25:00+01:00",
+"artist": "Mono",
+"title": "Life in Mono"
+},
+{
+"id": "2026-12-16T05:19|Fionn Regan|Your love is Like Wine (Solstice Mix)",
+"t": "2026-12-16T05:19:00+01:00",
+"artist": "Fionn Regan",
+"title": "Your love is Like Wine (Solstice Mix)"
+},
+{
+"id": "2026-12-16T05:15|Freedom Fry|She Fell In Love On The Dance Floor",
+"t": "2026-12-16T05:15:00+01:00",
+"artist": "Freedom Fry",
+"title": "She Fell In Love On The Dance Floor"
+},
+{
+"id": "2026-12-16T05:07|Arcade Fire|Headlights Look Like Diamonds",
+"t": "2026-12-16T05:07:00+01:00",
+"artist": "Arcade Fire",
+"title": "Headlights Look Like Diamonds"
+},
+{
+"id": "2026-12-16T05:03|Leon Bridges|Talk it over",
+"t": "2026-12-16T05:03:00+01:00",
+"artist": "Leon Bridges",
+"title": "Talk it over"
+},
 {
 "id": "2026-12-15T22:56|Fania All Stars und Ray Barretto|Right On",
 "t": "2026-12-15T22:56:00+01:00",
@@ -9530,234 +9110,6 @@
 "t": "2026-12-09T09:03:00+01:00",
 "artist": "Keshavara",
 "title": "Oracular"
-},
-{
-"id": "2026-12-09T08:55|Peter Gabriel|I/O (Bright-Side Mix)",
-"t": "2026-12-09T08:55:00+01:00",
-"artist": "Peter Gabriel",
-"title": "I/O (Bright-Side Mix)"
-},
-{
-"id": "2026-12-09T08:49|Eilis Frawley|Taken, Never Erased",
-"t": "2026-12-09T08:49:00+01:00",
-"artist": "Eilis Frawley",
-"title": "Taken, Never Erased"
-},
-{
-"id": "2026-12-09T08:43|Christine And The Queens|Je disparais dans tes bras",
-"t": "2026-12-09T08:43:00+01:00",
-"artist": "Christine And The Queens",
-"title": "Je disparais dans tes bras"
-},
-{
-"id": "2026-12-09T08:34|Sparkling & COMA|It Won't Be Like This Forever",
-"t": "2026-12-09T08:34:00+01:00",
-"artist": "Sparkling & COMA",
-"title": "It Won't Be Like This Forever"
-},
-{
-"id": "2026-12-09T08:24|Groove Armada feat. Bryan Ferry|Shameless",
-"t": "2026-12-09T08:24:00+01:00",
-"artist": "Groove Armada feat. Bryan Ferry",
-"title": "Shameless"
-},
-{
-"id": "2026-12-09T08:16|The War On Drugs|Under The Pressure",
-"t": "2026-12-09T08:16:00+01:00",
-"artist": "The War On Drugs",
-"title": "Under The Pressure"
-},
-{
-"id": "2026-12-09T08:12|Natalie Jane Hill|Never Left Me",
-"t": "2026-12-09T08:12:00+01:00",
-"artist": "Natalie Jane Hill",
-"title": "Never Left Me"
-},
-{
-"id": "2026-12-09T08:04|Alewya|Cairo FM",
-"t": "2026-12-09T08:04:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
-},
-{
-"id": "2026-12-09T07:54|Tom Petty & The Heartbreakers|Mary Jane's Last Dance",
-"t": "2026-12-09T07:54:00+01:00",
-"artist": "Tom Petty & The Heartbreakers",
-"title": "Mary Jane's Last Dance"
-},
-{
-"id": "2026-12-09T07:47|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
-"t": "2026-12-09T07:47:00+01:00",
-"artist": "DJ Seinfeld feat. TS Graye",
-"title": "U Can't Come Home (Radio Edit)"
-},
-{
-"id": "2026-12-09T07:44|Two Medicine|Gold",
-"t": "2026-12-09T07:44:00+01:00",
-"artist": "Two Medicine",
-"title": "Gold"
-},
-{
-"id": "2026-12-09T07:37|Linka Moja|Men R Dogs",
-"t": "2026-12-09T07:37:00+01:00",
-"artist": "Linka Moja",
-"title": "Men R Dogs"
-},
-{
-"id": "2026-12-09T07:33|Jona Lewie|Stop The Cavalry",
-"t": "2026-12-09T07:33:00+01:00",
-"artist": "Jona Lewie",
-"title": "Stop The Cavalry"
-},
-{
-"id": "2026-12-09T07:24|Sivert Høyem|Sleepwalking Man",
-"t": "2026-12-09T07:24:00+01:00",
-"artist": "Sivert Høyem",
-"title": "Sleepwalking Man"
-},
-{
-"id": "2026-12-09T07:16|Babybird|You're Gorgeous",
-"t": "2026-12-09T07:16:00+01:00",
-"artist": "Babybird",
-"title": "You're Gorgeous"
-},
-{
-"id": "2026-12-09T07:11|Tikhet|Burndowner",
-"t": "2026-12-09T07:11:00+01:00",
-"artist": "Tikhet",
-"title": "Burndowner"
-},
-{
-"id": "2026-12-09T07:05|Phoenix|After Midnight",
-"t": "2026-12-09T07:05:00+01:00",
-"artist": "Phoenix",
-"title": "After Midnight"
-},
-{
-"id": "2026-12-09T06:55|Depeche Mode|Walking In My Shoes",
-"t": "2026-12-09T06:55:00+01:00",
-"artist": "Depeche Mode",
-"title": "Walking In My Shoes"
-},
-{
-"id": "2026-12-09T06:48|Public Service Broadcasting|Everest",
-"t": "2026-12-09T06:48:00+01:00",
-"artist": "Public Service Broadcasting",
-"title": "Everest"
-},
-{
-"id": "2026-12-09T06:42|Flora Hibberd|Bowling Ball",
-"t": "2026-12-09T06:42:00+01:00",
-"artist": "Flora Hibberd",
-"title": "Bowling Ball"
-},
-{
-"id": "2026-12-09T06:34|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
-"t": "2026-12-09T06:34:00+01:00",
-"artist": "Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar",
-"title": "Orange County"
-},
-{
-"id": "2026-12-09T06:25|Moby|Why Does My Heart Feel So Bad",
-"t": "2026-12-09T06:25:00+01:00",
-"artist": "Moby",
-"title": "Why Does My Heart Feel So Bad"
-},
-{
-"id": "2026-12-09T06:21|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-12-09T06:21:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
-},
-{
-"id": "2026-12-09T06:15|Empire Of The Sun|Walking On A Dream",
-"t": "2026-12-09T06:15:00+01:00",
-"artist": "Empire Of The Sun",
-"title": "Walking On A Dream"
-},
-{
-"id": "2026-12-09T06:12|Tracey Thorn|Maybe This Christmas",
-"t": "2026-12-09T06:12:00+01:00",
-"artist": "Tracey Thorn",
-"title": "Maybe This Christmas"
-},
-{
-"id": "2026-12-09T06:05|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-09T06:05:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-09T05:56|Still Blank|Ain't Quite Right (Edit)",
-"t": "2026-12-09T05:56:00+01:00",
-"artist": "Still Blank",
-"title": "Ain't Quite Right (Edit)"
-},
-{
-"id": "2026-12-09T05:51|L'Rain|Elmyra (Edit)",
-"t": "2026-12-09T05:51:00+01:00",
-"artist": "L'Rain",
-"title": "Elmyra (Edit)"
-},
-{
-"id": "2026-12-09T05:47|Nightmares On Wax feat. LSK|70s 80s",
-"t": "2026-12-09T05:47:00+01:00",
-"artist": "Nightmares On Wax feat. LSK",
-"title": "70s 80s"
-},
-{
-"id": "2026-12-09T05:41|Bleachers|the van",
-"t": "2026-12-09T05:41:00+01:00",
-"artist": "Bleachers",
-"title": "the van"
-},
-{
-"id": "2026-12-09T05:38|2raumwohnung|Lass die Pferde frei (Radio Edit)",
-"t": "2026-12-09T05:38:00+01:00",
-"artist": "2raumwohnung",
-"title": "Lass die Pferde frei (Radio Edit)"
-},
-{
-"id": "2026-12-09T05:35|The Champs|Tequila",
-"t": "2026-12-09T05:35:00+01:00",
-"artist": "The Champs",
-"title": "Tequila"
-},
-{
-"id": "2026-12-09T05:30|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"t": "2026-12-09T05:30:00+01:00",
-"artist": "Sassy 009 feat. Blood Orange",
-"title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-12-09T05:24|Johnny Cash|If You Could Read My Mind",
-"t": "2026-12-09T05:24:00+01:00",
-"artist": "Johnny Cash",
-"title": "If You Could Read My Mind"
-},
-{
-"id": "2026-12-09T05:17|Hubbabubbaklubb|Mopedbart",
-"t": "2026-12-09T05:17:00+01:00",
-"artist": "Hubbabubbaklubb",
-"title": "Mopedbart"
-},
-{
-"id": "2026-12-09T05:10|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"t": "2026-12-09T05:10:00+01:00",
-"artist": "Ane Brun feat. Röyksopp",
-"title": "Eat The Fruit (Radio Edit)"
-},
-{
-"id": "2026-12-09T05:07|Phillip Boa And The Voodooclub|Fine Art In Silver",
-"t": "2026-12-09T05:07:00+01:00",
-"artist": "Phillip Boa And The Voodooclub",
-"title": "Fine Art In Silver"
-},
-{
-"id": "2026-12-09T05:03|Billy Nomates|Saboteur Forcefield",
-"t": "2026-12-09T05:03:00+01:00",
-"artist": "Billy Nomates",
-"title": "Saboteur Forcefield"
 }
 ]
 }
