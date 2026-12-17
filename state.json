@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T05:52:17.366254+01:00",
+"updated": "2026-12-17T06:04:17.366734+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T05:44:17.366043+01:00",
+"synced": "2026-12-17T06:00:17.366631+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,28 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 3
+"2026-12-17": 5
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo3sUFPpa2y+N7hQ2wEEIuuqE0PRyY",
+"snapshot": "AAAo380wfVGlE1YHGfObAAW2Y0X9hqLv",
 "playlist": [
+[
+"2026-12-17T05:52|Marmaduke Duke|Kid Gloves",
+"spotify:track:3ulVDX61VKj4N6RyZv9J6b"
+],
+[
+"2026-12-17T05:46|Aaron|Blouson noir",
+"spotify:track:4OvluvK1a6uwxUhwBxMbnY"
+],
+[
+"2026-12-17T05:43|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-12-17T05:39|Frank Sinatra|I Got Plenty Of Nothing (I Got Plenty O' Nuttin')",
+"spotify:track:3JiSm6Yvi4PVf9X7hXONKJ"
+],
 [
 "2026-12-17T05:33|Jagwar Ma|Come Save Me",
 "spotify:track:0CJ7MO7kzi0X5xO6S35mPJ"
@@ -3653,6 +3669,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T05:57|Basement Jaxx|Just 1 Kiss",
+"t": "2026-12-17T05:57:00+01:00",
+"artist": "Basement Jaxx",
+"title": "Just 1 Kiss"
+},
+{
+"id": "2026-12-17T05:52|Marmaduke Duke|Kid Gloves",
+"t": "2026-12-17T05:52:00+01:00",
+"artist": "Marmaduke Duke",
+"title": "Kid Gloves"
+},
 {
 "id": "2026-12-17T05:46|Aaron|Blouson noir",
 "t": "2026-12-17T05:46:00+01:00",
@@ -9124,18 +9152,6 @@
 "t": "2026-12-10T06:11:00+01:00",
 "artist": "Ibibio Sound Machine",
 "title": "Love"
-},
-{
-"id": "2026-12-10T06:04|Balu Brigada|Backseat (Edit)",
-"t": "2026-12-10T06:04:00+01:00",
-"artist": "Balu Brigada",
-"title": "Backseat (Edit)"
-},
-{
-"id": "2026-12-10T05:55|DJ Koze|Pick Up",
-"t": "2026-12-10T05:55:00+01:00",
-"artist": "DJ Koze",
-"title": "Pick Up"
 }
 ]
 }
