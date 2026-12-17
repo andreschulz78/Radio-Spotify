@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T05:04:17.365011+01:00",
+"updated": "2026-12-17T05:16:17.365321+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T04:00:17.363038+01:00",
+"synced": "2026-12-17T05:12:17.365212+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -12,12 +12,16 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 109
+"2026-12-16": 111
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo2zEwXSXXefrCaCoD+A/9HJUpCKMt",
+"snapshot": "AAAo3EyXvZCrrTjr76J116QHD8auOcxf",
 "playlist": [
+[
+"2026-12-17T05:03|Marlon Magnee|People Are Afraid",
+"spotify:track:4ARZSaY13oxocIbvHBKoLi"
+],
 [
 "2026-12-16T20:51|Fontaines D.C. & ROSALIA|Where Is Gone?",
 "spotify:track:6ZH1yeWUf3Xp2XO0EZk91i"
@@ -3628,6 +3632,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T05:08|Donkey Kid|Goldmine",
+"t": "2026-12-17T05:08:00+01:00",
+"artist": "Donkey Kid",
+"title": "Goldmine"
+},
+{
+"id": "2026-12-17T05:03|Marlon Magnee|People Are Afraid",
+"t": "2026-12-17T05:03:00+01:00",
+"artist": "Marlon Magnee",
+"title": "People Are Afraid"
+},
 {
 "id": "2026-12-16T20:51|Fontaines D.C. & ROSALIA|Where Is Gone?",
 "t": "2026-12-16T20:51:00+01:00",
@@ -9093,24 +9109,6 @@
 "t": "2026-12-10T05:23:00+01:00",
 "artist": "Jorja Smith",
 "title": "High"
-},
-{
-"id": "2026-12-10T05:16|Yard Act|You're Gonna Need A Little Music",
-"t": "2026-12-10T05:16:00+01:00",
-"artist": "Yard Act",
-"title": "You're Gonna Need A Little Music"
-},
-{
-"id": "2026-12-10T05:10|Lemonheads|Mrs. Robinson",
-"t": "2026-12-10T05:10:00+01:00",
-"artist": "Lemonheads",
-"title": "Mrs. Robinson"
-},
-{
-"id": "2026-12-10T05:07|Fuffifufzich|New Era",
-"t": "2026-12-10T05:07:00+01:00",
-"artist": "Fuffifufzich",
-"title": "New Era"
 }
 ]
 }
