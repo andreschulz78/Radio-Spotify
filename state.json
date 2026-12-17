@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T06:52:17.368059+01:00",
+"updated": "2026-12-17T07:04:17.368379+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T06:48:17.367944+01:00",
+"synced": "2026-12-17T07:04:17.368379+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 13
+"2026-12-17": 15
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo49mgWLcJo+R/nTA2Z+oFfHP9GCr0",
+"snapshot": "AAAo5BoTprA3qfUly5tUeHYPEB8d9fPi",
 "playlist": [
+[
+"2026-12-17T06:55|Prince|Cinnamon Girl",
+"spotify:track:5FpiRmtsrHsBqNFfneVu62"
+],
+[
+"2026-12-17T06:49|Odd Beholder|Insecurities",
+"spotify:track:6Uoy9kA7D9dFxrAJ8zntKa"
+],
+[
+"2026-12-17T06:43|Moderat|Bad Kingdom",
+"spotify:track:4iRMYiBjR3ySyIrn2leUQH"
+],
 [
 "2026-12-17T06:35|Arctic Monkeys|Fireside",
 "spotify:track:4atMrAadB7dS8xn9vfk9PQ"
@@ -3689,6 +3701,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T06:55|Prince|Cinnamon Girl",
+"t": "2026-12-17T06:55:00+01:00",
+"artist": "Prince",
+"title": "Cinnamon Girl"
+},
+{
+"id": "2026-12-17T06:49|Odd Beholder|Insecurities",
+"t": "2026-12-17T06:49:00+01:00",
+"artist": "Odd Beholder",
+"title": "Insecurities"
+},
 {
 "id": "2026-12-17T06:43|Moderat|Bad Kingdom",
 "t": "2026-12-17T06:43:00+01:00",
@@ -9166,12 +9190,6 @@
 "t": "2026-12-10T07:05:00+01:00",
 "artist": "Genesis Owusu",
 "title": "Human Again"
-},
-{
-"id": "2026-12-10T06:56|Jamiroquai|Seven Days In Sunny June",
-"t": "2026-12-10T06:56:00+01:00",
-"artist": "Jamiroquai",
-"title": "Seven Days In Sunny June"
 }
 ]
 }
