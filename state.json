@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T12:29:57.292106+01:00",
+"updated": "2026-12-17T12:41:57.292440+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T12:21:57.291881+01:00",
+"synced": "2026-12-17T12:37:57.292348+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,28 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 69
+"2026-12-17": 71
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo/6eEdJyDyDR1Nh5cUhTO6RTZBr/q",
+"snapshot": "AAApACsSYkMj74+yM/I6KBySuzhm+Dot",
 "playlist": [
+[
+"2026-12-17T12:31|Vera Sola|The Line",
+"spotify:track:7Fh4JmQpYJhDtbRjIQWPra"
+],
+[
+"2026-12-17T12:28|Peter Fox|Tilt !",
+"spotify:track:2MG43BjnZcOxPGmMq2W58C"
+],
+[
+"2026-12-17T12:23|Vince Staples|Cotton",
+"spotify:track:2Dh62ulfuwM2lOWPy4TLEb"
+],
+[
+"2026-12-17T12:19|Nourished by Time|When The War Is Over",
+"spotify:track:6CSpmRlGT82RrGNJotD9gJ"
+],
 [
 "2026-12-17T12:15|Akryl|Porzellan",
 "spotify:track:7JaQ5mKkqxCH6TCzNPUQqU"
@@ -3877,6 +3893,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T12:35|Luca Sapio|How Did We Lose It",
+"t": "2026-12-17T12:35:00+01:00",
+"artist": "Luca Sapio",
+"title": "How Did We Lose It"
+},
+{
+"id": "2026-12-17T12:31|Vera Sola|The Line",
+"t": "2026-12-17T12:31:00+01:00",
+"artist": "Vera Sola",
+"title": "The Line"
+},
+{
+"id": "2026-12-17T12:28|Peter Fox|Tilt !",
+"t": "2026-12-17T12:28:00+01:00",
+"artist": "Peter Fox",
+"title": "Tilt !"
+},
+{
+"id": "2026-12-17T12:23|Vince Staples|Cotton",
+"t": "2026-12-17T12:23:00+01:00",
+"artist": "Vince Staples",
+"title": "Cotton"
+},
 {
 "id": "2026-12-17T12:19|Nourished by Time|When The War Is Over",
 "t": "2026-12-17T12:19:00+01:00",
@@ -9324,24 +9364,6 @@
 "t": "2026-12-10T12:42:00+01:00",
 "artist": "Frank Ocean",
 "title": "Thinkin Bout You"
-},
-{
-"id": "2026-12-10T12:38|Prince Fatty & Shniece Mcmenamin & Horseman|The Model",
-"t": "2026-12-10T12:38:00+01:00",
-"artist": "Prince Fatty & Shniece Mcmenamin & Horseman",
-"title": "The Model"
-},
-{
-"id": "2026-12-10T12:34|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
-"t": "2026-12-10T12:34:00+01:00",
-"artist": "Meshell Ndegeocello feat. Cat Power",
-"title": "Don’t You Want Me"
-},
-{
-"id": "2026-12-10T12:30|Marlon Magnee|People Are Afraid",
-"t": "2026-12-10T12:30:00+01:00",
-"artist": "Marlon Magnee",
-"title": "People Are Afraid"
 }
 ]
 }
