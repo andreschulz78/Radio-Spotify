@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T16:38:11.441011+01:00",
+"updated": "2026-12-17T16:50:11.441335+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T16:34:11.440883+01:00",
+"synced": "2026-12-17T16:50:11.441335+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 109
+"2026-12-17": 111
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApFVVI79Bzm78QyfHMdEH5PxKODBZK",
+"snapshot": "AAApFjOQnIEO41L8si+XoD0Ylk0rcrsW",
 "playlist": [
+[
+"2026-12-17T16:45|UCHE YARA|Hello Hello",
+"spotify:track:3hadpAb0vS5uYSrfidLaDr"
+],
+[
+"2026-12-17T16:41|Justin Timberlake|SexyBack",
+"spotify:track:4Lvc9SbPc0svm9TEoMgFzB"
+],
+[
+"2026-12-17T16:34|Biig Piig|Liquorice",
+"spotify:track:35Ois78mLZfheVR70ZeYmI"
+],
 [
 "2026-12-17T16:22|Anne Clark|Our Darkness",
 "spotify:track:5EVqFwIgEiDN4XK08s8k36"
@@ -4037,6 +4049,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T16:45|UCHE YARA|Hello Hello",
+"t": "2026-12-17T16:45:00+01:00",
+"artist": "UCHE YARA",
+"title": "Hello Hello"
+},
+{
+"id": "2026-12-17T16:41|Justin Timberlake|SexyBack",
+"t": "2026-12-17T16:41:00+01:00",
+"artist": "Justin Timberlake",
+"title": "SexyBack"
+},
+{
+"id": "2026-12-17T16:34|Biig Piig|Liquorice",
+"t": "2026-12-17T16:34:00+01:00",
+"artist": "Biig Piig",
+"title": "Liquorice"
+},
 {
 "id": "2026-12-17T16:22|Anne Clark|Our Darkness",
 "t": "2026-12-17T16:22:00+01:00",
@@ -9472,18 +9502,6 @@
 "t": "2026-12-10T16:55:00+01:00",
 "artist": "Sam Burton",
 "title": "I'm A Stranger"
-},
-{
-"id": "2026-12-10T16:49|The Blue Boy feat. Marlena Shaw|Remember Me",
-"t": "2026-12-10T16:49:00+01:00",
-"artist": "The Blue Boy feat. Marlena Shaw",
-"title": "Remember Me"
-},
-{
-"id": "2026-12-10T16:45|Wallners|Movie Stars",
-"t": "2026-12-10T16:45:00+01:00",
-"artist": "Wallners",
-"title": "Movie Stars"
 }
 ]
 }
