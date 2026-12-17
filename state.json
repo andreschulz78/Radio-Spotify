@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T13:41:57.294406+01:00",
+"updated": "2026-12-17T15:14:11.437975+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T13:41:57.294406+01:00",
+"synced": "2026-12-17T15:14:11.437975+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,72 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 83
+"2026-12-17": 87
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApBzKznCiFloSwPZRDYyydOkjxWrqe",
+"snapshot": "AAApCMNUiScLqN5tHY6S7/nlb3XZKKnf",
 "playlist": [
+[
+"2026-12-17T15:07|The Charlatans|Oh Vanity",
+"spotify:track:07f12f0JUjAuxukHTCWV7p"
+],
+[
+"2026-12-17T14:59|Elvis Costello|Welcome To The Working Week",
+"spotify:track:39rkLB2TEENIvhwAlRC5ae"
+],
+[
+"2026-12-17T14:53|Alli Neumann|Vom anderen Stern",
+"spotify:track:3UGJn5ow0N4ilWF2Rj9hbS"
+],
+[
+"2026-12-17T14:50|J.Bernardt|Love Is On My Mind",
+"spotify:track:4LuP3veDBkqnyLQvgDQpJb"
+],
+[
+"2026-12-17T14:45|Hot Chip|Random Violence (Radio Edit)",
+"spotify:track:0T3vTM8KUAwGMukdAhNVj2"
+],
+[
+"2026-12-17T14:41|Bob Marley|Small Axe",
+"spotify:track:1WdjhpptMbaldV9A18LGz7"
+],
+[
+"2026-12-17T14:38|JJerome87|Brush Me Like A Horse",
+"spotify:track:1Qx7aZ34LHzx9Dl8IEqm6J"
+],
+[
+"2026-12-17T14:24|Florence + The Machine|Buckle",
+"spotify:track:2Ea5Qh9ijEt8og1ZNBgqhR"
+],
+[
+"2026-12-17T14:18|Ex:Re|Radio Station",
+"spotify:track:2ixKxWKW6ejtIVr5gm00K7"
+],
+[
+"2026-12-17T14:15|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"spotify:track:7KdcqWI6cLahL9BZW2OQvV"
+],
+[
+"2026-12-17T14:05|Harry Styles|Aperture",
+"spotify:track:45Z3m6yazmAi4jZuW0tzW0"
+],
+[
+"2026-12-17T13:56|Overmono feat. Ruthven|Gem Lingo (ovr now)",
+"spotify:track:6dSqM0tWJPlchpmGrEwC1c"
+],
+[
+"2026-12-17T13:49|Mumford & Sons|I Will Wait",
+"spotify:track:4kbYevkszYmMhoQcwnR7cZ"
+],
+[
+"2026-12-17T13:46|Mike D|I Don't Care",
+"spotify:track:6ZnBdUwirE7UhqMlAlV35G"
+],
+[
+"2026-12-17T13:44|Tank And The Bangas|Ain’t That Deep",
+"spotify:track:0PokJfPldX6FgGR7covt03"
+],
 [
 "2026-12-17T13:35|Agnes Obel|Laymelli (Edit)",
 "spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
@@ -3933,6 +3993,114 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T15:07|The Charlatans|Oh Vanity",
+"t": "2026-12-17T15:07:00+01:00",
+"artist": "The Charlatans",
+"title": "Oh Vanity"
+},
+{
+"id": "2026-12-17T14:59|Elvis Costello|Welcome To The Working Week",
+"t": "2026-12-17T14:59:00+01:00",
+"artist": "Elvis Costello",
+"title": "Welcome To The Working Week"
+},
+{
+"id": "2026-12-17T14:53|Alli Neumann|Vom anderen Stern",
+"t": "2026-12-17T14:53:00+01:00",
+"artist": "Alli Neumann",
+"title": "Vom anderen Stern"
+},
+{
+"id": "2026-12-17T14:50|J.Bernardt|Love Is On My Mind",
+"t": "2026-12-17T14:50:00+01:00",
+"artist": "J.Bernardt",
+"title": "Love Is On My Mind"
+},
+{
+"id": "2026-12-17T14:45|Hot Chip|Random Violence (Radio Edit)",
+"t": "2026-12-17T14:45:00+01:00",
+"artist": "Hot Chip",
+"title": "Random Violence (Radio Edit)"
+},
+{
+"id": "2026-12-17T14:41|Bob Marley|Small Axe",
+"t": "2026-12-17T14:41:00+01:00",
+"artist": "Bob Marley",
+"title": "Small Axe"
+},
+{
+"id": "2026-12-17T14:38|JJerome87|Brush Me Like A Horse",
+"t": "2026-12-17T14:38:00+01:00",
+"artist": "JJerome87",
+"title": "Brush Me Like A Horse"
+},
+{
+"id": "2026-12-17T14:35|Jimi Tenor|Ready To Take Off!",
+"t": "2026-12-17T14:35:00+01:00",
+"artist": "Jimi Tenor",
+"title": "Ready To Take Off!"
+},
+{
+"id": "2026-12-17T14:29|!!! (Chk Chk Chk)|AM/FM",
+"t": "2026-12-17T14:29:00+01:00",
+"artist": "!!! (Chk Chk Chk)",
+"title": "AM/FM"
+},
+{
+"id": "2026-12-17T14:24|Florence + The Machine|Buckle",
+"t": "2026-12-17T14:24:00+01:00",
+"artist": "Florence + The Machine",
+"title": "Buckle"
+},
+{
+"id": "2026-12-17T14:18|Ex:Re|Radio Station",
+"t": "2026-12-17T14:18:00+01:00",
+"artist": "Ex:Re",
+"title": "Radio Station"
+},
+{
+"id": "2026-12-17T14:15|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"t": "2026-12-17T14:15:00+01:00",
+"artist": "INNENRÄUME",
+"title": "Zwischen den Spuren (Radio Edit)"
+},
+{
+"id": "2026-12-17T14:05|Harry Styles|Aperture",
+"t": "2026-12-17T14:05:00+01:00",
+"artist": "Harry Styles",
+"title": "Aperture"
+},
+{
+"id": "2026-12-17T13:56|Overmono feat. Ruthven|Gem Lingo (ovr now)",
+"t": "2026-12-17T13:56:00+01:00",
+"artist": "Overmono feat. Ruthven",
+"title": "Gem Lingo (ovr now)"
+},
+{
+"id": "2026-12-17T13:49|Mumford & Sons|I Will Wait",
+"t": "2026-12-17T13:49:00+01:00",
+"artist": "Mumford & Sons",
+"title": "I Will Wait"
+},
+{
+"id": "2026-12-17T13:46|Mike D|I Don't Care",
+"t": "2026-12-17T13:46:00+01:00",
+"artist": "Mike D",
+"title": "I Don't Care"
+},
+{
+"id": "2026-12-17T13:44|Tank And The Bangas|Ain’t That Deep",
+"t": "2026-12-17T13:44:00+01:00",
+"artist": "Tank And The Bangas",
+"title": "Ain’t That Deep"
+},
+{
+"id": "2026-12-17T13:39|Weezer|Say It Ain't So",
+"t": "2026-12-17T13:39:00+01:00",
+"artist": "Weezer",
+"title": "Say It Ain't So"
+},
 {
 "id": "2026-12-17T13:35|Agnes Obel|Laymelli (Edit)",
 "t": "2026-12-17T13:35:00+01:00",
@@ -9278,114 +9446,6 @@
 "t": "2026-12-10T15:17:00+01:00",
 "artist": "Widowspeak",
 "title": "Soft Cover (Edit)"
-},
-{
-"id": "2026-12-10T15:09|Dream Boat|Real!",
-"t": "2026-12-10T15:09:00+01:00",
-"artist": "Dream Boat",
-"title": "Real!"
-},
-{
-"id": "2026-12-10T14:57|Mumford & Sons|Little Lion Man",
-"t": "2026-12-10T14:57:00+01:00",
-"artist": "Mumford & Sons",
-"title": "Little Lion Man"
-},
-{
-"id": "2026-12-10T14:51|Flamin' Groovies|Shake Some Action",
-"t": "2026-12-10T14:51:00+01:00",
-"artist": "Flamin' Groovies",
-"title": "Shake Some Action"
-},
-{
-"id": "2026-12-10T14:48|Maximo Park|Apply Some Pressure",
-"t": "2026-12-10T14:48:00+01:00",
-"artist": "Maximo Park",
-"title": "Apply Some Pressure"
-},
-{
-"id": "2026-12-10T14:45|Mike D|I Don't Care",
-"t": "2026-12-10T14:45:00+01:00",
-"artist": "Mike D",
-"title": "I Don't Care"
-},
-{
-"id": "2026-12-10T14:40|King Princess|Helpless",
-"t": "2026-12-10T14:40:00+01:00",
-"artist": "King Princess",
-"title": "Helpless"
-},
-{
-"id": "2026-12-10T14:36|Charlotte Gainsbourg|Anna",
-"t": "2026-12-10T14:36:00+01:00",
-"artist": "Charlotte Gainsbourg",
-"title": "Anna"
-},
-{
-"id": "2026-12-10T14:32|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-12-10T14:32:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
-},
-{
-"id": "2026-12-10T14:30|Vør|Honey",
-"t": "2026-12-10T14:30:00+01:00",
-"artist": "Vør",
-"title": "Honey"
-},
-{
-"id": "2026-12-10T14:26|Hot Chip feat. Beth Ditto|Me In Your Head (Radio Edit)",
-"t": "2026-12-10T14:26:00+01:00",
-"artist": "Hot Chip feat. Beth Ditto",
-"title": "Me In Your Head (Radio Edit)"
-},
-{
-"id": "2026-12-10T14:22|The Rakes|All Too Human",
-"t": "2026-12-10T14:22:00+01:00",
-"artist": "The Rakes",
-"title": "All Too Human"
-},
-{
-"id": "2026-12-10T14:18|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"t": "2026-12-10T14:18:00+01:00",
-"artist": "Ane Brun feat. Röyksopp",
-"title": "Eat The Fruit (Radio Edit)"
-},
-{
-"id": "2026-12-10T14:09|Fastball|The Way",
-"t": "2026-12-10T14:09:00+01:00",
-"artist": "Fastball",
-"title": "The Way"
-},
-{
-"id": "2026-12-10T14:05|Westside Cowboy|Kick Stones (The Boys)",
-"t": "2026-12-10T14:05:00+01:00",
-"artist": "Westside Cowboy",
-"title": "Kick Stones (The Boys)"
-},
-{
-"id": "2026-12-10T13:57|Mother Soki|Thicken",
-"t": "2026-12-10T13:57:00+01:00",
-"artist": "Mother Soki",
-"title": "Thicken"
-},
-{
-"id": "2026-12-10T13:53|Adele|Water Under The Bridge",
-"t": "2026-12-10T13:53:00+01:00",
-"artist": "Adele",
-"title": "Water Under The Bridge"
-},
-{
-"id": "2026-12-10T13:48|Apparat|Little Feet (Radio Edit)",
-"t": "2026-12-10T13:48:00+01:00",
-"artist": "Apparat",
-"title": "Little Feet (Radio Edit)"
-},
-{
-"id": "2026-12-10T13:44|A$AP Rocky|Punk Rocky",
-"t": "2026-12-10T13:44:00+01:00",
-"artist": "A$AP Rocky",
-"title": "Punk Rocky"
 }
 ]
 }
