@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T06:04:17.366734+01:00",
+"updated": "2026-12-17T06:16:17.367059+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T06:00:17.366631+01:00",
+"synced": "2026-12-17T06:16:17.367059+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 5
+"2026-12-17": 8
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo380wfVGlE1YHGfObAAW2Y0X9hqLv",
+"snapshot": "AAAo4SDWKK8ehkjmMo6TOcIL7QbjcKXI",
 "playlist": [
+[
+"2026-12-17T06:07|Poliça|Carlines",
+"spotify:track:3yuU8d8ckQ1SeLNSynIurJ"
+],
+[
+"2026-12-17T05:57|Basement Jaxx|Just 1 Kiss",
+"spotify:track:0TOrK1IFmjgyLMXNHjFkyg"
+],
 [
 "2026-12-17T05:52|Marmaduke Duke|Kid Gloves",
 "spotify:track:3ulVDX61VKj4N6RyZv9J6b"
@@ -3608,10 +3616,6 @@
 "spotify:track:3ymgEgZ5a2AeB1tmFzyo36"
 ],
 [
-"2026-12-10T06:16|Junius Meyvant|Color Decay",
-"spotify:track:2oIuM5U2R1XjZ3FBcoWQP7"
-],
-[
 "2026-12-10T06:11|Ibibio Sound Machine|Love",
 "spotify:track:0JGa4KrhqriWUuPcni3I8D"
 ],
@@ -3669,6 +3673,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T06:07|Poliça|Carlines",
+"t": "2026-12-17T06:07:00+01:00",
+"artist": "Poliça",
+"title": "Carlines"
+},
 {
 "id": "2026-12-17T05:57|Basement Jaxx|Just 1 Kiss",
 "t": "2026-12-17T05:57:00+01:00",
@@ -9140,18 +9150,6 @@
 "t": "2026-12-10T06:23:00+01:00",
 "artist": "The Bots",
 "title": "Scatter Brains (Edit)"
-},
-{
-"id": "2026-12-10T06:16|Junius Meyvant|Color Decay",
-"t": "2026-12-10T06:16:00+01:00",
-"artist": "Junius Meyvant",
-"title": "Color Decay"
-},
-{
-"id": "2026-12-10T06:11|Ibibio Sound Machine|Love",
-"t": "2026-12-10T06:11:00+01:00",
-"artist": "Ibibio Sound Machine",
-"title": "Love"
 }
 ]
 }
