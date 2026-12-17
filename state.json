@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T10:17:57.288074+01:00",
+"updated": "2026-12-17T10:29:57.288469+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T10:13:57.287968+01:00",
+"synced": "2026-12-17T10:29:57.288469+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 41
+"2026-12-17": 43
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo8DentrsnFKE8etxlgRb+cy6Bv0Zw",
+"snapshot": "AAAo8eJe4lmd1GgZ/2c3xwhRt5J3z7h3",
 "playlist": [
+[
+"2026-12-17T10:20|Fugees|Ready Or Not",
+"spotify:track:3vZO25GdYuqFrR1kzZADnp"
+],
+[
+"2026-12-17T10:09|The Kills|DNA",
+"spotify:track:74YtxILHNTvhlnsnCi7ED7"
+],
 [
 "2026-12-17T10:06|Keshavara|Oracular",
 "spotify:track:41sGSIiPi1QAYaL6nUWSDg"
@@ -3793,6 +3801,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T10:20|Fugees|Ready Or Not",
+"t": "2026-12-17T10:20:00+01:00",
+"artist": "Fugees",
+"title": "Ready Or Not"
+},
 {
 "id": "2026-12-17T10:09|The Kills|DNA",
 "t": "2026-12-17T10:09:00+01:00",
@@ -9252,24 +9266,6 @@
 "t": "2026-12-10T10:30:00+01:00",
 "artist": "Sofie Royer",
 "title": "Cowboy Mouth"
-},
-{
-"id": "2026-12-10T10:25|Mando Diao|God Knows",
-"t": "2026-12-10T10:25:00+01:00",
-"artist": "Mando Diao",
-"title": "God Knows"
-},
-{
-"id": "2026-12-10T10:22|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
-"t": "2026-12-10T10:22:00+01:00",
-"artist": "INNENRÄUME",
-"title": "Zwischen den Spuren (Radio Edit)"
-},
-{
-"id": "2026-12-10T10:19|The Preatures|Is This How You Feel",
-"t": "2026-12-10T10:19:00+01:00",
-"artist": "The Preatures",
-"title": "Is This How You Feel"
 }
 ]
 }
