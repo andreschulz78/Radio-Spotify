@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T08:17:57.284532+01:00",
+"updated": "2026-12-17T08:29:57.284861+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T08:05:57.284176+01:00",
+"synced": "2026-12-17T08:21:57.284634+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 22
+"2026-12-17": 24
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo59oVPSkxC99kicNicGKborELfuxS",
+"snapshot": "AAAo6E37yTDDFd/gPE3MFIFZMzxgOyEn",
 "playlist": [
+[
+"2026-12-17T08:14|Bonobo|Shokoufeh",
+"spotify:track:5cZ6iDczIvnNezs5sqdgU8"
+],
+[
+"2026-12-17T08:07|Feist|My Moon My Man",
+"spotify:track:4fQVQKIiidREPI0MhFEuDn"
+],
 [
 "2026-12-17T07:56|Tyler Ballgame|For The First Time, Again",
 "spotify:track:3U6hRsB4wRDjsg2pEsJWhA"
@@ -3729,6 +3737,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T08:18|The B-52's|Love Shack",
+"t": "2026-12-17T08:18:00+01:00",
+"artist": "The B-52's",
+"title": "Love Shack"
+},
+{
+"id": "2026-12-17T08:14|Bonobo|Shokoufeh",
+"t": "2026-12-17T08:14:00+01:00",
+"artist": "Bonobo",
+"title": "Shokoufeh"
+},
 {
 "id": "2026-12-17T08:07|Feist|My Moon My Man",
 "t": "2026-12-17T08:07:00+01:00",
@@ -9200,18 +9220,6 @@
 "t": "2026-12-10T08:34:00+01:00",
 "artist": "Lyon Hansen",
 "title": "Monkey"
-},
-{
-"id": "2026-12-10T08:25|Hannah Jadagu|Curse",
-"t": "2026-12-10T08:25:00+01:00",
-"artist": "Hannah Jadagu",
-"title": "Curse"
-},
-{
-"id": "2026-12-10T08:18|Joachim Witt|Goldener Reiter",
-"t": "2026-12-10T08:18:00+01:00",
-"artist": "Joachim Witt",
-"title": "Goldener Reiter"
 }
 ]
 }
