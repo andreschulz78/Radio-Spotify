@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T18:50:11.444902+01:00",
+"updated": "2026-12-17T19:02:11.445213+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T18:42:11.444709+01:00",
+"synced": "2026-12-17T18:58:11.445088+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 131
+"2026-12-17": 133
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApI753wYqX3shczK+Yyyt/sRRNZltn",
+"snapshot": "AAApJOtoQAB3Rdk8ubTTuIPBuEQI1B1A",
 "playlist": [
+[
+"2026-12-17T18:49|Moloko|Fun For Me",
+"spotify:track:74aFlTpIBueTnqBMUwvwbE"
+],
+[
+"2026-12-17T18:45|Aloe Blacc|Loving You Is Killing Me",
+"spotify:track:3tABqHXkffgFHQxXk60uf2"
+],
 [
 "2026-12-17T18:36|Kronstad 23|Høytrykk",
 "spotify:track:6B44D99N2FplJvlfUBIdzV"
@@ -4105,6 +4113,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T18:49|Moloko|Fun For Me",
+"t": "2026-12-17T18:49:00+01:00",
+"artist": "Moloko",
+"title": "Fun For Me"
+},
 {
 "id": "2026-12-17T18:45|Aloe Blacc|Loving You Is Killing Me",
 "t": "2026-12-17T18:45:00+01:00",
@@ -9546,12 +9560,6 @@
 "t": "2026-12-10T19:06:00+01:00",
 "artist": "Lola Young",
 "title": "Not Like That Anymore"
-},
-{
-"id": "2026-12-10T18:56|Beirut|The Tern",
-"t": "2026-12-10T18:56:00+01:00",
-"artist": "Beirut",
-"title": "The Tern"
 }
 ]
 }
