@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T05:16:17.365321+01:00",
+"updated": "2026-12-17T05:28:17.365661+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T05:12:17.365212+01:00",
+"synced": "2026-12-17T05:28:17.365661+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -12,12 +12,20 @@
 "2026-12-13": 63,
 "2026-12-14": 147,
 "2026-12-15": 147,
-"2026-12-16": 111
+"2026-12-16": 115
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo3EyXvZCrrTjr76J116QHD8auOcxf",
+"snapshot": "AAAo3XOxPHK9M4jGtcFOlM4neaahmI9T",
 "playlist": [
+[
+"2026-12-17T05:14|Absolute Beginner|Hammerhart",
+"spotify:track:0LxKGciKtDGXZ7B7t6NqWZ"
+],
+[
+"2026-12-17T05:08|Donkey Kid|Goldmine",
+"spotify:track:69FHTmDAbvdCOlRqV49R3L"
+],
 [
 "2026-12-17T05:03|Marlon Magnee|People Are Afraid",
 "spotify:track:4ARZSaY13oxocIbvHBKoLi"
@@ -3632,6 +3640,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T05:19|Richard de Bordeaux & Daniel Beretta|La drogue",
+"t": "2026-12-17T05:19:00+01:00",
+"artist": "Richard de Bordeaux & Daniel Beretta",
+"title": "La drogue"
+},
+{
+"id": "2026-12-17T05:14|Absolute Beginner|Hammerhart",
+"t": "2026-12-17T05:14:00+01:00",
+"artist": "Absolute Beginner",
+"title": "Hammerhart"
+},
 {
 "id": "2026-12-17T05:08|Donkey Kid|Goldmine",
 "t": "2026-12-17T05:08:00+01:00",
@@ -9097,18 +9117,6 @@
 "t": "2026-12-10T05:31:00+01:00",
 "artist": "Pamela.",
 "title": "Better than Before"
-},
-{
-"id": "2026-12-10T05:26|Patrice|Music",
-"t": "2026-12-10T05:26:00+01:00",
-"artist": "Patrice",
-"title": "Music"
-},
-{
-"id": "2026-12-10T05:23|Jorja Smith|High",
-"t": "2026-12-10T05:23:00+01:00",
-"artist": "Jorja Smith",
-"title": "High"
 }
 ]
 }
