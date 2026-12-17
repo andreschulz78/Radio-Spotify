@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T09:05:57.285893+01:00",
+"updated": "2026-12-17T09:17:57.286340+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T08:53:57.285540+01:00",
+"synced": "2026-12-17T09:09:57.286130+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 29
+"2026-12-17": 31
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo6kWa7QcuJxk/UQ7yAICrzjIML2oJ",
+"snapshot": "AAAo6/aJqNR/gTTD8hvWMDAVhyuHRBE1",
 "playlist": [
+[
+"2026-12-17T08:56|Santigold|L.E.S. Artistes",
+"spotify:track:1SvIUtl5QuOTJhKNVikt6m"
+],
+[
+"2026-12-17T08:51|Edwyn Collins|A Girl Like You",
+"spotify:track:0MteK167vtyb6hoJNC3Uz3"
+],
 [
 "2026-12-17T08:46|Bob Dylan|Must Be Santa",
 "spotify:track:26H5lCAcFqSSZHGi5iFm71"
@@ -3753,6 +3761,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T09:06|Smidley feat. Lucy Dacus|Capstone",
+"t": "2026-12-17T09:06:00+01:00",
+"artist": "Smidley feat. Lucy Dacus",
+"title": "Capstone"
+},
 {
 "id": "2026-12-17T08:56|Santigold|L.E.S. Artistes",
 "t": "2026-12-17T08:56:00+01:00",
@@ -9224,18 +9238,6 @@
 "t": "2026-12-10T09:24:00+01:00",
 "artist": "Bombay Bicycle Club",
 "title": "Always Like This"
-},
-{
-"id": "2026-12-10T09:17|The Prodigy|Firestarter",
-"t": "2026-12-10T09:17:00+01:00",
-"artist": "The Prodigy",
-"title": "Firestarter"
-},
-{
-"id": "2026-12-10T09:12|Benjamin Clementine|In Fact You Know You Gotto Go",
-"t": "2026-12-10T09:12:00+01:00",
-"artist": "Benjamin Clementine",
-"title": "In Fact You Know You Gotto Go"
 }
 ]
 }
