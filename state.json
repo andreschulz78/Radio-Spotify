@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T11:29:57.290232+01:00",
+"updated": "2026-12-17T11:41:57.290688+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T11:17:57.289903+01:00",
+"synced": "2026-12-17T11:33:57.290343+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 57
+"2026-12-17": 59
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo+p9f4AQH+IyX9tJaPKEmQWnX2rko",
+"snapshot": "AAAo+/MGhWcF9BabCx0r2OMyQsEx0xNd",
 "playlist": [
+[
+"2026-12-17T11:23|Siouxsie and The Banshees|Hong Kong Garden",
+"spotify:track:5bxBosfOC3upyOK9tjxZ35"
+],
+[
+"2026-12-17T11:19|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"spotify:track:18PftHVAUSO5vTwdeRa7Lv"
+],
 [
 "2026-12-17T11:10|Tash Sultana|Jungle (Edit)",
 "spotify:track:1KTObLMW9mwk2iPjP3daHb"
@@ -3825,6 +3833,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T11:34|Getdown Services|I Cant Die Like That",
+"t": "2026-12-17T11:34:00+01:00",
+"artist": "Getdown Services",
+"title": "I Cant Die Like That"
+},
+{
+"id": "2026-12-17T11:31|SOFY|50/50",
+"t": "2026-12-17T11:31:00+01:00",
+"artist": "SOFY",
+"title": "50/50"
+},
+{
+"id": "2026-12-17T11:26|Fionn Regan|Your love is Like Wine (Solstice Mix)",
+"t": "2026-12-17T11:26:00+01:00",
+"artist": "Fionn Regan",
+"title": "Your love is Like Wine (Solstice Mix)"
+},
+{
+"id": "2026-12-17T11:23|Siouxsie and The Banshees|Hong Kong Garden",
+"t": "2026-12-17T11:23:00+01:00",
+"artist": "Siouxsie and The Banshees",
+"title": "Hong Kong Garden"
+},
 {
 "id": "2026-12-17T11:19|Natalie Bergmann|White Oak (Kosta G. Remix)",
 "t": "2026-12-17T11:19:00+01:00",
@@ -9272,18 +9304,6 @@
 "t": "2026-12-10T11:43:00+01:00",
 "artist": "JGrrey feat. Bel Cobain",
 "title": "Take My Hand"
-},
-{
-"id": "2026-12-10T11:35|Interpol|Iron City",
-"t": "2026-12-10T11:35:00+01:00",
-"artist": "Interpol",
-"title": "Iron City"
-},
-{
-"id": "2026-12-10T11:32|Au Revoir Simone|Shadows",
-"t": "2026-12-10T11:32:00+01:00",
-"artist": "Au Revoir Simone",
-"title": "Shadows"
 }
 ]
 }
