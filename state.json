@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T10:41:57.288794+01:00",
+"updated": "2026-12-17T10:53:57.289195+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T10:29:57.288469+01:00",
+"synced": "2026-12-17T10:45:57.288955+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 46
+"2026-12-17": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo8eJe4lmd1GgZ/2c3xwhRt5J3z7h3",
+"snapshot": "AAAo86TnNemS178s3X2zqqGgt0gQfOpL",
 "playlist": [
+[
+"2026-12-17T10:32|MorMor feat. Celeste|Like Heaven",
+"spotify:track:5pZGuhprytXKB7QRMul3jq"
+],
+[
+"2026-12-17T10:27|Wanda|Ciao Baby",
+"spotify:track:5L4wkEs9zcqdbTr08e50nz"
+],
+[
+"2026-12-17T10:23|Kevin Morby|PBJ (Edit)",
+"spotify:track:5rjtzSA5VBWg7zmuOGg5Dz"
+],
 [
 "2026-12-17T10:20|Fugees|Ready Or Not",
 "spotify:track:3vZO25GdYuqFrR1kzZADnp"
@@ -3592,10 +3604,6 @@
 "spotify:track:6oFNBxTVpYNpNCRehH05Ly"
 ],
 [
-"2026-12-10T10:45|Marika Hackman|Slime",
-"spotify:track:7H0own3zoXUsLiSd91pUNy"
-],
-[
 "2026-12-10T10:34|Friedberg|Goodwife",
 "spotify:track:1H89j9NLse1E0Kmjb3tzW6"
 ],
@@ -3801,6 +3809,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T10:49|Little Dragon|Slugs Of Love (Radio Edit)",
+"t": "2026-12-17T10:49:00+01:00",
+"artist": "Little Dragon",
+"title": "Slugs Of Love (Radio Edit)"
+},
 {
 "id": "2026-12-17T10:36|Oasis|Merry Xmas Everybody",
 "t": "2026-12-17T10:36:00+01:00",
@@ -9266,18 +9280,6 @@
 "t": "2026-12-10T10:56:00+01:00",
 "artist": "Phillip Boa And The Voodooclub",
 "title": "Standing Blinded On The Rooftops"
-},
-{
-"id": "2026-12-10T10:49|Madonna|Danceteria",
-"t": "2026-12-10T10:49:00+01:00",
-"artist": "Madonna",
-"title": "Danceteria"
-},
-{
-"id": "2026-12-10T10:45|Marika Hackman|Slime",
-"t": "2026-12-10T10:45:00+01:00",
-"artist": "Marika Hackman",
-"title": "Slime"
 }
 ]
 }
