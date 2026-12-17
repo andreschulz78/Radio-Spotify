@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T11:41:57.290688+01:00",
+"updated": "2026-12-17T11:53:57.291060+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T11:33:57.290343+01:00",
+"synced": "2026-12-17T11:49:57.290923+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,28 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 59
+"2026-12-17": 63
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo+/MGhWcF9BabCx0r2OMyQsEx0xNd",
+"snapshot": "AAAo/InCM9Z/+IflAzQstVa4yY2gMgPl",
 "playlist": [
+[
+"2026-12-17T11:39|Die Höchste Eisenbahn feat. Judith Holofernes|Vergangenheit",
+"spotify:track:0l2VxuE9VO8oaPg9UkVRYj"
+],
+[
+"2026-12-17T11:34|Getdown Services|I Cant Die Like That",
+"spotify:track:1sz8JVpCkXEHr9QtK8Xlvw"
+],
+[
+"2026-12-17T11:31|SOFY|50/50",
+"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
+],
+[
+"2026-12-17T11:26|Fionn Regan|Your love is Like Wine (Solstice Mix)",
+"spotify:track:5R3ReFp3QKhrEqA6q3vQ1E"
+],
 [
 "2026-12-17T11:23|Siouxsie and The Banshees|Hong Kong Garden",
 "spotify:track:5bxBosfOC3upyOK9tjxZ35"
@@ -3833,6 +3849,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T11:43|R.E.M.|Imitation Of Life",
+"t": "2026-12-17T11:43:00+01:00",
+"artist": "R.E.M.",
+"title": "Imitation Of Life"
+},
+{
+"id": "2026-12-17T11:39|Die Höchste Eisenbahn feat. Judith Holofernes|Vergangenheit",
+"t": "2026-12-17T11:39:00+01:00",
+"artist": "Die Höchste Eisenbahn feat. Judith Holofernes",
+"title": "Vergangenheit"
+},
 {
 "id": "2026-12-17T11:34|Getdown Services|I Cant Die Like That",
 "t": "2026-12-17T11:34:00+01:00",
@@ -9280,30 +9308,6 @@
 "t": "2026-12-10T11:57:00+01:00",
 "artist": "John Butler Trio",
 "title": "Just Call"
-},
-{
-"id": "2026-12-10T11:53|The Trashmen|Surfin' Bird",
-"t": "2026-12-10T11:53:00+01:00",
-"artist": "The Trashmen",
-"title": "Surfin' Bird"
-},
-{
-"id": "2026-12-10T11:50|Donna Blue|Solitaire",
-"t": "2026-12-10T11:50:00+01:00",
-"artist": "Donna Blue",
-"title": "Solitaire"
-},
-{
-"id": "2026-12-10T11:46|Ebow feat. FAYIM|Club 1990",
-"t": "2026-12-10T11:46:00+01:00",
-"artist": "Ebow feat. FAYIM",
-"title": "Club 1990"
-},
-{
-"id": "2026-12-10T11:43|JGrrey feat. Bel Cobain|Take My Hand",
-"t": "2026-12-10T11:43:00+01:00",
-"artist": "JGrrey feat. Bel Cobain",
-"title": "Take My Hand"
 }
 ]
 }
