@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T20:26:11.447788+01:00",
+"updated": "2026-12-17T20:38:11.448216+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T20:02:11.447027+01:00",
+"synced": "2026-12-17T20:30:11.447946+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 142
+"2026-12-17": 145
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApKDt0kSNUxN8vjK1V3+lr0x1xy52z",
+"snapshot": "AAApKSaczJD8sxJU9uA+M5XNVOddaC+w",
 "playlist": [
+[
+"2026-12-17T20:27|Skunk Anansie|Hedonism",
+"spotify:track:0KPWi8mDRagwxnwaA0di8a"
+],
+[
+"2026-12-17T20:24|Nina Simone|Feeling good",
+"spotify:track:6Rqn2GFlmvmV4w9Ala0I1e"
+],
 [
 "2026-12-17T19:57|Joe Jackson|Geraldine And John",
 "spotify:track:5gavh436Ea8U0c60U8kdvU"
@@ -4129,6 +4137,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T20:27|Skunk Anansie|Hedonism",
+"t": "2026-12-17T20:27:00+01:00",
+"artist": "Skunk Anansie",
+"title": "Hedonism"
+},
+{
+"id": "2026-12-17T20:24|Nina Simone|Feeling good",
+"t": "2026-12-17T20:24:00+01:00",
+"artist": "Nina Simone",
+"title": "Feeling good"
+},
 {
 "id": "2026-12-17T19:57|Joe Jackson|Geraldine And John",
 "t": "2026-12-17T19:57:00+01:00",
@@ -9546,18 +9566,6 @@
 "t": "2026-12-10T20:43:00+01:00",
 "artist": "Banderas",
 "title": "This Is Your Life"
-},
-{
-"id": "2026-12-10T20:32|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
-"t": "2026-12-10T20:32:00+01:00",
-"artist": "Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson",
-"title": "Rush"
-},
-{
-"id": "2026-12-10T20:28|Jim James|Come Again",
-"t": "2026-12-10T20:28:00+01:00",
-"artist": "Jim James",
-"title": "Come Again"
 }
 ]
 }
