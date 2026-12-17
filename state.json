@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T18:26:11.444190+01:00",
+"updated": "2026-12-17T18:38:11.444585+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 124
+"2026-12-17": 125
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -4097,6 +4097,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T18:25|Oehl feat. Tristan Brusch|Bad Cannstatt",
+"t": "2026-12-17T18:25:00+01:00",
+"artist": "Oehl feat. Tristan Brusch",
+"title": "Bad Cannstatt"
+},
 {
 "id": "2026-12-17T18:17|The Drums feat. Mareux|It Didn't Matter",
 "t": "2026-12-17T18:17:00+01:00",
@@ -9538,12 +9544,6 @@
 "t": "2026-12-10T18:42:00+01:00",
 "artist": "Dekker",
 "title": "Pick It Up, Put It Back"
-},
-{
-"id": "2026-12-10T18:35|Astrud Gilberto|Fly me to the moon",
-"t": "2026-12-10T18:35:00+01:00",
-"artist": "Astrud Gilberto",
-"title": "Fly me to the moon"
 }
 ]
 }
