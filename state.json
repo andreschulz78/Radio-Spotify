@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T07:28:17.368986+01:00",
+"updated": "2026-12-17T08:05:57.284176+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T07:20:17.368805+01:00",
+"synced": "2026-12-17T08:05:57.284176+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,36 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 17
+"2026-12-17": 22
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo5YpAEnvzEyAZbItpVf2bRxrAGN1o",
+"snapshot": "AAAo59oVPSkxC99kicNicGKborELfuxS",
 "playlist": [
+[
+"2026-12-17T07:56|Tyler Ballgame|For The First Time, Again",
+"spotify:track:3U6hRsB4wRDjsg2pEsJWhA"
+],
+[
+"2026-12-17T07:50|Charlotte Gainsbourg|The Songs That We Sing",
+"spotify:track:2Y4Wq7jGZXNblLdM1StZsd"
+],
+[
+"2026-12-17T07:44|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
+],
+[
+"2026-12-17T07:35|Kings Of Leon|The Bandit",
+"spotify:track:55meRTYBw8S5q7KF3DkjL7"
+],
+[
+"2026-12-17T07:27|Pip Millett|Tomorrow Will Come",
+"spotify:track:02KMMixYbU0GrNxlqzZibF"
+],
+[
+"2026-12-17T07:17|The Roots feat. Joanna Newsom|Right On",
+"spotify:track:0QZkqy0yPdZ4KR8mroQ8CN"
+],
 [
 "2026-12-17T07:14|The Avalanches feat. Karen O|Blue Shadows",
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
@@ -3596,10 +3620,6 @@
 "spotify:track:0bbPqdrMN94XmIlBQS21B3"
 ],
 [
-"2026-12-10T08:05|The B-52's|Funplex",
-"spotify:track:4d5t411xcyGeDqVYzdkQH9"
-],
-[
 "2026-12-10T07:56|Nada Surf|Cold To See Clear",
 "spotify:track:7y0yAHKF2NqVNOghLbWPVS"
 ],
@@ -3709,6 +3729,36 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T07:56|Tyler Ballgame|For The First Time, Again",
+"t": "2026-12-17T07:56:00+01:00",
+"artist": "Tyler Ballgame",
+"title": "For The First Time, Again"
+},
+{
+"id": "2026-12-17T07:50|Charlotte Gainsbourg|The Songs That We Sing",
+"t": "2026-12-17T07:50:00+01:00",
+"artist": "Charlotte Gainsbourg",
+"title": "The Songs That We Sing"
+},
+{
+"id": "2026-12-17T07:44|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"t": "2026-12-17T07:44:00+01:00",
+"artist": "Sassy 009 feat. Blood Orange",
+"title": "Tell Me (Jam City Remix) (Edit)"
+},
+{
+"id": "2026-12-17T07:35|Kings Of Leon|The Bandit",
+"t": "2026-12-17T07:35:00+01:00",
+"artist": "Kings Of Leon",
+"title": "The Bandit"
+},
+{
+"id": "2026-12-17T07:27|Pip Millett|Tomorrow Will Come",
+"t": "2026-12-17T07:27:00+01:00",
+"artist": "Pip Millett",
+"title": "Tomorrow Will Come"
+},
 {
 "id": "2026-12-17T07:17|The Roots feat. Joanna Newsom|Right On",
 "t": "2026-12-17T07:17:00+01:00",
@@ -9162,36 +9212,6 @@
 "t": "2026-12-10T08:13:00+01:00",
 "artist": "Kaktus Einarsson feat. John Grant",
 "title": "Follow"
-},
-{
-"id": "2026-12-10T08:05|The B-52's|Funplex",
-"t": "2026-12-10T08:05:00+01:00",
-"artist": "The B-52's",
-"title": "Funplex"
-},
-{
-"id": "2026-12-10T07:56|Nada Surf|Cold To See Clear",
-"t": "2026-12-10T07:56:00+01:00",
-"artist": "Nada Surf",
-"title": "Cold To See Clear"
-},
-{
-"id": "2026-12-10T07:48|Jamie T|Tallahassee",
-"t": "2026-12-10T07:48:00+01:00",
-"artist": "Jamie T",
-"title": "Tallahassee"
-},
-{
-"id": "2026-12-10T07:42|Boy Harsher|Tough Luck (When You Don't Call)",
-"t": "2026-12-10T07:42:00+01:00",
-"artist": "Boy Harsher",
-"title": "Tough Luck (When You Don't Call)"
-},
-{
-"id": "2026-12-10T07:33|Janelle Monáe|Turntables",
-"t": "2026-12-10T07:33:00+01:00",
-"artist": "Janelle Monáe",
-"title": "Turntables"
 }
 ]
 }
