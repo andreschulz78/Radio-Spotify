@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T18:38:11.444585+01:00",
+"updated": "2026-12-17T18:50:11.444902+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T18:26:11.444190+01:00",
+"synced": "2026-12-17T18:42:11.444709+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 125
+"2026-12-17": 131
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApHrGCaNKS2ph/ri0xjzokFGLbEOAJ",
+"snapshot": "AAApI753wYqX3shczK+Yyyt/sRRNZltn",
 "playlist": [
+[
+"2026-12-17T18:36|Kronstad 23|Høytrykk",
+"spotify:track:6B44D99N2FplJvlfUBIdzV"
+],
+[
+"2026-12-17T18:34|Lykke Li|Lucky Again",
+"spotify:track:0n63xAny4NjxRNgKnboEp8"
+],
+[
+"2026-12-17T18:25|Oehl feat. Tristan Brusch|Bad Cannstatt",
+"spotify:track:1ClAmV3XQaXdMEhU34mXry"
+],
 [
 "2026-12-17T18:17|The Drums feat. Mareux|It Didn't Matter",
 "spotify:track:10kxTiNUTo4nlEbH1EzoX1"
@@ -3580,10 +3592,6 @@
 "spotify:track:3X0Qk0NoygYUpGSLaIa8qP"
 ],
 [
-"2026-12-10T18:42|Dekker|Pick It Up, Put It Back",
-"spotify:track:0LhuToBNSlvYc4IwVJpYWH"
-],
-[
 "2026-12-10T18:35|Astrud Gilberto|Fly me to the moon",
 "spotify:track:7ilc2TB1RZXbQJyFs5qCiC"
 ],
@@ -4097,6 +4105,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T18:45|Aloe Blacc|Loving You Is Killing Me",
+"t": "2026-12-17T18:45:00+01:00",
+"artist": "Aloe Blacc",
+"title": "Loving You Is Killing Me"
+},
+{
+"id": "2026-12-17T18:36|Kronstad 23|Høytrykk",
+"t": "2026-12-17T18:36:00+01:00",
+"artist": "Kronstad 23",
+"title": "Høytrykk"
+},
+{
+"id": "2026-12-17T18:34|Lykke Li|Lucky Again",
+"t": "2026-12-17T18:34:00+01:00",
+"artist": "Lykke Li",
+"title": "Lucky Again"
+},
 {
 "id": "2026-12-17T18:25|Oehl feat. Tristan Brusch|Bad Cannstatt",
 "t": "2026-12-17T18:25:00+01:00",
@@ -9526,24 +9552,6 @@
 "t": "2026-12-10T18:56:00+01:00",
 "artist": "Beirut",
 "title": "The Tern"
-},
-{
-"id": "2026-12-10T18:50|Austra|Lose It",
-"t": "2026-12-10T18:50:00+01:00",
-"artist": "Austra",
-"title": "Lose It"
-},
-{
-"id": "2026-12-10T18:46|Oasis|Supersonic (Remastered)",
-"t": "2026-12-10T18:46:00+01:00",
-"artist": "Oasis",
-"title": "Supersonic (Remastered)"
-},
-{
-"id": "2026-12-10T18:42|Dekker|Pick It Up, Put It Back",
-"t": "2026-12-10T18:42:00+01:00",
-"artist": "Dekker",
-"title": "Pick It Up, Put It Back"
 }
 ]
 }
