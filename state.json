@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T16:14:11.440234+01:00",
+"updated": "2026-12-17T16:26:11.440609+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T16:02:11.439518+01:00",
+"synced": "2026-12-17T16:18:11.440378+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 97
+"2026-12-17": 107
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApDdbEQeLVSfjGjogKqxvLYnpEgO2q",
+"snapshot": "AAApE6vX3/nzezSwk6EsMxcaByICB24u",
 "playlist": [
+[
+"2026-12-17T16:08|1-800 Girls feat. Art School Girlfriend|sometimes",
+"spotify:track:4akb3UnPEbDpUBc8JdQ5ED"
+],
+[
+"2026-12-17T16:06|Pamela.|Better than Before",
+"spotify:track:30ewsn0jSF9Jme7Altrz9X"
+],
+[
+"2026-12-17T15:56|Sofia Kourtesis|La Perla (Edit)",
+"spotify:track:4pNlEl7y5pT9f9zFy0oxXb"
+],
 [
 "2026-12-17T15:50|Sinkane|So It Goes (Radio Edit)",
 "spotify:track:54i5LZ6OJK5Qerml1Isb6o"
@@ -3580,10 +3592,6 @@
 "spotify:track:6ognsNkoRGcvG1qD5wkzWx"
 ],
 [
-"2026-12-10T16:18|Kelela|the bridge (feat. PinkPantheress)",
-"spotify:track:4Og22Djtd18AVqNgijpLsX"
-],
-[
 "2026-12-10T16:08|Nourished by Time|When The War Is Over",
 "spotify:track:6CSpmRlGT82RrGNJotD9gJ"
 ],
@@ -4025,6 +4033,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T16:22|Anne Clark|Our Darkness",
+"t": "2026-12-17T16:22:00+01:00",
+"artist": "Anne Clark",
+"title": "Our Darkness"
+},
+{
+"id": "2026-12-17T16:19|Lizzo|Juice",
+"t": "2026-12-17T16:19:00+01:00",
+"artist": "Lizzo",
+"title": "Juice"
+},
+{
+"id": "2026-12-17T16:08|1-800 Girls feat. Art School Girlfriend|sometimes",
+"t": "2026-12-17T16:08:00+01:00",
+"artist": "1-800 Girls feat. Art School Girlfriend",
+"title": "sometimes"
+},
 {
 "id": "2026-12-17T16:06|Pamela.|Better than Before",
 "t": "2026-12-17T16:06:00+01:00",
@@ -9460,24 +9486,6 @@
 "t": "2026-12-10T16:34:00+01:00",
 "artist": "Albertine Sarges",
 "title": "Girl Missing"
-},
-{
-"id": "2026-12-10T16:25|Daft Punk|Get Lucky",
-"t": "2026-12-10T16:25:00+01:00",
-"artist": "Daft Punk",
-"title": "Get Lucky"
-},
-{
-"id": "2026-12-10T16:21|Barry Can't Swim; Erick the Architect|5432!",
-"t": "2026-12-10T16:21:00+01:00",
-"artist": "Barry Can't Swim; Erick the Architect",
-"title": "5432!"
-},
-{
-"id": "2026-12-10T16:18|Kelela|the bridge (feat. PinkPantheress)",
-"t": "2026-12-10T16:18:00+01:00",
-"artist": "Kelela",
-"title": "the bridge (feat. PinkPantheress)"
 }
 ]
 }
