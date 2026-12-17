@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T05:40:17.365938+01:00",
+"updated": "2026-12-17T05:52:17.366254+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T05:28:17.365661+01:00",
+"synced": "2026-12-17T05:44:17.366043+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 1
+"2026-12-17": 3
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo3XOxPHK9M4jGtcFOlM4neaahmI9T",
+"snapshot": "AAAo3sUFPpa2y+N7hQ2wEEIuuqE0PRyY",
 "playlist": [
+[
+"2026-12-17T05:33|Jagwar Ma|Come Save Me",
+"spotify:track:0CJ7MO7kzi0X5xO6S35mPJ"
+],
+[
+"2026-12-17T05:28|Django Django|Cameos",
+"spotify:track:6q1og9CkTnFTTYqOSN9ed3"
+],
+[
+"2026-12-17T05:24|Theophilus London feat. Ariel Pink|Revenge",
+"spotify:track:4WJgcVQ3oAtvlWuB2KgYi0"
+],
 [
 "2026-12-17T05:14|Absolute Beginner|Hammerhart",
 "spotify:track:0LxKGciKtDGXZ7B7t6NqWZ"
@@ -3641,6 +3653,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T05:46|Aaron|Blouson noir",
+"t": "2026-12-17T05:46:00+01:00",
+"artist": "Aaron",
+"title": "Blouson noir"
+},
+{
+"id": "2026-12-17T05:43|Bonaparte|KiOSKO",
+"t": "2026-12-17T05:43:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
+{
+"id": "2026-12-17T05:39|Frank Sinatra|I Got Plenty Of Nothing (I Got Plenty O' Nuttin')",
+"t": "2026-12-17T05:39:00+01:00",
+"artist": "Frank Sinatra",
+"title": "I Got Plenty Of Nothing (I Got Plenty O' Nuttin')"
+},
 {
 "id": "2026-12-17T05:33|Jagwar Ma|Come Save Me",
 "t": "2026-12-17T05:33:00+01:00",
@@ -9106,18 +9136,6 @@
 "t": "2026-12-10T05:55:00+01:00",
 "artist": "DJ Koze",
 "title": "Pick Up"
-},
-{
-"id": "2026-12-10T05:49|Johnny Guitar Watson|A Real Mother For Ya",
-"t": "2026-12-10T05:49:00+01:00",
-"artist": "Johnny Guitar Watson",
-"title": "A Real Mother For Ya"
-},
-{
-"id": "2026-12-10T05:45|Overmono feat. Ruthven|Gem Lingo (ovr now)",
-"t": "2026-12-10T05:45:00+01:00",
-"artist": "Overmono feat. Ruthven",
-"title": "Gem Lingo (ovr now)"
 }
 ]
 }
