@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T19:38:11.446340+01:00",
+"updated": "2026-12-17T19:50:11.446704+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T19:30:11.446138+01:00",
+"synced": "2026-12-17T19:46:11.446589+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,16 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 138
+"2026-12-17": 140
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApJmIngrIK1M7UboSIKVQCPXMDU50e",
+"snapshot": "AAApJ+CAEAVviKbjiRQYbl/gODs1Pdi0",
 "playlist": [
+[
+"2026-12-17T19:25|Prince|The question of u",
+"spotify:track:1HgYj7JbAdc1cO2TUbQL2s"
+],
 [
 "2026-12-17T19:08|Courtney Barnett|Wonder",
 "spotify:track:5QraYxwAgy8LloNZeIiuQ5"
@@ -4121,6 +4125,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T19:39|Dorsey Brothers Orchestra|Anything Goes by Cole Porter",
+"t": "2026-12-17T19:39:00+01:00",
+"artist": "Dorsey Brothers Orchestra",
+"title": "Anything Goes by Cole Porter"
+},
 {
 "id": "2026-12-17T19:25|Prince|The question of u",
 "t": "2026-12-17T19:25:00+01:00",
@@ -9562,12 +9572,6 @@
 "t": "2026-12-10T19:52:00+01:00",
 "artist": "BICEP feat. SOARR",
 "title": "Air (Radio Edit)"
-},
-{
-"id": "2026-12-10T19:40|Bonaparte|KiOSKO",
-"t": "2026-12-10T19:40:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
 }
 ]
 }
