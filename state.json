@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T10:53:57.289195+01:00",
+"updated": "2026-12-17T11:05:57.289589+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T10:45:57.288955+01:00",
+"synced": "2026-12-17T11:01:57.289484+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 48
+"2026-12-17": 49
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo86TnNemS178s3X2zqqGgt0gQfOpL",
+"snapshot": "AAAo9Cr4rEV37FX/L4/W8gTwjjL8iUAa",
 "playlist": [
+[
+"2026-12-17T10:57|Bilderbuch|Baby Junkie",
+"spotify:track:1bPs9oNEaAEUYfCL7tH79W"
+],
+[
+"2026-12-17T10:52|Peki Momés|Ahşap Kutu",
+"spotify:track:0ldb6REGn8guDjkpA21tJx"
+],
+[
+"2026-12-17T10:49|Little Dragon|Slugs Of Love (Radio Edit)",
+"spotify:track:29sTtddkz63yiOXb1piN2V"
+],
 [
 "2026-12-17T10:32|MorMor feat. Celeste|Like Heaven",
 "spotify:track:5pZGuhprytXKB7QRMul3jq"
@@ -3809,6 +3821,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T10:57|Bilderbuch|Baby Junkie",
+"t": "2026-12-17T10:57:00+01:00",
+"artist": "Bilderbuch",
+"title": "Baby Junkie"
+},
+{
+"id": "2026-12-17T10:52|Peki Momés|Ahşap Kutu",
+"t": "2026-12-17T10:52:00+01:00",
+"artist": "Peki Momés",
+"title": "Ahşap Kutu"
+},
 {
 "id": "2026-12-17T10:49|Little Dragon|Slugs Of Love (Radio Edit)",
 "t": "2026-12-17T10:49:00+01:00",
@@ -9268,18 +9292,6 @@
 "t": "2026-12-10T11:08:00+01:00",
 "artist": "Aldo",
 "title": "Trembling Eyelids"
-},
-{
-"id": "2026-12-10T11:05|Alexander IV feat. Cézanne|This Won't Do",
-"t": "2026-12-10T11:05:00+01:00",
-"artist": "Alexander IV feat. Cézanne",
-"title": "This Won't Do"
-},
-{
-"id": "2026-12-10T10:56|Phillip Boa And The Voodooclub|Standing Blinded On The Rooftops",
-"t": "2026-12-10T10:56:00+01:00",
-"artist": "Phillip Boa And The Voodooclub",
-"title": "Standing Blinded On The Rooftops"
 }
 ]
 }
