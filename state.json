@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T08:29:57.284861+01:00",
+"updated": "2026-12-17T08:41:57.285215+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T08:21:57.284634+01:00",
+"synced": "2026-12-17T08:37:57.285113+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 24
+"2026-12-17": 25
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAo6E37yTDDFd/gPE3MFIFZMzxgOyEn",
+"snapshot": "AAAo6aq4WO/uLQPM8lvqKDFy1MIJBKYA",
 "playlist": [
+[
+"2026-12-17T08:26|Fee Aviv|Nothing",
+"spotify:track:7dthigu5na8zo73Dynqitl"
+],
+[
+"2026-12-17T08:18|The B-52's|Love Shack",
+"spotify:track:4W4wYHtsrgDiivRASVOINL"
+],
 [
 "2026-12-17T08:14|Bonobo|Shokoufeh",
 "spotify:track:5cZ6iDczIvnNezs5sqdgU8"
@@ -3737,6 +3745,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T08:36|Chinese American Bear|Dance Dance Dance (Edit)",
+"t": "2026-12-17T08:36:00+01:00",
+"artist": "Chinese American Bear",
+"title": "Dance Dance Dance (Edit)"
+},
+{
+"id": "2026-12-17T08:26|Fee Aviv|Nothing",
+"t": "2026-12-17T08:26:00+01:00",
+"artist": "Fee Aviv",
+"title": "Nothing"
+},
 {
 "id": "2026-12-17T08:18|The B-52's|Love Shack",
 "t": "2026-12-17T08:18:00+01:00",
@@ -9214,12 +9234,6 @@
 "t": "2026-12-10T08:43:00+01:00",
 "artist": "JJerome87",
 "title": "Green Velvet"
-},
-{
-"id": "2026-12-10T08:34|Lyon Hansen|Monkey",
-"t": "2026-12-10T08:34:00+01:00",
-"artist": "Lyon Hansen",
-"title": "Monkey"
 }
 ]
 }
