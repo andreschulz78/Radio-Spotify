@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T18:14:11.443855+01:00",
+"updated": "2026-12-17T18:26:11.444190+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T18:10:11.443749+01:00",
+"synced": "2026-12-17T18:26:11.444190+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 121
+"2026-12-17": 124
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApHA5PX/CMD6gitlDAeZRwDhg/COS1",
+"snapshot": "AAApHrGCaNKS2ph/ri0xjzokFGLbEOAJ",
 "playlist": [
+[
+"2026-12-17T18:17|The Drums feat. Mareux|It Didn't Matter",
+"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
+[
+"2026-12-17T18:14|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
+"spotify:track:5M8eNQ6wLYPT9D60hbcxVU"
+],
 [
 "2026-12-17T18:06|DJ Koze|Magical Boy (Remix)",
 "spotify:track:4nL3pDkCM4AVNFIoLovnjk"
@@ -3580,10 +3588,6 @@
 "spotify:track:7ilc2TB1RZXbQJyFs5qCiC"
 ],
 [
-"2026-12-10T18:26|Mew|The Zookeeper's Boy",
-"spotify:track:7JStBs94N7qNBzWPPauYnk"
-],
-[
 "2026-12-10T18:20|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
 "spotify:track:1pDiRrLro0tlhsPSexB3Zv"
 ],
@@ -4093,6 +4097,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T18:17|The Drums feat. Mareux|It Didn't Matter",
+"t": "2026-12-17T18:17:00+01:00",
+"artist": "The Drums feat. Mareux",
+"title": "It Didn't Matter"
+},
+{
+"id": "2026-12-17T18:14|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
+"t": "2026-12-17T18:14:00+01:00",
+"artist": "Dahi feat. Kendrick Lamar & Amber Mark",
+"title": "How To Pray"
+},
 {
 "id": "2026-12-17T18:06|DJ Koze|Magical Boy (Remix)",
 "t": "2026-12-17T18:06:00+01:00",
@@ -9528,24 +9544,6 @@
 "t": "2026-12-10T18:35:00+01:00",
 "artist": "Astrud Gilberto",
 "title": "Fly me to the moon"
-},
-{
-"id": "2026-12-10T18:26|Mew|The Zookeeper's Boy",
-"t": "2026-12-10T18:26:00+01:00",
-"artist": "Mew",
-"title": "The Zookeeper's Boy"
-},
-{
-"id": "2026-12-10T18:20|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"t": "2026-12-10T18:20:00+01:00",
-"artist": "Sassy 009 feat. Blood Orange",
-"title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-12-10T18:17|Peter, Björn & John feat. Victoria|Young Folks",
-"t": "2026-12-10T18:17:00+01:00",
-"artist": "Peter, Björn & John feat. Victoria",
-"title": "Young Folks"
 }
 ]
 }
