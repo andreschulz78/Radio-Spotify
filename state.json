@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T13:05:57.293371+01:00",
+"updated": "2026-12-17T13:17:57.293758+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T12:53:57.292864+01:00",
+"synced": "2026-12-17T13:09:57.293508+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 74
+"2026-12-17": 75
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApAahheGWm0rwZ96xRB/onYewXDqfK",
+"snapshot": "AAApAgidTBlecf3DeIyEMKQsrmyj8Mfk",
 "playlist": [
+[
+"2026-12-17T12:55|The Big Moon|F.O.R.E.V.E.R",
+"spotify:track:0UaPOdi1O83vr1oTXaGqgx"
+],
+[
+"2026-12-17T12:50|St. Vincent|Fast Slow Disco",
+"spotify:track:6Xk5AaN4n4SnW71473GI7A"
+],
 [
 "2026-12-17T12:46|Steely Dan|Do It Again",
 "spotify:track:2LXISHBkx8FyoxCBkckh19"
@@ -3909,6 +3917,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T13:06|Bombay Bicycle Club|I Can Hardly Speak",
+"t": "2026-12-17T13:06:00+01:00",
+"artist": "Bombay Bicycle Club",
+"title": "I Can Hardly Speak"
+},
 {
 "id": "2026-12-17T12:55|The Big Moon|F.O.R.E.V.E.R",
 "t": "2026-12-17T12:55:00+01:00",
@@ -9368,12 +9382,6 @@
 "t": "2026-12-10T13:19:00+01:00",
 "artist": "Django Django",
 "title": "Free From Gravity"
-},
-{
-"id": "2026-12-10T13:13|CAVA|Mission",
-"t": "2026-12-10T13:13:00+01:00",
-"artist": "CAVA",
-"title": "Mission"
 }
 ]
 }
