@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T20:38:11.448216+01:00",
+"updated": "2026-12-17T20:50:11.448573+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T20:30:11.447946+01:00",
+"synced": "2026-12-17T20:46:11.448466+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 145
+"2026-12-17": 147
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApKSaczJD8sxJU9uA+M5XNVOddaC+w",
+"snapshot": "AAApKsX5WSmCDT5+FeTTLrqYjgEVZU7C",
 "playlist": [
+[
+"2026-12-17T20:43|Jay-Z|Hard Knock Life",
+"spotify:track:3miH8l2bI4JeRHfkndv66i"
+],
+[
+"2026-12-17T20:39|Benjamin Clementine|In Fact You Know You Gotto Go",
+"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
+],
 [
 "2026-12-17T20:27|Skunk Anansie|Hedonism",
 "spotify:track:0KPWi8mDRagwxnwaA0di8a"
@@ -4137,6 +4145,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T20:43|Jay-Z|Hard Knock Life",
+"t": "2026-12-17T20:43:00+01:00",
+"artist": "Jay-Z",
+"title": "Hard Knock Life"
+},
+{
+"id": "2026-12-17T20:39|Benjamin Clementine|In Fact You Know You Gotto Go",
+"t": "2026-12-17T20:39:00+01:00",
+"artist": "Benjamin Clementine",
+"title": "In Fact You Know You Gotto Go"
+},
 {
 "id": "2026-12-17T20:27|Skunk Anansie|Hedonism",
 "t": "2026-12-17T20:27:00+01:00",
@@ -9554,18 +9574,6 @@
 "t": "2026-12-10T20:52:00+01:00",
 "artist": "Girl Ray",
 "title": "Everybody's Saying That"
-},
-{
-"id": "2026-12-10T20:48|Keshavara|Moondram Sevi",
-"t": "2026-12-10T20:48:00+01:00",
-"artist": "Keshavara",
-"title": "Moondram Sevi"
-},
-{
-"id": "2026-12-10T20:43|Banderas|This Is Your Life",
-"t": "2026-12-10T20:43:00+01:00",
-"artist": "Banderas",
-"title": "This Is Your Life"
 }
 ]
 }
