@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T12:41:57.292440+01:00",
+"updated": "2026-12-17T12:53:57.292864+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T12:37:57.292348+01:00",
+"synced": "2026-12-17T12:53:57.292864+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,28 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 71
+"2026-12-17": 73
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApACsSYkMj74+yM/I6KBySuzhm+Dot",
+"snapshot": "AAApAahheGWm0rwZ96xRB/onYewXDqfK",
 "playlist": [
+[
+"2026-12-17T12:46|Steely Dan|Do It Again",
+"spotify:track:2LXISHBkx8FyoxCBkckh19"
+],
+[
+"2026-12-17T12:42|Lady Wray|Time",
+"spotify:track:6uA7PvBIjfp4FM08Doi7TH"
+],
+[
+"2026-12-17T12:39|Kelela|the bridge (feat. PinkPantheress)",
+"spotify:track:4Og22Djtd18AVqNgijpLsX"
+],
+[
+"2026-12-17T12:35|Luca Sapio|How Did We Lose It",
+"spotify:track:3nyivnFAPG8XKzVNkXw4ug"
+],
 [
 "2026-12-17T12:31|Vera Sola|The Line",
 "spotify:track:7Fh4JmQpYJhDtbRjIQWPra"
@@ -3893,6 +3909,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T12:46|Steely Dan|Do It Again",
+"t": "2026-12-17T12:46:00+01:00",
+"artist": "Steely Dan",
+"title": "Do It Again"
+},
+{
+"id": "2026-12-17T12:42|Lady Wray|Time",
+"t": "2026-12-17T12:42:00+01:00",
+"artist": "Lady Wray",
+"title": "Time"
+},
+{
+"id": "2026-12-17T12:39|Kelela|the bridge (feat. PinkPantheress)",
+"t": "2026-12-17T12:39:00+01:00",
+"artist": "Kelela",
+"title": "the bridge (feat. PinkPantheress)"
+},
 {
 "id": "2026-12-17T12:35|Luca Sapio|How Did We Lose It",
 "t": "2026-12-17T12:35:00+01:00",
@@ -9340,30 +9374,6 @@
 "t": "2026-12-10T12:54:00+01:00",
 "artist": "The Rapture",
 "title": "How Deep Is Your Love (Radio Edit)"
-},
-{
-"id": "2026-12-10T12:51|Bronson feat. Lau.ra|Heart Attack",
-"t": "2026-12-10T12:51:00+01:00",
-"artist": "Bronson feat. Lau.ra",
-"title": "Heart Attack"
-},
-{
-"id": "2026-12-10T12:48|Lyn Collins|Think About It",
-"t": "2026-12-10T12:48:00+01:00",
-"artist": "Lyn Collins",
-"title": "Think About It"
-},
-{
-"id": "2026-12-10T12:45|Jordan Rakei|Enemies",
-"t": "2026-12-10T12:45:00+01:00",
-"artist": "Jordan Rakei",
-"title": "Enemies"
-},
-{
-"id": "2026-12-10T12:42|Frank Ocean|Thinkin Bout You",
-"t": "2026-12-10T12:42:00+01:00",
-"artist": "Frank Ocean",
-"title": "Thinkin Bout You"
 }
 ]
 }
