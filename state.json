@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T15:14:11.437975+01:00",
+"updated": "2026-12-17T15:26:11.438322+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 87
+"2026-12-17": 90
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3993,6 +3993,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T15:19|Ayele|Fractured (Radio Edit)",
+"t": "2026-12-17T15:19:00+01:00",
+"artist": "Ayele",
+"title": "Fractured (Radio Edit)"
+},
+{
+"id": "2026-12-17T15:11|Novelist feat. Jorja Smith|Answered Prayer",
+"t": "2026-12-17T15:11:00+01:00",
+"artist": "Novelist feat. Jorja Smith",
+"title": "Answered Prayer"
+},
 {
 "id": "2026-12-17T15:07|The Charlatans|Oh Vanity",
 "t": "2026-12-17T15:07:00+01:00",
@@ -9428,24 +9440,6 @@
 "t": "2026-12-10T15:32:00+01:00",
 "artist": "New Order",
 "title": "Crystal"
-},
-{
-"id": "2026-12-10T15:26|Alewya|Cairo FM",
-"t": "2026-12-10T15:26:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
-},
-{
-"id": "2026-12-10T15:21|Maps|It Will Find You",
-"t": "2026-12-10T15:21:00+01:00",
-"artist": "Maps",
-"title": "It Will Find You"
-},
-{
-"id": "2026-12-10T15:17|Widowspeak|Soft Cover (Edit)",
-"t": "2026-12-10T15:17:00+01:00",
-"artist": "Widowspeak",
-"title": "Soft Cover (Edit)"
 }
 ]
 }
