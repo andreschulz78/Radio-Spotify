@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T15:26:11.438322+01:00",
+"updated": "2026-12-17T15:38:11.438648+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T15:14:11.437975+01:00",
+"synced": "2026-12-17T15:30:11.438441+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 90
+"2026-12-17": 94
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApCMNUiScLqN5tHY6S7/nlb3XZKKnf",
+"snapshot": "AAApC7qqolm15KYqqpSlbSt5jePNSiid",
 "playlist": [
+[
+"2026-12-17T15:23|The Dream Acadamy|Life In A Nothern Town",
+"spotify:track:1crabpT7nioNNTUPsOavlz"
+],
+[
+"2026-12-17T15:19|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
+[
+"2026-12-17T15:11|Novelist feat. Jorja Smith|Answered Prayer",
+"spotify:track:2Vbujfub1FKFLN8QuZuVBB"
+],
 [
 "2026-12-17T15:07|The Charlatans|Oh Vanity",
 "spotify:track:07f12f0JUjAuxukHTCWV7p"
@@ -46,6 +58,10 @@
 [
 "2026-12-17T14:38|JJerome87|Brush Me Like A Horse",
 "spotify:track:1Qx7aZ34LHzx9Dl8IEqm6J"
+],
+[
+"2026-12-17T14:35|Jimi Tenor|Ready To Take Off!",
+"spotify:track:3W6FiENc823SjBaHGyFmy9"
 ],
 [
 "2026-12-17T14:24|Florence + The Machine|Buckle",
@@ -78,6 +94,10 @@
 [
 "2026-12-17T13:44|Tank And The Bangas|Ain’t That Deep",
 "spotify:track:0PokJfPldX6FgGR7covt03"
+],
+[
+"2026-12-17T13:39|Weezer|Say It Ain't So",
+"spotify:track:6VoIBz0VhCyz7OdEoRYDiA"
 ],
 [
 "2026-12-17T13:35|Agnes Obel|Laymelli (Edit)",
@@ -3993,6 +4013,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T15:31|The Pierces|You'll Be Mine",
+"t": "2026-12-17T15:31:00+01:00",
+"artist": "The Pierces",
+"title": "You'll Be Mine"
+},
+{
+"id": "2026-12-17T15:23|The Dream Acadamy|Life In A Nothern Town",
+"t": "2026-12-17T15:23:00+01:00",
+"artist": "The Dream Acadamy",
+"title": "Life In A Nothern Town"
+},
 {
 "id": "2026-12-17T15:19|Ayele|Fractured (Radio Edit)",
 "t": "2026-12-17T15:19:00+01:00",
@@ -9434,12 +9466,6 @@
 "t": "2026-12-10T15:51:00+01:00",
 "artist": "Smash Mouth",
 "title": "Pacific Coast Party"
-},
-{
-"id": "2026-12-10T15:32|New Order|Crystal",
-"t": "2026-12-10T15:32:00+01:00",
-"artist": "New Order",
-"title": "Crystal"
 }
 ]
 }
