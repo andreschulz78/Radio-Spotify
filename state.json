@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T17:50:11.443195+01:00",
+"updated": "2026-12-17T18:02:11.443521+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T17:38:11.442864+01:00",
+"synced": "2026-12-17T17:54:11.443298+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 118
+"2026-12-17": 120
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApGhdAC74zb4Zfoetz6n+82UWiNu/q",
+"snapshot": "AAApG7jiisiLobAJQTEOD23qoG2pmOtM",
 "playlist": [
+[
+"2026-12-17T17:44|Lou Reed|Romeo Had Juliette",
+"spotify:track:6tM8cMX9S4AyRd5sDDrzhN"
+],
+[
+"2026-12-17T17:37|Ten Fé|Candidate",
+"spotify:track:5wjRZRpkGpfZHXLXuVHQaW"
+],
+[
+"2026-12-17T17:34|Passion Mango|Bloody Eyes",
+"spotify:track:4YUBcBSUIXfCNNFAaWQcyG"
+],
 [
 "2026-12-17T17:26|Morcheeba|Enjoy The Ride",
 "spotify:track:2AU6lFZ8IqRROSRVMO06qT"
@@ -4069,6 +4081,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T17:56|Editors|Barricades",
+"t": "2026-12-17T17:56:00+01:00",
+"artist": "Editors",
+"title": "Barricades"
+},
+{
+"id": "2026-12-17T17:49|Jamie T|Tallahassee",
+"t": "2026-12-17T17:49:00+01:00",
+"artist": "Jamie T",
+"title": "Tallahassee"
+},
 {
 "id": "2026-12-17T17:44|Lou Reed|Romeo Had Juliette",
 "t": "2026-12-17T17:44:00+01:00",
@@ -9516,12 +9540,6 @@
 "t": "2026-12-10T18:06:00+01:00",
 "artist": "Band Of Skulls",
 "title": "We're Alive"
-},
-{
-"id": "2026-12-10T17:55|Queen|Radio Ga Ga",
-"t": "2026-12-10T17:55:00+01:00",
-"artist": "Queen",
-"title": "Radio Ga Ga"
 }
 ]
 }
