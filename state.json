@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T15:50:11.439060+01:00",
+"updated": "2026-12-17T16:02:11.439518+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T15:46:11.438921+01:00",
+"synced": "2026-12-17T16:02:11.439518+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 96
+"2026-12-17": 97
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApDBcEXpGMtkLBzUpjfgvLq/xXjRb8",
+"snapshot": "AAApDdbEQeLVSfjGjogKqxvLYnpEgO2q",
 "playlist": [
+[
+"2026-12-17T15:50|Sinkane|So It Goes (Radio Edit)",
+"spotify:track:54i5LZ6OJK5Qerml1Isb6o"
+],
+[
+"2026-12-17T15:44|U2|Beautiful Day",
+"spotify:track:0gzqZ9d1jIKo9psEIthwXe"
+],
 [
 "2026-12-17T15:31|The Pierces|You'll Be Mine",
 "spotify:track:6TpPwEz1YEPe7gCsXXQQFl"
@@ -4017,6 +4025,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-17T15:50|Sinkane|So It Goes (Radio Edit)",
+"t": "2026-12-17T15:50:00+01:00",
+"artist": "Sinkane",
+"title": "So It Goes (Radio Edit)"
+},
 {
 "id": "2026-12-17T15:44|U2|Beautiful Day",
 "t": "2026-12-17T15:44:00+01:00",
@@ -9464,18 +9478,6 @@
 "t": "2026-12-10T16:05:00+01:00",
 "artist": "The KLF",
 "title": "Justified And Ancient"
-},
-{
-"id": "2026-12-10T15:57|Nia Archives|There Goes Ma Head",
-"t": "2026-12-10T15:57:00+01:00",
-"artist": "Nia Archives",
-"title": "There Goes Ma Head"
-},
-{
-"id": "2026-12-10T15:51|Smash Mouth|Pacific Coast Party",
-"t": "2026-12-10T15:51:00+01:00",
-"artist": "Smash Mouth",
-"title": "Pacific Coast Party"
 }
 ]
 }
