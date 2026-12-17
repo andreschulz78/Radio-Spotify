@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-17T16:26:11.440609+01:00",
+"updated": "2026-12-17T16:38:11.441011+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T16:18:11.440378+01:00",
+"synced": "2026-12-17T16:34:11.440883+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-10": 170,
@@ -13,12 +13,20 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 107
+"2026-12-17": 109
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApE6vX3/nzezSwk6EsMxcaByICB24u",
+"snapshot": "AAApFVVI79Bzm78QyfHMdEH5PxKODBZK",
 "playlist": [
+[
+"2026-12-17T16:22|Anne Clark|Our Darkness",
+"spotify:track:5EVqFwIgEiDN4XK08s8k36"
+],
+[
+"2026-12-17T16:19|Lizzo|Juice",
+"spotify:track:68NXcaBtQoTqHTfItHUf6E"
+],
 [
 "2026-12-17T16:08|1-800 Girls feat. Art School Girlfriend|sometimes",
 "spotify:track:4akb3UnPEbDpUBc8JdQ5ED"
@@ -3578,10 +3586,6 @@
 [
 "2026-12-10T16:45|Wallners|Movie Stars",
 "spotify:track:7xesRbRs3O1MLOgWqMSN7a"
-],
-[
-"2026-12-10T16:34|Albertine Sarges|Girl Missing",
-"spotify:track:0V2mGfIASLZDWVTGC3zMAc"
 ],
 [
 "2026-12-10T16:25|Daft Punk|Get Lucky",
@@ -9480,12 +9484,6 @@
 "t": "2026-12-10T16:45:00+01:00",
 "artist": "Wallners",
 "title": "Movie Stars"
-},
-{
-"id": "2026-12-10T16:34|Albertine Sarges|Girl Missing",
-"t": "2026-12-10T16:34:00+01:00",
-"artist": "Albertine Sarges",
-"title": "Girl Missing"
 }
 ]
 }
