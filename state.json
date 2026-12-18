@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T07:46:26.381367+01:00",
+"updated": "2026-12-18T07:58:26.381691+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 25
+"2026-12-18": 26
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3681,6 +3681,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T07:50|Train|Drops of Jupiter (Tell me)",
+"t": "2026-12-18T07:50:00+01:00",
+"artist": "Train",
+"title": "Drops of Jupiter (Tell me)"
+},
+{
+"id": "2026-12-18T07:48|Austra|Bittersweet",
+"t": "2026-12-18T07:48:00+01:00",
+"artist": "Austra",
+"title": "Bittersweet"
+},
 {
 "id": "2026-12-18T07:38|Tomte|Ich sang die ganze Zeit von dir",
 "t": "2026-12-18T07:38:00+01:00",
@@ -9104,24 +9116,6 @@
 "t": "2026-12-11T08:06:00+01:00",
 "artist": "Moonlight Breakfast",
 "title": "If Not Now, Then When?!"
-},
-{
-"id": "2026-12-11T07:57|Aurora|All My Demons Greeting Me As A Friend",
-"t": "2026-12-11T07:57:00+01:00",
-"artist": "Aurora",
-"title": "All My Demons Greeting Me As A Friend"
-},
-{
-"id": "2026-12-11T07:51|Der Assistent|Was kostet die Welt",
-"t": "2026-12-11T07:51:00+01:00",
-"artist": "Der Assistent",
-"title": "Was kostet die Welt"
-},
-{
-"id": "2026-12-11T07:47|Louis Ottley|Jeffrey's Son",
-"t": "2026-12-11T07:47:00+01:00",
-"artist": "Louis Ottley",
-"title": "Jeffrey's Son"
 }
 ]
 }
