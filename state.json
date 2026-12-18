@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T12:26:34.690884+01:00",
+"updated": "2026-12-18T12:38:34.691231+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T12:18:34.690647+01:00",
+"synced": "2026-12-18T12:34:34.691123+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,24 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 61
+"2026-12-18": 63
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApVyPVIcagevsS5pFMepdBxC+O0MUV",
+"snapshot": "AAApWAVeC3ecnJO1KA3JGSs98V/5xwU8",
 "playlist": [
+[
+"2026-12-18T12:27|Fun Lovin' Criminals|Scooby Snacks",
+"spotify:track:7I8KtOFPNmC2ZsiNPCwoS8"
+],
+[
+"2026-12-18T12:23|Dottie Andersson|Wind That Makes The Subway Sound",
+"spotify:track:3FdJLESuBrb3B9Fh9We3Fl"
+],
+[
+"2026-12-18T12:14|New German Cinema|Water Drops",
+"spotify:track:65SwobxDwUigYvd91PIAuF"
+],
 [
 "2026-12-18T12:05|Boy Harsher|Tough Luck (When You Don't Call)",
 "spotify:track:109AVLNWp2BnTXTzF4j6XE"
@@ -3821,6 +3833,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T12:32|Zoot Woman|Taken It All",
+"t": "2026-12-18T12:32:00+01:00",
+"artist": "Zoot Woman",
+"title": "Taken It All"
+},
+{
+"id": "2026-12-18T12:27|Fun Lovin' Criminals|Scooby Snacks",
+"t": "2026-12-18T12:27:00+01:00",
+"artist": "Fun Lovin' Criminals",
+"title": "Scooby Snacks"
+},
+{
+"id": "2026-12-18T12:23|Dottie Andersson|Wind That Makes The Subway Sound",
+"t": "2026-12-18T12:23:00+01:00",
+"artist": "Dottie Andersson",
+"title": "Wind That Makes The Subway Sound"
+},
 {
 "id": "2026-12-18T12:14|New German Cinema|Water Drops",
 "t": "2026-12-18T12:14:00+01:00",
@@ -9226,18 +9256,6 @@
 "t": "2026-12-11T12:40:00+01:00",
 "artist": "The National",
 "title": "England"
-},
-{
-"id": "2026-12-11T12:32|Natalie Bergmann|White Oak (Kosta G. Remix)",
-"t": "2026-12-11T12:32:00+01:00",
-"artist": "Natalie Bergmann",
-"title": "White Oak (Kosta G. Remix)"
-},
-{
-"id": "2026-12-11T12:28|Parquet Courts|Dust",
-"t": "2026-12-11T12:28:00+01:00",
-"artist": "Parquet Courts",
-"title": "Dust"
 }
 ]
 }
