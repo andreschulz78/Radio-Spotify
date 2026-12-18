@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T13:02:34.691884+01:00",
+"updated": "2026-12-18T13:14:34.692195+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T12:50:34.691552+01:00",
+"synced": "2026-12-18T13:06:34.691991+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 68
+"2026-12-18": 69
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApWmMHqGziiDkXvey094gE+Bk67W1w",
+"snapshot": "AAApW//xGXj18uoQTPrczaMLeA5rsHkv",
 "playlist": [
+[
+"2026-12-18T12:57|Alice Phoebe Lou|Underworld",
+"spotify:track:31xhXLmwDNd2WDOcol2WAk"
+],
+[
+"2026-12-18T12:52|Sinkane|Let Me Know (Radio Edit)",
+"spotify:track:0VG1zfFYYFWIxbn7yIP4SQ"
+],
 [
 "2026-12-18T12:44|Elfi|A2",
 "spotify:track:4AX1PLLr5l0HxhktmFSEk3"
@@ -3837,6 +3845,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T13:05|Lola Young|Don't Hate Me",
+"t": "2026-12-18T13:05:00+01:00",
+"artist": "Lola Young",
+"title": "Don't Hate Me"
+},
+{
+"id": "2026-12-18T12:57|Alice Phoebe Lou|Underworld",
+"t": "2026-12-18T12:57:00+01:00",
+"artist": "Alice Phoebe Lou",
+"title": "Underworld"
+},
 {
 "id": "2026-12-18T12:52|Sinkane|Let Me Know (Radio Edit)",
 "t": "2026-12-18T12:52:00+01:00",
@@ -9248,18 +9268,6 @@
 "t": "2026-12-11T13:24:00+01:00",
 "artist": "El Michels Affair",
 "title": "Lavender Buds"
-},
-{
-"id": "2026-12-11T13:11|Ideal|Keine Heimat",
-"t": "2026-12-11T13:11:00+01:00",
-"artist": "Ideal",
-"title": "Keine Heimat"
-},
-{
-"id": "2026-12-11T13:05|Amanda Blank|DJ",
-"t": "2026-12-11T13:05:00+01:00",
-"artist": "Amanda Blank",
-"title": "DJ"
 }
 ]
 }
