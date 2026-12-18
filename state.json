@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T19:46:56.911810+01:00",
+"updated": "2026-12-18T19:58:56.912100+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T19:34:56.911495+01:00",
+"synced": "2026-12-18T19:50:56.911909+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,16 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 132
+"2026-12-18": 133
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApfy+d8GSfvSvaXkEfy2F8rEPeyPK4",
+"snapshot": "AAApgMTYr8nDrtiFEOqrRi7oe8ImtTwA",
 "playlist": [
+[
+"2026-12-18T19:38|Rosalía feat. Yahritza y su Esencia|La perla",
+"spotify:track:4oVO4fGNRRvEn0CRuFO4qv"
+],
 [
 "2026-12-18T19:25|Carol Schuler feat. Del Fume|Agent Meltdown",
 "spotify:track:1HoWXsL7a9FvTpqfNNAQhl"
@@ -9402,18 +9406,6 @@
 "t": "2026-12-11T20:05:00+01:00",
 "artist": "The Drifters",
 "title": "White Christmas"
-},
-{
-"id": "2026-12-11T19:56|Cream|Sunshine Of Your Love",
-"t": "2026-12-11T19:56:00+01:00",
-"artist": "Cream",
-"title": "Sunshine Of Your Love"
-},
-{
-"id": "2026-12-11T19:47|Die Ärzte|Schrei nach Liebe",
-"t": "2026-12-11T19:47:00+01:00",
-"artist": "Die Ärzte",
-"title": "Schrei nach Liebe"
 }
 ]
 }
