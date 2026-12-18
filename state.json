@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T07:10:26.380437+01:00",
+"updated": "2026-12-18T07:22:26.380767+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T06:58:26.380159+01:00",
+"synced": "2026-12-18T07:14:26.380556+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 15
+"2026-12-18": 20
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApP75GfqQ0ddn1ET1l+ZU4wa6cABtr",
+"snapshot": "AAApQBj2GvfqDry/QPvbMY9t+uCO5yDt",
 "playlist": [
+[
+"2026-12-18T07:05|Beatsteaks|Dead Man",
+"spotify:track:4oTACCGIm3Vhvy2hFv8KCF"
+],
+[
+"2026-12-18T06:56|Waldeck|Make My Day",
+"spotify:track:2L53UIa5akl4BB4s8McCxD"
+],
 [
 "2026-12-18T06:50|Obongjayar|Sweet Danger",
 "spotify:track:1IPRwv7FqZvdaawA2YWCcQ"
@@ -3649,6 +3657,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T07:16|The Cure|Just Like Heaven",
+"t": "2026-12-18T07:16:00+01:00",
+"artist": "The Cure",
+"title": "Just Like Heaven"
+},
+{
+"id": "2026-12-18T07:12|Fleet Foxes|Angel In The Snow",
+"t": "2026-12-18T07:12:00+01:00",
+"artist": "Fleet Foxes",
+"title": "Angel In The Snow"
+},
 {
 "id": "2026-12-18T07:05|Beatsteaks|Dead Man",
 "t": "2026-12-18T07:05:00+01:00",
@@ -9078,18 +9098,6 @@
 "t": "2026-12-11T07:23:00+01:00",
 "artist": "OY",
 "title": "Le Jour Sans Peur Arrive"
-},
-{
-"id": "2026-12-11T07:15|Supergrass|Pumping On Your Stereo",
-"t": "2026-12-11T07:15:00+01:00",
-"artist": "Supergrass",
-"title": "Pumping On Your Stereo"
-},
-{
-"id": "2026-12-11T07:12|Bilderbuch|Baby Junkie",
-"t": "2026-12-11T07:12:00+01:00",
-"artist": "Bilderbuch",
-"title": "Baby Junkie"
 }
 ]
 }
