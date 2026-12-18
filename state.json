@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T13:50:34.693234+01:00",
+"updated": "2026-12-18T13:54:46.069578+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T13:38:34.692893+01:00",
+"synced": "2026-12-18T13:54:46.069578+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,16 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 72
+"2026-12-18": 80
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApXRLcQdmrSHOS+xAayQZ5qjZdHoNr",
+"snapshot": "AAApZWkY0VWnkiUrdprznZ37yT/Rbuob",
 "playlist": [
+[
+"2026-12-18T13:44|OutKast|Roses",
+"spotify:track:6bUNEbXT7HovLW6BgPCBsb"
+],
 [
 "2026-12-18T13:32|Yndling|Time Time Time (I'm in the Palm of Your Hand)",
 "spotify:track:02UC3kQj8XFMqW1oeVo9xD"
@@ -3558,10 +3562,6 @@
 [
 "2026-12-11T13:58|Grace Jones|Pull Up To The Bumper",
 "spotify:track:653Fi3bqMxQQQmjw72ur6G"
-],
-[
-"2026-12-11T13:54|Agnes Obel|Laymelli (Edit)",
-"spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
 ],
 [
 "2026-12-11T13:47|Arkells|Ballad Of Hugo Chavez",
@@ -9286,12 +9286,6 @@
 "t": "2026-12-11T13:58:00+01:00",
 "artist": "Grace Jones",
 "title": "Pull Up To The Bumper"
-},
-{
-"id": "2026-12-11T13:54|Agnes Obel|Laymelli (Edit)",
-"t": "2026-12-11T13:54:00+01:00",
-"artist": "Agnes Obel",
-"title": "Laymelli (Edit)"
 }
 ]
 }
