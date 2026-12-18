@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T19:58:56.912100+01:00",
+"updated": "2026-12-18T20:10:56.912416+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T19:50:56.911909+01:00",
+"synced": "2026-12-18T20:06:56.912290+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,16 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 133
+"2026-12-18": 136
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApgMTYr8nDrtiFEOqrRi7oe8ImtTwA",
+"snapshot": "AAApgb/nmUrPfhnv5gdIyt8GDpYMGp/P",
 "playlist": [
+[
+"2026-12-18T19:56|Charles & Eddie|Would I Lie To You?",
+"spotify:track:3PkvYP6223QO3xlW2THd1x"
+],
 [
 "2026-12-18T19:38|Rosalía feat. Yahritza y su Esencia|La perla",
 "spotify:track:4oVO4fGNRRvEn0CRuFO4qv"
@@ -3989,6 +3993,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T20:06|Chinchilla|The Chain",
+"t": "2026-12-18T20:06:00+01:00",
+"artist": "Chinchilla",
+"title": "The Chain"
+},
+{
+"id": "2026-12-18T19:56|Charles & Eddie|Would I Lie To You?",
+"t": "2026-12-18T19:56:00+01:00",
+"artist": "Charles & Eddie",
+"title": "Would I Lie To You?"
+},
 {
 "id": "2026-12-18T19:38|Rosalía feat. Yahritza y su Esencia|La perla",
 "t": "2026-12-18T19:38:00+01:00",
@@ -9400,12 +9416,6 @@
 "t": "2026-12-11T20:18:00+01:00",
 "artist": "Agnes Obel",
 "title": "Laymelli"
-},
-{
-"id": "2026-12-11T20:05|The Drifters|White Christmas",
-"t": "2026-12-11T20:05:00+01:00",
-"artist": "The Drifters",
-"title": "White Christmas"
 }
 ]
 }
