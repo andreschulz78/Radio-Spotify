@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T20:22:56.912704+01:00",
+"updated": "2026-12-18T20:34:56.913004+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 137
+"2026-12-18": 138
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3997,6 +3997,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T20:25|Carol Schuler feat. Del Fume|Tired Heart",
+"t": "2026-12-18T20:25:00+01:00",
+"artist": "Carol Schuler feat. Del Fume",
+"title": "Tired Heart"
+},
+{
+"id": "2026-12-18T20:19|Alessi Brothers|Seabird",
+"t": "2026-12-18T20:19:00+01:00",
+"artist": "Alessi Brothers",
+"title": "Seabird"
+},
 {
 "id": "2026-12-18T20:06|Chinchilla|The Chain",
 "t": "2026-12-18T20:06:00+01:00",
@@ -9408,12 +9420,6 @@
 "t": "2026-12-11T20:55:00+01:00",
 "artist": "Grover Washington Jr.",
 "title": "Winelight"
-},
-{
-"id": "2026-12-11T20:30|Tom Waits|Clap Hands",
-"t": "2026-12-11T20:30:00+01:00",
-"artist": "Tom Waits",
-"title": "Clap Hands"
 }
 ]
 }
