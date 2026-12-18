@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T18:54:46.077304+01:00",
+"updated": "2026-12-18T19:06:46.077601+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T17:06:46.074518+01:00",
+"synced": "2026-12-18T19:02:46.077518+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,16 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 124
+"2026-12-18": 127
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApfEbExxe+MNR5VYRLWLZs9zKHcXlM",
+"snapshot": "AAApfQcnUSTzbgLXnvJ9tYzutfU18onL",
 "playlist": [
+[
+"2026-12-18T18:56|Lily Allen|Dallas Major",
+"spotify:track:1ECugAb7Pg6UDA501YYgH9"
+],
 [
 "2026-12-18T16:55|Underworld|Dirty Epic",
 "spotify:track:34bvj4hyJyfdKbd3EWbO0s"
@@ -3973,6 +3977,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T18:56|Lily Allen|Dallas Major",
+"t": "2026-12-18T18:56:00+01:00",
+"artist": "Lily Allen",
+"title": "Dallas Major"
+},
 {
 "id": "2026-12-18T16:55|Underworld|Dirty Epic",
 "t": "2026-12-18T16:55:00+01:00",
@@ -9390,18 +9400,6 @@
 "t": "2026-12-11T19:28:00+01:00",
 "artist": "GIB IBAN feat Retrogott",
 "title": "Ohne Ahnung"
-},
-{
-"id": "2026-12-11T19:06|Tele|Mario",
-"t": "2026-12-11T19:06:00+01:00",
-"artist": "Tele",
-"title": "Mario"
-},
-{
-"id": "2026-12-11T18:56|MorMor feat. Celeste|Like Heaven",
-"t": "2026-12-11T18:56:00+01:00",
-"artist": "MorMor feat. Celeste",
-"title": "Like Heaven"
 }
 ]
 }
