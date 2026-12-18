@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T11:50:34.689933+01:00",
+"updated": "2026-12-18T12:02:34.690227+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T11:46:34.689817+01:00",
+"synced": "2026-12-18T12:02:34.690227+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,24 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 57
+"2026-12-18": 58
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApUw87MpxnXFgiacmfGZObVqQl58tO",
+"snapshot": "AAApVKI3eP8/uSuktl1aLfwYim321UZ4",
 "playlist": [
+[
+"2026-12-18T11:56|The Dissociatives|Young Man, Old Man",
+"spotify:track:7KGBdcwN5tm1OUqD0ddYtp"
+],
+[
+"2026-12-18T11:50|Tom Misch|Slow Tonight",
+"spotify:track:7cpoZVJlz9euhcgUfQBMRL"
+],
+[
+"2026-12-18T11:44|Farin Urlaub Racing Team|Die perfekte Diktatur",
+"spotify:track:0Fhqyf3nOK1WCnAjLWIwBJ"
+],
 [
 "2026-12-18T11:35|Coldplay|Don't Panic",
 "spotify:track:2QhURnm7mQDxBb5jWkbDug"
@@ -3809,6 +3821,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T11:56|The Dissociatives|Young Man, Old Man",
+"t": "2026-12-18T11:56:00+01:00",
+"artist": "The Dissociatives",
+"title": "Young Man, Old Man"
+},
+{
+"id": "2026-12-18T11:50|Tom Misch|Slow Tonight",
+"t": "2026-12-18T11:50:00+01:00",
+"artist": "Tom Misch",
+"title": "Slow Tonight"
+},
 {
 "id": "2026-12-18T11:44|Farin Urlaub Racing Team|Die perfekte Diktatur",
 "t": "2026-12-18T11:44:00+01:00",
@@ -9220,12 +9244,6 @@
 "t": "2026-12-11T12:08:00+01:00",
 "artist": "Zaho De Sagazan",
 "title": "Je rêve"
-},
-{
-"id": "2026-12-11T11:57|Keshavara|Oracular",
-"t": "2026-12-11T11:57:00+01:00",
-"artist": "Keshavara",
-"title": "Oracular"
 }
 ]
 }
