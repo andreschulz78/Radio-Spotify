@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:18:46.077889+01:00",
+"updated": "2026-12-18T19:30:46.078215+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 129
+"2026-12-18": 130
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3981,6 +3981,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T19:25|Carol Schuler feat. Del Fume|Agent Meltdown",
+"t": "2026-12-18T19:25:00+01:00",
+"artist": "Carol Schuler feat. Del Fume",
+"title": "Agent Meltdown"
+},
 {
 "id": "2026-12-18T19:08|Sports Team|The Drop",
 "t": "2026-12-18T19:08:00+01:00",
@@ -9404,12 +9410,6 @@
 "t": "2026-12-11T19:35:00+01:00",
 "artist": "Prince feat. Maceo Parker",
 "title": "Pass The Peas_Alphabetstreet"
-},
-{
-"id": "2026-12-11T19:28|GIB IBAN feat Retrogott|Ohne Ahnung",
-"t": "2026-12-11T19:28:00+01:00",
-"artist": "GIB IBAN feat Retrogott",
-"title": "Ohne Ahnung"
 }
 ]
 }
