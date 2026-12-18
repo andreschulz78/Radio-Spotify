@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T07:34:26.381086+01:00",
+"updated": "2026-12-18T07:46:26.381367+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T07:30:26.381002+01:00",
+"synced": "2026-12-18T07:46:26.381367+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,24 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 22
+"2026-12-18": 25
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApQRHDbwiLqBXeq9xpplE3mPHOur81",
+"snapshot": "AAApQhwWaterFmCXrxivIeR3THvXfF9y",
 "playlist": [
+[
+"2026-12-18T07:38|Tomte|Ich sang die ganze Zeit von dir",
+"spotify:track:2ZzYVIRghBUvxqWQpkVQ4A"
+],
+[
+"2026-12-18T07:33|Belle & Sebastian|She's Losing It",
+"spotify:track:06xG2oejI6qt4MzUw44SUP"
+],
+[
+"2026-12-18T07:27|Homeboy Sandman|Do Your Own Thing",
+"spotify:track:6bgfYlHaDeBUqbglft3PbD"
+],
 [
 "2026-12-18T07:24|Queens Of The Stone Age feat. Nikki Lane|Easy Street",
 "spotify:track:415xhtL862VVvSiKWuS2SW"
@@ -3669,6 +3681,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T07:38|Tomte|Ich sang die ganze Zeit von dir",
+"t": "2026-12-18T07:38:00+01:00",
+"artist": "Tomte",
+"title": "Ich sang die ganze Zeit von dir"
+},
+{
+"id": "2026-12-18T07:33|Belle & Sebastian|She's Losing It",
+"t": "2026-12-18T07:33:00+01:00",
+"artist": "Belle & Sebastian",
+"title": "She's Losing It"
+},
+{
+"id": "2026-12-18T07:27|Homeboy Sandman|Do Your Own Thing",
+"t": "2026-12-18T07:27:00+01:00",
+"artist": "Homeboy Sandman",
+"title": "Do Your Own Thing"
+},
 {
 "id": "2026-12-18T07:24|Queens Of The Stone Age feat. Nikki Lane|Easy Street",
 "t": "2026-12-18T07:24:00+01:00",
@@ -9092,12 +9122,6 @@
 "t": "2026-12-11T07:47:00+01:00",
 "artist": "Louis Ottley",
 "title": "Jeffrey's Son"
-},
-{
-"id": "2026-12-11T07:42|Phoebe Bridgers|Bobby",
-"t": "2026-12-11T07:42:00+01:00",
-"artist": "Phoebe Bridgers",
-"title": "Bobby"
 }
 ]
 }
