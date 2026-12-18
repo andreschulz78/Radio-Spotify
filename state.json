@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T19:06:46.077601+01:00",
+"updated": "2026-12-18T19:18:46.077889+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T19:02:46.077518+01:00",
+"synced": "2026-12-18T19:18:46.077889+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,16 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 127
+"2026-12-18": 129
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApfQcnUSTzbgLXnvJ9tYzutfU18onL",
+"snapshot": "AAApfnXEi4f0iKjZJAPE71t3lV4DjncN",
 "playlist": [
+[
+"2026-12-18T19:08|Sports Team|The Drop",
+"spotify:track:5jyudGEiQzFCfjahyEzcm3"
+],
 [
 "2026-12-18T18:56|Lily Allen|Dallas Major",
 "spotify:track:1ECugAb7Pg6UDA501YYgH9"
@@ -3977,6 +3981,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T19:08|Sports Team|The Drop",
+"t": "2026-12-18T19:08:00+01:00",
+"artist": "Sports Team",
+"title": "The Drop"
+},
 {
 "id": "2026-12-18T18:56|Lily Allen|Dallas Major",
 "t": "2026-12-18T18:56:00+01:00",
