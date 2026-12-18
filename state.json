@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T22:34:56.915745+01:00",
+"updated": "2026-12-18T22:46:56.916003+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9382,12 +9382,6 @@
 "t": "2026-12-11T22:48:00+01:00",
 "artist": "Ian Noe",
 "title": "Jukebox Blues (for Blaze Foley)"
-},
-{
-"id": "2026-12-11T22:39|The Notwist|Teeth",
-"t": "2026-12-11T22:39:00+01:00",
-"artist": "The Notwist",
-"title": "Teeth"
 }
 ]
 }
