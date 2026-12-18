@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T11:26:34.689278+01:00",
+"updated": "2026-12-18T11:38:34.689598+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T11:14:34.688960+01:00",
+"synced": "2026-12-18T11:30:34.689390+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 53
+"2026-12-18": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApUercet0h/tdCDhKLxIn1csr+t7pN",
+"snapshot": "AAApUvfKUy2QZyoIljJTyRuH94/0xr0M",
 "playlist": [
+[
+"2026-12-18T11:23|Amy Winehouse|I Saw Mommy Kissing Santa Claus",
+"spotify:track:4lcOoKiLjBddCcg9FkeIJL"
+],
+[
+"2026-12-18T11:17|Fontaines D.C.|Japan",
+"spotify:track:29USgREdEXy48zHm3OnhAZ"
+],
 [
 "2026-12-18T11:06|Joel Sarakula|They Can't Catch Me",
 "spotify:track:3J8Snhu9gypPrKmxUveDXD"
@@ -3789,6 +3797,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T11:30|Tikhet|Burndowner",
+"t": "2026-12-18T11:30:00+01:00",
+"artist": "Tikhet",
+"title": "Burndowner"
+},
+{
+"id": "2026-12-18T11:27|Grim104|Monstera",
+"t": "2026-12-18T11:27:00+01:00",
+"artist": "Grim104",
+"title": "Monstera"
+},
 {
 "id": "2026-12-18T11:23|Amy Winehouse|I Saw Mommy Kissing Santa Claus",
 "t": "2026-12-18T11:23:00+01:00",
@@ -9200,18 +9220,6 @@
 "t": "2026-12-11T11:40:00+01:00",
 "artist": "Paul Simon",
 "title": "50 Ways To Leave Your Lover"
-},
-{
-"id": "2026-12-11T11:35|Laura Lee & the Jettes|Glutamat",
-"t": "2026-12-11T11:35:00+01:00",
-"artist": "Laura Lee & the Jettes",
-"title": "Glutamat"
-},
-{
-"id": "2026-12-11T11:32|Future Islands|For Sure",
-"t": "2026-12-11T11:32:00+01:00",
-"artist": "Future Islands",
-"title": "For Sure"
 }
 ]
 }
