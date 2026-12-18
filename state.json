@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T04:58:26.377289+01:00",
+"updated": "2026-12-18T05:10:26.377616+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T04:02:26.375938+01:00",
+"synced": "2026-12-18T05:06:26.377514+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -12,11 +12,11 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 165
+"2026-12-17": 167
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApNf1LdxTQbUgkNEQFFwZRhuo9uvNV",
+"snapshot": "AAApNkM/rXKdbHiTS6v4BOWvO9GkJrsz",
 "playlist": [
 [
 "2026-12-17T20:52|Vince Staples|Tulsa, OK",
@@ -3571,15 +3571,17 @@
 "spotify:track:0ZUKth5xg7UM6Q73YhDq2w"
 ],
 [
-"2026-12-11T05:06|Manfred Mann's Earth Band|Blinded By The Light",
-"spotify:track:5vB1LXvjlmOG47FPgVQHFS"
-],
-[
 "2026-12-11T05:03|Chinese American Bear|Dance Dance Dance (Edit)",
 "spotify:track:3Ct3ro3LnsTHjeRVPNSG5s"
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T05:03|Ghost Woman|The End of a Gun",
+"t": "2026-12-18T05:03:00+01:00",
+"artist": "Ghost Woman",
+"title": "The End of a Gun"
+},
 {
 "id": "2026-12-17T20:52|Vince Staples|Tulsa, OK",
 "t": "2026-12-17T20:52:00+01:00",
@@ -8997,24 +8999,6 @@
 "t": "2026-12-11T05:16:00+01:00",
 "artist": "Ex:Re",
 "title": "Sleep"
-},
-{
-"id": "2026-12-11T05:10|Joshua Idehen|Could Be Forever",
-"t": "2026-12-11T05:10:00+01:00",
-"artist": "Joshua Idehen",
-"title": "Could Be Forever"
-},
-{
-"id": "2026-12-11T05:06|Manfred Mann's Earth Band|Blinded By The Light",
-"t": "2026-12-11T05:06:00+01:00",
-"artist": "Manfred Mann's Earth Band",
-"title": "Blinded By The Light"
-},
-{
-"id": "2026-12-11T05:03|Chinese American Bear|Dance Dance Dance (Edit)",
-"t": "2026-12-11T05:03:00+01:00",
-"artist": "Chinese American Bear",
-"title": "Dance Dance Dance (Edit)"
 }
 ]
 }
