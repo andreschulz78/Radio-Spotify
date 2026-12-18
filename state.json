@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T15:18:46.071728+01:00",
+"updated": "2026-12-18T15:30:46.072049+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T15:14:46.071646+01:00",
+"synced": "2026-12-18T15:30:46.072049+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,28 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 99
+"2026-12-18": 104
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApcs1IQhJZVKQTcnsY3geUJdvjtyME",
+"snapshot": "AAApdAvmGEw2IeBTYjTkFbJ6c9I9lo48",
 "playlist": [
+[
+"2026-12-18T15:23|Peter Fox & 2nd Movement|Tilt !",
+"spotify:track:2MG43BjnZcOxPGmMq2W58C"
+],
+[
+"2026-12-18T15:21|Classic Trucks feat. Getdown Services|One Foot In The Bardo",
+"spotify:track:6Uyz3YUWDLYq1pT01xdOiu"
+],
+[
+"2026-12-18T15:17|Louie Austen|Amore",
+"spotify:track:3LGt2LjpZkWwNUeFoh7Wom"
+],
+[
+"2026-12-18T15:07|Keshavara|Satori",
+"spotify:track:0AC4SNPMRexmroNpGj2XET"
+],
 [
 "2026-12-18T15:04|Just Jack|Starz In Their Eyes",
 "spotify:track:1QgOK8JPFh37lNLHZrIswi"
@@ -3556,10 +3572,6 @@
 "spotify:track:4CbNIghDw41H5KwCHvJ6dc"
 ],
 [
-"2026-12-11T15:30|Agar Agar|The Visit",
-"spotify:track:7uorVKGYszFPnTSooMpIOL"
-],
-[
 "2026-12-11T15:23|GusGus feat. VÖK|Higher",
 "spotify:track:4wRbwdXdHYs1qHSi9Un1pz"
 ],
@@ -3921,6 +3933,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T15:23|Peter Fox & 2nd Movement|Tilt !",
+"t": "2026-12-18T15:23:00+01:00",
+"artist": "Peter Fox & 2nd Movement",
+"title": "Tilt !"
+},
+{
+"id": "2026-12-18T15:21|Classic Trucks feat. Getdown Services|One Foot In The Bardo",
+"t": "2026-12-18T15:21:00+01:00",
+"artist": "Classic Trucks feat. Getdown Services",
+"title": "One Foot In The Bardo"
+},
+{
+"id": "2026-12-18T15:17|Louie Austen|Amore",
+"t": "2026-12-18T15:17:00+01:00",
+"artist": "Louie Austen",
+"title": "Amore"
+},
 {
 "id": "2026-12-18T15:07|Keshavara|Satori",
 "t": "2026-12-18T15:07:00+01:00",
@@ -9332,24 +9362,6 @@
 "t": "2026-12-11T15:35:00+01:00",
 "artist": "James Blake",
 "title": "When We’re Older"
-},
-{
-"id": "2026-12-11T15:30|Agar Agar|The Visit",
-"t": "2026-12-11T15:30:00+01:00",
-"artist": "Agar Agar",
-"title": "The Visit"
-},
-{
-"id": "2026-12-11T15:23|GusGus feat. VÖK|Higher",
-"t": "2026-12-11T15:23:00+01:00",
-"artist": "GusGus feat. VÖK",
-"title": "Higher"
-},
-{
-"id": "2026-12-11T15:19|Talk Talk|Dum Dum Girl",
-"t": "2026-12-11T15:19:00+01:00",
-"artist": "Talk Talk",
-"title": "Dum Dum Girl"
 }
 ]
 }
