@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T11:02:34.688637+01:00",
+"updated": "2026-12-18T11:14:34.688960+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T10:58:34.688547+01:00",
+"synced": "2026-12-18T11:14:34.688960+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 51
+"2026-12-18": 52
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApUCPF1VYGuHHcUvSAbHYonwSJf1TL",
+"snapshot": "AAApUercet0h/tdCDhKLxIn1csr+t7pN",
 "playlist": [
+[
+"2026-12-18T11:06|Joel Sarakula|They Can't Catch Me",
+"spotify:track:3J8Snhu9gypPrKmxUveDXD"
+],
+[
+"2026-12-18T10:57|El Michels Affair|Lavender Buds",
+"spotify:track:3755f0ihUO09qh3dg7AH5A"
+],
 [
 "2026-12-18T10:52|Still Corners|The Creeps",
 "spotify:track:5hI4HntiwzdBWpXqyUgna2"
@@ -3781,6 +3789,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T11:06|Joel Sarakula|They Can't Catch Me",
+"t": "2026-12-18T11:06:00+01:00",
+"artist": "Joel Sarakula",
+"title": "They Can't Catch Me"
+},
 {
 "id": "2026-12-18T10:57|El Michels Affair|Lavender Buds",
 "t": "2026-12-18T10:57:00+01:00",
@@ -9198,12 +9212,6 @@
 "t": "2026-12-11T11:18:00+01:00",
 "artist": "Harry Styles",
 "title": "Aperture"
-},
-{
-"id": "2026-12-11T11:09|Austra|Bittersweet",
-"t": "2026-12-11T11:09:00+01:00",
-"artist": "Austra",
-"title": "Bittersweet"
 }
 ]
 }
