@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T09:50:34.686604+01:00",
+"updated": "2026-12-18T10:02:34.686980+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T09:38:34.686251+01:00",
+"synced": "2026-12-18T09:54:34.686707+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 42
+"2026-12-18": 43
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApSmEa0eSK+WDV/iGTMrSMxwQHpzr8",
+"snapshot": "AAApSyO0r8OUMvbxlyr2QOiwAG72tSgS",
 "playlist": [
+[
+"2026-12-18T09:42|Kings Of Convenience|Misread",
+"spotify:track:5bkcj6KvXd04DwIso3WAJ1"
+],
+[
+"2026-12-18T09:35|Phoenix|Lisztomania (Radio Edit)",
+"spotify:track:378HDaqOZxzBkEIHzBzAJr"
+],
 [
 "2026-12-18T09:29|Getdown Services|Dr. Christmas",
 "spotify:track:0nEajDWuQMdNzXglS9rYGM"
@@ -3741,6 +3749,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T09:59|Kitty Solaris|Follow the Beatniks",
+"t": "2026-12-18T09:59:00+01:00",
+"artist": "Kitty Solaris",
+"title": "Follow the Beatniks"
+},
 {
 "id": "2026-12-18T09:42|Kings Of Convenience|Misread",
 "t": "2026-12-18T09:42:00+01:00",
@@ -9170,12 +9184,6 @@
 "t": "2026-12-11T10:05:00+01:00",
 "artist": "Sassy 009 feat. Blood Orange",
 "title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-12-11T09:56|Jean-Michel Jarre|Equinoxe Part 5",
-"t": "2026-12-11T09:56:00+01:00",
-"artist": "Jean-Michel Jarre",
-"title": "Equinoxe Part 5"
 }
 ]
 }
