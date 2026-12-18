@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T06:34:26.379612+01:00",
+"updated": "2026-12-18T06:46:26.379888+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T06:26:26.379444+01:00",
+"synced": "2026-12-18T06:42:26.379797+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 11
+"2026-12-18": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApPetWrlLDSD9vWOGF7lAAav6H3/Db",
+"snapshot": "AAApPqCj2VxpnlL1thabgcykP0Z/2J9K",
 "playlist": [
+[
+"2026-12-18T06:33|SOFY|50/50",
+"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
+],
+[
+"2026-12-18T06:26|Gomez|Options",
+"spotify:track:07VVCi11P2590ucTcuCSeg"
+],
 [
 "2026-12-18T06:17|The Big Moon|F.O.R.E.V.E.R",
 "spotify:track:0UaPOdi1O83vr1oTXaGqgx"
@@ -3629,6 +3637,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T06:40|Peter Doherty|Felt Better Alive",
+"t": "2026-12-18T06:40:00+01:00",
+"artist": "Peter Doherty",
+"title": "Felt Better Alive"
+},
+{
+"id": "2026-12-18T06:33|SOFY|50/50",
+"t": "2026-12-18T06:33:00+01:00",
+"artist": "SOFY",
+"title": "50/50"
+},
 {
 "id": "2026-12-18T06:26|Gomez|Options",
 "t": "2026-12-18T06:26:00+01:00",
@@ -9052,12 +9072,6 @@
 "t": "2026-12-11T06:48:00+01:00",
 "artist": "Don McLean",
 "title": "American Pie (Part 1)"
-},
-{
-"id": "2026-12-11T06:41|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
-"t": "2026-12-11T06:41:00+01:00",
-"artist": "Meshell Ndegeocello feat. Cat Power",
-"title": "Don’t You Want Me"
 }
 ]
 }
