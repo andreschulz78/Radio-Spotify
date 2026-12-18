@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T05:46:26.378527+01:00",
+"updated": "2026-12-18T05:58:26.378811+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T05:38:26.378338+01:00",
+"synced": "2026-12-18T05:54:26.378709+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 3
+"2026-12-18": 5
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApOfRYevpQoFTbDxvM3didwgZb3VFS",
+"snapshot": "AAApOnaKRTwuzmc8gMJtFq8552OzcExg",
 "playlist": [
+[
+"2026-12-18T05:42|Molly Burch|Holiday Dreaming",
+"spotify:track:5YwmvRkHtpKVQz8BUOvsgR"
+],
+[
+"2026-12-18T05:38|Apollo Four Forty (Apollo 440)|Stop The Rock",
+"spotify:track:47Wv7knmg7C9ISkSuTcxo3"
+],
 [
 "2026-12-18T05:32|Miike Snow|Black & Blue",
 "spotify:track:0xGlQO6wmX3tRWcWu9SpGZ"
@@ -3601,6 +3609,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T05:50|Fontaines D.C. & ROSALIA|Where Is Gone?",
+"t": "2026-12-18T05:50:00+01:00",
+"artist": "Fontaines D.C. & ROSALIA",
+"title": "Where Is Gone?"
+},
+{
+"id": "2026-12-18T05:47|Travis|Bus",
+"t": "2026-12-18T05:47:00+01:00",
+"artist": "Travis",
+"title": "Bus"
+},
 {
 "id": "2026-12-18T05:42|Molly Burch|Holiday Dreaming",
 "t": "2026-12-18T05:42:00+01:00",
@@ -9018,24 +9038,6 @@
 "t": "2026-12-11T06:05:00+01:00",
 "artist": "Real Estate",
 "title": "Had To Hear"
-},
-{
-"id": "2026-12-11T05:56|Sophie Hunger|Alpha venom",
-"t": "2026-12-11T05:56:00+01:00",
-"artist": "Sophie Hunger",
-"title": "Alpha venom"
-},
-{
-"id": "2026-12-11T05:51|Thievery Corporation|Depth Of My Soul",
-"t": "2026-12-11T05:51:00+01:00",
-"artist": "Thievery Corporation",
-"title": "Depth Of My Soul"
-},
-{
-"id": "2026-12-11T05:48|The Drums feat. Mareux|It Didn't Matter",
-"t": "2026-12-11T05:48:00+01:00",
-"artist": "The Drums feat. Mareux",
-"title": "It Didn't Matter"
 }
 ]
 }
