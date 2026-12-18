@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T07:22:26.380767+01:00",
+"updated": "2026-12-18T07:34:26.381086+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T07:14:26.380556+01:00",
+"synced": "2026-12-18T07:30:26.381002+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,24 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 20
+"2026-12-18": 22
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApQBj2GvfqDry/QPvbMY9t+uCO5yDt",
+"snapshot": "AAApQRHDbwiLqBXeq9xpplE3mPHOur81",
 "playlist": [
+[
+"2026-12-18T07:24|Queens Of The Stone Age feat. Nikki Lane|Easy Street",
+"spotify:track:415xhtL862VVvSiKWuS2SW"
+],
+[
+"2026-12-18T07:16|The Cure|Just Like Heaven",
+"spotify:track:4NnWuGQujzWUEg0uZokO5M"
+],
+[
+"2026-12-18T07:12|Fleet Foxes|Angel In The Snow",
+"spotify:track:4PCW2aCVCGcyYPVI0JLp05"
+],
 [
 "2026-12-18T07:05|Beatsteaks|Dead Man",
 "spotify:track:4oTACCGIm3Vhvy2hFv8KCF"
@@ -3657,6 +3669,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T07:24|Queens Of The Stone Age feat. Nikki Lane|Easy Street",
+"t": "2026-12-18T07:24:00+01:00",
+"artist": "Queens Of The Stone Age feat. Nikki Lane",
+"title": "Easy Street"
+},
 {
 "id": "2026-12-18T07:16|The Cure|Just Like Heaven",
 "t": "2026-12-18T07:16:00+01:00",
@@ -9080,24 +9098,6 @@
 "t": "2026-12-11T07:42:00+01:00",
 "artist": "Phoebe Bridgers",
 "title": "Bobby"
-},
-{
-"id": "2026-12-11T07:33|New German Cinema|Water Drops",
-"t": "2026-12-11T07:33:00+01:00",
-"artist": "New German Cinema",
-"title": "Water Drops"
-},
-{
-"id": "2026-12-11T07:27|Olivia Dean|Ladies Room (Radio Edit)",
-"t": "2026-12-11T07:27:00+01:00",
-"artist": "Olivia Dean",
-"title": "Ladies Room (Radio Edit)"
-},
-{
-"id": "2026-12-11T07:23|OY|Le Jour Sans Peur Arrive",
-"t": "2026-12-11T07:23:00+01:00",
-"artist": "OY",
-"title": "Le Jour Sans Peur Arrive"
 }
 ]
 }
