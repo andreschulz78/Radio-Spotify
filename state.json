@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T09:14:34.685537+01:00",
+"updated": "2026-12-18T09:26:34.685927+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T09:06:34.685308+01:00",
+"synced": "2026-12-18T09:22:34.685786+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 37
+"2026-12-18": 39
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApSOGPWJlRqVOXgenzOx1i1z59RUMu",
+"snapshot": "AAApSYfCpDCMbQoMVEEPLSeMEm1UbtP7",
 "playlist": [
+[
+"2026-12-18T09:15|Keane|This Is The Last Time",
+"spotify:track:3fKCT2KNVPw5E5uthkh7xP"
+],
+[
+"2026-12-18T09:06|Olivia Dean|Man I Need",
+"spotify:track:1qbmS6ep2hbBRaEZFpn7BX"
+],
 [
 "2026-12-18T08:57|Sydney Minsky Sargeant|I Don't Wanna",
 "spotify:track:4hHizy49Hzl7QfP3mGVJOY"
@@ -3725,6 +3733,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T09:20|Two Medicine|Gold",
+"t": "2026-12-18T09:20:00+01:00",
+"artist": "Two Medicine",
+"title": "Gold"
+},
+{
+"id": "2026-12-18T09:15|Keane|This Is The Last Time",
+"t": "2026-12-18T09:15:00+01:00",
+"artist": "Keane",
+"title": "This Is The Last Time"
+},
 {
 "id": "2026-12-18T09:06|Olivia Dean|Man I Need",
 "t": "2026-12-18T09:06:00+01:00",
@@ -9154,18 +9174,6 @@
 "t": "2026-12-11T09:34:00+01:00",
 "artist": "Erobique feat. Luis Baltes",
 "title": "Salut Les Copines! (Single Edit)"
-},
-{
-"id": "2026-12-11T09:25|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-11T09:25:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-11T09:17|The Cardigans|Sick And Tired",
-"t": "2026-12-11T09:17:00+01:00",
-"artist": "The Cardigans",
-"title": "Sick And Tired"
 }
 ]
 }
