@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T10:14:34.687346+01:00",
+"updated": "2026-12-18T10:26:34.687645+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T10:10:34.687238+01:00",
+"synced": "2026-12-18T10:26:34.687645+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 44
+"2026-12-18": 47
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApTEz0jx+sVY4MiGx/CtkiB5DnwmVz",
+"snapshot": "AAApTlhOBeYczoOq40xeMJc5etdNN3ky",
 "playlist": [
+[
+"2026-12-18T10:14|The Prodigy|Firestarter",
+"spotify:track:5NvfUV6ypYiRLlhPKJURm5"
+],
+[
+"2026-12-18T10:07|Leon Bridges|Talk it over",
+"spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
+],
 [
 "2026-12-18T09:59|Kitty Solaris|Follow the Beatniks",
 "spotify:track:3Lww3IVo0ZfY8gpstVdzj1"
@@ -3556,10 +3564,6 @@
 "spotify:track:5seYGZRYuD3oPMxryJdvOk"
 ],
 [
-"2026-12-11T10:26|The Postal Service|Such Great Heights",
-"spotify:track:4G21jWo0Cm6lOIUNnZ2mUI"
-],
-[
 "2026-12-11T10:24|Anthea|Run",
 "spotify:track:5q6UJFWsjGjJUw33MkcZcn"
 ],
@@ -3753,6 +3757,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T10:14|The Prodigy|Firestarter",
+"t": "2026-12-18T10:14:00+01:00",
+"artist": "The Prodigy",
+"title": "Firestarter"
+},
+{
+"id": "2026-12-18T10:07|Leon Bridges|Talk it over",
+"t": "2026-12-18T10:07:00+01:00",
+"artist": "Leon Bridges",
+"title": "Talk it over"
+},
 {
 "id": "2026-12-18T09:59|Kitty Solaris|Follow the Beatniks",
 "t": "2026-12-18T09:59:00+01:00",
@@ -9152,30 +9168,6 @@
 "t": "2026-12-11T10:33:00+01:00",
 "artist": "Bonaparte",
 "title": "KiOSKO"
-},
-{
-"id": "2026-12-11T10:26|The Postal Service|Such Great Heights",
-"t": "2026-12-11T10:26:00+01:00",
-"artist": "The Postal Service",
-"title": "Such Great Heights"
-},
-{
-"id": "2026-12-11T10:24|Anthea|Run",
-"t": "2026-12-11T10:24:00+01:00",
-"artist": "Anthea",
-"title": "Run"
-},
-{
-"id": "2026-12-11T10:19|Beck|It Ends Right Here",
-"t": "2026-12-11T10:19:00+01:00",
-"artist": "Beck",
-"title": "It Ends Right Here"
-},
-{
-"id": "2026-12-11T10:15|Lykke Li|Dance, Dance, Dance",
-"t": "2026-12-11T10:15:00+01:00",
-"artist": "Lykke Li",
-"title": "Dance, Dance, Dance"
 }
 ]
 }
