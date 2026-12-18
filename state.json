@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T12:38:34.691231+01:00",
+"updated": "2026-12-18T12:50:34.691552+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T12:34:34.691123+01:00",
+"synced": "2026-12-18T12:50:34.691552+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 63
+"2026-12-18": 67
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApWAVeC3ecnJO1KA3JGSs98V/5xwU8",
+"snapshot": "AAApWmMHqGziiDkXvey094gE+Bk67W1w",
 "playlist": [
+[
+"2026-12-18T12:44|Elfi|A2",
+"spotify:track:4AX1PLLr5l0HxhktmFSEk3"
+],
+[
+"2026-12-18T12:32|Zoot Woman|Taken It All",
+"spotify:track:2C1a9QRxNhNHJpOUKwwTnA"
+],
 [
 "2026-12-18T12:27|Fun Lovin' Criminals|Scooby Snacks",
 "spotify:track:7I8KtOFPNmC2ZsiNPCwoS8"
@@ -3560,10 +3568,6 @@
 "spotify:track:5LvnM6SBP1RUJEr9q3CJNn"
 ],
 [
-"2026-12-11T12:50|Julia Jacklin|I Was Neon",
-"spotify:track:65ikIJChIrHvha8l4zqP5P"
-],
-[
 "2026-12-11T12:40|The National|England",
 "spotify:track:1z5E84ZZQP5o0k00oqpt13"
 ],
@@ -3833,6 +3837,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T12:44|Elfi|A2",
+"t": "2026-12-18T12:44:00+01:00",
+"artist": "Elfi",
+"title": "A2"
+},
+{
+"id": "2026-12-18T12:38|The Damned|Life Goes On",
+"t": "2026-12-18T12:38:00+01:00",
+"artist": "The Damned",
+"title": "Life Goes On"
+},
 {
 "id": "2026-12-18T12:32|Zoot Woman|Taken It All",
 "t": "2026-12-18T12:32:00+01:00",
@@ -9244,18 +9260,6 @@
 "t": "2026-12-11T12:57:00+01:00",
 "artist": "Mac DeMarco",
 "title": "The Way You 'd Love Her"
-},
-{
-"id": "2026-12-11T12:50|Julia Jacklin|I Was Neon",
-"t": "2026-12-11T12:50:00+01:00",
-"artist": "Julia Jacklin",
-"title": "I Was Neon"
-},
-{
-"id": "2026-12-11T12:40|The National|England",
-"t": "2026-12-11T12:40:00+01:00",
-"artist": "The National",
-"title": "England"
 }
 ]
 }
