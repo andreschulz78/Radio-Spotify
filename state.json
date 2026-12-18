@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T05:58:26.378811+01:00",
+"updated": "2026-12-18T06:10:26.379079+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T05:54:26.378709+01:00",
+"synced": "2026-12-18T06:10:26.379079+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,28 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 5
+"2026-12-18": 7
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApOnaKRTwuzmc8gMJtFq8552OzcExg",
+"snapshot": "AAApO83wWj9MK6wcjNqj18Y152s/tzhM",
 "playlist": [
+[
+"2026-12-18T06:06|Peter Fox feat. Bensh|Blackbirds BLN",
+"spotify:track:14dljs5rff8glkgZJrkf0l"
+],
+[
+"2026-12-18T05:57|Mother Soki|Much Cry, Little Wool",
+"spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
+],
+[
+"2026-12-18T05:50|Fontaines D.C. & ROSALIA|Where Is Gone?",
+"spotify:track:6ZH1yeWUf3Xp2XO0EZk91i"
+],
+[
+"2026-12-18T05:47|Travis|Bus",
+"spotify:track:0PapPJvQmfN96mB69yN9la"
+],
 [
 "2026-12-18T05:42|Molly Burch|Holiday Dreaming",
 "spotify:track:5YwmvRkHtpKVQz8BUOvsgR"
@@ -3609,6 +3625,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T06:06|Peter Fox feat. Bensh|Blackbirds BLN",
+"t": "2026-12-18T06:06:00+01:00",
+"artist": "Peter Fox feat. Bensh",
+"title": "Blackbirds BLN"
+},
+{
+"id": "2026-12-18T05:57|Mother Soki|Much Cry, Little Wool",
+"t": "2026-12-18T05:57:00+01:00",
+"artist": "Mother Soki",
+"title": "Much Cry, Little Wool"
+},
 {
 "id": "2026-12-18T05:50|Fontaines D.C. & ROSALIA|Where Is Gone?",
 "t": "2026-12-18T05:50:00+01:00",
@@ -9032,12 +9060,6 @@
 "t": "2026-12-11T06:13:00+01:00",
 "artist": "Shari Vari, Helena Ratka, Sophia Kennedy",
 "title": "Fluch"
-},
-{
-"id": "2026-12-11T06:05|Real Estate|Had To Hear",
-"t": "2026-12-11T06:05:00+01:00",
-"artist": "Real Estate",
-"title": "Had To Hear"
 }
 ]
 }
