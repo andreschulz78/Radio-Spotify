@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:26:34.687645+01:00",
+"updated": "2026-12-18T10:38:34.687984+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 47
+"2026-12-18": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3757,6 +3757,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T10:31|J.Bernardt|Love Is On My Mind",
+"t": "2026-12-18T10:31:00+01:00",
+"artist": "J.Bernardt",
+"title": "Love Is On My Mind"
+},
+{
+"id": "2026-12-18T10:26|The Black Keys|I Forgot To Be Your Lover",
+"t": "2026-12-18T10:26:00+01:00",
+"artist": "The Black Keys",
+"title": "I Forgot To Be Your Lover"
+},
+{
+"id": "2026-12-18T10:23|Laura Lee & the Jettes|Glutamat",
+"t": "2026-12-18T10:23:00+01:00",
+"artist": "Laura Lee & the Jettes",
+"title": "Glutamat"
+},
 {
 "id": "2026-12-18T10:14|The Prodigy|Firestarter",
 "t": "2026-12-18T10:14:00+01:00",
@@ -9162,12 +9180,6 @@
 "t": "2026-12-11T10:40:00+01:00",
 "artist": "Christine And The Queens",
 "title": "A Day In The Water (Radio Edit)"
-},
-{
-"id": "2026-12-11T10:33|Bonaparte|KiOSKO",
-"t": "2026-12-11T10:33:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
 }
 ]
 }
