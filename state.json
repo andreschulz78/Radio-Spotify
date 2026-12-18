@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T21:34:56.914377+01:00",
+"updated": "2026-12-18T21:46:56.914712+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T21:26:56.914169+01:00",
+"synced": "2026-12-18T21:42:56.914611+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,11 +13,11 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 147
+"2026-12-18": 149
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAphpGFMrICjGI4ZEnPw8ZDAFOZfGIw",
+"snapshot": "AAAph2DdpaQ19cm/RE8kFjkdxwPnpebk",
 "playlist": [
 [
 "2026-12-18T20:55|Little Element|Birds Leave",
@@ -3550,10 +3550,6 @@
 [
 "2026-12-11T21:48|Phoebe Bridgers|Bobby",
 "spotify:track:6TSHGfV9E66qCNu4UP6xZu"
-],
-[
-"2026-12-11T21:42|Olivia Rodrigo|the cure",
-"spotify:track:4EoJ151oQ5jY48z4RhSE96"
 ],
 [
 "2026-12-11T21:34|BTS|Merry Go Roung",
@@ -9438,12 +9434,6 @@
 "t": "2026-12-11T21:48:00+01:00",
 "artist": "Phoebe Bridgers",
 "title": "Bobby"
-},
-{
-"id": "2026-12-11T21:42|Olivia Rodrigo|the cure",
-"t": "2026-12-11T21:42:00+01:00",
-"artist": "Olivia Rodrigo",
-"title": "the cure"
 }
 ]
 }
