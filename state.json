@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T22:10:56.915243+01:00",
+"updated": "2026-12-18T22:22:56.915499+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9404,18 +9404,6 @@
 "t": "2026-12-11T22:27:00+01:00",
 "artist": "Ultha",
 "title": "The Quiet Current"
-},
-{
-"id": "2026-12-11T22:20|Father of Peace|The Chaos (Bokelberg)",
-"t": "2026-12-11T22:20:00+01:00",
-"artist": "Father of Peace",
-"title": "The Chaos (Bokelberg)"
-},
-{
-"id": "2026-12-11T22:11|Wanda|Salbei",
-"t": "2026-12-11T22:11:00+01:00",
-"artist": "Wanda",
-"title": "Salbei"
 }
 ]
 }
