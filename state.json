@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T00:54:20.264382+01:00",
+"updated": "2026-12-18T01:06:20.264646+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-17T21:02:20.258938+01:00",
+"synced": "2026-12-18T00:58:20.264463+01:00",
 "pruned": "2026-12-17",
 "calls": {
 "2026-12-11": 122,
@@ -12,11 +12,11 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 153
+"2026-12-17": 155
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApK8d31zvxUZgkFHEoSBm8xNsP1XI7",
+"snapshot": "AAApLKkoBdvGICespsQE3PnQfjLo7XyA",
 "playlist": [
 [
 "2026-12-17T20:52|Vince Staples|Tulsa, OK",
@@ -3105,6 +3105,10 @@
 [
 "2026-12-11T19:35|Prince feat. Maceo Parker|Pass The Peas_Alphabetstreet",
 "spotify:track:0rYb5OpyF8XeCo7CfbzGc7"
+],
+[
+"2026-12-11T19:28|GIB IBAN feat Retrogott|Ohne Ahnung",
+"spotify:track:1nE8K2BXuOmXFdeKKxj7x7"
 ],
 [
 "2026-12-11T19:06|Tele|Mario",
