@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T08:38:34.684420+01:00",
+"updated": "2026-12-18T08:50:34.684794+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T08:34:34.684288+01:00",
+"synced": "2026-12-18T08:50:34.684794+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,24 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 31
+"2026-12-18": 35
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApRadgSzahq76TThKk99V14ZxhB2o8",
+"snapshot": "AAApR9ujqTHfSwDMrR9xxUMNR+JYdQgA",
 "playlist": [
+[
+"2026-12-18T08:46|Eels|The Sound Of Fear",
+"spotify:track:2PAL4FNhGghyKKUAAtINjW"
+],
+[
+"2026-12-18T08:43|Marteria|Sad Holiday (Schwarzer Sand)",
+"spotify:track:143OixORbbu7309OOxQHFV"
+],
+[
+"2026-12-18T08:34|Ciara Lea|Feel It",
+"spotify:track:2pgT2k8GEnq6ITpy3lVJmi"
+],
 [
 "2026-12-18T08:26|A Tribe Called Quest feat. Norman Cook|I Left My Wallet In El Segundo",
 "spotify:track:6aeht0QSwiZN1esYfniHxr"
@@ -3572,10 +3584,6 @@
 "spotify:track:02KMMixYbU0GrNxlqzZibF"
 ],
 [
-"2026-12-11T08:50|Todd Terje|Delorean Dynamite",
-"spotify:track:1hgKK1QcEwF7WKqToo8VOX"
-],
-[
 "2026-12-11T08:43|The Big Moon|F.O.R.E.V.E.R",
 "spotify:track:0UaPOdi1O83vr1oTXaGqgx"
 ],
@@ -3709,6 +3717,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T08:46|Eels|The Sound Of Fear",
+"t": "2026-12-18T08:46:00+01:00",
+"artist": "Eels",
+"title": "The Sound Of Fear"
+},
+{
+"id": "2026-12-18T08:43|Marteria|Sad Holiday (Schwarzer Sand)",
+"t": "2026-12-18T08:43:00+01:00",
+"artist": "Marteria",
+"title": "Sad Holiday (Schwarzer Sand)"
+},
+{
+"id": "2026-12-18T08:34|Ciara Lea|Feel It",
+"t": "2026-12-18T08:34:00+01:00",
+"artist": "Ciara Lea",
+"title": "Feel It"
+},
 {
 "id": "2026-12-18T08:26|A Tribe Called Quest feat. Norman Cook|I Left My Wallet In El Segundo",
 "t": "2026-12-18T08:26:00+01:00",
@@ -9132,18 +9158,6 @@
 "t": "2026-12-11T08:57:00+01:00",
 "artist": "Pip Millett",
 "title": "Tomorrow Will Come"
-},
-{
-"id": "2026-12-11T08:50|Todd Terje|Delorean Dynamite",
-"t": "2026-12-11T08:50:00+01:00",
-"artist": "Todd Terje",
-"title": "Delorean Dynamite"
-},
-{
-"id": "2026-12-11T08:43|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-12-11T08:43:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
 }
 ]
 }
