@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T16:42:46.073861+01:00",
+"updated": "2026-12-18T16:54:46.074209+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T16:34:46.073680+01:00",
+"synced": "2026-12-18T16:50:46.074084+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 116
+"2026-12-18": 120
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApedqOas2/O07thEzfwnaEsU6Dol77",
+"snapshot": "AAApe+qmBDZ4hrQHVlXQz8YZy+25uEK6",
 "playlist": [
+[
+"2026-12-18T16:34|Bleachers|Blood Brothers",
+"spotify:track:7aMdmpShbYFRbdJigosY7C"
+],
+[
+"2026-12-18T16:31|Blur|There's No Other Way",
+"spotify:track:7qk4uPeLpaKhp8lwas1sBb"
+],
 [
 "2026-12-18T16:23|Wilco|If I Ever Was A Child",
 "spotify:track:14MGasJBY1MY81FpvmX4DU"
@@ -3560,10 +3568,6 @@
 "spotify:track:4urSQgCa5bJxrncJj6V68e"
 ],
 [
-"2026-12-11T16:50|Neil Young|Transformer Man",
-"spotify:track:3lxGdt9j3BSW9ZXVQ7TYd1"
-],
-[
 "2026-12-11T16:46|Fontaines D.C.|Marianne",
 "spotify:track:69rHKcrQpYGfToPThOV1UB"
 ],
@@ -3961,6 +3965,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T16:45|Binky Griptite|Stone Soul Christmas",
+"t": "2026-12-18T16:45:00+01:00",
+"artist": "Binky Griptite",
+"title": "Stone Soul Christmas"
+},
 {
 "id": "2026-12-18T16:34|Bleachers|Blood Brothers",
 "t": "2026-12-18T16:34:00+01:00",
@@ -9384,24 +9394,6 @@
 "t": "2026-12-11T16:56:00+01:00",
 "artist": "Aldous Harding",
 "title": "Tick Tock"
-},
-{
-"id": "2026-12-11T16:53|Apparat|Little Feet (Radio Edit)",
-"t": "2026-12-11T16:53:00+01:00",
-"artist": "Apparat",
-"title": "Little Feet (Radio Edit)"
-},
-{
-"id": "2026-12-11T16:50|Neil Young|Transformer Man",
-"t": "2026-12-11T16:50:00+01:00",
-"artist": "Neil Young",
-"title": "Transformer Man"
-},
-{
-"id": "2026-12-11T16:46|Fontaines D.C.|Marianne",
-"t": "2026-12-11T16:46:00+01:00",
-"artist": "Fontaines D.C.",
-"title": "Marianne"
 }
 ]
 }
