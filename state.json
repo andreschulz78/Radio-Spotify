@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T09:02:34.685179+01:00",
+"updated": "2026-12-18T09:14:34.685537+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T08:50:34.684794+01:00",
+"synced": "2026-12-18T09:06:34.685308+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 36
+"2026-12-18": 37
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApR9ujqTHfSwDMrR9xxUMNR+JYdQgA",
+"snapshot": "AAApSOGPWJlRqVOXgenzOx1i1z59RUMu",
 "playlist": [
+[
+"2026-12-18T08:57|Sydney Minsky Sargeant|I Don't Wanna",
+"spotify:track:4hHizy49Hzl7QfP3mGVJOY"
+],
+[
+"2026-12-18T08:52|Toro y Moi|Postman",
+"spotify:track:4Jz1Zk4OQrKPVabWjjUGEZ"
+],
 [
 "2026-12-18T08:46|Eels|The Sound Of Fear",
 "spotify:track:2PAL4FNhGghyKKUAAtINjW"
@@ -3717,6 +3725,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T09:06|Olivia Dean|Man I Need",
+"t": "2026-12-18T09:06:00+01:00",
+"artist": "Olivia Dean",
+"title": "Man I Need"
+},
 {
 "id": "2026-12-18T08:57|Sydney Minsky Sargeant|I Don't Wanna",
 "t": "2026-12-18T08:57:00+01:00",
@@ -9152,18 +9166,6 @@
 "t": "2026-12-11T09:17:00+01:00",
 "artist": "The Cardigans",
 "title": "Sick And Tired"
-},
-{
-"id": "2026-12-11T09:13|Sylvan Esso|Right to Left",
-"t": "2026-12-11T09:13:00+01:00",
-"artist": "Sylvan Esso",
-"title": "Right to Left"
-},
-{
-"id": "2026-12-11T09:05|White Lies|Am I Really Going To Die (Edit)",
-"t": "2026-12-11T09:05:00+01:00",
-"artist": "White Lies",
-"title": "Am I Really Going To Die (Edit)"
 }
 ]
 }
