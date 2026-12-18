@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T20:10:56.912416+01:00",
+"updated": "2026-12-18T20:22:56.912704+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T20:06:56.912290+01:00",
+"synced": "2026-12-18T20:22:56.912704+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,16 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 136
+"2026-12-18": 137
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApgb/nmUrPfhnv5gdIyt8GDpYMGp/P",
+"snapshot": "AAApgtylvwsmnQk2B2hTmaEEKQHRPYC4",
 "playlist": [
+[
+"2026-12-18T20:06|Chinchilla|The Chain",
+"spotify:track:328yyFDPgpzUXVq3v2YBld"
+],
 [
 "2026-12-18T19:56|Charles & Eddie|Would I Lie To You?",
 "spotify:track:3PkvYP6223QO3xlW2THd1x"
@@ -9410,12 +9414,6 @@
 "t": "2026-12-11T20:30:00+01:00",
 "artist": "Tom Waits",
 "title": "Clap Hands"
-},
-{
-"id": "2026-12-11T20:18|Agnes Obel|Laymelli",
-"t": "2026-12-11T20:18:00+01:00",
-"artist": "Agnes Obel",
-"title": "Laymelli"
 }
 ]
 }
