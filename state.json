@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T13:14:34.692195+01:00",
+"updated": "2026-12-18T13:26:34.692544+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T13:06:34.691991+01:00",
+"synced": "2026-12-18T13:22:34.692438+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 69
+"2026-12-18": 70
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApW//xGXj18uoQTPrczaMLeA5rsHkv",
+"snapshot": "AAApXKtmkmltoY/Bs57b4Qwu/QV4K0f2",
 "playlist": [
+[
+"2026-12-18T13:10|Q. Lazzarus|Goodbye Horses",
+"spotify:track:7I5eQZFdlPV8LZWH2FeqaW"
+],
+[
+"2026-12-18T13:05|Lola Young|Don't Hate Me",
+"spotify:track:3xHiCTehVvsc7w26DuEdYw"
+],
 [
 "2026-12-18T12:57|Alice Phoebe Lou|Underworld",
 "spotify:track:31xhXLmwDNd2WDOcol2WAk"
@@ -3845,6 +3853,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T13:22|Automatic|Shadowplay",
+"t": "2026-12-18T13:22:00+01:00",
+"artist": "Automatic",
+"title": "Shadowplay"
+},
+{
+"id": "2026-12-18T13:19|Whirlpool Productions|The Cold Song",
+"t": "2026-12-18T13:19:00+01:00",
+"artist": "Whirlpool Productions",
+"title": "The Cold Song"
+},
+{
+"id": "2026-12-18T13:10|Q. Lazzarus|Goodbye Horses",
+"t": "2026-12-18T13:10:00+01:00",
+"artist": "Q. Lazzarus",
+"title": "Goodbye Horses"
+},
 {
 "id": "2026-12-18T13:05|Lola Young|Don't Hate Me",
 "t": "2026-12-18T13:05:00+01:00",
@@ -9262,12 +9288,6 @@
 "t": "2026-12-11T13:27:00+01:00",
 "artist": "Die Sauna",
 "title": "ich liebe dich"
-},
-{
-"id": "2026-12-11T13:24|El Michels Affair|Lavender Buds",
-"t": "2026-12-11T13:24:00+01:00",
-"artist": "El Michels Affair",
-"title": "Lavender Buds"
 }
 ]
 }
