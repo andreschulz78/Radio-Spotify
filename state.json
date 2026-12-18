@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T05:10:26.377616+01:00",
+"updated": "2026-12-18T05:22:26.377944+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T05:06:26.377514+01:00",
+"synced": "2026-12-18T05:22:26.377944+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -12,12 +12,24 @@
 "2026-12-14": 147,
 "2026-12-15": 147,
 "2026-12-16": 115,
-"2026-12-17": 167
+"2026-12-17": 171
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApNkM/rXKdbHiTS6v4BOWvO9GkJrsz",
+"snapshot": "AAApOE9C5pIGvQk8UQ3PN18WH4NAZsZc",
 "playlist": [
+[
+"2026-12-18T05:13|Die Höchste Eisenbahn|Lisbeth",
+"spotify:track:4kVBgIvaITebDRJmaXRhWx"
+],
+[
+"2026-12-18T05:06|Hooverphonic|Jackie Cane",
+"spotify:track:7i8W6NWXHHIqkjHSou5EBF"
+],
+[
+"2026-12-18T05:03|Ghost Woman|The End of a Gun",
+"spotify:track:0cow9NyrQyJvaFxmnWGyQq"
+],
 [
 "2026-12-17T20:52|Vince Staples|Tulsa, OK",
 "spotify:track:4lyK8sT0dLpxSBv14wtVet"
@@ -3559,10 +3571,6 @@
 "spotify:track:2aibwv5hGXSgw7Yru8IYTO"
 ],
 [
-"2026-12-11T05:22|Romy|Lifetime",
-"spotify:track:023GoM1byudLGkMZDLweRJ"
-],
-[
 "2026-12-11T05:16|Ex:Re|Sleep",
 "spotify:track:31hSy1c6SWABIV3W1LqjMz"
 ],
@@ -3576,6 +3584,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T05:13|Die Höchste Eisenbahn|Lisbeth",
+"t": "2026-12-18T05:13:00+01:00",
+"artist": "Die Höchste Eisenbahn",
+"title": "Lisbeth"
+},
+{
+"id": "2026-12-18T05:06|Hooverphonic|Jackie Cane",
+"t": "2026-12-18T05:06:00+01:00",
+"artist": "Hooverphonic",
+"title": "Jackie Cane"
+},
 {
 "id": "2026-12-18T05:03|Ghost Woman|The End of a Gun",
 "t": "2026-12-18T05:03:00+01:00",
@@ -8987,18 +9007,6 @@
 "t": "2026-12-11T05:25:00+01:00",
 "artist": "Red Hot Chili Peppers",
 "title": "Snow (Hey Oh)"
-},
-{
-"id": "2026-12-11T05:22|Romy|Lifetime",
-"t": "2026-12-11T05:22:00+01:00",
-"artist": "Romy",
-"title": "Lifetime"
-},
-{
-"id": "2026-12-11T05:16|Ex:Re|Sleep",
-"t": "2026-12-11T05:16:00+01:00",
-"artist": "Ex:Re",
-"title": "Sleep"
 }
 ]
 }
