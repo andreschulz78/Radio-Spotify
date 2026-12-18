@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-18T10:50:34.688330+01:00",
+"updated": "2026-12-18T11:02:34.688637+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-18T10:42:34.688093+01:00",
+"synced": "2026-12-18T10:58:34.688547+01:00",
 "pruned": "2026-12-18",
 "calls": {
 "2026-12-11": 122,
@@ -13,12 +13,20 @@
 "2026-12-15": 147,
 "2026-12-16": 115,
 "2026-12-17": 171,
-"2026-12-18": 49
+"2026-12-18": 51
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApT6SZpNuf3XH144oi5mzIE2lMkFJV",
+"snapshot": "AAApUCPF1VYGuHHcUvSAbHYonwSJf1TL",
 "playlist": [
+[
+"2026-12-18T10:52|Still Corners|The Creeps",
+"spotify:track:5hI4HntiwzdBWpXqyUgna2"
+],
+[
+"2026-12-18T10:47|Bruce Springsteen|I'm On Fire",
+"spotify:track:3PzsbWSQdLCKDLxn7YZfkM"
+],
 [
 "2026-12-18T10:37|Phoebe Bridgers|Lost Boys (Radio Edit)",
 "spotify:track:2Rbkkd9pKlLtBOhsp5NmSI"
@@ -3773,6 +3781,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-18T10:57|El Michels Affair|Lavender Buds",
+"t": "2026-12-18T10:57:00+01:00",
+"artist": "El Michels Affair",
+"title": "Lavender Buds"
+},
+{
+"id": "2026-12-18T10:52|Still Corners|The Creeps",
+"t": "2026-12-18T10:52:00+01:00",
+"artist": "Still Corners",
+"title": "The Creeps"
+},
+{
+"id": "2026-12-18T10:47|Bruce Springsteen|I'm On Fire",
+"t": "2026-12-18T10:47:00+01:00",
+"artist": "Bruce Springsteen",
+"title": "I'm On Fire"
+},
 {
 "id": "2026-12-18T10:37|Phoebe Bridgers|Lost Boys (Radio Edit)",
 "t": "2026-12-18T10:37:00+01:00",
@@ -9178,12 +9204,6 @@
 "t": "2026-12-11T11:09:00+01:00",
 "artist": "Austra",
 "title": "Bittersweet"
-},
-{
-"id": "2026-12-11T10:56|UFOs|UFO (Radio Edit)",
-"t": "2026-12-11T10:56:00+01:00",
-"artist": "UFOs",
-"title": "UFO (Radio Edit)"
 }
 ]
 }
