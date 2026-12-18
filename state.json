@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T21:46:56.914712+01:00",
+"updated": "2026-12-18T21:58:56.914993+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9422,18 +9422,6 @@
 "t": "2026-12-11T22:03:00+01:00",
 "artist": "The Strokes",
 "title": "Dine N'Dash"
-},
-{
-"id": "2026-12-11T21:55|Bilderbuch|Mehr als Fair",
-"t": "2026-12-11T21:55:00+01:00",
-"artist": "Bilderbuch",
-"title": "Mehr als Fair"
-},
-{
-"id": "2026-12-11T21:48|Phoebe Bridgers|Bobby",
-"t": "2026-12-11T21:48:00+01:00",
-"artist": "Phoebe Bridgers",
-"title": "Bobby"
 }
 ]
 }
