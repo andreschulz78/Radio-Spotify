@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T10:07:39.525745+01:00",
+"updated": "2026-12-19T10:19:39.526105+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T10:03:39.525641+01:00",
+"synced": "2026-12-19T10:19:39.526105+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,20 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 38
+"2026-12-19": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApqn1UlLLW4r7qIb0O17FYo3HcxU+h",
+"snapshot": "AAApqya7uBwPmJhwgL8OaKF6Zwd4jNOM",
 "playlist": [
+[
+"2026-12-19T10:08|Jadu Heart|I'm A Kid",
+"spotify:track:7loNIteYiKMEZtPDJKqSt9"
+],
+[
+"2026-12-19T10:04|Nabihah Iqbal|This World Couldn't See Us",
+"spotify:track:13cQU9GKHqSDInv3s7h9fm"
+],
 [
 "2026-12-19T09:56|Joshua Idehen|Could Be Forever",
 "spotify:track:0ZUKth5xg7UM6Q73YhDq2w"
@@ -3657,6 +3665,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T10:08|Jadu Heart|I'm A Kid",
+"t": "2026-12-19T10:08:00+01:00",
+"artist": "Jadu Heart",
+"title": "I'm A Kid"
+},
+{
+"id": "2026-12-19T10:04|Nabihah Iqbal|This World Couldn't See Us",
+"t": "2026-12-19T10:04:00+01:00",
+"artist": "Nabihah Iqbal",
+"title": "This World Couldn't See Us"
+},
 {
 "id": "2026-12-19T09:56|Joshua Idehen|Could Be Forever",
 "t": "2026-12-19T09:56:00+01:00",
@@ -8978,12 +8998,6 @@
 "t": "2026-12-12T10:20:00+01:00",
 "artist": "Eno & Hyde",
 "title": "Who Rings The Bell"
-},
-{
-"id": "2026-12-12T10:15|Chris Rea|Josephine",
-"t": "2026-12-12T10:15:00+01:00",
-"artist": "Chris Rea",
-"title": "Josephine"
 }
 ]
 }
