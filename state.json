@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T11:19:39.527780+01:00",
+"updated": "2026-12-19T11:31:39.528112+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T11:07:39.527431+01:00",
+"synced": "2026-12-19T11:23:39.527891+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,20 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 50
+"2026-12-19": 51
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApr6Fva6Ou57cMPDa10c/NsEVVK0Al",
+"snapshot": "AAApsAOSRtsX6Xnvdw7KXA4qKfIujUId",
 "playlist": [
+[
+"2026-12-19T11:08|Claudja Barry|Love For The Sake Of Love",
+"spotify:track:5SjL7cp1L5nhXzBH88tG4R"
+],
+[
+"2026-12-19T11:05|Gorillaz feat. Daley|Doncamatic",
+"spotify:track:6bSvoQtBJQNRuUJpPAtFCf"
+],
 [
 "2026-12-19T10:56|Ladytron|City Of Angels",
 "spotify:track:4wgs0jePkij5qlNu5o0GsR"
@@ -3693,6 +3701,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T11:22|The Big Moon|F.O.R.E.V.E.R",
+"t": "2026-12-19T11:22:00+01:00",
+"artist": "The Big Moon",
+"title": "F.O.R.E.V.E.R"
+},
 {
 "id": "2026-12-19T11:08|Claudja Barry|Love For The Sake Of Love",
 "t": "2026-12-19T11:08:00+01:00",
@@ -9002,24 +9016,6 @@
 "t": "2026-12-12T11:34:00+01:00",
 "artist": "Toto",
 "title": "Georgy porgy"
-},
-{
-"id": "2026-12-12T11:31|Alewya|Cairo FM",
-"t": "2026-12-12T11:31:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
-},
-{
-"id": "2026-12-12T11:26|Donkey Kid|Goldmine",
-"t": "2026-12-12T11:26:00+01:00",
-"artist": "Donkey Kid",
-"title": "Goldmine"
-},
-{
-"id": "2026-12-12T11:22|Little Dragon|Ritual Union",
-"t": "2026-12-12T11:22:00+01:00",
-"artist": "Little Dragon",
-"title": "Ritual Union"
 }
 ]
 }
