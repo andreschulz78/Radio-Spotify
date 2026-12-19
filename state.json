@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T11:31:39.528112+01:00",
+"updated": "2026-12-19T11:43:39.528455+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T11:23:39.527891+01:00",
+"synced": "2026-12-19T11:39:39.528372+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,24 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 51
+"2026-12-19": 53
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApsAOSRtsX6Xnvdw7KXA4qKfIujUId",
+"snapshot": "AAApsT3Spq7N7k00ctk+dwk8QSI7BF3+",
 "playlist": [
+[
+"2026-12-19T11:33|BICEP feat. SOARR|Air (Radio Edit)",
+"spotify:track:2infXICqVSUM3bbGSOgFOY"
+],
+[
+"2026-12-19T11:26|MODERAT|Easy Prey (Edit)",
+"spotify:track:3mgJYuqeyyr0CRJFriv7KO"
+],
+[
+"2026-12-19T11:22|The Big Moon|F.O.R.E.V.E.R",
+"spotify:track:0UaPOdi1O83vr1oTXaGqgx"
+],
 [
 "2026-12-19T11:08|Claudja Barry|Love For The Sake Of Love",
 "spotify:track:5SjL7cp1L5nhXzBH88tG4R"
@@ -3701,6 +3713,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T11:37|Ryuchichi Sakamoto|Merry Christmas Mr. Lawrence",
+"t": "2026-12-19T11:37:00+01:00",
+"artist": "Ryuchichi Sakamoto",
+"title": "Merry Christmas Mr. Lawrence"
+},
+{
+"id": "2026-12-19T11:33|BICEP feat. SOARR|Air (Radio Edit)",
+"t": "2026-12-19T11:33:00+01:00",
+"artist": "BICEP feat. SOARR",
+"title": "Air (Radio Edit)"
+},
+{
+"id": "2026-12-19T11:26|MODERAT|Easy Prey (Edit)",
+"t": "2026-12-19T11:26:00+01:00",
+"artist": "MODERAT",
+"title": "Easy Prey (Edit)"
+},
 {
 "id": "2026-12-19T11:22|The Big Moon|F.O.R.E.V.E.R",
 "t": "2026-12-19T11:22:00+01:00",
@@ -9010,12 +9040,6 @@
 "t": "2026-12-12T11:45:00+01:00",
 "artist": "Bicep",
 "title": "Glue"
-},
-{
-"id": "2026-12-12T11:34|Toto|Georgy porgy",
-"t": "2026-12-12T11:34:00+01:00",
-"artist": "Toto",
-"title": "Georgy porgy"
 }
 ]
 }
