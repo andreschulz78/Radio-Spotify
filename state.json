@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T06:55:39.520167+01:00",
+"updated": "2026-12-19T07:07:39.520523+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T06:51:27.409369+01:00",
+"synced": "2026-12-19T07:07:39.520523+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,20 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 11
+"2026-12-19": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApm7pJjpB+j2KeD94/3gCruS2hrMsn",
+"snapshot": "AAApnHxPbJhuk6rxXNKiLmbJXQmhTX2l",
 "playlist": [
+[
+"2026-12-19T06:57|KT Tunstall|Black Horse & The Cherry Tree",
+"spotify:track:0qAMjeQFyd1qD0LDiV8gWp"
+],
+[
+"2026-12-19T06:52|Austra|Lose It",
+"spotify:track:4xi9OcyjMfvBdQ6JvNnk8D"
+],
 [
 "2026-12-19T06:45|Keshavara|Oracular",
 "spotify:track:41sGSIiPi1QAYaL6nUWSDg"
@@ -3541,6 +3549,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T06:57|KT Tunstall|Black Horse & The Cherry Tree",
+"t": "2026-12-19T06:57:00+01:00",
+"artist": "KT Tunstall",
+"title": "Black Horse & The Cherry Tree"
+},
 {
 "id": "2026-12-19T06:52|Austra|Lose It",
 "t": "2026-12-19T06:52:00+01:00",
@@ -8874,18 +8888,6 @@
 "t": "2026-12-12T07:10:00+01:00",
 "artist": "Manic Street Preachers",
 "title": "The Love Of Richard Nixon"
-},
-{
-"id": "2026-12-12T07:04|The Black Keys|On Repeat",
-"t": "2026-12-12T07:04:00+01:00",
-"artist": "The Black Keys",
-"title": "On Repeat"
-},
-{
-"id": "2026-12-12T06:57|SOFY|50/50",
-"t": "2026-12-12T06:57:00+01:00",
-"artist": "SOFY",
-"title": "50/50"
 }
 ]
 }
