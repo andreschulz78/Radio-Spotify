@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T07:19:39.520854+01:00",
+"updated": "2026-12-19T07:31:39.521201+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T07:07:39.520523+01:00",
+"synced": "2026-12-19T07:23:39.520975+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,24 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 12
+"2026-12-19": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApnHxPbJhuk6rxXNKiLmbJXQmhTX2l",
+"snapshot": "AAApnfRwsADic1Xvx78hhDQ4xtxcksOG",
 "playlist": [
+[
+"2026-12-19T07:14|Suzanne Vega|Witch",
+"spotify:track:3pSW8h5ivnjGlTuTLXrHdP"
+],
+[
+"2026-12-19T07:10|Smith & Burrows|As The Snowflakes Fall",
+"spotify:track:2Hz57u4brnuNIJqRc2p3Rz"
+],
+[
+"2026-12-19T07:04|Kaktus Einarsson feat. John Grant|Follow",
+"spotify:track:0bbPqdrMN94XmIlBQS21B3"
+],
 [
 "2026-12-19T06:57|KT Tunstall|Black Horse & The Cherry Tree",
 "spotify:track:0qAMjeQFyd1qD0LDiV8gWp"
@@ -3549,6 +3561,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T07:26|Kerala Dust|How the light gets in",
+"t": "2026-12-19T07:26:00+01:00",
+"artist": "Kerala Dust",
+"title": "How the light gets in"
+},
+{
+"id": "2026-12-19T07:23|Deki Alem|Mr Man",
+"t": "2026-12-19T07:23:00+01:00",
+"artist": "Deki Alem",
+"title": "Mr Man"
+},
+{
+"id": "2026-12-19T07:14|Suzanne Vega|Witch",
+"t": "2026-12-19T07:14:00+01:00",
+"artist": "Suzanne Vega",
+"title": "Witch"
+},
 {
 "id": "2026-12-19T07:10|Smith & Burrows|As The Snowflakes Fall",
 "t": "2026-12-19T07:10:00+01:00",
@@ -8876,18 +8906,6 @@
 "t": "2026-12-12T07:32:00+01:00",
 "artist": "Maribou State feat. Holly Walker",
 "title": "Otherside (Radio Edit)"
-},
-{
-"id": "2026-12-12T07:25|Stevie Wonder|I Wish",
-"t": "2026-12-12T07:25:00+01:00",
-"artist": "Stevie Wonder",
-"title": "I Wish"
-},
-{
-"id": "2026-12-12T07:22|Fionn Regan|Your love is Like Wine (Solstice Mix)",
-"t": "2026-12-12T07:22:00+01:00",
-"artist": "Fionn Regan",
-"title": "Your love is Like Wine (Solstice Mix)"
 }
 ]
 }
