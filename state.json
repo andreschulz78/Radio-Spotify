@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T13:00:04.231569+01:00",
+"updated": "2026-12-19T13:12:04.231944+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T12:44:04.231156+01:00",
+"synced": "2026-12-19T13:04:04.231684+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,16 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 60
+"2026-12-19": 62
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAptohSvxPNCS95a6Vxk6p+Yttq6dZa",
+"snapshot": "AAAptxB/yjE35DzLGvlGtd64YQ0K6l3n",
 "playlist": [
+[
+"2026-12-19T12:55|Ella Eyre|Kintsugi",
+"spotify:track:3x6gA8SG2NB2XQ9gmgggT9"
+],
 [
 "2026-12-19T12:28|Bilderbuch|Baby Junkie",
 "spotify:track:1bPs9oNEaAEUYfCL7tH79W"
@@ -3737,6 +3741,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T12:55|Ella Eyre|Kintsugi",
+"t": "2026-12-19T12:55:00+01:00",
+"artist": "Ella Eyre",
+"title": "Kintsugi"
+},
 {
 "id": "2026-12-19T12:28|Bilderbuch|Baby Junkie",
 "t": "2026-12-19T12:28:00+01:00",
