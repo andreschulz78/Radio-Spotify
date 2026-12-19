@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T09:31:39.524689+01:00",
+"updated": "2026-12-19T09:43:39.525044+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 33
+"2026-12-19": 34
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3637,6 +3637,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T09:35|Innenräume|Im Gegenlicht",
+"t": "2026-12-19T09:35:00+01:00",
+"artist": "Innenräume",
+"title": "Im Gegenlicht"
+},
+{
+"id": "2026-12-19T09:32|Readymade FC feat. Yael Naïm|The Only One",
+"t": "2026-12-19T09:32:00+01:00",
+"artist": "Readymade FC feat. Yael Naïm",
+"title": "The Only One"
+},
 {
 "id": "2026-12-19T09:26|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
 "t": "2026-12-19T09:26:00+01:00",
@@ -8964,18 +8976,6 @@
 "t": "2026-12-12T09:46:00+01:00",
 "artist": "The Flaming Lips",
 "title": "God Will Control The Werewolves (Radio Edit)"
-},
-{
-"id": "2026-12-12T09:35|Nina Simone|Baltimore",
-"t": "2026-12-12T09:35:00+01:00",
-"artist": "Nina Simone",
-"title": "Baltimore"
-},
-{
-"id": "2026-12-12T09:33|Pachyman|Toyota nuevo",
-"t": "2026-12-12T09:33:00+01:00",
-"artist": "Pachyman",
-"title": "Toyota nuevo"
 }
 ]
 }
