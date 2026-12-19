@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T07:43:39.521557+01:00",
+"updated": "2026-12-19T07:55:39.521898+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T07:39:39.521443+01:00",
+"synced": "2026-12-19T07:55:39.521898+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,28 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 15
+"2026-12-19": 18
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApnuCjL5M+WR2mj1BE5cG/aXJBNz2y",
+"snapshot": "AAApn6RZpy9+7FfJRb625wdD4qUq3y0E",
 "playlist": [
+[
+"2026-12-19T07:51|Eilis Frawley|Taken, Never Erased",
+"spotify:track:5a3IV4xiA81Ucn98CHtJzb"
+],
+[
+"2026-12-19T07:44|Kutiman & Dekel|Hope",
+"spotify:track:4gFA57bNxMSqRk3q0vALkl"
+],
+[
+"2026-12-19T07:41|Shirley Hurt|Hell Of A Life",
+"spotify:track:1CZX8egWwzBsr12SnCnIQF"
+],
+[
+"2026-12-19T07:33|US3|You Can't Hold Me Down",
+"spotify:track:366E1dYGmFM75DxX0yxlSq"
+],
 [
 "2026-12-19T07:26|Kerala Dust|How the light gets in",
 "spotify:track:38ggnZHcWLdzPXAFOv3wOZ"
@@ -3569,6 +3585,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T07:51|Eilis Frawley|Taken, Never Erased",
+"t": "2026-12-19T07:51:00+01:00",
+"artist": "Eilis Frawley",
+"title": "Taken, Never Erased"
+},
+{
+"id": "2026-12-19T07:44|Kutiman & Dekel|Hope",
+"t": "2026-12-19T07:44:00+01:00",
+"artist": "Kutiman & Dekel",
+"title": "Hope"
+},
+{
+"id": "2026-12-19T07:41|Shirley Hurt|Hell Of A Life",
+"t": "2026-12-19T07:41:00+01:00",
+"artist": "Shirley Hurt",
+"title": "Hell Of A Life"
+},
 {
 "id": "2026-12-19T07:33|US3|You Can't Hold Me Down",
 "t": "2026-12-19T07:33:00+01:00",
@@ -8896,12 +8930,6 @@
 "t": "2026-12-12T07:56:00+01:00",
 "artist": "Nation of Language",
 "title": "Inept Apollo"
-},
-{
-"id": "2026-12-12T07:51|Benjamin Clementine|In Fact You Know You Gotto Go",
-"t": "2026-12-12T07:51:00+01:00",
-"artist": "Benjamin Clementine",
-"title": "In Fact You Know You Gotto Go"
 }
 ]
 }
