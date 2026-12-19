@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T07:31:39.521201+01:00",
+"updated": "2026-12-19T07:43:39.521557+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T07:23:39.520975+01:00",
+"synced": "2026-12-19T07:39:39.521443+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,20 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 14
+"2026-12-19": 15
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApnfRwsADic1Xvx78hhDQ4xtxcksOG",
+"snapshot": "AAApnuCjL5M+WR2mj1BE5cG/aXJBNz2y",
 "playlist": [
+[
+"2026-12-19T07:26|Kerala Dust|How the light gets in",
+"spotify:track:38ggnZHcWLdzPXAFOv3wOZ"
+],
+[
+"2026-12-19T07:23|Deki Alem|Mr Man",
+"spotify:track:37zztHh0JkdPuOYGzkLYKo"
+],
 [
 "2026-12-19T07:14|Suzanne Vega|Witch",
 "spotify:track:3pSW8h5ivnjGlTuTLXrHdP"
@@ -3561,6 +3569,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T07:33|US3|You Can't Hold Me Down",
+"t": "2026-12-19T07:33:00+01:00",
+"artist": "US3",
+"title": "You Can't Hold Me Down"
+},
 {
 "id": "2026-12-19T07:26|Kerala Dust|How the light gets in",
 "t": "2026-12-19T07:26:00+01:00",
@@ -8888,24 +8902,6 @@
 "t": "2026-12-12T07:51:00+01:00",
 "artist": "Benjamin Clementine",
 "title": "In Fact You Know You Gotto Go"
-},
-{
-"id": "2026-12-12T07:43|M (Matthieu Chédid)|Qui de nous deux",
-"t": "2026-12-12T07:43:00+01:00",
-"artist": "M (Matthieu Chédid)",
-"title": "Qui de nous deux"
-},
-{
-"id": "2026-12-12T07:36|Cassia|lovedrunk",
-"t": "2026-12-12T07:36:00+01:00",
-"artist": "Cassia",
-"title": "lovedrunk"
-},
-{
-"id": "2026-12-12T07:32|Maribou State feat. Holly Walker|Otherside (Radio Edit)",
-"t": "2026-12-12T07:32:00+01:00",
-"artist": "Maribou State feat. Holly Walker",
-"title": "Otherside (Radio Edit)"
 }
 ]
 }
