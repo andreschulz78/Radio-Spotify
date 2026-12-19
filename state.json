@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T09:19:39.524332+01:00",
+"updated": "2026-12-19T09:31:39.524689+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T09:15:39.524175+01:00",
+"synced": "2026-12-19T09:31:39.524689+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,20 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 32
+"2026-12-19": 33
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApp+9gMc16GvleitrsGiy3BQGE8Amv",
+"snapshot": "AAApqCSkAFNf2H9IkTvrKxTx51uP1AnM",
 "playlist": [
+[
+"2026-12-19T09:26|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
+"spotify:track:63hixy83eOlSRb4JFnmnpg"
+],
+[
+"2026-12-19T09:22|Baxter Dury|Mr W4",
+"spotify:track:4lMutNwoqKN9Nu3OH4YoN5"
+],
 [
 "2026-12-19T09:04|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
 "spotify:track:1pDiRrLro0tlhsPSexB3Zv"
@@ -3629,6 +3637,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T09:26|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
+"t": "2026-12-19T09:26:00+01:00",
+"artist": "The Flaming Lips",
+"title": "God Will Control The Werewolves (Radio Edit)"
+},
+{
+"id": "2026-12-19T09:22|Baxter Dury|Mr W4",
+"t": "2026-12-19T09:22:00+01:00",
+"artist": "Baxter Dury",
+"title": "Mr W4"
+},
 {
 "id": "2026-12-19T09:08|Kurtis Blow|Christmas Rappin'",
 "t": "2026-12-19T09:08:00+01:00",
@@ -8956,18 +8976,6 @@
 "t": "2026-12-12T09:33:00+01:00",
 "artist": "Pachyman",
 "title": "Toyota nuevo"
-},
-{
-"id": "2026-12-12T09:26|Sana Sana Musica|Hay Que Volver",
-"t": "2026-12-12T09:26:00+01:00",
-"artist": "Sana Sana Musica",
-"title": "Hay Que Volver"
-},
-{
-"id": "2026-12-12T09:21|Tears For Fears|Raoul And The Kings Of Spain",
-"t": "2026-12-12T09:21:00+01:00",
-"artist": "Tears For Fears",
-"title": "Raoul And The Kings Of Spain"
 }
 ]
 }
