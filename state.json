@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T09:43:39.525044+01:00",
+"updated": "2026-12-19T09:55:39.525409+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T09:31:39.524689+01:00",
+"synced": "2026-12-19T09:47:39.525172+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,20 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 34
+"2026-12-19": 36
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApqCSkAFNf2H9IkTvrKxTx51uP1AnM",
+"snapshot": "AAApqT5uGzp79fqny5R87g10ztXDC7GC",
 "playlist": [
+[
+"2026-12-19T09:35|Innenräume|Im Gegenlicht",
+"spotify:track:2ubG5Lo2I8hs3GzaVf7vdD"
+],
+[
+"2026-12-19T09:32|Readymade FC feat. Yael Naïm|The Only One",
+"spotify:track:0fZCTGyzyFrltko35GE31g"
+],
 [
 "2026-12-19T09:26|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
 "spotify:track:63hixy83eOlSRb4JFnmnpg"
@@ -3637,6 +3645,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T09:49|Agnes Obel|Laymelli (Edit)",
+"t": "2026-12-19T09:49:00+01:00",
+"artist": "Agnes Obel",
+"title": "Laymelli (Edit)"
+},
+{
+"id": "2026-12-19T09:45|Khruangbin|May Ninth",
+"t": "2026-12-19T09:45:00+01:00",
+"artist": "Khruangbin",
+"title": "May Ninth"
+},
 {
 "id": "2026-12-19T09:35|Innenräume|Im Gegenlicht",
 "t": "2026-12-19T09:35:00+01:00",
@@ -8964,18 +8984,6 @@
 "t": "2026-12-12T09:56:00+01:00",
 "artist": "Ella Eyre",
 "title": "Kintsugi"
-},
-{
-"id": "2026-12-12T09:51|Interpol|Iron City",
-"t": "2026-12-12T09:51:00+01:00",
-"artist": "Interpol",
-"title": "Iron City"
-},
-{
-"id": "2026-12-12T09:46|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
-"t": "2026-12-12T09:46:00+01:00",
-"artist": "The Flaming Lips",
-"title": "God Will Control The Werewolves (Radio Edit)"
 }
 ]
 }
