@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T08:31:39.522961+01:00",
+"updated": "2026-12-19T08:43:39.523263+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T08:27:39.522849+01:00",
+"synced": "2026-12-19T08:43:39.523263+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,24 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 24
+"2026-12-19": 26
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAppK+NIUDFRxft2AQmsya/iloyqbHB",
+"snapshot": "AAAppQfl5kzZwqgixpmC+okxx5x7uzpx",
 "playlist": [
+[
+"2026-12-19T08:35|Interpol|Iron City",
+"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
+[
+"2026-12-19T08:31|Deep Dish feat. Tracey Thorn|The Future Of The Future",
+"spotify:track:66wWP0Fko3pjTgmUikUnfc"
+],
+[
+"2026-12-19T08:25|Sting|Englishman In New York",
+"spotify:track:4KFM3A5QF2IMcc6nHsu3Wp"
+],
 [
 "2026-12-19T08:16|Jamie T|Tallahassee",
 "spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
@@ -3597,6 +3609,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T08:35|Interpol|Iron City",
+"t": "2026-12-19T08:35:00+01:00",
+"artist": "Interpol",
+"title": "Iron City"
+},
+{
+"id": "2026-12-19T08:31|Deep Dish feat. Tracey Thorn|The Future Of The Future",
+"t": "2026-12-19T08:31:00+01:00",
+"artist": "Deep Dish feat. Tracey Thorn",
+"title": "The Future Of The Future"
+},
 {
 "id": "2026-12-19T08:25|Sting|Englishman In New York",
 "t": "2026-12-19T08:25:00+01:00",
@@ -8924,18 +8948,6 @@
 "t": "2026-12-12T08:44:00+01:00",
 "artist": "Keshavara",
 "title": "Moondram Sevi"
-},
-{
-"id": "2026-12-12T08:35|Serebii|Even In The Quiet",
-"t": "2026-12-12T08:35:00+01:00",
-"artist": "Serebii",
-"title": "Even In The Quiet"
-},
-{
-"id": "2026-12-12T08:32|Arrested Development|Mr. Wendal",
-"t": "2026-12-12T08:32:00+01:00",
-"artist": "Arrested Development",
-"title": "Mr. Wendal"
 }
 ]
 }
