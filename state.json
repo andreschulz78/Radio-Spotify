@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T11:43:39.528455+01:00",
+"updated": "2026-12-19T11:55:39.528785+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T11:39:39.528372+01:00",
+"synced": "2026-12-19T11:55:39.528785+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,24 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 53
+"2026-12-19": 54
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApsT3Spq7N7k00ctk+dwk8QSI7BF3+",
+"snapshot": "AAApss0helMj3f35/hr985jAjsfbtq7U",
 "playlist": [
+[
+"2026-12-19T11:52|Automatic|Shadowplay",
+"spotify:track:0pT1m2UpNBliUb6W7S7YzA"
+],
+[
+"2026-12-19T11:47|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
+],
+[
+"2026-12-19T11:37|Ryuchichi Sakamoto|Merry Christmas Mr. Lawrence",
+"spotify:track:5VuwAhMCz9EMg3RHL1KUEr"
+],
 [
 "2026-12-19T11:33|BICEP feat. SOARR|Air (Radio Edit)",
 "spotify:track:2infXICqVSUM3bbGSOgFOY"
@@ -3713,6 +3725,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T11:52|Automatic|Shadowplay",
+"t": "2026-12-19T11:52:00+01:00",
+"artist": "Automatic",
+"title": "Shadowplay"
+},
+{
+"id": "2026-12-19T11:47|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"t": "2026-12-19T11:47:00+01:00",
+"artist": "Meshell Ndegeocello feat. Cat Power",
+"title": "Don’t You Want Me"
+},
 {
 "id": "2026-12-19T11:37|Ryuchichi Sakamoto|Merry Christmas Mr. Lawrence",
 "t": "2026-12-19T11:37:00+01:00",
@@ -9022,24 +9046,6 @@
 "t": "2026-12-12T11:57:00+01:00",
 "artist": "Röyksopp",
 "title": "Happy Up Here"
-},
-{
-"id": "2026-12-12T11:52|Deki Alem|Mr Man",
-"t": "2026-12-12T11:52:00+01:00",
-"artist": "Deki Alem",
-"title": "Mr Man"
-},
-{
-"id": "2026-12-12T11:50|Bonobo feat. Joy Crookes|Always on Your Side",
-"t": "2026-12-12T11:50:00+01:00",
-"artist": "Bonobo feat. Joy Crookes",
-"title": "Always on Your Side"
-},
-{
-"id": "2026-12-12T11:45|Bicep|Glue",
-"t": "2026-12-12T11:45:00+01:00",
-"artist": "Bicep",
-"title": "Glue"
 }
 ]
 }
