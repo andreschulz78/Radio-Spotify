@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-19T06:15:27.408247+01:00",
+"updated": "2026-12-19T06:27:27.408583+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T06:03:27.407874+01:00",
+"synced": "2026-12-19T06:19:27.408362+01:00",
 "pruned": "2026-12-19",
 "calls": {
 "2026-12-12": 68,
@@ -13,12 +13,16 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 7
+"2026-12-19": 8
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApl6NPgoSjbJaFSV3Rw8M5ILK5ocAJ",
+"snapshot": "AAApmD1ZC96FQBCvPaTxYY9S3GsYEysV",
 "playlist": [
+[
+"2026-12-19T06:04|Panda Bear & Sonic Boom|Edge of the Edge (Radio Edit)",
+"spotify:track:1FjITBDWT1DyZGiMaJvy2a"
+],
 [
 "2026-12-18T20:55|Little Element|Birds Leave",
 "spotify:track:1nwJZqzh1cVOd8WlmvlWo5"
@@ -3513,6 +3517,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T06:22|Planningtorock feat. Romy|The One",
+"t": "2026-12-19T06:22:00+01:00",
+"artist": "Planningtorock feat. Romy",
+"title": "The One"
+},
+{
+"id": "2026-12-19T06:17|Ibeyi|Hurry Hurry",
+"t": "2026-12-19T06:17:00+01:00",
+"artist": "Ibeyi",
+"title": "Hurry Hurry"
+},
+{
+"id": "2026-12-19T06:13|Bonobo|Age of Phase (Radio Edit)",
+"t": "2026-12-19T06:13:00+01:00",
+"artist": "Bonobo",
+"title": "Age of Phase (Radio Edit)"
+},
 {
 "id": "2026-12-19T06:04|Panda Bear & Sonic Boom|Edge of the Edge (Radio Edit)",
 "t": "2026-12-19T06:04:00+01:00",
@@ -8846,24 +8868,6 @@
 "t": "2026-12-12T06:31:00+01:00",
 "artist": "Leon Bridges",
 "title": "Talk it over"
-},
-{
-"id": "2026-12-12T06:26|Neal Francis|Hide",
-"t": "2026-12-12T06:26:00+01:00",
-"artist": "Neal Francis",
-"title": "Hide"
-},
-{
-"id": "2026-12-12T06:21|1000 Gram|Push Someone",
-"t": "2026-12-12T06:21:00+01:00",
-"artist": "1000 Gram",
-"title": "Push Someone"
-},
-{
-"id": "2026-12-12T06:16|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"t": "2026-12-12T06:16:00+01:00",
-"artist": "Sassy 009 feat. Blood Orange",
-"title": "Tell Me (Jam City Remix) (Edit)"
 }
 ]
 }
