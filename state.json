@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T10:19:39.526105+01:00",
+"updated": "2026-12-19T10:31:39.526422+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 40
+"2026-12-19": 41
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3665,6 +3665,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-19T10:21|Aphrodite's Child|The four horsemen",
+"t": "2026-12-19T10:21:00+01:00",
+"artist": "Aphrodite's Child",
+"title": "The four horsemen"
+},
+{
+"id": "2026-12-19T10:17|Philipp Johann Thimm|Have You Ever (feat. KOKA)",
+"t": "2026-12-19T10:17:00+01:00",
+"artist": "Philipp Johann Thimm",
+"title": "Have You Ever (feat. KOKA)"
+},
 {
 "id": "2026-12-19T10:08|Jadu Heart|I'm A Kid",
 "t": "2026-12-19T10:08:00+01:00",
@@ -8980,24 +8992,6 @@
 "t": "2026-12-12T10:35:00+01:00",
 "artist": "M.I.A.",
 "title": "Jimmy"
-},
-{
-"id": "2026-12-12T10:31|TSHA feat. Ingrid Witt|Drive",
-"t": "2026-12-12T10:31:00+01:00",
-"artist": "TSHA feat. Ingrid Witt",
-"title": "Drive"
-},
-{
-"id": "2026-12-12T10:24|Myd|Be Someone New",
-"t": "2026-12-12T10:24:00+01:00",
-"artist": "Myd",
-"title": "Be Someone New"
-},
-{
-"id": "2026-12-12T10:20|Eno & Hyde|Who Rings The Bell",
-"t": "2026-12-12T10:20:00+01:00",
-"artist": "Eno & Hyde",
-"title": "Who Rings The Bell"
 }
 ]
 }
