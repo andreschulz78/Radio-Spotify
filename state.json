@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T10:48:38.841810+01:00",
+"updated": "2026-12-20T11:00:38.842137+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T10:44:38.841699+01:00",
+"synced": "2026-12-20T11:00:38.842137+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,28 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 57
+"2026-12-20": 60
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAp3tUXBCtilvCW6qzoPELe6iqIKBOZ",
+"snapshot": "AAAp3wG7hsOZQyiWzTWDfFGXjtjXqSb6",
 "playlist": [
+[
+"2026-12-20T10:53|Super700|Old Moon",
+"spotify:track:1p36UCdeXQiNL2fKvNzfhN"
+],
+[
+"2026-12-20T10:50|Peter Fox|Tilt !",
+"spotify:track:2MG43BjnZcOxPGmMq2W58C"
+],
+[
+"2026-12-20T10:46|Buckshot LeFonque|Another Day",
+"spotify:track:2NbCpuyXXxNKQIALVzLQGQ"
+],
+[
+"2026-12-20T10:40|1-800 Girls feat. Art School Girlfriend|sometimes",
+"spotify:track:4akb3UnPEbDpUBc8JdQ5ED"
+],
 [
 "2026-12-20T10:31|Dekker|Pick It Up, Put It Back",
 "spotify:track:0LhuToBNSlvYc4IwVJpYWH"
@@ -3661,6 +3677,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T10:53|Super700|Old Moon",
+"t": "2026-12-20T10:53:00+01:00",
+"artist": "Super700",
+"title": "Old Moon"
+},
+{
+"id": "2026-12-20T10:50|Peter Fox|Tilt !",
+"t": "2026-12-20T10:50:00+01:00",
+"artist": "Peter Fox",
+"title": "Tilt !"
+},
+{
+"id": "2026-12-20T10:46|Buckshot LeFonque|Another Day",
+"t": "2026-12-20T10:46:00+01:00",
+"artist": "Buckshot LeFonque",
+"title": "Another Day"
+},
 {
 "id": "2026-12-20T10:40|1-800 Girls feat. Art School Girlfriend|sometimes",
 "t": "2026-12-20T10:40:00+01:00",
@@ -8988,24 +9022,6 @@
 "t": "2026-12-13T11:04:00+01:00",
 "artist": "Dove Ellis",
 "title": "Heaven Has No Wings"
-},
-{
-"id": "2026-12-13T10:56|The Pogues & Kirsty MacCall|Fairytale Of New York",
-"t": "2026-12-13T10:56:00+01:00",
-"artist": "The Pogues & Kirsty MacCall",
-"title": "Fairytale Of New York"
-},
-{
-"id": "2026-12-13T10:52|Dope Lemon|Streets Of Your Town",
-"t": "2026-12-13T10:52:00+01:00",
-"artist": "Dope Lemon",
-"title": "Streets Of Your Town"
-},
-{
-"id": "2026-12-13T10:50|Anderson .Paak & Cordae|A Good Day",
-"t": "2026-12-13T10:50:00+01:00",
-"artist": "Anderson .Paak & Cordae",
-"title": "A Good Day"
 }
 ]
 }
