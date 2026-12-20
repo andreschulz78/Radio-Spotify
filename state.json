@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T11:12:38.842420+01:00",
+"updated": "2026-12-20T11:16:48.307841+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T11:00:38.842137+01:00",
+"synced": "2026-12-20T11:16:48.307841+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,24 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 61
+"2026-12-20": 62
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAp3wG7hsOZQyiWzTWDfFGXjtjXqSb6",
+"snapshot": "AAAp4DE8t5BwttBJeR7pf4gxQifsj9ze",
 "playlist": [
+[
+"2026-12-20T11:08|Bobby Womack|Please Forgive My Heart",
+"spotify:track:2R7pokZEaPU20gjlTVIbkL"
+],
+[
+"2026-12-20T11:05|Chet Faker|Over You (Radio Edit)",
+"spotify:track:036QOmnlr52hgeH1WmQ5OB"
+],
+[
+"2026-12-20T10:57|Rubik|Laws Of Gravity",
+"spotify:track:6RBE4mtNhSfuWGh9ZtBhbl"
+],
 [
 "2026-12-20T10:53|Super700|Old Moon",
 "spotify:track:1p36UCdeXQiNL2fKvNzfhN"
@@ -3677,6 +3689,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T11:08|Bobby Womack|Please Forgive My Heart",
+"t": "2026-12-20T11:08:00+01:00",
+"artist": "Bobby Womack",
+"title": "Please Forgive My Heart"
+},
 {
 "id": "2026-12-20T11:05|Chet Faker|Over You (Radio Edit)",
 "t": "2026-12-20T11:05:00+01:00",
@@ -9010,12 +9028,6 @@
 "t": "2026-12-13T11:24:00+01:00",
 "artist": "Dapayk & Padberg feat. Caro",
 "title": "Island"
-},
-{
-"id": "2026-12-13T11:15|Lola Young|FAKE",
-"t": "2026-12-13T11:15:00+01:00",
-"artist": "Lola Young",
-"title": "FAKE"
 }
 ]
 }
