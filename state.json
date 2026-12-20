@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T12:40:48.310160+01:00",
+"updated": "2026-12-20T12:52:48.310459+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T12:36:48.310064+01:00",
+"synced": "2026-12-20T12:52:48.310459+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,16 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 71
+"2026-12-20": 73
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAp5i/gJwmm8A2MkEqXbCuBTISXlECo",
+"snapshot": "AAAp51iLIkMkfMJiaih78zrS3RbcOKvf",
 "playlist": [
+[
+"2026-12-20T12:43|Bob Dylan|Here Comes Santa Claus",
+"spotify:track:0X9Sqk8kISEzGCrSTm8FOt"
+],
 [
 "2026-12-20T12:32|Interpol|Iron City",
 "spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
@@ -3733,6 +3737,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T12:43|Bob Dylan|Here Comes Santa Claus",
+"t": "2026-12-20T12:43:00+01:00",
+"artist": "Bob Dylan",
+"title": "Here Comes Santa Claus"
+},
 {
 "id": "2026-12-20T12:32|Interpol|Iron City",
 "t": "2026-12-20T12:32:00+01:00",
