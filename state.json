@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T18:44:58.028685+01:00",
+"updated": "2026-12-20T18:56:58.028909+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9168,12 +9168,6 @@
 "t": "2026-12-13T18:57:00+01:00",
 "artist": "Big Fox",
 "title": "Final Call"
-},
-{
-"id": "2026-12-13T18:54|Friedberg|Goodwife",
-"t": "2026-12-13T18:54:00+01:00",
-"artist": "Friedberg",
-"title": "Goodwife"
 }
 ]
 }
