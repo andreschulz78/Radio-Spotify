@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T08:36:38.837887+01:00",
+"updated": "2026-12-20T08:48:38.838216+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3605,6 +3605,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T08:41|Automatic|Shadowplay",
+"t": "2026-12-20T08:41:00+01:00",
+"artist": "Automatic",
+"title": "Shadowplay"
+},
 {
 "id": "2026-12-20T08:32|The National|Tropic Morning News (Radio Edit)",
 "t": "2026-12-20T08:32:00+01:00",
@@ -8944,18 +8950,6 @@
 "t": "2026-12-13T08:49:00+01:00",
 "artist": "Johnny Marr",
 "title": "Lightning People"
-},
-{
-"id": "2026-12-13T08:45|TORRES|i got the fear",
-"t": "2026-12-13T08:45:00+01:00",
-"artist": "TORRES",
-"title": "i got the fear"
-},
-{
-"id": "2026-12-13T08:41|Donkey Kid|Goldmine",
-"t": "2026-12-13T08:41:00+01:00",
-"artist": "Donkey Kid",
-"title": "Goldmine"
 }
 ]
 }
