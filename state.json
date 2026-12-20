@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T11:28:48.308112+01:00",
+"updated": "2026-12-20T11:40:48.308478+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T11:16:48.307841+01:00",
+"synced": "2026-12-20T11:32:48.308273+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,20 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 62
+"2026-12-20": 64
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAp4DE8t5BwttBJeR7pf4gxQifsj9ze",
+"snapshot": "AAAp4j/QaPpriudHHsOE/5MD88zAs6dN",
 "playlist": [
+[
+"2026-12-20T11:26|Sophia Kennedy|Schenke mir ein",
+"spotify:track:1nh7tFgkfO0Q7B6EAdUaJ2"
+],
+[
+"2026-12-20T11:18|Keshavara|Oracular",
+"spotify:track:41sGSIiPi1QAYaL6nUWSDg"
+],
 [
 "2026-12-20T11:08|Bobby Womack|Please Forgive My Heart",
 "spotify:track:2R7pokZEaPU20gjlTVIbkL"
@@ -3472,10 +3480,6 @@
 "spotify:track:5O1tikYb6HKrP5cxSQv0iV"
 ],
 [
-"2026-12-13T11:32|Belle & Sebastian|A Bit Of Previous",
-"spotify:track:5VoR3fJfPbOdd7Jdb1908c"
-],
-[
 "2026-12-13T11:24|Dapayk & Padberg feat. Caro|Island",
 "spotify:track:1G0cJI9EJ20s1wZPrjuQxG"
 ],
@@ -3689,6 +3693,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T11:32|Peter Gabriel & Kate Bush|Don't Give Up",
+"t": "2026-12-20T11:32:00+01:00",
+"artist": "Peter Gabriel & Kate Bush",
+"title": "Don't Give Up"
+},
+{
+"id": "2026-12-20T11:26|Sophia Kennedy|Schenke mir ein",
+"t": "2026-12-20T11:26:00+01:00",
+"artist": "Sophia Kennedy",
+"title": "Schenke mir ein"
+},
 {
 "id": "2026-12-20T11:18|Keshavara|Oracular",
 "t": "2026-12-20T11:18:00+01:00",
@@ -9016,18 +9032,6 @@
 "t": "2026-12-13T11:45:00+01:00",
 "artist": "Falco",
 "title": "Junge Römer"
-},
-{
-"id": "2026-12-13T11:36|Aurora|All My Demons Greeting Me As A Friend",
-"t": "2026-12-13T11:36:00+01:00",
-"artist": "Aurora",
-"title": "All My Demons Greeting Me As A Friend"
-},
-{
-"id": "2026-12-13T11:32|Belle & Sebastian|A Bit Of Previous",
-"t": "2026-12-13T11:32:00+01:00",
-"artist": "Belle & Sebastian",
-"title": "A Bit Of Previous"
 }
 ]
 }
