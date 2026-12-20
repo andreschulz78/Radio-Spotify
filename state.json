@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T10:36:38.841490+01:00",
+"updated": "2026-12-20T10:48:38.841810+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T10:28:38.841290+01:00",
+"synced": "2026-12-20T10:44:38.841699+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,20 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 54
+"2026-12-20": 57
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAp3Vi1d5rFpQh+1FU/vByVAZ2wHs27",
+"snapshot": "AAAp3tUXBCtilvCW6qzoPELe6iqIKBOZ",
 "playlist": [
+[
+"2026-12-20T10:31|Dekker|Pick It Up, Put It Back",
+"spotify:track:0LhuToBNSlvYc4IwVJpYWH"
+],
+[
+"2026-12-20T10:26|CECI feat. Lords of Lounge|Honey Honey",
+"spotify:track:1I3D3G5pwYFKNYGIYTLRCq"
+],
 [
 "2026-12-20T10:23|Nat \"King\" Cole feat. Cee-Lo|Lush Life",
 "spotify:track:7sKphMggCiOoi4tCnlBTf4"
@@ -3653,6 +3661,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T10:40|1-800 Girls feat. Art School Girlfriend|sometimes",
+"t": "2026-12-20T10:40:00+01:00",
+"artist": "1-800 Girls feat. Art School Girlfriend",
+"title": "sometimes"
+},
 {
 "id": "2026-12-20T10:31|Dekker|Pick It Up, Put It Back",
 "t": "2026-12-20T10:31:00+01:00",
@@ -8992,12 +9006,6 @@
 "t": "2026-12-13T10:50:00+01:00",
 "artist": "Anderson .Paak & Cordae",
 "title": "A Good Day"
-},
-{
-"id": "2026-12-13T10:41|Fuffifufzich|New Era",
-"t": "2026-12-13T10:41:00+01:00",
-"artist": "Fuffifufzich",
-"title": "New Era"
 }
 ]
 }
