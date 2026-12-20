@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T10:24:38.841154+01:00",
+"updated": "2026-12-20T10:36:38.841490+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T10:12:38.840788+01:00",
+"synced": "2026-12-20T10:28:38.841290+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,16 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 52
+"2026-12-20": 54
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAp3CrFrxxUyGYBeMVyNj7v13YEzVRA",
+"snapshot": "AAAp3Vi1d5rFpQh+1FU/vByVAZ2wHs27",
 "playlist": [
+[
+"2026-12-20T10:23|Nat \"King\" Cole feat. Cee-Lo|Lush Life",
+"spotify:track:7sKphMggCiOoi4tCnlBTf4"
+],
 [
 "2026-12-20T10:04|Linka Moja|Men R Dogs",
 "spotify:track:7AgfOLYDB7GrgIWg60PBw7"
@@ -3649,6 +3653,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T10:31|Dekker|Pick It Up, Put It Back",
+"t": "2026-12-20T10:31:00+01:00",
+"artist": "Dekker",
+"title": "Pick It Up, Put It Back"
+},
+{
+"id": "2026-12-20T10:26|CECI feat. Lords of Lounge|Honey Honey",
+"t": "2026-12-20T10:26:00+01:00",
+"artist": "CECI feat. Lords of Lounge",
+"title": "Honey Honey"
+},
+{
+"id": "2026-12-20T10:23|Nat \"King\" Cole feat. Cee-Lo|Lush Life",
+"t": "2026-12-20T10:23:00+01:00",
+"artist": "Nat \"King\" Cole feat. Cee-Lo",
+"title": "Lush Life"
+},
 {
 "id": "2026-12-20T10:13|Les Reines Prochaines|Opfer dieses Liedes (Wicked Game)",
 "t": "2026-12-20T10:13:00+01:00",
@@ -8976,24 +8998,6 @@
 "t": "2026-12-13T10:41:00+01:00",
 "artist": "Fuffifufzich",
 "title": "New Era"
-},
-{
-"id": "2026-12-13T10:36|Iggy Pop feat. Kate Pierson|Candy",
-"t": "2026-12-13T10:36:00+01:00",
-"artist": "Iggy Pop feat. Kate Pierson",
-"title": "Candy"
-},
-{
-"id": "2026-12-13T10:32|Bleachers|the van",
-"t": "2026-12-13T10:32:00+01:00",
-"artist": "Bleachers",
-"title": "the van"
-},
-{
-"id": "2026-12-13T10:27|Prince|1999 (Nineteen Ninety-Nine)",
-"t": "2026-12-13T10:27:00+01:00",
-"artist": "Prince",
-"title": "1999 (Nineteen Ninety-Nine)"
 }
 ]
 }
