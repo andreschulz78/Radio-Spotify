@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T06:36:38.834725+01:00",
+"updated": "2026-12-20T06:48:38.835107+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T06:28:38.834544+01:00",
+"synced": "2026-12-20T06:44:38.835011+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,24 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 9
+"2026-12-20": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApw23Qak/139YROc0LcZ3BQ59ElrcD",
+"snapshot": "AAApxFuibwtw7vwS0J1lhXm4kOzgd/Ay",
 "playlist": [
+[
+"2026-12-20T06:34|Donkey Kid|Goldmine",
+"spotify:track:69FHTmDAbvdCOlRqV49R3L"
+],
+[
+"2026-12-20T06:27|Balthazar|Halfway",
+"spotify:track:3z7pAbhG9rxmD9Hg8pFKD4"
+],
+[
+"2026-12-20T06:23|Meshell Ndegeocello|Love",
+"spotify:track:1RRzO2Ny0l17IiHcB6MKKo"
+],
 [
 "2026-12-20T06:20|Everything But The Girl|Scala",
 "spotify:track:1U4lEylsCne4GKNndGv8d8"
@@ -3513,6 +3525,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T06:42|Jenn Grant|En Ville la Veille de Noel",
+"t": "2026-12-20T06:42:00+01:00",
+"artist": "Jenn Grant",
+"title": "En Ville la Veille de Noel"
+},
+{
+"id": "2026-12-20T06:38|The Smiths|Please, Please, Please, Let Me Get What I Want",
+"t": "2026-12-20T06:38:00+01:00",
+"artist": "The Smiths",
+"title": "Please, Please, Please, Let Me Get What I Want"
+},
+{
+"id": "2026-12-20T06:34|Donkey Kid|Goldmine",
+"t": "2026-12-20T06:34:00+01:00",
+"artist": "Donkey Kid",
+"title": "Goldmine"
+},
 {
 "id": "2026-12-20T06:31|Tegan & Sara|Back In Your Head",
 "t": "2026-12-20T06:31:00+01:00",
@@ -8828,18 +8858,6 @@
 "t": "2026-12-13T06:51:00+01:00",
 "artist": "Lola Young",
 "title": "From Down Here (Radio Edit)"
-},
-{
-"id": "2026-12-13T06:45|Supertramp|Goodbye Stranger",
-"t": "2026-12-13T06:45:00+01:00",
-"artist": "Supertramp",
-"title": "Goodbye Stranger"
-},
-{
-"id": "2026-12-13T06:41|Wallners|Movie Stars",
-"t": "2026-12-13T06:41:00+01:00",
-"artist": "Wallners",
-"title": "Movie Stars"
 }
 ]
 }
