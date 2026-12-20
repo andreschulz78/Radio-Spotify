@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T10:12:38.840788+01:00",
+"updated": "2026-12-20T10:24:38.841154+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 51
+"2026-12-20": 52
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3649,6 +3649,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T10:13|Les Reines Prochaines|Opfer dieses Liedes (Wicked Game)",
+"t": "2026-12-20T10:13:00+01:00",
+"artist": "Les Reines Prochaines",
+"title": "Opfer dieses Liedes (Wicked Game)"
+},
 {
 "id": "2026-12-20T10:04|Linka Moja|Men R Dogs",
 "t": "2026-12-20T10:04:00+01:00",
@@ -8988,12 +8994,6 @@
 "t": "2026-12-13T10:27:00+01:00",
 "artist": "Prince",
 "title": "1999 (Nineteen Ninety-Nine)"
-},
-{
-"id": "2026-12-13T10:16|Yazmin Lacey feat. TYSON|Water",
-"t": "2026-12-13T10:16:00+01:00",
-"artist": "Yazmin Lacey feat. TYSON",
-"title": "Water"
 }
 ]
 }
