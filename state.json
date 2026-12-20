@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T19:32:58.029820+01:00",
+"updated": "2026-12-20T19:44:58.030211+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9122,18 +9122,6 @@
 "t": "2026-12-13T19:52:00+01:00",
 "artist": "Depeche Mode",
 "title": "Ghosts Again (Radio Edit)"
-},
-{
-"id": "2026-12-13T19:39|The Police|Every Little Thing She Does Is Magic",
-"t": "2026-12-13T19:39:00+01:00",
-"artist": "The Police",
-"title": "Every Little Thing She Does Is Magic"
-},
-{
-"id": "2026-12-13T19:35|Badly Drawn Boy|Donna & Blitzen",
-"t": "2026-12-13T19:35:00+01:00",
-"artist": "Badly Drawn Boy",
-"title": "Donna & Blitzen"
 }
 ]
 }
