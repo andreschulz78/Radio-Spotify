@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T07:24:38.836060+01:00",
+"updated": "2026-12-20T07:36:38.836378+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T07:16:38.835866+01:00",
+"synced": "2026-12-20T07:32:38.836260+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,20 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 16
+"2026-12-20": 21
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApxh0XonPPoTc0hZdLT3VOXqEd8f4+",
+"snapshot": "AAApygrIrVTgcVQZmzfVqa2bENdlCf4H",
 "playlist": [
+[
+"2026-12-20T07:24|Billy Paul|Me and Mrs. Jones",
+"spotify:track:5ULCV6WkeSaXuU801lHa3a"
+],
+[
+"2026-12-20T07:18|Get Well Soon|Siri, What Ruined The West ?",
+"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
+],
 [
 "2026-12-20T07:13|Haim|Home",
 "spotify:track:1GPrL6feCYodRiYlZkXs5I"
@@ -3472,10 +3480,6 @@
 "spotify:track:2WYe2DxrM8ZcPkoXKuwPdZ"
 ],
 [
-"2026-12-13T07:32|Chinese American Bear|Dance Dance Dance (Edit)",
-"spotify:track:3Ct3ro3LnsTHjeRVPNSG5s"
-],
-[
 "2026-12-13T07:27|The Cure|Lovesong",
 "spotify:track:1BmsjoP2qQjWiVpryS9H85"
 ],
@@ -3549,6 +3553,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T07:31|Father John Misty|I Guess Time Just Makes Fools Of Us All",
+"t": "2026-12-20T07:31:00+01:00",
+"artist": "Father John Misty",
+"title": "I Guess Time Just Makes Fools Of Us All"
+},
+{
+"id": "2026-12-20T07:24|Billy Paul|Me and Mrs. Jones",
+"t": "2026-12-20T07:24:00+01:00",
+"artist": "Billy Paul",
+"title": "Me and Mrs. Jones"
+},
+{
+"id": "2026-12-20T07:18|Get Well Soon|Siri, What Ruined The West ?",
+"t": "2026-12-20T07:18:00+01:00",
+"artist": "Get Well Soon",
+"title": "Siri, What Ruined The West ?"
+},
 {
 "id": "2026-12-20T07:13|Haim|Home",
 "t": "2026-12-20T07:13:00+01:00",
@@ -8858,24 +8880,6 @@
 "t": "2026-12-13T07:41:00+01:00",
 "artist": "Nichtseattle",
 "title": "Ich mit Brille"
-},
-{
-"id": "2026-12-13T07:35|Sylvan Paul|Cool Girls",
-"t": "2026-12-13T07:35:00+01:00",
-"artist": "Sylvan Paul",
-"title": "Cool Girls"
-},
-{
-"id": "2026-12-13T07:32|Chinese American Bear|Dance Dance Dance (Edit)",
-"t": "2026-12-13T07:32:00+01:00",
-"artist": "Chinese American Bear",
-"title": "Dance Dance Dance (Edit)"
-},
-{
-"id": "2026-12-13T07:27|The Cure|Lovesong",
-"t": "2026-12-13T07:27:00+01:00",
-"artist": "The Cure",
-"title": "Lovesong"
 }
 ]
 }
