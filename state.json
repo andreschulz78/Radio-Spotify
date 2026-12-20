@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T07:36:38.836378+01:00",
+"updated": "2026-12-20T07:48:38.836712+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T07:32:38.836260+01:00",
+"synced": "2026-12-20T07:48:38.836712+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,24 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 21
+"2026-12-20": 24
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAApygrIrVTgcVQZmzfVqa2bENdlCf4H",
+"snapshot": "AAApy1EtzO2e8woUseBFizIGRJmY+2U/",
 "playlist": [
+[
+"2026-12-20T07:37|Mooneye|This Thing",
+"spotify:track:0QAkMlpqUMyc1zKP4p7id9"
+],
+[
+"2026-12-20T07:34|Carla Bruni|Quelque chose",
+"spotify:track:45UVzUVdOmTXVkkaGp0eeG"
+],
+[
+"2026-12-20T07:31|Father John Misty|I Guess Time Just Makes Fools Of Us All",
+"spotify:track:0QA1dDs6A2xLr7nxWFpeJN"
+],
 [
 "2026-12-20T07:24|Billy Paul|Me and Mrs. Jones",
 "spotify:track:5ULCV6WkeSaXuU801lHa3a"
@@ -3553,6 +3565,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T07:37|Mooneye|This Thing",
+"t": "2026-12-20T07:37:00+01:00",
+"artist": "Mooneye",
+"title": "This Thing"
+},
+{
+"id": "2026-12-20T07:34|Carla Bruni|Quelque chose",
+"t": "2026-12-20T07:34:00+01:00",
+"artist": "Carla Bruni",
+"title": "Quelque chose"
+},
 {
 "id": "2026-12-20T07:31|Father John Misty|I Guess Time Just Makes Fools Of Us All",
 "t": "2026-12-20T07:31:00+01:00",
@@ -8874,12 +8898,6 @@
 "t": "2026-12-13T07:50:00+01:00",
 "artist": "Shout Out Louds",
 "title": "Impossible"
-},
-{
-"id": "2026-12-13T07:41|Nichtseattle|Ich mit Brille",
-"t": "2026-12-13T07:41:00+01:00",
-"artist": "Nichtseattle",
-"title": "Ich mit Brille"
 }
 ]
 }
