@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T03:56:28.921040+01:00",
+"updated": "2026-12-20T04:08:28.921338+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-19T13:04:04.231684+01:00",
-"pruned": "2026-12-19",
+"synced": "2026-12-20T04:00:28.921139+01:00",
+"pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
 "2026-12-14": 147,
@@ -12,11 +12,11 @@
 "2026-12-16": 115,
 "2026-12-17": 171,
 "2026-12-18": 162,
-"2026-12-19": 65
+"2026-12-19": 75
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAptxB/yjE35DzLGvlGtd64YQ0K6l3n",
+"snapshot": "AAApwM+Kd7/g01ihIP9Ip768eFvw2hgx",
 "playlist": [
 [
 "2026-12-19T12:55|Ella Eyre|Kintsugi",
@@ -3493,250 +3493,6 @@
 [
 "2026-12-13T06:03|Django Django|Cameos",
 "spotify:track:6q1og9CkTnFTTYqOSN9ed3"
-],
-[
-"2026-12-12T12:56|Talk Talk|Talk Talk",
-"spotify:track:6Vipnok4Hf5xpH6eJaxvr0"
-],
-[
-"2026-12-12T11:57|Röyksopp|Happy Up Here",
-"spotify:track:1ixtaZc0Adil3yD1ItPqSl"
-],
-[
-"2026-12-12T11:52|Deki Alem|Mr Man",
-"spotify:track:37zztHh0JkdPuOYGzkLYKo"
-],
-[
-"2026-12-12T11:50|Bonobo feat. Joy Crookes|Always on Your Side",
-"spotify:track:6jJTpzMquQLVuUkM2vVEIF"
-],
-[
-"2026-12-12T11:45|Bicep|Glue",
-"spotify:track:5ZYAufbhkzyhLxk0u2uLqj"
-],
-[
-"2026-12-12T11:34|Toto|Georgy porgy",
-"spotify:track:5jQcJ2st6yHWhUBjoDoZPH"
-],
-[
-"2026-12-12T11:31|Alewya|Cairo FM",
-"spotify:track:6v7hCIRoJkuYShT0wls1gD"
-],
-[
-"2026-12-12T11:26|Donkey Kid|Goldmine",
-"spotify:track:69FHTmDAbvdCOlRqV49R3L"
-],
-[
-"2026-12-12T11:22|Little Dragon|Ritual Union",
-"spotify:track:5uTjNzGKCQ50synrf9dWmT"
-],
-[
-"2026-12-12T11:18|Lou Reed|Perfect Day",
-"spotify:track:4TOMI010Sd4ZAX4aZ5TS85"
-],
-[
-"2026-12-12T11:09|Django Django|Year Of The Snake",
-"spotify:track:6PyPvKLOukrS1ZJhxPvtDt"
-],
-[
-"2026-12-12T11:06|Damien Jurado|Lon Bella",
-"spotify:track:1FYaR4XJKg3NHAc8v4UUzd"
-],
-[
-"2026-12-12T10:56|Simen Mitlid|It's Okay",
-"spotify:track:549pALoY8HiYnE3QFpRw43"
-],
-[
-"2026-12-12T10:50|Nilüfer Yanya|Kneel",
-"spotify:track:3zHlu8zTCOQ2R6nobGogKJ"
-],
-[
-"2026-12-12T10:47|Sam Burton|I'm A Stranger",
-"spotify:track:4hAYraVhSzgMTdvftCcqKo"
-],
-[
-"2026-12-12T10:44|Jim Croce|It Doesn't Have To Be That Way",
-"spotify:track:58DWD18uEN8ajLu4TNcuHD"
-],
-[
-"2026-12-12T10:31|TSHA feat. Ingrid Witt|Drive",
-"spotify:track:4I95FgYJkKw8HKrEli1WY2"
-],
-[
-"2026-12-12T10:24|Myd|Be Someone New",
-"spotify:track:2bawn41kxO8EQR684zwH1X"
-],
-[
-"2026-12-12T10:20|Eno & Hyde|Who Rings The Bell",
-"spotify:track:55YD7v88SkNwmiW4RYodxg"
-],
-[
-"2026-12-12T10:15|Chris Rea|Josephine",
-"spotify:track:6JFfOp1LTXnyDCTfHlOc9j"
-],
-[
-"2026-12-12T10:07|Agnes Obel|Laymelli (Edit)",
-"spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
-],
-[
-"2026-12-12T10:04|Jungle|All Of The Time",
-"spotify:track:1sj5DES6bkwuCKHp16OLxF"
-],
-[
-"2026-12-12T09:56|Ella Eyre|Kintsugi",
-"spotify:track:3x6gA8SG2NB2XQ9gmgggT9"
-],
-[
-"2026-12-12T09:51|Interpol|Iron City",
-"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
-],
-[
-"2026-12-12T09:46|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
-"spotify:track:63hixy83eOlSRb4JFnmnpg"
-],
-[
-"2026-12-12T09:35|Nina Simone|Baltimore",
-"spotify:track:39CyGKIFqMzSuynOR8uilD"
-],
-[
-"2026-12-12T09:33|Pachyman|Toyota nuevo",
-"spotify:track:6d2prsWxX9DPWlA2mgwDdY"
-],
-[
-"2026-12-12T09:26|Sana Sana Musica|Hay Que Volver",
-"spotify:track:28mufThIo9s1UELlx8Todx"
-],
-[
-"2026-12-12T09:21|Tears For Fears|Raoul And The Kings Of Spain",
-"spotify:track:3FeDMByqBSfJKIiWBlckE9"
-],
-[
-"2026-12-12T09:09|TOMORA|The Thing (Edit)",
-"spotify:track:43EE1xyVwIskJP13cJZJ6j"
-],
-[
-"2026-12-12T08:57|Ibibio Sound Machine|Love",
-"spotify:track:0JGa4KrhqriWUuPcni3I8D"
-],
-[
-"2026-12-12T08:52|They Might Be Giants|Man, It's So Loud In Here",
-"spotify:track:5mz0FPhU89mqGGADUJWh9g"
-],
-[
-"2026-12-12T08:48|Mother Soki|Thicken",
-"spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
-],
-[
-"2026-12-12T08:44|Keshavara|Moondram Sevi",
-"spotify:track:0jpeIdUkge4S8dMS0nkZ6r"
-],
-[
-"2026-12-12T08:35|Serebii|Even In The Quiet",
-"spotify:track:5ZIYdecFkCGyT6Tbyk7rAq"
-],
-[
-"2026-12-12T08:32|Arrested Development|Mr. Wendal",
-"spotify:track:5DOYik1z3Of1wAFfY3dYbC"
-],
-[
-"2026-12-12T08:23|Fontaines D.C.|Marianne",
-"spotify:track:69rHKcrQpYGfToPThOV1UB"
-],
-[
-"2026-12-12T08:16|Avalon Emerson|Eden",
-"spotify:track:3QIcezZQJD2Vkb0SkhnQyp"
-],
-[
-"2026-12-12T08:12|Aztec Camera|Good Morning Britain",
-"spotify:track:0IVMSJTtLbhJEjnOVlbOYD"
-],
-[
-"2026-12-12T08:04|Kllo|Still Here",
-"spotify:track:27E9SrEZkRdKKsEqWlYeQP"
-],
-[
-"2026-12-12T07:56|Nation of Language|Inept Apollo",
-"spotify:track:0YikZXNNkvNlPInLAPMV06"
-],
-[
-"2026-12-12T07:51|Benjamin Clementine|In Fact You Know You Gotto Go",
-"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
-],
-[
-"2026-12-12T07:43|M (Matthieu Chédid)|Qui de nous deux",
-"spotify:track:1ViucIpYfctWLBEgnYB8hE"
-],
-[
-"2026-12-12T07:36|Cassia|lovedrunk",
-"spotify:track:73HM4oXqEBDbeKn8GexF3c"
-],
-[
-"2026-12-12T07:32|Maribou State feat. Holly Walker|Otherside (Radio Edit)",
-"spotify:track:2pj2A25YQK4uMxhZheNx7R"
-],
-[
-"2026-12-12T07:25|Stevie Wonder|I Wish",
-"spotify:track:4hBflEfqEBbZyEqR0RKFiT"
-],
-[
-"2026-12-12T07:22|Fionn Regan|Your love is Like Wine (Solstice Mix)",
-"spotify:track:5R3ReFp3QKhrEqA6q3vQ1E"
-],
-[
-"2026-12-12T07:15|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
-"spotify:track:7KdcqWI6cLahL9BZW2OQvV"
-],
-[
-"2026-12-12T07:10|Manic Street Preachers|The Love Of Richard Nixon",
-"spotify:track:6D9ACKK6zxWpYAsfT4E9TN"
-],
-[
-"2026-12-12T07:04|The Black Keys|On Repeat",
-"spotify:track:2B5ZNovTMGMW50ml95BP7L"
-],
-[
-"2026-12-12T06:57|SOFY|50/50",
-"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
-],
-[
-"2026-12-12T06:53|Abigail Rose|Run Girl",
-"spotify:track:1EXPvLOe03nO09WF0LNSwg"
-],
-[
-"2026-12-12T06:50|Σtella|Belinda",
-"spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
-],
-[
-"2026-12-12T06:45|Maya Jane Coles feat. Kim Ann Foxman|Burning Bright",
-"spotify:track:6hjxWp0m45aRHXJrMve0Ul"
-],
-[
-"2026-12-12T06:38|Junior Varsity|Bass Drum",
-"spotify:track:1OiErAa7qNhNubMkvfFpAZ"
-],
-[
-"2026-12-12T06:31|Leon Bridges|Talk it over",
-"spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
-],
-[
-"2026-12-12T06:26|Neal Francis|Hide",
-"spotify:track:197QlBcwTnJNU8DAf3BNLo"
-],
-[
-"2026-12-12T06:21|1000 Gram|Push Someone",
-"spotify:track:09RUp4oNJVh45lP51dD4mV"
-],
-[
-"2026-12-12T06:16|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
-],
-[
-"2026-12-12T06:10|The War On Drugs|Who's That",
-"spotify:track:2YPP52aPZiFUxTmbQTUiR6"
-],
-[
-"2026-12-12T06:06|Yael Naim|Let It Transform You",
-"spotify:track:4bPc6kFwklv6xbjlIkSCsT"
 ]
 ],
 "entries": [
