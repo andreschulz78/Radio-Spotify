@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-20T10:00:38.840462+01:00",
+"updated": "2026-12-20T10:12:38.840788+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-20T09:56:38.840316+01:00",
+"synced": "2026-12-20T10:12:38.840788+01:00",
 "pruned": "2026-12-20",
 "calls": {
 "2026-12-13": 63,
@@ -13,12 +13,24 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 50
+"2026-12-20": 51
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAp26yjeXNZpq8dB20RIsS6ZbKCBmcG",
+"snapshot": "AAAp3CrFrxxUyGYBeMVyNj7v13YEzVRA",
 "playlist": [
+[
+"2026-12-20T10:04|Linka Moja|Men R Dogs",
+"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
+],
+[
+"2026-12-20T09:57|Yard Act|You're Gonna Need A Little Music",
+"spotify:track:43KS2LpjMVkvJdprLaoQxQ"
+],
+[
+"2026-12-20T09:53|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
 [
 "2026-12-20T09:42|Johnny Cash|Personal Jesus",
 "spotify:track:5dcwiQFqn0mTcWewYIv7MV"
@@ -3637,6 +3649,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-20T10:04|Linka Moja|Men R Dogs",
+"t": "2026-12-20T10:04:00+01:00",
+"artist": "Linka Moja",
+"title": "Men R Dogs"
+},
+{
+"id": "2026-12-20T09:57|Yard Act|You're Gonna Need A Little Music",
+"t": "2026-12-20T09:57:00+01:00",
+"artist": "Yard Act",
+"title": "You're Gonna Need A Little Music"
+},
 {
 "id": "2026-12-20T09:53|Ibeyi|Hurry Hurry",
 "t": "2026-12-20T09:53:00+01:00",
@@ -8970,18 +8994,6 @@
 "t": "2026-12-13T10:16:00+01:00",
 "artist": "Yazmin Lacey feat. TYSON",
 "title": "Water"
-},
-{
-"id": "2026-12-13T10:08|SOFY|50/50",
-"t": "2026-12-13T10:08:00+01:00",
-"artist": "SOFY",
-"title": "50/50"
-},
-{
-"id": "2026-12-13T10:04|Young Rebel Set|If I Was",
-"t": "2026-12-13T10:04:00+01:00",
-"artist": "Young Rebel Set",
-"title": "If I Was"
 }
 ]
 }
