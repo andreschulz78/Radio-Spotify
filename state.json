@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T17:56:58.027609+01:00",
+"updated": "2026-12-20T18:08:58.027896+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9202,12 +9202,6 @@
 "t": "2026-12-13T18:12:00+01:00",
 "artist": "Springsteen, Bruce",
 "title": "Santa claus is coming to town"
-},
-{
-"id": "2026-12-13T18:05|Joan As Police Woman|Holy City",
-"t": "2026-12-13T18:05:00+01:00",
-"artist": "Joan As Police Woman",
-"title": "Holy City"
 }
 ]
 }
