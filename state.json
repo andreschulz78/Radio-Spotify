@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T11:57:32.102448+01:00",
+"updated": "2026-12-21T12:09:32.102778+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T11:53:32.102308+01:00",
+"synced": "2026-12-21T12:09:32.102778+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,20 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 50
+"2026-12-21": 57
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqGKMf+F+fTEb1g37fUB9lYyGfsEZ5",
+"snapshot": "AAAqHgkt11g7CNR04dSl4fkpCx+BqOB2",
 "playlist": [
+[
+"2026-12-21T11:57|Kelela|the bridge (feat. PinkPantheress)",
+"spotify:track:4Og22Djtd18AVqNgijpLsX"
+],
+[
+"2026-12-21T11:51|Paul Weller|Wishing On A Star",
+"spotify:track:45Na9QPLl5cXmVilvPfyDi"
+],
 [
 "2026-12-21T11:41|Kurt Vile|Must Be Santa",
 "spotify:track:04LnqfQEzvutfUhSylWowv"
@@ -3492,10 +3500,6 @@
 "spotify:track:0c3tXpFKZilDSR3yAphPZt"
 ],
 [
-"2026-12-14T12:09|Tikhet|Burndowner",
-"spotify:track:76iRkapw7dHIlJhSoy7PCv"
-],
-[
 "2026-12-14T12:05|Pixx|Andean condor",
 "spotify:track:0LZU49YemIdcqIzjw6Aez7"
 ],
@@ -3749,6 +3753,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T11:57|Kelela|the bridge (feat. PinkPantheress)",
+"t": "2026-12-21T11:57:00+01:00",
+"artist": "Kelela",
+"title": "the bridge (feat. PinkPantheress)"
+},
 {
 "id": "2026-12-21T11:51|Paul Weller|Wishing On A Star",
 "t": "2026-12-21T11:51:00+01:00",
@@ -9112,18 +9122,6 @@
 "t": "2026-12-14T12:15:00+01:00",
 "artist": "Alexander IV & IYAMAH",
 "title": "About Us"
-},
-{
-"id": "2026-12-14T12:09|Tikhet|Burndowner",
-"t": "2026-12-14T12:09:00+01:00",
-"artist": "Tikhet",
-"title": "Burndowner"
-},
-{
-"id": "2026-12-14T12:05|Pixx|Andean condor",
-"t": "2026-12-14T12:05:00+01:00",
-"artist": "Pixx",
-"title": "Andean condor"
 }
 ]
 }
