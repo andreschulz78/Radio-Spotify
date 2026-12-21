@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T09:57:32.099236+01:00",
+"updated": "2026-12-21T10:09:32.099548+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T09:45:20.401648+01:00",
+"synced": "2026-12-21T10:01:32.099346+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,20 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 29
+"2026-12-21": 30
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqDQO95kJalIT8SNs4E1/DiusO8c0c",
+"snapshot": "AAAqDi67ldfm5QALBsWPCo6g1/hm3FBa",
 "playlist": [
+[
+"2026-12-21T09:54|Andrew Collberg|Hi Hopes (Edit)",
+"spotify:track:1kjdZI17F6ONf5iluLS0in"
+],
+[
+"2026-12-21T09:46|4 Hero|Star Chasers",
+"spotify:track:5AoOfPXUZpQr7SPWFldB9f"
+],
 [
 "2026-12-21T09:43|Bonaparte|KiOSKO",
 "spotify:track:5seYGZRYuD3oPMxryJdvOk"
@@ -3669,6 +3677,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T09:54|Andrew Collberg|Hi Hopes (Edit)",
+"t": "2026-12-21T09:54:00+01:00",
+"artist": "Andrew Collberg",
+"title": "Hi Hopes (Edit)"
+},
 {
 "id": "2026-12-21T09:46|4 Hero|Star Chasers",
 "t": "2026-12-21T09:46:00+01:00",
@@ -9020,18 +9034,6 @@
 "t": "2026-12-14T10:16:00+01:00",
 "artist": "MGMT",
 "title": "Congratulations"
-},
-{
-"id": "2026-12-14T10:09|Metronomy|The Look",
-"t": "2026-12-14T10:09:00+01:00",
-"artist": "Metronomy",
-"title": "The Look"
-},
-{
-"id": "2026-12-14T10:06|Alewya|Cairo FM",
-"t": "2026-12-14T10:06:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
 }
 ]
 }
