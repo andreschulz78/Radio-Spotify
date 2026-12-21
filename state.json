@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T20:39:05.733046+01:00",
+"updated": "2026-12-21T20:51:05.733384+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T20:35:05.732915+01:00",
+"synced": "2026-12-21T20:51:05.733384+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 124
+"2026-12-21": 126
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqPcN8u0VPRr9BGRWPrRc6KIqkfwTr",
+"snapshot": "AAAqPo2w6w6ao7WIFaMnmf9SediD/84g",
 "playlist": [
+[
+"2026-12-21T20:42|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
+"spotify:track:5M8eNQ6wLYPT9D60hbcxVU"
+],
+[
+"2026-12-21T20:39|Perel|Alles",
+"spotify:track:26gfWRqtpcDB1GVUieK6vG"
+],
+[
+"2026-12-21T20:29|Gorillaz|Dare",
+"spotify:track:4Hff1IjRbLGeLgFgxvHflk"
+],
 [
 "2026-12-21T20:19|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
 "spotify:track:1pDiRrLro0tlhsPSexB3Zv"
@@ -4077,6 +4089,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T20:42|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
+"t": "2026-12-21T20:42:00+01:00",
+"artist": "Dahi feat. Kendrick Lamar & Amber Mark",
+"title": "How To Pray"
+},
+{
+"id": "2026-12-21T20:39|Perel|Alles",
+"t": "2026-12-21T20:39:00+01:00",
+"artist": "Perel",
+"title": "Alles"
+},
 {
 "id": "2026-12-21T20:29|Gorillaz|Dare",
 "t": "2026-12-21T20:29:00+01:00",
@@ -9452,24 +9476,6 @@
 "t": "2026-12-15T05:03:00+01:00",
 "artist": "Dekker",
 "title": "Pick It Up, Put It Back"
-},
-{
-"id": "2026-12-14T20:50|Milonaut|Confined Love",
-"t": "2026-12-14T20:50:00+01:00",
-"artist": "Milonaut",
-"title": "Confined Love"
-},
-{
-"id": "2026-12-14T20:47|Tank And The Bangas|Ain’t That Deep",
-"t": "2026-12-14T20:47:00+01:00",
-"artist": "Tank And The Bangas",
-"title": "Ain’t That Deep"
-},
-{
-"id": "2026-12-14T20:43|Faithless|Mass Destruction",
-"t": "2026-12-14T20:43:00+01:00",
-"artist": "Faithless",
-"title": "Mass Destruction"
 }
 ]
 }
