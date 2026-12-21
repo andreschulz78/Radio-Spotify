@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T06:05:20.395464+01:00",
+"updated": "2026-12-21T06:17:20.395767+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T06:01:20.395349+01:00",
+"synced": "2026-12-21T06:17:20.395767+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,20 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 4
+"2026-12-21": 5
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAp/hMpeHATW8OdWk+7eLNvJyJM3ERs",
+"snapshot": "AAAp/6uRZtOHZQeJdw4r3xUF/jrx8BFl",
 "playlist": [
+[
+"2026-12-21T06:10|Wallners|Dracula",
+"spotify:track:5fDDkYPH5n7tXt7bVkQkay"
+],
+[
+"2026-12-21T06:04|The Drums feat. Mareux|It Didn't Matter",
+"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
 [
 "2026-12-21T05:56|Reyna Tropical|Conexión Ancestral",
 "spotify:track:66NoT1tpX8AzNQai4iUlVt"
@@ -3537,6 +3545,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T06:10|Wallners|Dracula",
+"t": "2026-12-21T06:10:00+01:00",
+"artist": "Wallners",
+"title": "Dracula"
+},
+{
+"id": "2026-12-21T06:04|The Drums feat. Mareux|It Didn't Matter",
+"t": "2026-12-21T06:04:00+01:00",
+"artist": "The Drums feat. Mareux",
+"title": "It Didn't Matter"
+},
 {
 "id": "2026-12-21T05:56|Reyna Tropical|Conexión Ancestral",
 "t": "2026-12-21T05:56:00+01:00",
@@ -8876,18 +8896,6 @@
 "t": "2026-12-14T06:19:00+01:00",
 "artist": "Kraftwerk",
 "title": "Tour de France"
-},
-{
-"id": "2026-12-14T06:13|Nneka|This Life",
-"t": "2026-12-14T06:13:00+01:00",
-"artist": "Nneka",
-"title": "This Life"
-},
-{
-"id": "2026-12-14T06:06|The Black Angels|Here & Now",
-"t": "2026-12-14T06:06:00+01:00",
-"artist": "The Black Angels",
-"title": "Here & Now"
 }
 ]
 }
