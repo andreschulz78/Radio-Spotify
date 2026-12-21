@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T12:45:32.103750+01:00",
+"updated": "2026-12-21T12:57:32.104164+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T12:41:32.103612+01:00",
+"synced": "2026-12-21T12:57:32.104164+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,28 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 62
+"2026-12-21": 66
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqIOCUFFv1mDEwQMoy6CyRISTWS9ia",
+"snapshot": "AAAqIcXbe6fwFJrws1gnBrq3MXv0PUQu",
 "playlist": [
+[
+"2026-12-21T12:52|Kae Tempest feat. Lianne La Havas|No Prizes",
+"spotify:track:0FSoK142UiuSSDIh6GGlUZ"
+],
+[
+"2026-12-21T12:49|The Liminanas|Calentita",
+"spotify:track:0MYCrsAFlIGtVcfxlCEzah"
+],
+[
+"2026-12-21T12:43|Heaven 17|Let Me Go (12'' Extended Version)",
+"spotify:track:1PFasrjMAfM0x6YihOQIIG"
+],
+[
+"2026-12-21T12:38|Todd Terje & Bryan Ferry|Johnny And Mary",
+"spotify:track:4DpDrLYI6CQIYw1VFeBR4o"
+],
 [
 "2026-12-21T12:34|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
 "spotify:track:6QTVocXJIT6QomBx2QuBBm"
@@ -3777,6 +3793,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T12:52|Kae Tempest feat. Lianne La Havas|No Prizes",
+"t": "2026-12-21T12:52:00+01:00",
+"artist": "Kae Tempest feat. Lianne La Havas",
+"title": "No Prizes"
+},
+{
+"id": "2026-12-21T12:49|The Liminanas|Calentita",
+"t": "2026-12-21T12:49:00+01:00",
+"artist": "The Liminanas",
+"title": "Calentita"
+},
 {
 "id": "2026-12-21T12:43|Heaven 17|Let Me Go (12'' Extended Version)",
 "t": "2026-12-21T12:43:00+01:00",
@@ -9122,24 +9150,6 @@
 "t": "2026-12-14T13:06:00+01:00",
 "artist": "CATT",
 "title": "No One Ever Tells You (Edit)"
-},
-{
-"id": "2026-12-14T12:52|Fontaines D.C. & ROSALIA|Where Is Gone?",
-"t": "2026-12-14T12:52:00+01:00",
-"artist": "Fontaines D.C. & ROSALIA",
-"title": "Where Is Gone?"
-},
-{
-"id": "2026-12-14T12:49|Iron & Wine|Boy With A Coin",
-"t": "2026-12-14T12:49:00+01:00",
-"artist": "Iron & Wine",
-"title": "Boy With A Coin"
-},
-{
-"id": "2026-12-14T12:46|Joshua Idehen|Could Be Forever",
-"t": "2026-12-14T12:46:00+01:00",
-"artist": "Joshua Idehen",
-"title": "Could Be Forever"
 }
 ]
 }
