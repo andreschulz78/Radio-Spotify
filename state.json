@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T06:53:20.396805+01:00",
+"updated": "2026-12-21T07:05:20.397143+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T06:49:20.396676+01:00",
+"synced": "2026-12-21T07:05:20.397143+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 10
+"2026-12-21": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqArOQGvtftFabTeKcGWYJzYP6TYHb",
+"snapshot": "AAAqA8VxOLCAdcJlneDNrrbgs2lRGIy/",
 "playlist": [
+[
+"2026-12-21T06:56|New German Cinema|Water Drops",
+"spotify:track:65SwobxDwUigYvd91PIAuF"
+],
+[
+"2026-12-21T06:50|Jadu Heart|Thats Life",
+"spotify:track:1RlQcYsgqSGqkK93oCbw8o"
+],
+[
+"2026-12-21T06:47|Bilderbuch|Baby Junkie",
+"spotify:track:1bPs9oNEaAEUYfCL7tH79W"
+],
 [
 "2026-12-21T06:41|Sono|A New Cage",
 "spotify:track:1n5BRTrF4Qu0eh9yvKs8Y4"
@@ -3561,6 +3573,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T06:56|New German Cinema|Water Drops",
+"t": "2026-12-21T06:56:00+01:00",
+"artist": "New German Cinema",
+"title": "Water Drops"
+},
+{
+"id": "2026-12-21T06:50|Jadu Heart|Thats Life",
+"t": "2026-12-21T06:50:00+01:00",
+"artist": "Jadu Heart",
+"title": "Thats Life"
+},
+{
+"id": "2026-12-21T06:47|Bilderbuch|Baby Junkie",
+"t": "2026-12-21T06:47:00+01:00",
+"artist": "Bilderbuch",
+"title": "Baby Junkie"
+},
 {
 "id": "2026-12-21T06:41|Sono|A New Cage",
 "t": "2026-12-21T06:41:00+01:00",
@@ -8906,12 +8936,6 @@
 "t": "2026-12-14T07:07:00+01:00",
 "artist": "Bleachers",
 "title": "the van"
-},
-{
-"id": "2026-12-14T06:56|Edwin Starr|War",
-"t": "2026-12-14T06:56:00+01:00",
-"artist": "Edwin Starr",
-"title": "War"
 }
 ]
 }
