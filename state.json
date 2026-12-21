@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T20:15:05.732421+01:00",
+"updated": "2026-12-21T20:27:05.732702+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T20:03:05.732133+01:00",
+"synced": "2026-12-21T20:19:05.732517+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,16 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 120
+"2026-12-21": 123
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqOu78f9Ol5teN0wdHInmxFNCPKaS5",
+"snapshot": "AAAqPMm/z4/ZLkvc63P/RXs3425vkGyH",
 "playlist": [
+[
+"2026-12-21T20:05|Hubbabubbaklubb|Mopedbart",
+"spotify:track:7xHxDE898j1kfvcWlRfQy5"
+],
 [
 "2026-12-21T19:56|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
 "spotify:track:1BwI5snBaiYwICFPRYz12V"
@@ -3512,10 +3516,6 @@
 "spotify:track:4MUC6IMTgxbVmlSHqkvu1u"
 ],
 [
-"2026-12-14T20:19|Ricchi e Poveri|Sarà perché ti amo",
-"spotify:track:6lK2xptPzLPmvpE29U4mDH"
-],
-[
 "2026-12-14T20:08|Bilderbuch|Baby Junkie",
 "spotify:track:1bPs9oNEaAEUYfCL7tH79W"
 ],
@@ -4073,6 +4073,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T20:19|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"t": "2026-12-21T20:19:00+01:00",
+"artist": "Sassy 009 feat. Blood Orange",
+"title": "Tell Me (Jam City Remix) (Edit)"
+},
 {
 "id": "2026-12-21T20:05|Hubbabubbaklubb|Mopedbart",
 "t": "2026-12-21T20:05:00+01:00",
@@ -9460,12 +9466,6 @@
 "t": "2026-12-14T20:28:00+01:00",
 "artist": "Tara Nome Doyle",
 "title": "Lighthouse"
-},
-{
-"id": "2026-12-14T20:19|Ricchi e Poveri|Sarà perché ti amo",
-"t": "2026-12-14T20:19:00+01:00",
-"artist": "Ricchi e Poveri",
-"title": "Sarà perché ti amo"
 }
 ]
 }
