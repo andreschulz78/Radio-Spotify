@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T10:45:32.100527+01:00",
+"updated": "2026-12-21T10:57:32.100847+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T10:33:32.100237+01:00",
+"synced": "2026-12-21T10:49:32.100631+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,20 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 32
+"2026-12-21": 36
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqED/64Nbn8Bm8xQl7wv0ep61B3H/V",
+"snapshot": "AAAqFEwBB1ntQJI+eaRQ8Rcq9MpDzYvi",
 "playlist": [
+[
+"2026-12-21T10:34|The Avalanches|Frontier Psychiatrist",
+"spotify:track:32VXSNLZd0Z1ec7L075V3F"
+],
+[
+"2026-12-21T10:31|Eilis Frawley|Taken, Never Erased",
+"spotify:track:5a3IV4xiA81Ucn98CHtJzb"
+],
 [
 "2026-12-21T10:25|Django Django|Year Of The Snake",
 "spotify:track:6PyPvKLOukrS1ZJhxPvtDt"
@@ -3488,10 +3496,6 @@
 "spotify:track:3hadpAb0vS5uYSrfidLaDr"
 ],
 [
-"2026-12-14T10:49|Fionn Regan|Your love is Like Wine (Solstice Mix)",
-"spotify:track:5R3ReFp3QKhrEqA6q3vQ1E"
-],
-[
 "2026-12-14T10:45|Lapcat|Lavender",
 "spotify:track:1Dz0ZNBp1NWedNtKzuKVhw"
 ],
@@ -3697,6 +3701,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T10:52|Sofi O|Breezin 4ever",
+"t": "2026-12-21T10:52:00+01:00",
+"artist": "Sofi O",
+"title": "Breezin 4ever"
+},
+{
+"id": "2026-12-21T10:45|Tom Tom Club|Genius Of Love (Album Version)",
+"t": "2026-12-21T10:45:00+01:00",
+"artist": "Tom Tom Club",
+"title": "Genius Of Love (Album Version)"
+},
 {
 "id": "2026-12-21T10:34|The Avalanches|Frontier Psychiatrist",
 "t": "2026-12-21T10:34:00+01:00",
@@ -9042,24 +9058,6 @@
 "t": "2026-12-14T11:06:00+01:00",
 "artist": "Ibeyi",
 "title": "Hurry Hurry"
-},
-{
-"id": "2026-12-14T10:56|Asian Dub Foundation feat. Sinéad O'Connor|1000 Mirrors",
-"t": "2026-12-14T10:56:00+01:00",
-"artist": "Asian Dub Foundation feat. Sinéad O'Connor",
-"title": "1000 Mirrors"
-},
-{
-"id": "2026-12-14T10:50|UCHE YARA|Hello Hello",
-"t": "2026-12-14T10:50:00+01:00",
-"artist": "UCHE YARA",
-"title": "Hello Hello"
-},
-{
-"id": "2026-12-14T10:49|Fionn Regan|Your love is Like Wine (Solstice Mix)",
-"t": "2026-12-14T10:49:00+01:00",
-"artist": "Fionn Regan",
-"title": "Your love is Like Wine (Solstice Mix)"
 }
 ]
 }
