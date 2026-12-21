@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T17:39:05.728470+01:00",
+"updated": "2026-12-21T17:51:05.728761+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T17:35:05.728378+01:00",
+"synced": "2026-12-21T17:51:05.728761+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 100
+"2026-12-21": 101
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqMdAhajPnFdo/v9IBBRjLb9BJEdYR",
+"snapshot": "AAAqMhPSu+rdRKpsN2nUoJ1GLv+OHQC4",
 "playlist": [
+[
+"2026-12-21T17:43|The Big Moon|Barcelona (Edit)",
+"spotify:track:6V8IY1khSjXlgvG6mbIyXQ"
+],
+[
+"2026-12-21T17:36|EELS|Congratulations To Me",
+"spotify:track:0PsZbSqZk6s6bEw5Ff3xrS"
+],
+[
+"2026-12-21T17:32|Sepalot feat. Temple Haze|Get Higher",
+"spotify:track:0GIX4oe3XegfwHt9dDNvrf"
+],
 [
 "2026-12-21T17:23|Boy & Bear|Tripping Over Time",
 "spotify:track:0s3R2UEykTPuilo5QTzH7P"
@@ -3969,6 +3981,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T17:43|The Big Moon|Barcelona (Edit)",
+"t": "2026-12-21T17:43:00+01:00",
+"artist": "The Big Moon",
+"title": "Barcelona (Edit)"
+},
+{
+"id": "2026-12-21T17:36|EELS|Congratulations To Me",
+"t": "2026-12-21T17:36:00+01:00",
+"artist": "EELS",
+"title": "Congratulations To Me"
+},
 {
 "id": "2026-12-21T17:32|Sepalot feat. Temple Haze|Get Higher",
 "t": "2026-12-21T17:32:00+01:00",
@@ -9308,18 +9332,6 @@
 "t": "2026-12-14T17:57:00+01:00",
 "artist": "Wallners",
 "title": "Movie Stars"
-},
-{
-"id": "2026-12-14T17:50|The Temper Trap|Love Lost",
-"t": "2026-12-14T17:50:00+01:00",
-"artist": "The Temper Trap",
-"title": "Love Lost"
-},
-{
-"id": "2026-12-14T17:47|Patti Smith|Redondo Beach",
-"t": "2026-12-14T17:47:00+01:00",
-"artist": "Patti Smith",
-"title": "Redondo Beach"
 }
 ]
 }
