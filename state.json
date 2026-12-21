@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T19:51:05.731844+01:00",
+"updated": "2026-12-21T20:03:05.732133+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T19:47:05.731756+01:00",
+"synced": "2026-12-21T20:03:05.732133+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 117
+"2026-12-21": 120
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqOfdk0vSge+ll5E9clC0hjBj29aHm",
+"snapshot": "AAAqOu78f9Ol5teN0wdHInmxFNCPKaS5",
 "playlist": [
+[
+"2026-12-21T19:56|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
+"spotify:track:1BwI5snBaiYwICFPRYz12V"
+],
+[
+"2026-12-21T19:53|Violent Femmes|Gone Daddy Gone",
+"spotify:track:7mVoBnU3mxV5Q6n4DmOv6K"
+],
+[
+"2026-12-21T19:50|Mother Soki|Much Cry, Little Wool",
+"spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
+],
 [
 "2026-12-21T19:40|The Avalanches feat. Karen O|Blue Shadows",
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
@@ -4061,6 +4073,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T19:56|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
+"t": "2026-12-21T19:56:00+01:00",
+"artist": "Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson",
+"title": "Rush"
+},
+{
+"id": "2026-12-21T19:53|Violent Femmes|Gone Daddy Gone",
+"t": "2026-12-21T19:53:00+01:00",
+"artist": "Violent Femmes",
+"title": "Gone Daddy Gone"
+},
+{
+"id": "2026-12-21T19:50|Mother Soki|Much Cry, Little Wool",
+"t": "2026-12-21T19:50:00+01:00",
+"artist": "Mother Soki",
+"title": "Much Cry, Little Wool"
+},
 {
 "id": "2026-12-21T19:40|The Avalanches feat. Karen O|Blue Shadows",
 "t": "2026-12-21T19:40:00+01:00",
@@ -9436,12 +9466,6 @@
 "t": "2026-12-14T20:08:00+01:00",
 "artist": "Bilderbuch",
 "title": "Baby Junkie"
-},
-{
-"id": "2026-12-14T19:54|Patent Ochsner|Scharlachrot",
-"t": "2026-12-14T19:54:00+01:00",
-"artist": "Patent Ochsner",
-"title": "Scharlachrot"
 }
 ]
 }
