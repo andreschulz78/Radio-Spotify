@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T19:27:05.731312+01:00",
+"updated": "2026-12-21T19:39:05.731581+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T19:11:05.730907+01:00",
+"synced": "2026-12-21T19:31:05.731407+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,16 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 115
+"2026-12-21": 116
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqN/x+0tf2FEFXIgIp7NnN+5nr19Te",
+"snapshot": "AAAqOHyBGJ/4zmqG0HYI6R2YfJGlBl/I",
 "playlist": [
+[
+"2026-12-21T19:24|Odd Beholder|Your Emancipation",
+"spotify:track:1uLBaUVurwbtHnyAlD7ExO"
+],
 [
 "2026-12-21T19:06|Jalen Ngonda|Doctrine of Love",
 "spotify:track:0CJHyugq95CyGnDcau66cU"
@@ -4049,6 +4053,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T19:29|Bilderbuch|Maschin",
+"t": "2026-12-21T19:29:00+01:00",
+"artist": "Bilderbuch",
+"title": "Maschin"
+},
+{
+"id": "2026-12-21T19:24|Odd Beholder|Your Emancipation",
+"t": "2026-12-21T19:24:00+01:00",
+"artist": "Odd Beholder",
+"title": "Your Emancipation"
+},
 {
 "id": "2026-12-21T19:06|Jalen Ngonda|Doctrine of Love",
 "t": "2026-12-21T19:06:00+01:00",
@@ -9412,12 +9428,6 @@
 "t": "2026-12-14T19:54:00+01:00",
 "artist": "Patent Ochsner",
 "title": "Scharlachrot"
-},
-{
-"id": "2026-12-14T19:39|Rrose & Bob Ostertag|Wack",
-"t": "2026-12-14T19:39:00+01:00",
-"artist": "Rrose & Bob Ostertag",
-"title": "Wack"
 }
 ]
 }
