@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T08:05:20.398833+01:00",
+"updated": "2026-12-21T08:17:20.399167+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T07:53:20.398503+01:00",
+"synced": "2026-12-21T08:09:20.398938+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,20 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 16
+"2026-12-21": 18
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqBlxFF19/oY56KTA195NveHPMaJWB",
+"snapshot": "AAAqB2Swx4ICusT5LEqxJ97kA1qveHvR",
 "playlist": [
+[
+"2026-12-21T07:57|Tommy Richman|Million Dollar Baby (Main Version)",
+"spotify:track:5AJ9hqTS2wcFQCELCFRO7A"
+],
+[
+"2026-12-21T07:52|Sana Sana Musica|Hay Que Volver",
+"spotify:track:28mufThIo9s1UELlx8Todx"
+],
 [
 "2026-12-21T07:42|Babe Rainbow|Waterfall",
 "spotify:track:6b7xtvXFuODSbW4uq9IxBw"
@@ -3597,6 +3605,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T08:04|Seeed|Deine Zeit",
+"t": "2026-12-21T08:04:00+01:00",
+"artist": "Seeed",
+"title": "Deine Zeit"
+},
 {
 "id": "2026-12-21T07:57|Tommy Richman|Million Dollar Baby (Main Version)",
 "t": "2026-12-21T07:57:00+01:00",
@@ -8942,18 +8956,6 @@
 "t": "2026-12-14T08:19:00+01:00",
 "artist": "Roxy Music",
 "title": "Angel Eyes"
-},
-{
-"id": "2026-12-14T08:16|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"t": "2026-12-14T08:16:00+01:00",
-"artist": "Sassy 009 feat. Blood Orange",
-"title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-12-14T08:07|The Drums feat. Mareux|It Didn't Matter",
-"t": "2026-12-14T08:07:00+01:00",
-"artist": "The Drums feat. Mareux",
-"title": "It Didn't Matter"
 }
 ]
 }
