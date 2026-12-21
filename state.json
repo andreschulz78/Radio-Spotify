@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T18:27:05.729838+01:00",
+"updated": "2026-12-21T18:39:05.730155+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T18:23:05.729743+01:00",
+"synced": "2026-12-21T18:39:05.730155+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 108
+"2026-12-21": 109
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqNE7NL8LUQy0RXKjafaS1b3Da1jDr",
+"snapshot": "AAAqNdqgAE4b4VbYfo9mdVRV+U2yR4rL",
 "playlist": [
+[
+"2026-12-21T18:27|Michael Nau|When",
+"spotify:track:0htaRLhg3iAzp3z79ucJpu"
+],
+[
+"2026-12-21T18:23|Ex:Re|Radio Station",
+"spotify:track:2ixKxWKW6ejtIVr5gm00K7"
+],
+[
+"2026-12-21T18:19|Beck|Nicotine And Gravy",
+"spotify:track:7yUco9JIzxfOM2aiLKLKOd"
+],
 [
 "2026-12-21T18:17|Paul Kelly|How to Make Gravy",
 "spotify:track:6JA6wiFiujsNwXhrfdGuOP"
@@ -4005,6 +4017,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T18:27|Michael Nau|When",
+"t": "2026-12-21T18:27:00+01:00",
+"artist": "Michael Nau",
+"title": "When"
+},
 {
 "id": "2026-12-21T18:23|Ex:Re|Radio Station",
 "t": "2026-12-21T18:23:00+01:00",
@@ -9350,18 +9368,6 @@
 "t": "2026-12-14T18:47:00+01:00",
 "artist": "Villagers",
 "title": "Summer's Song"
-},
-{
-"id": "2026-12-14T18:38|UFOs|UFO (Radio Edit)",
-"t": "2026-12-14T18:38:00+01:00",
-"artist": "UFOs",
-"title": "UFO (Radio Edit)"
-},
-{
-"id": "2026-12-14T18:34|Stan Ridgway & Wall Of Voodoo|Mexican Radio",
-"t": "2026-12-14T18:34:00+01:00",
-"artist": "Stan Ridgway & Wall Of Voodoo",
-"title": "Mexican Radio"
 }
 ]
 }
