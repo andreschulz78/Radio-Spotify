@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T18:15:05.729548+01:00",
+"updated": "2026-12-21T18:27:05.729838+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T18:07:05.729356+01:00",
+"synced": "2026-12-21T18:23:05.729743+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 105
+"2026-12-21": 108
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqMyOHHXI4rrjRkimoinS+MHHFWpOI",
+"snapshot": "AAAqNE7NL8LUQy0RXKjafaS1b3Da1jDr",
 "playlist": [
+[
+"2026-12-21T18:17|Paul Kelly|How to Make Gravy",
+"spotify:track:6JA6wiFiujsNwXhrfdGuOP"
+],
+[
+"2026-12-21T18:09|Kitty Solaris|James Bond (Edit)",
+"spotify:track:2tGVt0wxR2PczhlUYwPu6u"
+],
+[
+"2026-12-21T18:05|The Chemical Brothers|Galvanize",
+"spotify:track:4bz7uB4edifWKJXSDxwHcs"
+],
 [
 "2026-12-21T17:57|Interpol|Iron City",
 "spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
@@ -3993,6 +4005,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T18:23|Ex:Re|Radio Station",
+"t": "2026-12-21T18:23:00+01:00",
+"artist": "Ex:Re",
+"title": "Radio Station"
+},
+{
+"id": "2026-12-21T18:19|Beck|Nicotine And Gravy",
+"t": "2026-12-21T18:19:00+01:00",
+"artist": "Beck",
+"title": "Nicotine And Gravy"
+},
+{
+"id": "2026-12-21T18:17|Paul Kelly|How to Make Gravy",
+"t": "2026-12-21T18:17:00+01:00",
+"artist": "Paul Kelly",
+"title": "How to Make Gravy"
+},
 {
 "id": "2026-12-21T18:09|Kitty Solaris|James Bond (Edit)",
 "t": "2026-12-21T18:09:00+01:00",
@@ -9332,30 +9362,6 @@
 "t": "2026-12-14T18:34:00+01:00",
 "artist": "Stan Ridgway & Wall Of Voodoo",
 "title": "Mexican Radio"
-},
-{
-"id": "2026-12-14T18:26|J.Bernardt|Love Is On My Mind",
-"t": "2026-12-14T18:26:00+01:00",
-"artist": "J.Bernardt",
-"title": "Love Is On My Mind"
-},
-{
-"id": "2026-12-14T18:24|Sofi O|Breezin 4ever",
-"t": "2026-12-14T18:24:00+01:00",
-"artist": "Sofi O",
-"title": "Breezin 4ever"
-},
-{
-"id": "2026-12-14T18:20|Nightmares On Wax|Environment",
-"t": "2026-12-14T18:20:00+01:00",
-"artist": "Nightmares On Wax",
-"title": "Environment"
-},
-{
-"id": "2026-12-14T18:16|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"t": "2026-12-14T18:16:00+01:00",
-"artist": "Ane Brun feat. Röyksopp",
-"title": "Eat The Fruit (Radio Edit)"
 }
 ]
 }
