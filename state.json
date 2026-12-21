@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T06:17:20.395767+01:00",
+"updated": "2026-12-21T06:29:20.396100+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 5
+"2026-12-21": 6
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3545,6 +3545,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T06:20|The Romantics|Talking In Your Sleep",
+"t": "2026-12-21T06:20:00+01:00",
+"artist": "The Romantics",
+"title": "Talking In Your Sleep"
+},
+{
+"id": "2026-12-21T06:14|Spoon|Can I Sit Next To You",
+"t": "2026-12-21T06:14:00+01:00",
+"artist": "Spoon",
+"title": "Can I Sit Next To You"
+},
 {
 "id": "2026-12-21T06:10|Wallners|Dracula",
 "t": "2026-12-21T06:10:00+01:00",
@@ -8884,18 +8896,6 @@
 "t": "2026-12-14T06:35:00+01:00",
 "artist": "Aurora",
 "title": "All My Demons Greeting Me As A Friend"
-},
-{
-"id": "2026-12-14T06:26|Mother Soki|Much Cry, Little Wool",
-"t": "2026-12-14T06:26:00+01:00",
-"artist": "Mother Soki",
-"title": "Much Cry, Little Wool"
-},
-{
-"id": "2026-12-14T06:19|Kraftwerk|Tour de France",
-"t": "2026-12-14T06:19:00+01:00",
-"artist": "Kraftwerk",
-"title": "Tour de France"
 }
 ]
 }
