@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T11:33:32.101795+01:00",
+"updated": "2026-12-21T11:45:32.102107+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T11:21:32.101468+01:00",
+"synced": "2026-12-21T11:37:32.101882+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,28 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 41
+"2026-12-21": 45
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqFnmsqp1CXCoNCvkA1l1kuqD3Vb5c",
+"snapshot": "AAAqF6wCCshq3AFPrjyRevyapJRStb57",
 "playlist": [
+[
+"2026-12-21T11:32|Maribou State feat. Khruangbin|Turnmills",
+"spotify:track:7ICnDTqVAbsTVXSVrJneCz"
+],
+[
+"2026-12-21T11:29|Fat Dog|Peace Song",
+"spotify:track:2FPcTfECQrZviBAarAHv1f"
+],
+[
+"2026-12-21T11:24|Mieke Miami|Cry Baby Cry",
+"spotify:track:2zXnNg8ATiqpEBAf335RW9"
+],
+[
+"2026-12-21T11:20|Commodores|Brick House",
+"spotify:track:5VJjhHyG8NZ5xdgG6uTb3P"
+],
 [
 "2026-12-21T11:17|Kaktus Einarsson feat. John Grant|Follow",
 "spotify:track:0bbPqdrMN94XmIlBQS21B3"
@@ -3725,6 +3741,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T11:41|Kurt Vile|Must Be Santa",
+"t": "2026-12-21T11:41:00+01:00",
+"artist": "Kurt Vile",
+"title": "Must Be Santa"
+},
+{
+"id": "2026-12-21T11:37|Tristan Brusch|Monster",
+"t": "2026-12-21T11:37:00+01:00",
+"artist": "Tristan Brusch",
+"title": "Monster"
+},
+{
+"id": "2026-12-21T11:32|Maribou State feat. Khruangbin|Turnmills",
+"t": "2026-12-21T11:32:00+01:00",
+"artist": "Maribou State feat. Khruangbin",
+"title": "Turnmills"
+},
+{
+"id": "2026-12-21T11:29|Fat Dog|Peace Song",
+"t": "2026-12-21T11:29:00+01:00",
+"artist": "Fat Dog",
+"title": "Peace Song"
+},
 {
 "id": "2026-12-21T11:24|Mieke Miami|Cry Baby Cry",
 "t": "2026-12-21T11:24:00+01:00",
@@ -9076,12 +9116,6 @@
 "t": "2026-12-14T11:49:00+01:00",
 "artist": "Jamie T",
 "title": "Tallahassee"
-},
-{
-"id": "2026-12-14T11:34|Yalta Club|Fallen",
-"t": "2026-12-14T11:34:00+01:00",
-"artist": "Yalta Club",
-"title": "Fallen"
 }
 ]
 }
