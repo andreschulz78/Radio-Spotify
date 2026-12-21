@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T14:45:32.107287+01:00",
+"updated": "2026-12-21T14:57:32.107644+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T14:33:32.106941+01:00",
+"synced": "2026-12-21T14:49:32.107425+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,32 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 79
+"2026-12-21": 82
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqJ47s4dzlADSqN6qpmttjVbLjPugJ",
+"snapshot": "AAAqKHPJ7YsfETtHv187bYgo8yKMuU9j",
 "playlist": [
+[
+"2026-12-21T14:41|The Afghan Whigs|A simulation",
+"spotify:track:5PxLBEocEnyVKlyIoULwaR"
+],
+[
+"2026-12-21T14:37|Mother Soki|Thicken",
+"spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
+],
+[
+"2026-12-21T14:33|Underworld|Jumbo",
+"spotify:track:03gTcI9GN8PSQbZMijNXG1"
+],
+[
+"2026-12-21T14:30|SBTRKT feat. Toro y Moi|Days Go By (Radio Edit)",
+"spotify:track:0IngWDycujRx7MPYCqImO0"
+],
+[
+"2026-12-21T14:26|Jim James|Come Again",
+"spotify:track:6S3Ao3HkuLpHffHWL8oRsz"
+],
 [
 "2026-12-21T14:22|The Shins|The Rifle's Spiral",
 "spotify:track:4vg1R4QYoWSFUUj2qX5L5K"
@@ -3861,6 +3881,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T14:51|Still Blank|Ain't Quite Right (Edit)",
+"t": "2026-12-21T14:51:00+01:00",
+"artist": "Still Blank",
+"title": "Ain't Quite Right (Edit)"
+},
+{
+"id": "2026-12-21T14:48|RUN-D.M.C.|Christmas in Hollis",
+"t": "2026-12-21T14:48:00+01:00",
+"artist": "RUN-D.M.C.",
+"title": "Christmas in Hollis"
+},
 {
 "id": "2026-12-21T14:41|The Afghan Whigs|A simulation",
 "t": "2026-12-21T14:41:00+01:00",
@@ -9206,18 +9238,6 @@
 "t": "2026-12-14T15:05:00+01:00",
 "artist": "Sepalot",
 "title": "My Own Way"
-},
-{
-"id": "2026-12-14T14:56|AnnenMayKantereit|Barfuß am Klavier",
-"t": "2026-12-14T14:56:00+01:00",
-"artist": "AnnenMayKantereit",
-"title": "Barfuß am Klavier"
-},
-{
-"id": "2026-12-14T14:50|The Damned|New Rose",
-"t": "2026-12-14T14:50:00+01:00",
-"artist": "The Damned",
-"title": "New Rose"
 }
 ]
 }
