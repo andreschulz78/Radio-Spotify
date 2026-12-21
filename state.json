@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T14:57:32.107644+01:00",
+"updated": "2026-12-21T15:09:32.107973+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T14:49:32.107425+01:00",
+"synced": "2026-12-21T15:05:32.107871+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 82
+"2026-12-21": 84
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqKHPJ7YsfETtHv187bYgo8yKMuU9j",
+"snapshot": "AAAqKjkRGamF1+SwMZsO9itduvQiVZ4i",
 "playlist": [
+[
+"2026-12-21T14:57|Metronomy|The Look",
+"spotify:track:0ssgRdOcmC8rojsfAvdvFN"
+],
+[
+"2026-12-21T14:51|Still Blank|Ain't Quite Right (Edit)",
+"spotify:track:5nWOtBZtVpDEhPBhDZzudd"
+],
+[
+"2026-12-21T14:48|RUN-D.M.C.|Christmas in Hollis",
+"spotify:track:41onDks2UPbyjer5fMeUWf"
+],
 [
 "2026-12-21T14:41|The Afghan Whigs|A simulation",
 "spotify:track:5PxLBEocEnyVKlyIoULwaR"
@@ -3480,10 +3492,6 @@
 "spotify:track:0pT1m2UpNBliUb6W7S7YzA"
 ],
 [
-"2026-12-14T15:05|Sepalot|My Own Way",
-"spotify:track:1fZWCdpLnT98Lf5DeGkMSB"
-],
-[
 "2026-12-14T14:56|AnnenMayKantereit|Barfuß am Klavier",
 "spotify:track:4kr64ggr6ALZGxnkGdhK7b"
 ],
@@ -3881,6 +3889,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T14:57|Metronomy|The Look",
+"t": "2026-12-21T14:57:00+01:00",
+"artist": "Metronomy",
+"title": "The Look"
+},
 {
 "id": "2026-12-21T14:51|Still Blank|Ain't Quite Right (Edit)",
 "t": "2026-12-21T14:51:00+01:00",
@@ -9226,18 +9240,6 @@
 "t": "2026-12-14T15:18:00+01:00",
 "artist": "Smith & Burrows",
 "title": "As The Snowflakes Fall"
-},
-{
-"id": "2026-12-14T15:08|Automatic|Shadowplay",
-"t": "2026-12-14T15:08:00+01:00",
-"artist": "Automatic",
-"title": "Shadowplay"
-},
-{
-"id": "2026-12-14T15:05|Sepalot|My Own Way",
-"t": "2026-12-14T15:05:00+01:00",
-"artist": "Sepalot",
-"title": "My Own Way"
 }
 ]
 }
