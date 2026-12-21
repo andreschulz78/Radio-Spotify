@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T15:09:32.107973+01:00",
+"updated": "2026-12-21T15:21:32.108298+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T15:05:32.107871+01:00",
+"synced": "2026-12-21T15:21:32.108298+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 84
+"2026-12-21": 90
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqKjkRGamF1+SwMZsO9itduvQiVZ4i",
+"snapshot": "AAAqLrTcWvIjvj85oLC+e8HtLVqQ6Uvk",
 "playlist": [
+[
+"2026-12-21T15:16|Louis Ottley|Jeffrey's Son",
+"spotify:track:0uWDR6hzMrPWhgBiT6J9Zs"
+],
+[
+"2026-12-21T15:09|Donkey Kid|Goldmine",
+"spotify:track:69FHTmDAbvdCOlRqV49R3L"
+],
+[
+"2026-12-21T15:05|Panda Bear|Praise",
+"spotify:track:08aaQA6A7UHvbPGsfPrAFe"
+],
 [
 "2026-12-21T14:57|Metronomy|The Look",
 "spotify:track:0ssgRdOcmC8rojsfAvdvFN"
@@ -3480,10 +3492,6 @@
 "spotify:track:5l4Gq3UC0dHKSExIf5xD9N"
 ],
 [
-"2026-12-14T15:21|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
-"spotify:track:63hixy83eOlSRb4JFnmnpg"
-],
-[
 "2026-12-14T15:18|Smith & Burrows|As The Snowflakes Fall",
 "spotify:track:2Hz57u4brnuNIJqRc2p3Rz"
 ],
@@ -3889,6 +3897,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T15:16|Louis Ottley|Jeffrey's Son",
+"t": "2026-12-21T15:16:00+01:00",
+"artist": "Louis Ottley",
+"title": "Jeffrey's Son"
+},
+{
+"id": "2026-12-21T15:09|Donkey Kid|Goldmine",
+"t": "2026-12-21T15:09:00+01:00",
+"artist": "Donkey Kid",
+"title": "Goldmine"
+},
+{
+"id": "2026-12-21T15:05|Panda Bear|Praise",
+"t": "2026-12-21T15:05:00+01:00",
+"artist": "Panda Bear",
+"title": "Praise"
+},
 {
 "id": "2026-12-21T14:57|Metronomy|The Look",
 "t": "2026-12-21T14:57:00+01:00",
@@ -9228,18 +9254,6 @@
 "t": "2026-12-14T15:26:00+01:00",
 "artist": "Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar",
 "title": "Orange County"
-},
-{
-"id": "2026-12-14T15:21|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
-"t": "2026-12-14T15:21:00+01:00",
-"artist": "The Flaming Lips",
-"title": "God Will Control The Werewolves (Radio Edit)"
-},
-{
-"id": "2026-12-14T15:18|Smith & Burrows|As The Snowflakes Fall",
-"t": "2026-12-14T15:18:00+01:00",
-"artist": "Smith & Burrows",
-"title": "As The Snowflakes Fall"
 }
 ]
 }
