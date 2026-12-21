@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T17:27:05.728191+01:00",
+"updated": "2026-12-21T17:39:05.728470+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T17:19:05.727995+01:00",
+"synced": "2026-12-21T17:35:05.728378+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 98
+"2026-12-21": 100
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqMGKEzpb8wLhtg07aSAd7MEIFRqRU",
+"snapshot": "AAAqMdAhajPnFdo/v9IBBRjLb9BJEdYR",
 "playlist": [
+[
+"2026-12-21T17:23|Boy & Bear|Tripping Over Time",
+"spotify:track:0s3R2UEykTPuilo5QTzH7P"
+],
+[
+"2026-12-21T17:17|54 Ultra|Turnaround",
+"spotify:track:3CaslR7DULHhYM6OXhxFL5"
+],
+[
+"2026-12-21T17:14|Alewya|Cairo FM",
+"spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
 [
 "2026-12-21T17:07|Friedberg|Go Wild",
 "spotify:track:1XlCgSoRWfxw2uL4Ofl7DR"
@@ -3957,6 +3969,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T17:32|Sepalot feat. Temple Haze|Get Higher",
+"t": "2026-12-21T17:32:00+01:00",
+"artist": "Sepalot feat. Temple Haze",
+"title": "Get Higher"
+},
+{
+"id": "2026-12-21T17:23|Boy & Bear|Tripping Over Time",
+"t": "2026-12-21T17:23:00+01:00",
+"artist": "Boy & Bear",
+"title": "Tripping Over Time"
+},
 {
 "id": "2026-12-21T17:17|54 Ultra|Turnaround",
 "t": "2026-12-21T17:17:00+01:00",
@@ -9296,18 +9320,6 @@
 "t": "2026-12-14T17:47:00+01:00",
 "artist": "Patti Smith",
 "title": "Redondo Beach"
-},
-{
-"id": "2026-12-14T17:37|LIARS|Big Appetite (Edit)",
-"t": "2026-12-14T17:37:00+01:00",
-"artist": "LIARS",
-"title": "Big Appetite (Edit)"
-},
-{
-"id": "2026-12-14T17:33|The Avalanches feat. Karen O|Blue Shadows",
-"t": "2026-12-14T17:33:00+01:00",
-"artist": "The Avalanches feat. Karen O",
-"title": "Blue Shadows"
 }
 ]
 }
