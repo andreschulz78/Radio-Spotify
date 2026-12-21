@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T15:33:32.108603+01:00",
+"updated": "2026-12-21T17:03:05.727576+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T15:21:32.108298+01:00",
+"synced": "2026-12-21T17:03:05.727576+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,64 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 90
+"2026-12-21": 94
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqLrTcWvIjvj85oLC+e8HtLVqQ6Uvk",
+"snapshot": "AAAqL1Gs2sxbJpw5yG1CqgvKIPYnko7M",
 "playlist": [
+[
+"2026-12-21T16:55|Bonobo|Rosewood",
+"spotify:track:3MOhipHFUkGpS0rV7cKrJO"
+],
+[
+"2026-12-21T16:49|Fatboy Slim feat. Macy Gray|Demons",
+"spotify:track:6a5Ccki7mvhy8o7KvS61wi"
+],
+[
+"2026-12-21T16:44|Automatic|Shadowplay",
+"spotify:track:0pT1m2UpNBliUb6W7S7YzA"
+],
+[
+"2026-12-21T16:41|Get Well Soon|Siri, What Ruined The West ?",
+"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
+],
+[
+"2026-12-21T16:33|Smidley feat. Lucy Dacus|Capstone",
+"spotify:track:0YosJMrYxYQP7mLXfFo0p1"
+],
+[
+"2026-12-21T16:23|James Blake|Make something up",
+"spotify:track:64OIDldq25VvelMStZiDvy"
+],
+[
+"2026-12-21T16:19|Holybones|Saltywater",
+"spotify:track:0Flns2ijD0KVZN7e60FrpJ"
+],
+[
+"2026-12-21T16:06|Sly & The Family Stone|Family Affair",
+"spotify:track:4m2puCJzXRjyjwkbtOMhj2"
+],
+[
+"2026-12-21T15:56|KT Tunstall|The Mountain",
+"spotify:track:3IWiTPGXvyTmfRO7sm0y78"
+],
+[
+"2026-12-21T15:49|Fontaines D.C.|Marianne",
+"spotify:track:69rHKcrQpYGfToPThOV1UB"
+],
+[
+"2026-12-21T15:36|Yard Act|Janey Said (Edit)",
+"spotify:track:0mV0B0SbcF6CMSdDyDNYpR"
+],
+[
+"2026-12-21T15:32|Donavon Frankenreiter|Move By Yourself",
+"spotify:track:7I6QEoeO7fghKuEpm9XRlu"
+],
+[
+"2026-12-21T15:24|OY|Le Jour Sans Peur Arrive",
+"spotify:track:2awKRozZvZ0ZZ8Z2un8DNf"
+],
 [
 "2026-12-21T15:16|Louis Ottley|Jeffrey's Son",
 "spotify:track:0uWDR6hzMrPWhgBiT6J9Zs"
@@ -3897,6 +3949,78 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T16:55|Bonobo|Rosewood",
+"t": "2026-12-21T16:55:00+01:00",
+"artist": "Bonobo",
+"title": "Rosewood"
+},
+{
+"id": "2026-12-21T16:49|Fatboy Slim feat. Macy Gray|Demons",
+"t": "2026-12-21T16:49:00+01:00",
+"artist": "Fatboy Slim feat. Macy Gray",
+"title": "Demons"
+},
+{
+"id": "2026-12-21T16:44|Automatic|Shadowplay",
+"t": "2026-12-21T16:44:00+01:00",
+"artist": "Automatic",
+"title": "Shadowplay"
+},
+{
+"id": "2026-12-21T16:41|Get Well Soon|Siri, What Ruined The West ?",
+"t": "2026-12-21T16:41:00+01:00",
+"artist": "Get Well Soon",
+"title": "Siri, What Ruined The West ?"
+},
+{
+"id": "2026-12-21T16:33|Smidley feat. Lucy Dacus|Capstone",
+"t": "2026-12-21T16:33:00+01:00",
+"artist": "Smidley feat. Lucy Dacus",
+"title": "Capstone"
+},
+{
+"id": "2026-12-21T16:23|James Blake|Make something up",
+"t": "2026-12-21T16:23:00+01:00",
+"artist": "James Blake",
+"title": "Make something up"
+},
+{
+"id": "2026-12-21T16:19|Holybones|Saltywater",
+"t": "2026-12-21T16:19:00+01:00",
+"artist": "Holybones",
+"title": "Saltywater"
+},
+{
+"id": "2026-12-21T16:06|Sly & The Family Stone|Family Affair",
+"t": "2026-12-21T16:06:00+01:00",
+"artist": "Sly & The Family Stone",
+"title": "Family Affair"
+},
+{
+"id": "2026-12-21T15:56|KT Tunstall|The Mountain",
+"t": "2026-12-21T15:56:00+01:00",
+"artist": "KT Tunstall",
+"title": "The Mountain"
+},
+{
+"id": "2026-12-21T15:49|Fontaines D.C.|Marianne",
+"t": "2026-12-21T15:49:00+01:00",
+"artist": "Fontaines D.C.",
+"title": "Marianne"
+},
+{
+"id": "2026-12-21T15:36|Yard Act|Janey Said (Edit)",
+"t": "2026-12-21T15:36:00+01:00",
+"artist": "Yard Act",
+"title": "Janey Said (Edit)"
+},
+{
+"id": "2026-12-21T15:32|Donavon Frankenreiter|Move By Yourself",
+"t": "2026-12-21T15:32:00+01:00",
+"artist": "Donavon Frankenreiter",
+"title": "Move By Yourself"
+},
 {
 "id": "2026-12-21T15:24|OY|Le Jour Sans Peur Arrive",
 "t": "2026-12-21T15:24:00+01:00",
@@ -9170,84 +9294,6 @@
 "t": "2026-12-14T17:05:00+01:00",
 "artist": "Gordi",
 "title": "Sandwiches"
-},
-{
-"id": "2026-12-14T16:56|Extra Credit|It's Over (Edit)",
-"t": "2026-12-14T16:56:00+01:00",
-"artist": "Extra Credit",
-"title": "It's Over (Edit)"
-},
-{
-"id": "2026-12-14T16:51|Tuvaband|Im Safely Passing in Time",
-"t": "2026-12-14T16:51:00+01:00",
-"artist": "Tuvaband",
-"title": "Im Safely Passing in Time"
-},
-{
-"id": "2026-12-14T16:48|Django Django|Cameos",
-"t": "2026-12-14T16:48:00+01:00",
-"artist": "Django Django",
-"title": "Cameos"
-},
-{
-"id": "2026-12-14T16:44|L'Rain|Elmyra (Edit)",
-"t": "2026-12-14T16:44:00+01:00",
-"artist": "L'Rain",
-"title": "Elmyra (Edit)"
-},
-{
-"id": "2026-12-14T16:40|Soko|I'll Kill Her",
-"t": "2026-12-14T16:40:00+01:00",
-"artist": "Soko",
-"title": "I'll Kill Her"
-},
-{
-"id": "2026-12-14T16:33|2Pac feat. Dr. Dre & Roger Troutman|California Love",
-"t": "2026-12-14T16:33:00+01:00",
-"artist": "2Pac feat. Dr. Dre & Roger Troutman",
-"title": "California Love"
-},
-{
-"id": "2026-12-14T16:23|Curtis Mayfield|Move On Up",
-"t": "2026-12-14T16:23:00+01:00",
-"artist": "Curtis Mayfield",
-"title": "Move On Up"
-},
-{
-"id": "2026-12-14T16:20|Gabriels|Break It",
-"t": "2026-12-14T16:20:00+01:00",
-"artist": "Gabriels",
-"title": "Break It"
-},
-{
-"id": "2026-12-14T16:10|Keshavara|Moondram Sevi",
-"t": "2026-12-14T16:10:00+01:00",
-"artist": "Keshavara",
-"title": "Moondram Sevi"
-},
-{
-"id": "2026-12-14T16:06|Father John Misty|The Payoff (Radio Edit)",
-"t": "2026-12-14T16:06:00+01:00",
-"artist": "Father John Misty",
-"title": "The Payoff (Radio Edit)"
-},
-{
-"id": "2026-12-14T15:56|Ásgeir|Against The Current",
-"t": "2026-12-14T15:56:00+01:00",
-"artist": "Ásgeir",
-"title": "Against The Current"
-},
-{
-"id": "2026-12-14T15:51|Loyle Carner, Benjamin Zephaniah|hopefully",
-"t": "2026-12-14T15:51:00+01:00",
-"artist": "Loyle Carner, Benjamin Zephaniah",
-"title": "hopefully"
-},
-{
-"id": "2026-12-14T15:45|The Black Seeds|Hypnotized Again",
-"t": "2026-12-14T15:45:00+01:00",
-"artist": "The Black Seeds",
-"title": "Hypnotized Again"
 }
 ]
 }
