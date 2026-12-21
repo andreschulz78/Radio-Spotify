@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T19:39:05.731581+01:00",
+"updated": "2026-12-21T19:51:05.731844+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T19:31:05.731407+01:00",
+"synced": "2026-12-21T19:47:05.731756+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,20 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 116
+"2026-12-21": 117
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqOHyBGJ/4zmqG0HYI6R2YfJGlBl/I",
+"snapshot": "AAAqOfdk0vSge+ll5E9clC0hjBj29aHm",
 "playlist": [
+[
+"2026-12-21T19:40|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
+[
+"2026-12-21T19:29|Bilderbuch|Maschin",
+"spotify:track:2Lg1njXKvhgv72U9QkrwXi"
+],
 [
 "2026-12-21T19:24|Odd Beholder|Your Emancipation",
 "spotify:track:1uLBaUVurwbtHnyAlD7ExO"
@@ -4053,6 +4061,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T19:40|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2026-12-21T19:40:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
 {
 "id": "2026-12-21T19:29|Bilderbuch|Maschin",
 "t": "2026-12-21T19:29:00+01:00",
