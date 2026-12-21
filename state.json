@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T11:09:32.101165+01:00",
+"updated": "2026-12-21T11:21:32.101468+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T11:05:32.101065+01:00",
+"synced": "2026-12-21T11:21:32.101468+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 39
+"2026-12-21": 41
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqFTzmC881bcxixSKgAQQbrgB3RIcI",
+"snapshot": "AAAqFnmsqp1CXCoNCvkA1l1kuqD3Vb5c",
 "playlist": [
+[
+"2026-12-21T11:17|Kaktus Einarsson feat. John Grant|Follow",
+"spotify:track:0bbPqdrMN94XmIlBQS21B3"
+],
+[
+"2026-12-21T11:10|Nichtseattle|Ich mit Brille",
+"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
+],
+[
+"2026-12-21T11:05|The Divine Comedy|Come Home Billy Bird",
+"spotify:track:2MbNkyFeCtmkqma7xRpOYD"
+],
 [
 "2026-12-21T10:56|Yeasayer|O.N.E.",
 "spotify:track:1Ny9w1yG8IJKcWxXfYxXDp"
@@ -3713,6 +3725,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T11:17|Kaktus Einarsson feat. John Grant|Follow",
+"t": "2026-12-21T11:17:00+01:00",
+"artist": "Kaktus Einarsson feat. John Grant",
+"title": "Follow"
+},
+{
+"id": "2026-12-21T11:10|Nichtseattle|Ich mit Brille",
+"t": "2026-12-21T11:10:00+01:00",
+"artist": "Nichtseattle",
+"title": "Ich mit Brille"
+},
+{
+"id": "2026-12-21T11:05|The Divine Comedy|Come Home Billy Bird",
+"t": "2026-12-21T11:05:00+01:00",
+"artist": "The Divine Comedy",
+"title": "Come Home Billy Bird"
+},
 {
 "id": "2026-12-21T10:56|Yeasayer|O.N.E.",
 "t": "2026-12-21T10:56:00+01:00",
@@ -9052,18 +9082,6 @@
 "t": "2026-12-14T11:23:00+01:00",
 "artist": "Apparat",
 "title": "Little Feet (Radio Edit)"
-},
-{
-"id": "2026-12-14T11:18|Kutiman|Shine Again",
-"t": "2026-12-14T11:18:00+01:00",
-"artist": "Kutiman",
-"title": "Shine Again"
-},
-{
-"id": "2026-12-14T11:14|Ken Boothe|Is It Because I'm Black?",
-"t": "2026-12-14T11:14:00+01:00",
-"artist": "Ken Boothe",
-"title": "Is It Because I'm Black?"
 }
 ]
 }
