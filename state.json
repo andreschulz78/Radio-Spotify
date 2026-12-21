@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T09:17:20.400921+01:00",
+"updated": "2026-12-21T09:29:20.401217+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T09:13:20.400810+01:00",
+"synced": "2026-12-21T09:29:20.401217+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,20 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 25
+"2026-12-21": 26
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqC0AtxhezlrT1BF0jXtW5WHyCQtSC",
+"snapshot": "AAAqDDEaGh/tZu4WpW5tnHLNlRir8ruA",
 "playlist": [
+[
+"2026-12-21T09:17|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
+[
+"2026-12-21T09:12|Elvis Costello|Watching The Detectives",
+"spotify:track:7myeHBHEzHFpLv694oYqMe"
+],
 [
 "2026-12-21T09:04|Leyya|Sometimes You're Lonely",
 "spotify:track:4HsNsGkrYU83sIK57jvxfD"
@@ -3645,6 +3653,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T09:17|Ayele|Fractured (Radio Edit)",
+"t": "2026-12-21T09:17:00+01:00",
+"artist": "Ayele",
+"title": "Fractured (Radio Edit)"
+},
 {
 "id": "2026-12-21T09:12|Elvis Costello|Watching The Detectives",
 "t": "2026-12-21T09:12:00+01:00",
@@ -9002,18 +9016,6 @@
 "t": "2026-12-14T09:36:00+01:00",
 "artist": "Fat White Family",
 "title": "Feet"
-},
-{
-"id": "2026-12-14T09:28|Freedom Fry|What Child Is This? (Greensleeves)",
-"t": "2026-12-14T09:28:00+01:00",
-"artist": "Freedom Fry",
-"title": "What Child Is This? (Greensleeves)"
-},
-{
-"id": "2026-12-14T09:20|Heaven 17|Let Me Go",
-"t": "2026-12-14T09:20:00+01:00",
-"artist": "Heaven 17",
-"title": "Let Me Go"
 }
 ]
 }
