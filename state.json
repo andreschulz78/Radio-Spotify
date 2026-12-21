@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T12:33:32.103399+01:00",
+"updated": "2026-12-21T12:45:32.103750+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T12:25:32.103215+01:00",
+"synced": "2026-12-21T12:41:32.103612+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,24 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 59
+"2026-12-21": 62
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqHzrOlhaGj8Vjd/vgqHCKtLROpIFG",
+"snapshot": "AAAqIOCUFFv1mDEwQMoy6CyRISTWS9ia",
 "playlist": [
+[
+"2026-12-21T12:34|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
+"spotify:track:6QTVocXJIT6QomBx2QuBBm"
+],
+[
+"2026-12-21T12:31|DJ Friction|Could Heaven Ever Be Like This",
+"spotify:track:4eOOrfLqTnbO6fUz7ACKDY"
+],
+[
+"2026-12-21T12:25|Sam Burton|I'm A Stranger",
+"spotify:track:4hAYraVhSzgMTdvftCcqKo"
+],
 [
 "2026-12-21T12:21|GIB IBAN|Ohne Ahnung ft. Retrogott",
 "spotify:track:1nE8K2BXuOmXFdeKKxj7x7"
@@ -3765,6 +3777,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T12:43|Heaven 17|Let Me Go (12'' Extended Version)",
+"t": "2026-12-21T12:43:00+01:00",
+"artist": "Heaven 17",
+"title": "Let Me Go (12'' Extended Version)"
+},
+{
+"id": "2026-12-21T12:38|Todd Terje & Bryan Ferry|Johnny And Mary",
+"t": "2026-12-21T12:38:00+01:00",
+"artist": "Todd Terje & Bryan Ferry",
+"title": "Johnny And Mary"
+},
+{
+"id": "2026-12-21T12:34|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
+"t": "2026-12-21T12:34:00+01:00",
+"artist": "Ane Brun feat. Röyksopp",
+"title": "Eat The Fruit (Radio Edit)"
+},
+{
+"id": "2026-12-21T12:31|DJ Friction|Could Heaven Ever Be Like This",
+"t": "2026-12-21T12:31:00+01:00",
+"artist": "DJ Friction",
+"title": "Could Heaven Ever Be Like This"
+},
 {
 "id": "2026-12-21T12:25|Sam Burton|I'm A Stranger",
 "t": "2026-12-21T12:25:00+01:00",
@@ -9104,18 +9140,6 @@
 "t": "2026-12-14T12:46:00+01:00",
 "artist": "Joshua Idehen",
 "title": "Could Be Forever"
-},
-{
-"id": "2026-12-14T12:42|Stefanie Schrank|Shapeshifter (Edit)",
-"t": "2026-12-14T12:42:00+01:00",
-"artist": "Stefanie Schrank",
-"title": "Shapeshifter (Edit)"
-},
-{
-"id": "2026-12-14T12:37|The Brian Jonestown Massacre|Anenome",
-"t": "2026-12-14T12:37:00+01:00",
-"artist": "The Brian Jonestown Massacre",
-"title": "Anenome"
 }
 ]
 }
