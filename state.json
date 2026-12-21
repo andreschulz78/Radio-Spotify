@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-21T07:41:20.398173+01:00",
+"updated": "2026-12-21T07:53:20.398503+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-21T07:37:20.398061+01:00",
+"synced": "2026-12-21T07:53:20.398503+01:00",
 "pruned": "2026-12-21",
 "calls": {
 "2026-12-14": 147,
@@ -13,12 +13,20 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 15
+"2026-12-21": 16
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqBfgX4pqex8kEbeIXc0BtOfbZ6sS8",
+"snapshot": "AAAqBlxFF19/oY56KTA195NveHPMaJWB",
 "playlist": [
+[
+"2026-12-21T07:42|Babe Rainbow|Waterfall",
+"spotify:track:6b7xtvXFuODSbW4uq9IxBw"
+],
+[
+"2026-12-21T07:33|Overmono feat. Ruthven|Gem Lingo (ovr now)",
+"spotify:track:6dSqM0tWJPlchpmGrEwC1c"
+],
 [
 "2026-12-21T07:24|COMA|Beyond You And Me (feat. Dillon) (Ada Remix)",
 "spotify:track:7JVeERbAaBfHrr0mR484ZR"
@@ -3589,6 +3597,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T07:42|Babe Rainbow|Waterfall",
+"t": "2026-12-21T07:42:00+01:00",
+"artist": "Babe Rainbow",
+"title": "Waterfall"
+},
 {
 "id": "2026-12-21T07:33|Overmono feat. Ruthven|Gem Lingo (ovr now)",
 "t": "2026-12-21T07:33:00+01:00",
@@ -8928,30 +8942,6 @@
 "t": "2026-12-14T07:56:00+01:00",
 "artist": "RÜFÜS DU SOL",
 "title": "Innerbloom (Radio Edit)"
-},
-{
-"id": "2026-12-14T07:50|Lee Majors|Unknown Stuntman (Ein Colt für alle Fälle)",
-"t": "2026-12-14T07:50:00+01:00",
-"artist": "Lee Majors",
-"title": "Unknown Stuntman (Ein Colt für alle Fälle)"
-},
-{
-"id": "2026-12-14T07:48|Lee Majors|Unknown Stuntman (Ein Colt für alle Fälle)",
-"t": "2026-12-14T07:48:00+01:00",
-"artist": "Lee Majors",
-"title": "Unknown Stuntman (Ein Colt für alle Fälle)"
-},
-{
-"id": "2026-12-14T07:45|Madison McFerrin|(Please Don't) Leave Me Now",
-"t": "2026-12-14T07:45:00+01:00",
-"artist": "Madison McFerrin",
-"title": "(Please Don't) Leave Me Now"
-},
-{
-"id": "2026-12-14T07:42|Toad The Wet Sprocket|Walk On The Ocean",
-"t": "2026-12-14T07:42:00+01:00",
-"artist": "Toad The Wet Sprocket",
-"title": "Walk On The Ocean"
 }
 ]
 }
