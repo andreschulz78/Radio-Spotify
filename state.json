@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T05:29:20.394450+01:00",
+"updated": "2026-12-21T05:41:20.394776+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -12,7 +12,8 @@
 "2026-12-17": 171,
 "2026-12-18": 162,
 "2026-12-19": 78,
-"2026-12-20": 109
+"2026-12-20": 109,
+"2026-12-21": 1
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3508,6 +3509,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-21T05:33|SOFY|50/50",
+"t": "2026-12-21T05:33:00+01:00",
+"artist": "SOFY",
+"title": "50/50"
+},
+{
+"id": "2026-12-21T05:27|A.G. Sully|Psyche",
+"t": "2026-12-21T05:27:00+01:00",
+"artist": "A.G. Sully",
+"title": "Psyche"
+},
 {
 "id": "2026-12-21T05:23|Hot Chip feat. yunè pinku|Fire of Mercy (Radio Edit)",
 "t": "2026-12-21T05:23:00+01:00",
@@ -8841,18 +8854,6 @@
 "t": "2026-12-14T05:42:00+01:00",
 "artist": "Jack Johnson",
 "title": "One Step Ahead"
-},
-{
-"id": "2026-12-14T05:38|Of Monsters And Men|Dirty Paws",
-"t": "2026-12-14T05:38:00+01:00",
-"artist": "Of Monsters And Men",
-"title": "Dirty Paws"
-},
-{
-"id": "2026-12-14T05:32|Natalie Jane Hill|Never Left Me",
-"t": "2026-12-14T05:32:00+01:00",
-"artist": "Natalie Jane Hill",
-"title": "Never Left Me"
 }
 ]
 }
