@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T20:36:32.694284+01:00",
+"updated": "2026-12-22T20:48:32.694613+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T20:24:32.693957+01:00",
+"synced": "2026-12-22T20:40:32.694390+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 160
+"2026-12-22": 161
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqkk3a7lz6in3Opy7qXmicX3hgRXfj",
+"snapshot": "AAAqkywRjLtxZYNl0C2EPqnU1RTpvQyS",
 "playlist": [
+[
+"2026-12-22T20:24|Peter Licht|Das Ende der Beschwerde",
+"spotify:track:6hjRkrssjWkgRutuhaZZmq"
+],
+[
+"2026-12-22T20:19|Udo Lindenberg|Wenn ich mir was wünschen dürfte (mit Prolog von Marlene)",
+"spotify:track:05NEM6ah4NLzq8N9dO26iJ"
+],
 [
 "2026-12-22T20:05|Dietrich, Marlene|Jonny, wenn du Geburtstag hast",
 "spotify:track:3ehkk7NEurHywGPoXIsYwn"
@@ -4061,6 +4069,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T20:42|Erdmöbel feat. Maren Eggert|Lametta",
+"t": "2026-12-22T20:42:00+01:00",
+"artist": "Erdmöbel feat. Maren Eggert",
+"title": "Lametta"
+},
+{
+"id": "2026-12-22T20:38|Sana Sana Musica|Hay Que Volver",
+"t": "2026-12-22T20:38:00+01:00",
+"artist": "Sana Sana Musica",
+"title": "Hay Que Volver"
+},
 {
 "id": "2026-12-22T20:24|Peter Licht|Das Ende der Beschwerde",
 "t": "2026-12-22T20:24:00+01:00",
@@ -9478,18 +9498,6 @@
 "t": "2026-12-15T20:50:00+01:00",
 "artist": "Headjet",
 "title": "Wehrpflicht"
-},
-{
-"id": "2026-12-15T20:46|Beck|It Ends Right Here",
-"t": "2026-12-15T20:46:00+01:00",
-"artist": "Beck",
-"title": "It Ends Right Here"
-},
-{
-"id": "2026-12-15T20:41|Daalia|Seltene Blume",
-"t": "2026-12-15T20:41:00+01:00",
-"artist": "Daalia",
-"title": "Seltene Blume"
 }
 ]
 }
