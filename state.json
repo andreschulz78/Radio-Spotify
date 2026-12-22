@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T06:01:25.848063+01:00",
+"updated": "2026-12-22T06:13:25.848417+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3561,6 +3561,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T06:04|Durand Jones & The Indications|Love Will Work It Out (feat. Aaron Frazer)",
+"t": "2026-12-22T06:04:00+01:00",
+"artist": "Durand Jones & The Indications",
+"title": "Love Will Work It Out (feat. Aaron Frazer)"
+},
+{
+"id": "2026-12-22T05:57|Mine|Ich weiss es nicht",
+"t": "2026-12-22T05:57:00+01:00",
+"artist": "Mine",
+"title": "Ich weiss es nicht"
+},
 {
 "id": "2026-12-22T05:52|One Eskimo|Kandi",
 "t": "2026-12-22T05:52:00+01:00",
@@ -8936,12 +8948,6 @@
 "t": "2026-12-15T06:14:00+01:00",
 "artist": "Benjamin Clementine",
 "title": "In Fact You Know You Gotto Go"
-},
-{
-"id": "2026-12-15T06:07|Lily Allen|Dallas Major",
-"t": "2026-12-15T06:07:00+01:00",
-"artist": "Lily Allen",
-"title": "Dallas Major"
 }
 ]
 }
