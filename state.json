@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T06:25:25.848732+01:00",
+"updated": "2026-12-22T06:37:25.849085+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T06:17:25.848520+01:00",
+"synced": "2026-12-22T06:33:25.848960+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 10
+"2026-12-22": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqTMus3C/wxGfp695CaYKS2jkonhLZ",
+"snapshot": "AAAqTSh9Yvd87R4H5Ap653+i3srieglu",
 "playlist": [
+[
+"2026-12-22T06:25|Becca Mancari|Over and Over",
+"spotify:track:46Hb3iC7S2sljp5SVofB5b"
+],
+[
+"2026-12-22T06:15|Madness|It Must Be Love",
+"spotify:track:6geYhM2pMnCh3ToTnvL5A4"
+],
 [
 "2026-12-22T06:12|Austra|Bittersweet",
 "spotify:track:3pCriLGrMVAJ2JB3iISziX"
@@ -3573,6 +3581,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T06:25|Becca Mancari|Over and Over",
+"t": "2026-12-22T06:25:00+01:00",
+"artist": "Becca Mancari",
+"title": "Over and Over"
+},
 {
 "id": "2026-12-22T06:21|Marsheaux|We Met Bernard Sumner At A Christmas Party Last Night",
 "t": "2026-12-22T06:21:00+01:00",
@@ -8948,18 +8962,6 @@
 "t": "2026-12-15T06:39:00+01:00",
 "artist": "Philipp Johann Thimm feat. Mieke Miami",
 "title": "Future Skies (Single Edit)"
-},
-{
-"id": "2026-12-15T06:32|Jordan Rakei|Enemies",
-"t": "2026-12-15T06:32:00+01:00",
-"artist": "Jordan Rakei",
-"title": "Enemies"
-},
-{
-"id": "2026-12-15T06:27|Sébastien Tellier|Divine",
-"t": "2026-12-15T06:27:00+01:00",
-"artist": "Sébastien Tellier",
-"title": "Divine"
 }
 ]
 }
