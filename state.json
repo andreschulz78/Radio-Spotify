@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T13:32:56.332940+01:00",
+"updated": "2026-12-22T13:44:56.333256+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T13:24:56.332735+01:00",
+"synced": "2026-12-22T13:40:56.333156+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,28 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 103
+"2026-12-22": 104
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqeQ2QajaU/O8AGwU9bMP4cmcUAU70",
+"snapshot": "AAAqet1GOnvfLubNaPRoTp46jow9Je4g",
 "playlist": [
+[
+"2026-12-22T13:32|Michael Kiwanuka|Stars",
+"spotify:track:0l4VyfqezAxzuYU4aeNt6i"
+],
+[
+"2026-12-22T13:30|Linka Moja|Men R Dogs",
+"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
+],
+[
+"2026-12-22T13:23|Joan As Police Woman|Shame",
+"spotify:track:34za2yyAwZvmfxgOIDhYNQ"
+],
+[
+"2026-12-22T13:20|Shearwater|Slugs in Marigolds",
+"spotify:track:73DkiQ4TH1aSNpAw9qSi7f"
+],
 [
 "2026-12-22T13:16|The Drums feat. Mareux|It Didn't Matter",
 "spotify:track:10kxTiNUTo4nlEbH1EzoX1"
@@ -3809,6 +3825,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T13:32|Michael Kiwanuka|Stars",
+"t": "2026-12-22T13:32:00+01:00",
+"artist": "Michael Kiwanuka",
+"title": "Stars"
+},
+{
+"id": "2026-12-22T13:30|Linka Moja|Men R Dogs",
+"t": "2026-12-22T13:30:00+01:00",
+"artist": "Linka Moja",
+"title": "Men R Dogs"
+},
 {
 "id": "2026-12-22T13:23|Joan As Police Woman|Shame",
 "t": "2026-12-22T13:23:00+01:00",
@@ -9190,18 +9218,6 @@
 "t": "2026-12-15T13:46:00+01:00",
 "artist": "Skeleten",
 "title": "Deep Scene"
-},
-{
-"id": "2026-12-15T13:42|Madonna|Danceteria",
-"t": "2026-12-15T13:42:00+01:00",
-"artist": "Madonna",
-"title": "Danceteria"
-},
-{
-"id": "2026-12-15T13:33|White Light; Bogaert, Jo|I want you to know me",
-"t": "2026-12-15T13:33:00+01:00",
-"artist": "White Light; Bogaert, Jo",
-"title": "I want you to know me"
 }
 ]
 }
