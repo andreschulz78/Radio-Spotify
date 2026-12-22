@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T21:12:32.695303+01:00",
+"updated": "2026-12-22T21:24:32.695643+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9470,18 +9470,6 @@
 "t": "2026-12-15T21:26:00+01:00",
 "artist": "Karl die Große",
 "title": "Linien aus Kreide"
-},
-{
-"id": "2026-12-15T21:18|Pokey LaFarge|My Baby Loves Me",
-"t": "2026-12-15T21:18:00+01:00",
-"artist": "Pokey LaFarge",
-"title": "My Baby Loves Me"
-},
-{
-"id": "2026-12-15T21:13|Shawn Lee|Ride of the valkyries",
-"t": "2026-12-15T21:13:00+01:00",
-"artist": "Shawn Lee",
-"title": "Ride of the valkyries"
 }
 ]
 }
