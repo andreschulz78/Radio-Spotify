@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T12:32:56.331077+01:00",
+"updated": "2026-12-22T12:44:56.331513+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T12:20:56.330717+01:00",
+"synced": "2026-12-22T12:36:56.331186+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 78
+"2026-12-22": 87
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqbizfeS5JVT/jSevKV1ro/fgcfSq+",
+"snapshot": "AAAqdIgc7KcaqSSLeHH97NYy321g9RT6",
 "playlist": [
+[
+"2026-12-22T12:30|Grand Island|Wish it was summer always",
+"spotify:track:4sQvKnELBFfOzssIQNlUz4"
+],
+[
+"2026-12-22T12:25|2raumwohnung|Ich hör Musik wenn ich dich seh",
+"spotify:track:3jzJFT6pksxOwA7wDciinF"
+],
+[
+"2026-12-22T12:21|Jack Johnson|My Mind Is For Sale",
+"spotify:track:4zohK59ouRruiqESaTcOZW"
+],
 [
 "2026-12-22T12:16|Fiona Apple|Ladies",
 "spotify:track:0jH0IsCBGackT3RmHBbSUI"
@@ -50,6 +62,18 @@
 [
 "2026-12-22T11:35|Maiiah & Angels Of Libra|Obey (Radio Edit)",
 "spotify:track:2rXe4KLLV2pgHQt15YJMHo"
+],
+[
+"2026-12-22T11:32|N.E.R.D.|She Wants To Move",
+"spotify:track:3CQQSBe4GOxnkHpz9Czx3K"
+],
+[
+"2026-12-22T11:25|Portishead|The Rip",
+"spotify:track:5KX2DSPC6aCA0pdDidTmBC"
+],
+[
+"2026-12-22T11:22|Suzanne Vega|Caramel",
+"spotify:track:4Rac570nzZ1DcxRKbTB1Nr"
 ],
 [
 "2026-12-22T11:19|Everything But The Girl|Scala",
@@ -3492,10 +3516,6 @@
 "spotify:track:56Afib9o78iCsB7c5sNOXn"
 ],
 [
-"2026-12-15T12:36|The Drums feat. Mareux|It Didn't Matter",
-"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
-],
-[
 "2026-12-15T12:32|D’Leesa|Healer",
 "spotify:track:3dyQvN3fiYktWEhQ7WavRn"
 ],
@@ -3765,6 +3785,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T12:35|Ryder, Mitch|The wishlist",
+"t": "2026-12-22T12:35:00+01:00",
+"artist": "Ryder, Mitch",
+"title": "The wishlist"
+},
+{
+"id": "2026-12-22T12:33|Architecture In Helsinki|Wishbone",
+"t": "2026-12-22T12:33:00+01:00",
+"artist": "Architecture In Helsinki",
+"title": "Wishbone"
+},
+{
+"id": "2026-12-22T12:30|Grand Island|Wish it was summer always",
+"t": "2026-12-22T12:30:00+01:00",
+"artist": "Grand Island",
+"title": "Wish it was summer always"
+},
 {
 "id": "2026-12-22T12:25|2raumwohnung|Ich hör Musik wenn ich dich seh",
 "t": "2026-12-22T12:25:00+01:00",
@@ -9134,30 +9172,6 @@
 "t": "2026-12-15T12:48:00+01:00",
 "artist": "Bonobo feat. Joy Crookes",
 "title": "Always on Your Side"
-},
-{
-"id": "2026-12-15T12:44|Flavien Berger|Brutalisme",
-"t": "2026-12-15T12:44:00+01:00",
-"artist": "Flavien Berger",
-"title": "Brutalisme"
-},
-{
-"id": "2026-12-15T12:42|Gena feat. Liv.e, Karriem Riggins|Circlesz",
-"t": "2026-12-15T12:42:00+01:00",
-"artist": "Gena feat. Liv.e, Karriem Riggins",
-"title": "Circlesz"
-},
-{
-"id": "2026-12-15T12:39|Loyle Carner|Nobody Knows (Ladas Road)",
-"t": "2026-12-15T12:39:00+01:00",
-"artist": "Loyle Carner",
-"title": "Nobody Knows (Ladas Road)"
-},
-{
-"id": "2026-12-15T12:36|The Drums feat. Mareux|It Didn't Matter",
-"t": "2026-12-15T12:36:00+01:00",
-"artist": "The Drums feat. Mareux",
-"title": "It Didn't Matter"
 }
 ]
 }
