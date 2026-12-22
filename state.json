@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T07:25:25.850400+01:00",
+"updated": "2026-12-22T07:37:25.850818+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T07:21:25.850320+01:00",
+"synced": "2026-12-22T07:37:25.850818+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 24
+"2026-12-22": 32
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqV/ufQjyjxWdI+AzyEXdJymUrgXot",
+"snapshot": "AAAqX/mcJgm9SsFQf5cpJzcfEhCmQNyu",
 "playlist": [
+[
+"2026-12-22T07:32|Hercules & Love Affair|Blind",
+"spotify:track:2P6QV6D4E3TxcYoYYz8ANJ"
+],
+[
+"2026-12-22T07:24|Keshavara|Moondram Sevi",
+"spotify:track:0jpeIdUkge4S8dMS0nkZ6r"
+],
 [
 "2026-12-22T07:16|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
 "spotify:track:7yoMPzWspldzHkGNhTGEgw"
@@ -3500,10 +3508,6 @@
 "spotify:track:6RNzAJwQ0v61Z0emjsrJu0"
 ],
 [
-"2026-12-15T07:37|Ibeyi|Hurry Hurry",
-"spotify:track:4BGA7VW330Eu1kaFNi98cG"
-],
-[
 "2026-12-15T07:34|Angel Olsen|Forgiven/Forgotten",
 "spotify:track:20UtnbIYnaXcmP6mNWvknV"
 ],
@@ -3601,6 +3605,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T07:32|Hercules & Love Affair|Blind",
+"t": "2026-12-22T07:32:00+01:00",
+"artist": "Hercules & Love Affair",
+"title": "Blind"
+},
+{
+"id": "2026-12-22T07:24|Keshavara|Moondram Sevi",
+"t": "2026-12-22T07:24:00+01:00",
+"artist": "Keshavara",
+"title": "Moondram Sevi"
+},
 {
 "id": "2026-12-22T07:16|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
 "t": "2026-12-22T07:16:00+01:00",
@@ -8964,24 +8980,6 @@
 "t": "2026-12-15T07:47:00+01:00",
 "artist": "Perfume Genius",
 "title": "Normal Song"
-},
-{
-"id": "2026-12-15T07:37|Ibeyi|Hurry Hurry",
-"t": "2026-12-15T07:37:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
-},
-{
-"id": "2026-12-15T07:34|Angel Olsen|Forgiven/Forgotten",
-"t": "2026-12-15T07:34:00+01:00",
-"artist": "Angel Olsen",
-"title": "Forgiven/Forgotten"
-},
-{
-"id": "2026-12-15T07:26|London Grammar|Strong",
-"t": "2026-12-15T07:26:00+01:00",
-"artist": "London Grammar",
-"title": "Strong"
 }
 ]
 }
