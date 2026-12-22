@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T09:25:25.853372+01:00",
+"updated": "2026-12-22T09:37:25.853679+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T09:13:25.853096+01:00",
+"synced": "2026-12-22T09:29:25.853496+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 52
+"2026-12-22": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqZf28jQVm0Nx/N18Y7iQA4pCX7u+J",
+"snapshot": "AAAqZlZj/RmSo5VOgR+vzd8KHQjFpzDa",
 "playlist": [
+[
+"2026-12-22T09:20|Billie Eilish|LUNCH",
+"spotify:track:629DixmZGHc7ILtEntuiWE"
+],
+[
+"2026-12-22T09:13|Arrested Development|People Everyday",
+"spotify:track:6nF9WcHEC3KkGDvLZUyhfO"
+],
+[
+"2026-12-22T09:10|Pomme|_dec carte de noël",
+"spotify:track:0yr7VTpZTGsoLrqEaJdJm1"
+],
 [
 "2026-12-22T09:04|Young Franco w/ EARTHGANG & Jafunk|Lose Control",
 "spotify:track:6xl52ErKTebAhTyH01MiE1"
@@ -3657,6 +3669,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T09:33|Ilgen-Nur|Purple Moon",
+"t": "2026-12-22T09:33:00+01:00",
+"artist": "Ilgen-Nur",
+"title": "Purple Moon"
+},
+{
+"id": "2026-12-22T09:24|Fleet Foxes|Helplessness Blues",
+"t": "2026-12-22T09:24:00+01:00",
+"artist": "Fleet Foxes",
+"title": "Helplessness Blues"
+},
 {
 "id": "2026-12-22T09:20|Billie Eilish|LUNCH",
 "t": "2026-12-22T09:20:00+01:00",
@@ -9032,18 +9056,6 @@
 "t": "2026-12-15T09:38:00+01:00",
 "artist": "Yaya Bey",
 "title": "Meet Me In Brooklyn"
-},
-{
-"id": "2026-12-15T09:34|Overmono feat. Ruthven|Gem Lingo (ovr now)",
-"t": "2026-12-15T09:34:00+01:00",
-"artist": "Overmono feat. Ruthven",
-"title": "Gem Lingo (ovr now)"
-},
-{
-"id": "2026-12-15T09:27|Jenny Hval|The Artist Is Absent (89 Seconds Rewrite)",
-"t": "2026-12-15T09:27:00+01:00",
-"artist": "Jenny Hval",
-"title": "The Artist Is Absent (89 Seconds Rewrite)"
 }
 ]
 }
