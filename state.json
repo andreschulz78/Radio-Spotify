@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T09:37:25.853679+01:00",
+"updated": "2026-12-22T09:49:25.853962+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T09:29:25.853496+01:00",
+"synced": "2026-12-22T09:45:25.853865+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 55
+"2026-12-22": 56
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqZlZj/RmSo5VOgR+vzd8KHQjFpzDa",
+"snapshot": "AAAqZwmKE+jBvNPpyqierx1sUOKF0wtR",
 "playlist": [
+[
+"2026-12-22T09:42|Grim104|Monstera",
+"spotify:track:3rSiXUS27EJxisY62sEqmJ"
+],
+[
+"2026-12-22T09:33|Ilgen-Nur|Purple Moon",
+"spotify:track:0O1S4dPj32c91BpyiHdo7L"
+],
+[
+"2026-12-22T09:24|Fleet Foxes|Helplessness Blues",
+"spotify:track:2Eiw1QnQFiKetj9MejoyEQ"
+],
 [
 "2026-12-22T09:20|Billie Eilish|LUNCH",
 "spotify:track:629DixmZGHc7ILtEntuiWE"
@@ -3669,6 +3681,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T09:42|Grim104|Monstera",
+"t": "2026-12-22T09:42:00+01:00",
+"artist": "Grim104",
+"title": "Monstera"
+},
 {
 "id": "2026-12-22T09:33|Ilgen-Nur|Purple Moon",
 "t": "2026-12-22T09:33:00+01:00",
@@ -9038,24 +9056,6 @@
 "t": "2026-12-15T09:56:00+01:00",
 "artist": "Suzanne Vega",
 "title": "Frank & Ava"
-},
-{
-"id": "2026-12-15T09:49|JJerome87|Green Velvet",
-"t": "2026-12-15T09:49:00+01:00",
-"artist": "JJerome87",
-"title": "Green Velvet"
-},
-{
-"id": "2026-12-15T09:46|Blood Orange|Vivid light",
-"t": "2026-12-15T09:46:00+01:00",
-"artist": "Blood Orange",
-"title": "Vivid light"
-},
-{
-"id": "2026-12-15T09:38|Yaya Bey|Meet Me In Brooklyn",
-"t": "2026-12-15T09:38:00+01:00",
-"artist": "Yaya Bey",
-"title": "Meet Me In Brooklyn"
 }
 ]
 }
