@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T08:13:25.851728+01:00",
+"updated": "2026-12-22T08:25:25.851994+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T08:09:25.851633+01:00",
+"synced": "2026-12-22T08:25:25.851994+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,28 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 36
+"2026-12-22": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqYZcGZZAsWmWk8GdoqRoRMtLXLRzK",
+"snapshot": "AAAqYgti/5gSElIPm3oT9t3x4ndGScHv",
 "playlist": [
+[
+"2026-12-22T08:20|Air|Cherry Blossom Girl",
+"spotify:track:4m8ttWM8IKXyhpv89E867J"
+],
+[
+"2026-12-22T08:17|Team Scheisse|Happy End",
+"spotify:track:44LwxWpoklpUBvRqtMIRpO"
+],
+[
+"2026-12-22T08:12|Angelo De Augustine|Pictures On My Wall",
+"spotify:track:5sHmtwhSUF3vUHcVjb722P"
+],
+[
+"2026-12-22T08:04|Grace Ives|Lullaby",
+"spotify:track:1fTvkU6kdBi5PIvljWboKt"
+],
 [
 "2026-12-22T07:55|Dekker|This Here Island",
 "spotify:track:7uE6WEzkgh3MV3qEPPUNdj"
@@ -3617,6 +3633,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T08:20|Air|Cherry Blossom Girl",
+"t": "2026-12-22T08:20:00+01:00",
+"artist": "Air",
+"title": "Cherry Blossom Girl"
+},
+{
+"id": "2026-12-22T08:17|Team Scheisse|Happy End",
+"t": "2026-12-22T08:17:00+01:00",
+"artist": "Team Scheisse",
+"title": "Happy End"
+},
+{
+"id": "2026-12-22T08:12|Angelo De Augustine|Pictures On My Wall",
+"t": "2026-12-22T08:12:00+01:00",
+"artist": "Angelo De Augustine",
+"title": "Pictures On My Wall"
+},
 {
 "id": "2026-12-22T08:04|Grace Ives|Lullaby",
 "t": "2026-12-22T08:04:00+01:00",
@@ -8974,18 +9008,6 @@
 "t": "2026-12-15T08:26:00+01:00",
 "artist": "Yndling",
 "title": "Time Time Time (I'm in the Palm of Your Hand)"
-},
-{
-"id": "2026-12-15T08:23|PJ Harvey|The Community Of Hope",
-"t": "2026-12-15T08:23:00+01:00",
-"artist": "PJ Harvey",
-"title": "The Community Of Hope"
-},
-{
-"id": "2026-12-15T08:18|Jamie T|Tallahassee",
-"t": "2026-12-15T08:18:00+01:00",
-"artist": "Jamie T",
-"title": "Tallahassee"
 }
 ]
 }
