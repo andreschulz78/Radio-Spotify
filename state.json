@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T16:32:56.338641+01:00",
+"updated": "2026-12-22T16:44:56.338987+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T16:20:56.338258+01:00",
+"synced": "2026-12-22T16:36:56.338728+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 128
+"2026-12-22": 130
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqhLQiltuTuKe0gbM+PNY//vG18kqd",
+"snapshot": "AAAqhU8i0UfYCcog/0AWEiHAA0hB42if",
 "playlist": [
+[
+"2026-12-22T16:25|Investment|Parlament der Liebe",
+"spotify:track:2uAnFzznAc1F2lJvYHkbPo"
+],
+[
+"2026-12-22T16:21|Gossip|Crazy Again",
+"spotify:track:1zEwPwgdkD5bKuiovSKi23"
+],
+[
+"2026-12-22T16:18|Keshavara|Oracular",
+"spotify:track:41sGSIiPi1QAYaL6nUWSDg"
+],
 [
 "2026-12-22T16:08|Lola Young|From Down Here (Radio Edit)",
 "spotify:track:7Hg7l5aOygIHuaNDVFp3ox"
@@ -3941,6 +3953,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T16:37|Tank And The Bangas|Stolen Fruit",
+"t": "2026-12-22T16:37:00+01:00",
+"artist": "Tank And The Bangas",
+"title": "Stolen Fruit"
+},
+{
+"id": "2026-12-22T16:34|SBTRKT feat. Ezra Koenig|New Dorp New York",
+"t": "2026-12-22T16:34:00+01:00",
+"artist": "SBTRKT feat. Ezra Koenig",
+"title": "New Dorp New York"
+},
 {
 "id": "2026-12-22T16:25|Investment|Parlament der Liebe",
 "t": "2026-12-22T16:25:00+01:00",
@@ -9352,18 +9376,6 @@
 "t": "2026-12-15T16:45:00+01:00",
 "artist": "Chet Faker",
 "title": "Over You (Radio Edit)"
-},
-{
-"id": "2026-12-15T16:37|Lucy Park|Only Ever",
-"t": "2026-12-15T16:37:00+01:00",
-"artist": "Lucy Park",
-"title": "Only Ever"
-},
-{
-"id": "2026-12-15T16:34|Beach Fossils|Seconds",
-"t": "2026-12-15T16:34:00+01:00",
-"artist": "Beach Fossils",
-"title": "Seconds"
 }
 ]
 }
