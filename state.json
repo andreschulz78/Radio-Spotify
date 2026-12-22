@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T15:56:56.337538+01:00",
+"updated": "2026-12-22T16:08:56.337907+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T15:48:56.337303+01:00",
+"synced": "2026-12-22T16:04:56.337804+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 125
+"2026-12-22": 127
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqgrrq/grqxGNrJBoblrojfTyTIi4d",
+"snapshot": "AAAqg0SiB7s708rJkiGExVcsMb5ssMQS",
 "playlist": [
+[
+"2026-12-22T15:55|Nation of Language|Inept Apollo",
+"spotify:track:0YikZXNNkvNlPInLAPMV06"
+],
+[
+"2026-12-22T15:49|Westside Cowboy|Kick Stones (The Boys)",
+"spotify:track:6qIdkfxjme3OEkdgsA8ANp"
+],
 [
 "2026-12-22T15:34|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
 "spotify:track:1pDiRrLro0tlhsPSexB3Zv"
@@ -3925,6 +3933,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T16:05|The Strokes|Last Nite",
+"t": "2026-12-22T16:05:00+01:00",
+"artist": "The Strokes",
+"title": "Last Nite"
+},
+{
+"id": "2026-12-22T15:55|Nation of Language|Inept Apollo",
+"t": "2026-12-22T15:55:00+01:00",
+"artist": "Nation of Language",
+"title": "Inept Apollo"
+},
 {
 "id": "2026-12-22T15:49|Westside Cowboy|Kick Stones (The Boys)",
 "t": "2026-12-22T15:49:00+01:00",
@@ -9336,18 +9356,6 @@
 "t": "2026-12-15T16:10:00+01:00",
 "artist": "Sassy 009 feat. Blood Orange",
 "title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-12-15T16:06|Hachiku|A portrait of the artist as a young woman",
-"t": "2026-12-15T16:06:00+01:00",
-"artist": "Hachiku",
-"title": "A portrait of the artist as a young woman"
-},
-{
-"id": "2026-12-15T15:58|Mine|90 Grad",
-"t": "2026-12-15T15:58:00+01:00",
-"artist": "Mine",
-"title": "90 Grad"
 }
 ]
 }
