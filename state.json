@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T11:01:25.856063+01:00",
+"updated": "2026-12-22T11:13:25.856384+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T10:49:25.855769+01:00",
+"synced": "2026-12-22T11:05:25.856162+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 66
+"2026-12-22": 68
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqawAjh8059+4LwUwDesxctfgBxrL2",
+"snapshot": "AAAqbMq1d2RADHeEiIp3bDp6WNLnyqva",
 "playlist": [
+[
+"2026-12-22T10:55|Still Corners|Mystery Road",
+"spotify:track:7F3hWAsgUJJ0iybQriKG1S"
+],
+[
+"2026-12-22T10:48|Nico|The Fairest of the Seasons",
+"spotify:track:0wAGj5knxG67AYy3cEtk7u"
+],
+[
+"2026-12-22T10:44|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
+"spotify:track:63hixy83eOlSRb4JFnmnpg"
+],
 [
 "2026-12-22T10:32|Orchestral Manoeuvres In The Dark (OMD)|Enola Gay",
 "spotify:track:2E7xQHt7Rm4mHBT1i28Rwi"
@@ -3713,6 +3725,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T11:05|Tyler Ballgame|I Believe In Love",
+"t": "2026-12-22T11:05:00+01:00",
+"artist": "Tyler Ballgame",
+"title": "I Believe In Love"
+},
 {
 "id": "2026-12-22T10:55|Still Corners|Mystery Road",
 "t": "2026-12-22T10:55:00+01:00",
@@ -9094,12 +9112,6 @@
 "t": "2026-12-15T11:18:00+01:00",
 "artist": "Django Django feat. Self Esteem",
 "title": "Complete Me (Radio edit)"
-},
-{
-"id": "2026-12-15T11:07|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
-"t": "2026-12-15T11:07:00+01:00",
-"artist": "DJ Seinfeld feat. TS Graye",
-"title": "U Can't Come Home (Radio Edit)"
 }
 ]
 }
