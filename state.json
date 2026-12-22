@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T05:21:12.821139+01:00",
+"updated": "2026-12-22T05:33:12.821487+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T05:13:12.820744+01:00",
+"synced": "2026-12-22T05:29:12.821339+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -12,12 +12,21 @@
 "2026-12-18": 162,
 "2026-12-19": 78,
 "2026-12-20": 109,
-"2026-12-21": 142
+"2026-12-21": 143,
+"2026-12-22": 1
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqSDir9P/JtvX105b1+x3OoUcADRnh",
+"snapshot": "AAAqSeLwqO+2WWUAkpMB6cjAdPfLMfhe",
 "playlist": [
+[
+"2026-12-22T05:22|Kelela|the bridge (feat. PinkPantheress)",
+"spotify:track:4Og22Djtd18AVqNgijpLsX"
+],
+[
+"2026-12-22T05:16|The Rolling Stones|Anybody Seen My Baby",
+"spotify:track:4tXr9v3K7nWW1aebWqR1B7"
+],
 [
 "2026-12-22T05:07|Vagabon|Water Me Down",
 "spotify:track:79ap7oTftmfgDUBUsUcYqt"
@@ -3524,6 +3533,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T05:26|Deathsport|Dance Hall Days",
+"t": "2026-12-22T05:26:00+01:00",
+"artist": "Deathsport",
+"title": "Dance Hall Days"
+},
+{
+"id": "2026-12-22T05:22|Kelela|the bridge (feat. PinkPantheress)",
+"t": "2026-12-22T05:22:00+01:00",
+"artist": "Kelela",
+"title": "the bridge (feat. PinkPantheress)"
+},
 {
 "id": "2026-12-22T05:16|The Rolling Stones|Anybody Seen My Baby",
 "t": "2026-12-22T05:16:00+01:00",
@@ -8887,24 +8908,6 @@
 "t": "2026-12-15T05:38:00+01:00",
 "artist": "Mega City Four",
 "title": "Miles Apart"
-},
-{
-"id": "2026-12-15T05:32|Franz Ferdinand|Matinee",
-"t": "2026-12-15T05:32:00+01:00",
-"artist": "Franz Ferdinand",
-"title": "Matinee"
-},
-{
-"id": "2026-12-15T05:26|The Kinks|Come Dancing",
-"t": "2026-12-15T05:26:00+01:00",
-"artist": "The Kinks",
-"title": "Come Dancing"
-},
-{
-"id": "2026-12-15T05:23|Foxwarren|Listen2me",
-"t": "2026-12-15T05:23:00+01:00",
-"artist": "Foxwarren",
-"title": "Listen2me"
 }
 ]
 }
