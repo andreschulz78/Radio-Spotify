@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T06:37:25.849085+01:00",
+"updated": "2026-12-22T06:49:25.849460+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T06:33:25.848960+01:00",
+"synced": "2026-12-22T06:49:25.849460+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,16 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 12
+"2026-12-22": 15
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqTSh9Yvd87R4H5Ap653+i3srieglu",
+"snapshot": "AAAqT+tLzhUr2KeyXI3azVlhL44Pg/qZ",
 "playlist": [
+[
+"2026-12-22T06:34|Snow Patrol|Chasing Cars",
+"spotify:track:1TYJQYC6mpcBiWXPozWmOS"
+],
 [
 "2026-12-22T06:25|Becca Mancari|Over and Over",
 "spotify:track:46Hb3iC7S2sljp5SVofB5b"
@@ -3500,10 +3504,6 @@
 "spotify:track:0n63xAny4NjxRNgKnboEp8"
 ],
 [
-"2026-12-15T06:49|Ellen Allien|Sun The Rain",
-"spotify:track:1Ygk8qJlSNf5vqnrpG8ZtE"
-],
-[
 "2026-12-15T06:46|Fuffifufzich|New Era",
 "spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
 ],
@@ -3581,6 +3581,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T06:34|Snow Patrol|Chasing Cars",
+"t": "2026-12-22T06:34:00+01:00",
+"artist": "Snow Patrol",
+"title": "Chasing Cars"
+},
 {
 "id": "2026-12-22T06:25|Becca Mancari|Over and Over",
 "t": "2026-12-22T06:25:00+01:00",
@@ -8944,24 +8950,6 @@
 "t": "2026-12-15T06:56:00+01:00",
 "artist": "Lykke Li",
 "title": "Lucky Again"
-},
-{
-"id": "2026-12-15T06:49|Ellen Allien|Sun The Rain",
-"t": "2026-12-15T06:49:00+01:00",
-"artist": "Ellen Allien",
-"title": "Sun The Rain"
-},
-{
-"id": "2026-12-15T06:46|Fuffifufzich|New Era",
-"t": "2026-12-15T06:46:00+01:00",
-"artist": "Fuffifufzich",
-"title": "New Era"
-},
-{
-"id": "2026-12-15T06:39|Philipp Johann Thimm feat. Mieke Miami|Future Skies (Single Edit)",
-"t": "2026-12-15T06:39:00+01:00",
-"artist": "Philipp Johann Thimm feat. Mieke Miami",
-"title": "Future Skies (Single Edit)"
 }
 ]
 }
