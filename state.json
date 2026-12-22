@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T07:01:25.849798+01:00",
+"updated": "2026-12-22T07:13:25.850094+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T06:49:25.849460+01:00",
+"synced": "2026-12-22T07:05:25.849891+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 16
+"2026-12-22": 23
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqT+tLzhUr2KeyXI3azVlhL44Pg/qZ",
+"snapshot": "AAAqVik/ap+wapApnZGXmVF55x12h9in",
 "playlist": [
+[
+"2026-12-22T06:55|Benjamin Clementine|In Fact You Know You Gotto Go",
+"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
+],
+[
+"2026-12-22T06:47|Bruce Springsteen (live)|Santa Claus is comin' to town (live)",
+"spotify:track:6s2wpWPFPAgKg2LXxi1Oee"
+],
+[
+"2026-12-22T06:42|Courtney Barnett|Wonder",
+"spotify:track:5QraYxwAgy8LloNZeIiuQ5"
+],
 [
 "2026-12-22T06:34|Snow Patrol|Chasing Cars",
 "spotify:track:1TYJQYC6mpcBiWXPozWmOS"
@@ -3496,10 +3508,6 @@
 "spotify:track:1yEjaPevPcx0x6lLyrcKgk"
 ],
 [
-"2026-12-15T07:05|The Big Moon|F.O.R.E.V.E.R",
-"spotify:track:0UaPOdi1O83vr1oTXaGqgx"
-],
-[
 "2026-12-15T06:56|Lykke Li|Lucky Again",
 "spotify:track:0n63xAny4NjxRNgKnboEp8"
 ],
@@ -3581,6 +3589,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T07:04|Florence + The Machine|Buckle",
+"t": "2026-12-22T07:04:00+01:00",
+"artist": "Florence + The Machine",
+"title": "Buckle"
+},
 {
 "id": "2026-12-22T06:55|Benjamin Clementine|In Fact You Know You Gotto Go",
 "t": "2026-12-22T06:55:00+01:00",
@@ -8950,18 +8964,6 @@
 "t": "2026-12-15T07:17:00+01:00",
 "artist": "Coldplay",
 "title": "Politik"
-},
-{
-"id": "2026-12-15T07:13|Amindi|Green House",
-"t": "2026-12-15T07:13:00+01:00",
-"artist": "Amindi",
-"title": "Green House"
-},
-{
-"id": "2026-12-15T07:05|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-12-15T07:05:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
 }
 ]
 }
