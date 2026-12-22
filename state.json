@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T19:48:32.692983+01:00",
+"updated": "2026-12-22T20:00:32.693283+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T19:32:32.692541+01:00",
+"synced": "2026-12-22T19:52:32.693093+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,16 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 151
+"2026-12-22": 154
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqj7xA/Waurukd4sjcdJep0QCAcl4D",
+"snapshot": "AAAqkA/dugJDQGsnk7/Ey9zpz0P0lmeA",
 "playlist": [
+[
+"2026-12-22T19:42|Joshua Idehen|Could Be Forever",
+"spotify:track:0ZUKth5xg7UM6Q73YhDq2w"
+],
 [
 "2026-12-22T19:29|Shura feat. Cassandra Jenkins|Richardson",
 "spotify:track:4Jrstw4tzEoFCE5hZMug96"
@@ -4045,6 +4049,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T19:56|Fugu|Here Today",
+"t": "2026-12-22T19:56:00+01:00",
+"artist": "Fugu",
+"title": "Here Today"
+},
+{
+"id": "2026-12-22T19:52|Boy Harsher|Tough Luck (When You Don't Call)",
+"t": "2026-12-22T19:52:00+01:00",
+"artist": "Boy Harsher",
+"title": "Tough Luck (When You Don't Call)"
+},
+{
+"id": "2026-12-22T19:42|Joshua Idehen|Could Be Forever",
+"t": "2026-12-22T19:42:00+01:00",
+"artist": "Joshua Idehen",
+"title": "Could Be Forever"
+},
 {
 "id": "2026-12-22T19:29|Shura feat. Cassandra Jenkins|Richardson",
 "t": "2026-12-22T19:29:00+01:00",
@@ -9450,12 +9472,6 @@
 "t": "2026-12-15T20:06:00+01:00",
 "artist": "Jill Scott feat. Trombone Shorty",
 "title": "Be Great"
-},
-{
-"id": "2026-12-15T19:57|Duo Stiehler/Luciaciu|Stille Stadt",
-"t": "2026-12-15T19:57:00+01:00",
-"artist": "Duo Stiehler/Luciaciu",
-"title": "Stille Stadt"
 }
 ]
 }
