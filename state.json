@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T17:32:56.340507+01:00",
+"updated": "2026-12-22T17:44:56.340800+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T17:24:56.340294+01:00",
+"synced": "2026-12-22T17:40:56.340713+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 138
+"2026-12-22": 141
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqiR9qCH8r7ehZ8X+44Q2VM36uLHe1",
+"snapshot": "AAAqihL7kV8gs5IDCtNFKvP/OZAp17mm",
 "playlist": [
+[
+"2026-12-22T17:34|Gil Scott-Heron|Lady Day And John Coltrane",
+"spotify:track:7aLn70gMnbTCVGoIro42Kd"
+],
+[
+"2026-12-22T17:18|RAR|Kannst du bei mir bleiben?",
+"spotify:track:6P2p63GZxlsvoegju9iH1Z"
+],
 [
 "2026-12-22T17:16|Doja Cat|Woman",
 "spotify:track:6Uj1ctrBOjOas8xZXGqKk4"
@@ -3981,6 +3989,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T17:34|Gil Scott-Heron|Lady Day And John Coltrane",
+"t": "2026-12-22T17:34:00+01:00",
+"artist": "Gil Scott-Heron",
+"title": "Lady Day And John Coltrane"
+},
 {
 "id": "2026-12-22T17:25|Electronic|For You",
 "t": "2026-12-22T17:25:00+01:00",
@@ -9386,24 +9400,6 @@
 "t": "2026-12-15T17:47:00+01:00",
 "artist": "Coconut Records",
 "title": "West Coast"
-},
-{
-"id": "2026-12-15T17:43|John Glacier|Emotions",
-"t": "2026-12-15T17:43:00+01:00",
-"artist": "John Glacier",
-"title": "Emotions"
-},
-{
-"id": "2026-12-15T17:37|Super 700|Life With Grace",
-"t": "2026-12-15T17:37:00+01:00",
-"artist": "Super 700",
-"title": "Life With Grace"
-},
-{
-"id": "2026-12-15T17:33|Andrew Collberg|Hi Hopes (Edit)",
-"t": "2026-12-15T17:33:00+01:00",
-"artist": "Andrew Collberg",
-"title": "Hi Hopes (Edit)"
 }
 ]
 }
