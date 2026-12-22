@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T19:24:32.692315+01:00",
+"updated": "2026-12-22T19:36:32.692643+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T19:12:32.691995+01:00",
+"synced": "2026-12-22T19:32:32.692541+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,16 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 148
+"2026-12-22": 151
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqjZ22fhqtVQVWXIM+Zh/jnkyEx24p",
+"snapshot": "AAAqj7xA/Waurukd4sjcdJep0QCAcl4D",
 "playlist": [
+[
+"2026-12-22T19:29|Shura feat. Cassandra Jenkins|Richardson",
+"spotify:track:4Jrstw4tzEoFCE5hZMug96"
+],
 [
 "2026-12-22T19:07|Twin Shadow|Five Seconds",
 "spotify:track:61f7YLWbVgGfCfbROgWiqR"
@@ -3512,10 +3516,6 @@
 "spotify:track:0dBQ5Mh7VF6ipe0szC9s2B"
 ],
 [
-"2026-12-15T19:32|Alin Coen|Immer noch da",
-"spotify:track:3M7TUkr6s8HNsd9gZMU2LN"
-],
-[
 "2026-12-15T19:08|Ben Mwanga|Inspired",
 "spotify:track:1ttsM3dLaapAHZ2vBxsbSX"
 ],
@@ -4045,6 +4045,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T19:29|Shura feat. Cassandra Jenkins|Richardson",
+"t": "2026-12-22T19:29:00+01:00",
+"artist": "Shura feat. Cassandra Jenkins",
+"title": "Richardson"
+},
 {
 "id": "2026-12-22T19:07|Twin Shadow|Five Seconds",
 "t": "2026-12-22T19:07:00+01:00",
@@ -9450,12 +9456,6 @@
 "t": "2026-12-15T19:57:00+01:00",
 "artist": "Duo Stiehler/Luciaciu",
 "title": "Stille Stadt"
-},
-{
-"id": "2026-12-15T19:32|Alin Coen|Immer noch da",
-"t": "2026-12-15T19:32:00+01:00",
-"artist": "Alin Coen",
-"title": "Immer noch da"
 }
 ]
 }
