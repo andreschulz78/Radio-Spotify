@@ -2367,6 +2367,10 @@
 "u": "spotify:track:7cHhpJV9fC2AqgdiLvq1AO",
 "d": "2026-11-09T00:00:51.957349+01:00"
 },
+"cat power coldplay|wish i was here": {
+"u": "spotify:track:13doQ9lWZT2avl2iZJFV1b",
+"d": "2026-12-22T12:48:56.331611+01:00"
+},
 "cat power|3 6 9": {
 "u": "spotify:track:1oxgTbs9x1kePEpFHEmjRG",
 "d": "2026-12-22T00:01:12.810946+01:00"
@@ -6575,6 +6579,10 @@
 "u": "spotify:track:3fV88jo8gxqBxVdq84yc7V",
 "d": "2026-11-07T00:03:52.409314+01:00"
 },
+"julian casablancas|i wish it was christmas today": {
+"u": null,
+"d": "2026-12-22T12:56:56.331860+01:00"
+},
 "julian der fux feat hermes|mischduft": {
 "u": "spotify:track:162m4YarOHcK9wq7ybkwpO",
 "d": "2026-11-18T00:02:52.681681+01:00"
@@ -9342,6 +9350,10 @@
 "nina simone|feeling good": {
 "u": "spotify:track:6Rqn2GFlmvmV4w9Ala0I1e",
 "d": "2026-12-22T00:01:12.810946+01:00"
+},
+"nina simone|i wish i knew how it would feel to be free": {
+"u": "spotify:track:5CKHhg31HcYYhwUeeGqvhq",
+"d": "2026-12-22T12:56:56.331860+01:00"
 },
 "nina simone|my baby just cares for me": {
 "u": "spotify:track:07Xrizjzvky8DVmXUGsQrS",
