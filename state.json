@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T13:08:56.332268+01:00",
+"updated": "2026-12-22T13:20:56.332632+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 97
+"2026-12-22": 98
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3801,6 +3801,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T13:16|The Drums feat. Mareux|It Didn't Matter",
+"t": "2026-12-22T13:16:00+01:00",
+"artist": "The Drums feat. Mareux",
+"title": "It Didn't Matter"
+},
+{
+"id": "2026-12-22T13:09|Aimee Mann|Have Yourself A Merry Little Christmas",
+"t": "2026-12-22T13:09:00+01:00",
+"artist": "Aimee Mann",
+"title": "Have Yourself A Merry Little Christmas"
+},
+{
+"id": "2026-12-22T13:06|Fionn Regan|Your love is Like Wine (Solstice Mix)",
+"t": "2026-12-22T13:06:00+01:00",
+"artist": "Fionn Regan",
+"title": "Your love is Like Wine (Solstice Mix)"
+},
 {
 "id": "2026-12-22T12:54|Lola Marsh|Wishing Girl",
 "t": "2026-12-22T12:54:00+01:00",
@@ -9176,18 +9194,6 @@
 "t": "2026-12-15T13:24:00+01:00",
 "artist": "The Strokes",
 "title": "The Modern Age"
-},
-{
-"id": "2026-12-15T13:20|Flora Hibberd|Bowling Ball",
-"t": "2026-12-15T13:20:00+01:00",
-"artist": "Flora Hibberd",
-"title": "Bowling Ball"
-},
-{
-"id": "2026-12-15T13:17|Tyler, The Creator|Sucka Free",
-"t": "2026-12-15T13:17:00+01:00",
-"artist": "Tyler, The Creator",
-"title": "Sucka Free"
 }
 ]
 }
