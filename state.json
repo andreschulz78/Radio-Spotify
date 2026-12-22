@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T09:49:25.853962+01:00",
+"updated": "2026-12-22T10:01:25.854291+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T09:45:25.853865+01:00",
+"synced": "2026-12-22T10:01:25.854291+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 56
+"2026-12-22": 58
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqZwmKE+jBvNPpyqierx1sUOKF0wtR",
+"snapshot": "AAAqaG5dRF4JfG1UDqUFh6WAj+xtVdZH",
 "playlist": [
+[
+"2026-12-22T09:56|Tennis|Weight Of Desire",
+"spotify:track:40I3BSuc2L7HxRGwL5bB9S"
+],
+[
+"2026-12-22T09:49|Interpol|Iron City",
+"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
+[
+"2026-12-22T09:44|X-Press 2 feat. David Byrne|Lazy",
+"spotify:track:2kupxQWxq4mmfAICjsqEnP"
+],
 [
 "2026-12-22T09:42|Grim104|Monstera",
 "spotify:track:3rSiXUS27EJxisY62sEqmJ"
@@ -3681,6 +3693,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T09:56|Tennis|Weight Of Desire",
+"t": "2026-12-22T09:56:00+01:00",
+"artist": "Tennis",
+"title": "Weight Of Desire"
+},
+{
+"id": "2026-12-22T09:49|Interpol|Iron City",
+"t": "2026-12-22T09:49:00+01:00",
+"artist": "Interpol",
+"title": "Iron City"
+},
+{
+"id": "2026-12-22T09:44|X-Press 2 feat. David Byrne|Lazy",
+"t": "2026-12-22T09:44:00+01:00",
+"artist": "X-Press 2 feat. David Byrne",
+"title": "Lazy"
+},
 {
 "id": "2026-12-22T09:42|Grim104|Monstera",
 "t": "2026-12-22T09:42:00+01:00",
@@ -9050,12 +9080,6 @@
 "t": "2026-12-15T10:05:00+01:00",
 "artist": "Oliver Koletzki feat. Felix Raphael",
 "title": "Synesthesia"
-},
-{
-"id": "2026-12-15T09:56|Suzanne Vega|Frank & Ava",
-"t": "2026-12-15T09:56:00+01:00",
-"artist": "Suzanne Vega",
-"title": "Frank & Ava"
 }
 ]
 }
