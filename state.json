@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T15:44:56.337187+01:00",
+"updated": "2026-12-22T15:56:56.337538+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T15:32:56.336859+01:00",
+"synced": "2026-12-22T15:48:56.337303+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 124
+"2026-12-22": 125
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqgWb6fakyfW68MDS7N9DPB9zhQ/BN",
+"snapshot": "AAAqgrrq/grqxGNrJBoblrojfTyTIi4d",
 "playlist": [
+[
+"2026-12-22T15:34|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
+],
+[
+"2026-12-22T15:32|The Divine Comedy|Neapolitan Girl",
+"spotify:track:7q3VHULij7pK5nY0jKenyc"
+],
 [
 "2026-12-22T15:26|My New Band Believe|Love Story",
 "spotify:track:3FAgUjS7OqRoXl4WjowcKS"
@@ -3917,6 +3925,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T15:49|Westside Cowboy|Kick Stones (The Boys)",
+"t": "2026-12-22T15:49:00+01:00",
+"artist": "Westside Cowboy",
+"title": "Kick Stones (The Boys)"
+},
 {
 "id": "2026-12-22T15:34|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
 "t": "2026-12-22T15:34:00+01:00",
@@ -9334,18 +9348,6 @@
 "t": "2026-12-15T15:58:00+01:00",
 "artist": "Mine",
 "title": "90 Grad"
-},
-{
-"id": "2026-12-15T15:52|Donkey Kid|Goldmine",
-"t": "2026-12-15T15:52:00+01:00",
-"artist": "Donkey Kid",
-"title": "Goldmine"
-},
-{
-"id": "2026-12-15T15:50|Vince Staples|Tulsa, OK",
-"t": "2026-12-15T15:50:00+01:00",
-"artist": "Vince Staples",
-"title": "Tulsa, OK"
 }
 ]
 }
