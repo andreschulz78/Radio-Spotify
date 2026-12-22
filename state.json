@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T20:48:32.694613+01:00",
+"updated": "2026-12-22T21:00:32.694957+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T20:40:32.694390+01:00",
+"synced": "2026-12-22T20:56:32.694837+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 161
+"2026-12-22": 162
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqkywRjLtxZYNl0C2EPqnU1RTpvQyS",
+"snapshot": "AAAqlHMmvxVoXDnFS2YdWhQRvZM5dzNA",
 "playlist": [
+[
+"2026-12-22T20:42|Erdmöbel feat. Maren Eggert|Lametta",
+"spotify:track:0xM6CgT8RLQu2zKA9IuzNi"
+],
+[
+"2026-12-22T20:38|Sana Sana Musica|Hay Que Volver",
+"spotify:track:28mufThIo9s1UELlx8Todx"
+],
 [
 "2026-12-22T20:24|Peter Licht|Das Ende der Beschwerde",
 "spotify:track:6hjRkrssjWkgRutuhaZZmq"
@@ -9480,24 +9488,6 @@
 "t": "2026-12-15T21:05:00+01:00",
 "artist": "Al Bano & Romina Power",
 "title": "Ci sarà"
-},
-{
-"id": "2026-12-15T20:55|Télépopmusik|Breathe",
-"t": "2026-12-15T20:55:00+01:00",
-"artist": "Télépopmusik",
-"title": "Breathe"
-},
-{
-"id": "2026-12-15T20:52|Bonaparte|KiOSKO",
-"t": "2026-12-15T20:52:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
-},
-{
-"id": "2026-12-15T20:50|Headjet|Wehrpflicht",
-"t": "2026-12-15T20:50:00+01:00",
-"artist": "Headjet",
-"title": "Wehrpflicht"
 }
 ]
 }
