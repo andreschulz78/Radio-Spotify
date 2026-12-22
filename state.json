@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T14:08:56.333935+01:00",
+"updated": "2026-12-22T14:20:56.334344+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T13:56:56.333566+01:00",
+"synced": "2026-12-22T14:12:56.334123+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 106
+"2026-12-22": 108
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqe+dDZyXQhkpLCVheB9vRLUeCH5hc",
+"snapshot": "AAAqfL4CWwEtPh2cnseIBxza4/LGpyTa",
 "playlist": [
+[
+"2026-12-22T14:05|Agoria feat. Madison McFerrin|Getaway",
+"spotify:track:01RRBsQy5Me5wNeVEIprPU"
+],
+[
+"2026-12-22T13:57|Anderson .Paak & Cordae|A Good Day",
+"spotify:track:4CrnExkcZkg6Aek113hAWl"
+],
 [
 "2026-12-22T13:51|UFOs|UFO (Radio Edit)",
 "spotify:track:7pA7CZIJUpcD5X0QpLlESx"
@@ -3841,6 +3849,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T14:08|Rodriguez|Cause",
+"t": "2026-12-22T14:08:00+01:00",
+"artist": "Rodriguez",
+"title": "Cause"
+},
+{
+"id": "2026-12-22T14:05|Agoria feat. Madison McFerrin|Getaway",
+"t": "2026-12-22T14:05:00+01:00",
+"artist": "Agoria feat. Madison McFerrin",
+"title": "Getaway"
+},
 {
 "id": "2026-12-22T13:57|Anderson .Paak & Cordae|A Good Day",
 "t": "2026-12-22T13:57:00+01:00",
@@ -9222,18 +9242,6 @@
 "t": "2026-12-15T14:25:00+01:00",
 "artist": "Gabriels",
 "title": "Break It"
-},
-{
-"id": "2026-12-15T14:20|James Blake|Vincent",
-"t": "2026-12-15T14:20:00+01:00",
-"artist": "James Blake",
-"title": "Vincent"
-},
-{
-"id": "2026-12-15T14:09|Jamie xx|Treat Each Other Right",
-"t": "2026-12-15T14:09:00+01:00",
-"artist": "Jamie xx",
-"title": "Treat Each Other Right"
 }
 ]
 }
