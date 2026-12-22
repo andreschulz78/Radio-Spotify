@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T15:08:56.335976+01:00",
+"updated": "2026-12-22T15:20:56.336559+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T15:00:56.335712+01:00",
+"synced": "2026-12-22T15:16:56.336367+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 116
+"2026-12-22": 119
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqf+OSWf73J8KPhx1gTUjyq46Ec6Qh",
+"snapshot": "AAAqgFc8ucJGViSU1189wLd6pvKwP79P",
 "playlist": [
+[
+"2026-12-22T15:10|Best Coast|Better Girl",
+"spotify:track:3pZeaPAx04VxQdAUX5rCCX"
+],
+[
+"2026-12-22T15:06|Raphael Saadiq|Radio",
+"spotify:track:3rsC1qwmnBWmZy1UOxuJKo"
+],
 [
 "2026-12-22T14:57|Steve Lacy|Show You Me",
 "spotify:track:4f50UTC41M2Ah5itifSGE5"
@@ -3897,6 +3905,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T15:10|Best Coast|Better Girl",
+"t": "2026-12-22T15:10:00+01:00",
+"artist": "Best Coast",
+"title": "Better Girl"
+},
+{
+"id": "2026-12-22T15:06|Raphael Saadiq|Radio",
+"t": "2026-12-22T15:06:00+01:00",
+"artist": "Raphael Saadiq",
+"title": "Radio"
+},
 {
 "id": "2026-12-22T14:57|Steve Lacy|Show You Me",
 "t": "2026-12-22T14:57:00+01:00",
@@ -9302,18 +9322,6 @@
 "t": "2026-12-15T15:22:00+01:00",
 "artist": "Kelela",
 "title": "the bridge (feat. PinkPantheress)"
-},
-{
-"id": "2026-12-15T15:18|Kurt Vile & The Violators|Run run run (Radio Edit)",
-"t": "2026-12-15T15:18:00+01:00",
-"artist": "Kurt Vile & The Violators",
-"title": "Run run run (Radio Edit)"
-},
-{
-"id": "2026-12-15T15:09|OY|Le Jour Sans Peur Arrive",
-"t": "2026-12-15T15:09:00+01:00",
-"artist": "OY",
-"title": "Le Jour Sans Peur Arrive"
 }
 ]
 }
