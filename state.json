@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T14:32:56.334743+01:00",
+"updated": "2026-12-22T14:44:56.335092+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T14:28:56.334578+01:00",
+"synced": "2026-12-22T14:44:56.335092+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,32 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 110
+"2026-12-22": 112
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqfYVUIoOmsdXy5gfo9YqPrS8m+IJS",
+"snapshot": "AAAqfi3SeH1N1ohAVcDFvrYnJpIRcjGb",
 "playlist": [
+[
+"2026-12-22T14:36|Akryl|Porzellan",
+"spotify:track:7JaQ5mKkqxCH6TCzNPUQqU"
+],
+[
+"2026-12-22T14:32|Louise Attaque|J't'emmène Au Vent",
+"spotify:track:0Wr98MVkENZXddiLB3bPb0"
+],
+[
+"2026-12-22T14:30|Jordan Rakei|Enemies",
+"spotify:track:0X9GwAax0c0HPe3iIoDVW6"
+],
+[
+"2026-12-22T14:26|David Gray|Through To Myself",
+"spotify:track:43vIQ8IKLPbAi1r8cCxA98"
+],
+[
+"2026-12-22T14:23|Jungle|All Of The Time",
+"spotify:track:1sj5DES6bkwuCKHp16OLxF"
+],
 [
 "2026-12-22T14:20|Fuffifufzich|New Era",
 "spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
@@ -3857,6 +3877,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T14:36|Akryl|Porzellan",
+"t": "2026-12-22T14:36:00+01:00",
+"artist": "Akryl",
+"title": "Porzellan"
+},
+{
+"id": "2026-12-22T14:32|Louise Attaque|J't'emmène Au Vent",
+"t": "2026-12-22T14:32:00+01:00",
+"artist": "Louise Attaque",
+"title": "J't'emmène Au Vent"
+},
+{
+"id": "2026-12-22T14:30|Jordan Rakei|Enemies",
+"t": "2026-12-22T14:30:00+01:00",
+"artist": "Jordan Rakei",
+"title": "Enemies"
+},
 {
 "id": "2026-12-22T14:26|David Gray|Through To Myself",
 "t": "2026-12-22T14:26:00+01:00",
@@ -9250,12 +9288,6 @@
 "t": "2026-12-15T14:46:00+01:00",
 "artist": "Swans",
 "title": "Blind"
-},
-{
-"id": "2026-12-15T14:34|Mark Pritchard & Thom Yorke|This Conversation Is Missing Your Voice (Radio Edit)",
-"t": "2026-12-15T14:34:00+01:00",
-"artist": "Mark Pritchard & Thom Yorke",
-"title": "This Conversation Is Missing Your Voice (Radio Edit)"
 }
 ]
 }
