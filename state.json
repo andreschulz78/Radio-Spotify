@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T07:37:25.850818+01:00",
+"updated": "2026-12-22T07:49:25.851113+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3605,6 +3605,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T07:40|Fontaines D.C. & ROSALIA|Where Is Gone?",
+"t": "2026-12-22T07:40:00+01:00",
+"artist": "Fontaines D.C. & ROSALIA",
+"title": "Where Is Gone?"
+},
 {
 "id": "2026-12-22T07:32|Hercules & Love Affair|Blind",
 "t": "2026-12-22T07:32:00+01:00",
@@ -8974,12 +8980,6 @@
 "t": "2026-12-15T07:51:00+01:00",
 "artist": "Dream Boat",
 "title": "Real!"
-},
-{
-"id": "2026-12-15T07:47|Perfume Genius|Normal Song",
-"t": "2026-12-15T07:47:00+01:00",
-"artist": "Perfume Genius",
-"title": "Normal Song"
 }
 ]
 }
