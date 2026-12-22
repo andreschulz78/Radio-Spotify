@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T15:20:56.336559+01:00",
+"updated": "2026-12-22T15:32:56.336859+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T15:16:56.336367+01:00",
+"synced": "2026-12-22T15:32:56.336859+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 119
+"2026-12-22": 123
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqgFc8ucJGViSU1189wLd6pvKwP79P",
+"snapshot": "AAAqgWb6fakyfW68MDS7N9DPB9zhQ/BN",
 "playlist": [
+[
+"2026-12-22T15:26|My New Band Believe|Love Story",
+"spotify:track:3FAgUjS7OqRoXl4WjowcKS"
+],
+[
+"2026-12-22T15:22|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-12-22T15:18|Haim|Down To Be Wrong",
+"spotify:track:4vLA9tU4dvNvl3ssMTrMql"
+],
 [
 "2026-12-22T15:10|Best Coast|Better Girl",
 "spotify:track:3pZeaPAx04VxQdAUX5rCCX"
@@ -3905,6 +3917,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T15:26|My New Band Believe|Love Story",
+"t": "2026-12-22T15:26:00+01:00",
+"artist": "My New Band Believe",
+"title": "Love Story"
+},
+{
+"id": "2026-12-22T15:22|Bonaparte|KiOSKO",
+"t": "2026-12-22T15:22:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
+{
+"id": "2026-12-22T15:18|Haim|Down To Be Wrong",
+"t": "2026-12-22T15:18:00+01:00",
+"artist": "Haim",
+"title": "Down To Be Wrong"
+},
 {
 "id": "2026-12-22T15:10|Best Coast|Better Girl",
 "t": "2026-12-22T15:10:00+01:00",
@@ -9310,18 +9340,6 @@
 "t": "2026-12-15T15:43:00+01:00",
 "artist": "Eurythmics",
 "title": "Here Comes The Rain Again"
-},
-{
-"id": "2026-12-15T15:28|Nilüfer Yanya|Anotherlife",
-"t": "2026-12-15T15:28:00+01:00",
-"artist": "Nilüfer Yanya",
-"title": "Anotherlife"
-},
-{
-"id": "2026-12-15T15:22|Kelela|the bridge (feat. PinkPantheress)",
-"t": "2026-12-15T15:22:00+01:00",
-"artist": "Kelela",
-"title": "the bridge (feat. PinkPantheress)"
 }
 ]
 }
