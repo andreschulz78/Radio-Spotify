@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T17:56:56.341210+01:00",
+"updated": "2026-12-22T19:12:32.691995+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T17:56:56.341210+01:00",
+"synced": "2026-12-22T19:12:32.691995+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,60 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 144
+"2026-12-22": 148
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqjN8+qmVAmROVA5IHY0mIl48JshsX",
+"snapshot": "AAAqjZ22fhqtVQVWXIM+Zh/jnkyEx24p",
 "playlist": [
+[
+"2026-12-22T19:07|Twin Shadow|Five Seconds",
+"spotify:track:61f7YLWbVgGfCfbROgWiqR"
+],
+[
+"2026-12-22T18:56|U2|All I Want Is You",
+"spotify:track:34sL4eaI8UKWOyYpCvoboU"
+],
+[
+"2026-12-22T18:50|Whitney|Back To The Wind",
+"spotify:track:3PppWqmsD5jpwWBfOM4YNM"
+],
+[
+"2026-12-22T18:46|Jeff Buckley|Lilac Wine",
+"spotify:track:1StXVL5gClph4z4XzanYko"
+],
+[
+"2026-12-22T18:43|Peter Cruseder|Love",
+"spotify:track:7mc6omD0uFBGHeiwdtFzY2"
+],
+[
+"2026-12-22T18:39|Midlake|Feast Of Carrion",
+"spotify:track:06jtvICd9OCgH6dUn200sH"
+],
+[
+"2026-12-22T18:33|Diplo feat. Elderbrook & Andhim|One By One (Sofia Kourtesis Remix)",
+"spotify:track:2jsjMCChlnHQ3RwqO626bk"
+],
+[
+"2026-12-22T18:25|Gus Gus|Crossfade",
+"spotify:track:0sq4bhOMAC0Zae8XtNDkuD"
+],
+[
+"2026-12-22T18:19|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
+],
+[
+"2026-12-22T18:09|Hot Chip|Random Violence (Radio Edit)",
+"spotify:track:0T3vTM8KUAwGMukdAhNVj2"
+],
+[
+"2026-12-22T18:06|Mark Ronson X RAYE|Suzanne (Radio Edit)",
+"spotify:track:3EL4YcUAmGkfTKXhS49Y3w"
+],
+[
+"2026-12-22T17:56|WhoMadeWho|Dynasty (Roosevelt Remix)",
+"spotify:track:3Nyq1p7jw2nHUXsCKBHQkF"
+],
 [
 "2026-12-22T17:49|Kurtis Wells|A song about the sun",
 "spotify:track:3yVfX4uOLz0lVhHsXxFNTV"
@@ -3997,6 +4045,78 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T19:07|Twin Shadow|Five Seconds",
+"t": "2026-12-22T19:07:00+01:00",
+"artist": "Twin Shadow",
+"title": "Five Seconds"
+},
+{
+"id": "2026-12-22T18:56|U2|All I Want Is You",
+"t": "2026-12-22T18:56:00+01:00",
+"artist": "U2",
+"title": "All I Want Is You"
+},
+{
+"id": "2026-12-22T18:50|Whitney|Back To The Wind",
+"t": "2026-12-22T18:50:00+01:00",
+"artist": "Whitney",
+"title": "Back To The Wind"
+},
+{
+"id": "2026-12-22T18:46|Jeff Buckley|Lilac Wine",
+"t": "2026-12-22T18:46:00+01:00",
+"artist": "Jeff Buckley",
+"title": "Lilac Wine"
+},
+{
+"id": "2026-12-22T18:43|Peter Cruseder|Love",
+"t": "2026-12-22T18:43:00+01:00",
+"artist": "Peter Cruseder",
+"title": "Love"
+},
+{
+"id": "2026-12-22T18:39|Midlake|Feast Of Carrion",
+"t": "2026-12-22T18:39:00+01:00",
+"artist": "Midlake",
+"title": "Feast Of Carrion"
+},
+{
+"id": "2026-12-22T18:33|Diplo feat. Elderbrook & Andhim|One By One (Sofia Kourtesis Remix)",
+"t": "2026-12-22T18:33:00+01:00",
+"artist": "Diplo feat. Elderbrook & Andhim",
+"title": "One By One (Sofia Kourtesis Remix)"
+},
+{
+"id": "2026-12-22T18:25|Gus Gus|Crossfade",
+"t": "2026-12-22T18:25:00+01:00",
+"artist": "Gus Gus",
+"title": "Crossfade"
+},
+{
+"id": "2026-12-22T18:19|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"t": "2026-12-22T18:19:00+01:00",
+"artist": "Meshell Ndegeocello feat. Cat Power",
+"title": "Don’t You Want Me"
+},
+{
+"id": "2026-12-22T18:09|Hot Chip|Random Violence (Radio Edit)",
+"t": "2026-12-22T18:09:00+01:00",
+"artist": "Hot Chip",
+"title": "Random Violence (Radio Edit)"
+},
+{
+"id": "2026-12-22T18:06|Mark Ronson X RAYE|Suzanne (Radio Edit)",
+"t": "2026-12-22T18:06:00+01:00",
+"artist": "Mark Ronson X RAYE",
+"title": "Suzanne (Radio Edit)"
+},
+{
+"id": "2026-12-22T17:56|WhoMadeWho|Dynasty (Roosevelt Remix)",
+"t": "2026-12-22T17:56:00+01:00",
+"artist": "WhoMadeWho",
+"title": "Dynasty (Roosevelt Remix)"
+},
 {
 "id": "2026-12-22T17:49|Kurtis Wells|A song about the sun",
 "t": "2026-12-22T17:49:00+01:00",
@@ -9336,78 +9456,6 @@
 "t": "2026-12-15T19:32:00+01:00",
 "artist": "Alin Coen",
 "title": "Immer noch da"
-},
-{
-"id": "2026-12-15T19:08|Ben Mwanga|Inspired",
-"t": "2026-12-15T19:08:00+01:00",
-"artist": "Ben Mwanga",
-"title": "Inspired"
-},
-{
-"id": "2026-12-15T18:57|Dirty Projectors|What Is The Time",
-"t": "2026-12-15T18:57:00+01:00",
-"artist": "Dirty Projectors",
-"title": "What Is The Time"
-},
-{
-"id": "2026-12-15T18:50|Nichtseattle|Ich mit Brille",
-"t": "2026-12-15T18:50:00+01:00",
-"artist": "Nichtseattle",
-"title": "Ich mit Brille"
-},
-{
-"id": "2026-12-15T18:46|Rachel Chinouriri|All I Ever Asked",
-"t": "2026-12-15T18:46:00+01:00",
-"artist": "Rachel Chinouriri",
-"title": "All I Ever Asked"
-},
-{
-"id": "2026-12-15T18:42|Automatic|Shadowplay",
-"t": "2026-12-15T18:42:00+01:00",
-"artist": "Automatic",
-"title": "Shadowplay"
-},
-{
-"id": "2026-12-15T18:37|My Baby|A Dream I Dream",
-"t": "2026-12-15T18:37:00+01:00",
-"artist": "My Baby",
-"title": "A Dream I Dream"
-},
-{
-"id": "2026-12-15T18:33|Austra|Math Equation",
-"t": "2026-12-15T18:33:00+01:00",
-"artist": "Austra",
-"title": "Math Equation"
-},
-{
-"id": "2026-12-15T18:26|The Checks|Tired From Sleeping",
-"t": "2026-12-15T18:26:00+01:00",
-"artist": "The Checks",
-"title": "Tired From Sleeping"
-},
-{
-"id": "2026-12-15T18:21|Tame Impala|Afterthought",
-"t": "2026-12-15T18:21:00+01:00",
-"artist": "Tame Impala",
-"title": "Afterthought"
-},
-{
-"id": "2026-12-15T18:19|Lydmor & Bon Homme|Things We Do For Love",
-"t": "2026-12-15T18:19:00+01:00",
-"artist": "Lydmor & Bon Homme",
-"title": "Things We Do For Love"
-},
-{
-"id": "2026-12-15T18:09|Boy Harsher|Tough Luck (When You Don't Call)",
-"t": "2026-12-15T18:09:00+01:00",
-"artist": "Boy Harsher",
-"title": "Tough Luck (When You Don't Call)"
-},
-{
-"id": "2026-12-15T18:05|Death Cab For Cutie|Crooked Teeth",
-"t": "2026-12-15T18:05:00+01:00",
-"artist": "Death Cab For Cutie",
-"title": "Crooked Teeth"
 }
 ]
 }
