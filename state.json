@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T22:24:32.697387+01:00",
+"updated": "2026-12-22T22:36:32.697731+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9406,18 +9406,6 @@
 "t": "2026-12-15T22:39:00+01:00",
 "artist": "Hildegard Knef",
 "title": "Von nun an ging's bergab"
-},
-{
-"id": "2026-12-15T22:33|Dionne Warwick|Do You Know The Way To San Jose",
-"t": "2026-12-15T22:33:00+01:00",
-"artist": "Dionne Warwick",
-"title": "Do You Know The Way To San Jose"
-},
-{
-"id": "2026-12-15T22:26|Flo & Eddie|Keep It Warm",
-"t": "2026-12-15T22:26:00+01:00",
-"artist": "Flo & Eddie",
-"title": "Keep It Warm"
 }
 ]
 }
