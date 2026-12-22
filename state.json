@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T10:37:25.855474+01:00",
+"updated": "2026-12-22T10:49:25.855769+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T10:33:25.855363+01:00",
+"synced": "2026-12-22T10:49:25.855769+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 64
+"2026-12-22": 65
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqauphLCTJQCzVw2sXvs2UiHtGiOxx",
+"snapshot": "AAAqawAjh8059+4LwUwDesxctfgBxrL2",
 "playlist": [
+[
+"2026-12-22T10:32|Orchestral Manoeuvres In The Dark (OMD)|Enola Gay",
+"spotify:track:2E7xQHt7Rm4mHBT1i28Rwi"
+],
+[
+"2026-12-22T10:30|Funny van Dannen|Tütensuppen",
+"spotify:track:3Ppqp4iS4CHSYKPD3HtmxD"
+],
 [
 "2026-12-22T10:23|Keys, Alicia|You don't know my name",
 "spotify:track:6LGwYMXXgURfaequXipzHx"
@@ -9086,12 +9094,6 @@
 "t": "2026-12-15T10:51:00+01:00",
 "artist": "Dirty Nice",
 "title": "This Is Gonna Hurt"
-},
-{
-"id": "2026-12-15T10:38|Andreya Casablanca|Talk About It",
-"t": "2026-12-15T10:38:00+01:00",
-"artist": "Andreya Casablanca",
-"title": "Talk About It"
 }
 ]
 }
