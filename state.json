@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T13:56:56.333566+01:00",
+"updated": "2026-12-22T14:08:56.333935+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3841,6 +3841,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T13:57|Anderson .Paak & Cordae|A Good Day",
+"t": "2026-12-22T13:57:00+01:00",
+"artist": "Anderson .Paak & Cordae",
+"title": "A Good Day"
+},
 {
 "id": "2026-12-22T13:51|UFOs|UFO (Radio Edit)",
 "t": "2026-12-22T13:51:00+01:00",
@@ -9228,18 +9234,6 @@
 "t": "2026-12-15T14:09:00+01:00",
 "artist": "Jamie xx",
 "title": "Treat Each Other Right"
-},
-{
-"id": "2026-12-15T14:06|Keshavara|Oracular",
-"t": "2026-12-15T14:06:00+01:00",
-"artist": "Keshavara",
-"title": "Oracular"
-},
-{
-"id": "2026-12-15T13:57|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
-"t": "2026-12-15T13:57:00+01:00",
-"artist": "Dahi feat. Kendrick Lamar & Amber Mark",
-"title": "How To Pray"
 }
 ]
 }
