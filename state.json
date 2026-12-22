@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T14:44:56.335092+01:00",
+"updated": "2026-12-22T14:56:56.335409+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 112
+"2026-12-22": 115
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3877,6 +3877,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T14:51|The Avalanches|Frankie Sinatra",
+"t": "2026-12-22T14:51:00+01:00",
+"artist": "The Avalanches",
+"title": "Frankie Sinatra"
+},
+{
+"id": "2026-12-22T14:47|Doechii|Anxiety",
+"t": "2026-12-22T14:47:00+01:00",
+"artist": "Doechii",
+"title": "Anxiety"
+},
+{
+"id": "2026-12-22T14:44|Elliott Smith|King's Crossing",
+"t": "2026-12-22T14:44:00+01:00",
+"artist": "Elliott Smith",
+"title": "King's Crossing"
+},
+{
+"id": "2026-12-22T14:40|The Womack Sisters|If I Let You",
+"t": "2026-12-22T14:40:00+01:00",
+"artist": "The Womack Sisters",
+"title": "If I Let You"
+},
 {
 "id": "2026-12-22T14:36|Akryl|Porzellan",
 "t": "2026-12-22T14:36:00+01:00",
@@ -9270,24 +9294,6 @@
 "t": "2026-12-15T15:05:00+01:00",
 "artist": "Orchestral Manoeuvres In The Dark (OMD)",
 "title": "Sailing On The Seven Seas"
-},
-{
-"id": "2026-12-15T14:56|Billie Eilish|No Time To Die",
-"t": "2026-12-15T14:56:00+01:00",
-"artist": "Billie Eilish",
-"title": "No Time To Die"
-},
-{
-"id": "2026-12-15T14:51|Alewya|Cairo FM",
-"t": "2026-12-15T14:51:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
-},
-{
-"id": "2026-12-15T14:46|Swans|Blind",
-"t": "2026-12-15T14:46:00+01:00",
-"artist": "Swans",
-"title": "Blind"
 }
 ]
 }
