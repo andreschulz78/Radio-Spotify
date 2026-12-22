@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T06:13:25.848417+01:00",
+"updated": "2026-12-22T06:25:25.848732+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T06:01:25.848063+01:00",
+"synced": "2026-12-22T06:17:25.848520+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 6
+"2026-12-22": 10
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqS8dX5hsw4Z872rjQkJgyJey4o9UM",
+"snapshot": "AAAqTMus3C/wxGfp695CaYKS2jkonhLZ",
 "playlist": [
+[
+"2026-12-22T06:12|Austra|Bittersweet",
+"spotify:track:3pCriLGrMVAJ2JB3iISziX"
+],
+[
+"2026-12-22T06:04|Durand Jones & The Indications|Love Will Work It Out (feat. Aaron Frazer)",
+"spotify:track:4bQhGIHwo1ZpixP9MudUbV"
+],
+[
+"2026-12-22T05:57|Mine|Ich weiss es nicht",
+"spotify:track:7L2c0Gy88eOncmLPQ2PF9V"
+],
 [
 "2026-12-22T05:52|One Eskimo|Kandi",
 "spotify:track:0P4Hbgkfaz0dkUYtn49ymW"
@@ -3561,6 +3573,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T06:21|Marsheaux|We Met Bernard Sumner At A Christmas Party Last Night",
+"t": "2026-12-22T06:21:00+01:00",
+"artist": "Marsheaux",
+"title": "We Met Bernard Sumner At A Christmas Party Last Night"
+},
+{
+"id": "2026-12-22T06:15|Madness|It Must Be Love",
+"t": "2026-12-22T06:15:00+01:00",
+"artist": "Madness",
+"title": "It Must Be Love"
+},
+{
+"id": "2026-12-22T06:12|Austra|Bittersweet",
+"t": "2026-12-22T06:12:00+01:00",
+"artist": "Austra",
+"title": "Bittersweet"
+},
 {
 "id": "2026-12-22T06:04|Durand Jones & The Indications|Love Will Work It Out (feat. Aaron Frazer)",
 "t": "2026-12-22T06:04:00+01:00",
@@ -8930,24 +8960,6 @@
 "t": "2026-12-15T06:27:00+01:00",
 "artist": "Sébastien Tellier",
 "title": "Divine"
-},
-{
-"id": "2026-12-15T06:24|Suki Waterhouse|Blackout Drunk",
-"t": "2026-12-15T06:24:00+01:00",
-"artist": "Suki Waterhouse",
-"title": "Blackout Drunk"
-},
-{
-"id": "2026-12-15T06:19|Homeboy Sandman|Do Your Own Thing",
-"t": "2026-12-15T06:19:00+01:00",
-"artist": "Homeboy Sandman",
-"title": "Do Your Own Thing"
-},
-{
-"id": "2026-12-15T06:14|Benjamin Clementine|In Fact You Know You Gotto Go",
-"t": "2026-12-15T06:14:00+01:00",
-"artist": "Benjamin Clementine",
-"title": "In Fact You Know You Gotto Go"
 }
 ]
 }
