@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T13:20:56.332632+01:00",
+"updated": "2026-12-22T13:32:56.332940+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T13:08:56.332268+01:00",
+"synced": "2026-12-22T13:24:56.332735+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 98
+"2026-12-22": 103
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqd8ZT/5sIOpmEQ4Zv0vk8x3nv9G8U",
+"snapshot": "AAAqeQ2QajaU/O8AGwU9bMP4cmcUAU70",
 "playlist": [
+[
+"2026-12-22T13:16|The Drums feat. Mareux|It Didn't Matter",
+"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
+[
+"2026-12-22T13:09|Aimee Mann|Have Yourself A Merry Little Christmas",
+"spotify:track:1fYyBUAQItVZ7TZ8tzFN7Q"
+],
+[
+"2026-12-22T13:06|Fionn Regan|Your love is Like Wine (Solstice Mix)",
+"spotify:track:5R3ReFp3QKhrEqA6q3vQ1E"
+],
 [
 "2026-12-22T12:54|Lola Marsh|Wishing Girl",
 "spotify:track:4mg7HYMVMmdACnDpEGETiK"
@@ -3492,10 +3504,6 @@
 "spotify:track:5O1tikYb6HKrP5cxSQv0iV"
 ],
 [
-"2026-12-15T13:24|The Strokes|The Modern Age",
-"spotify:track:1EsgUWQsxGBwnu3NATDjiU"
-],
-[
 "2026-12-15T13:20|Flora Hibberd|Bowling Ball",
 "spotify:track:2Bqy2DIYw0DXkZj8gHTg2p"
 ],
@@ -3801,6 +3809,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T13:23|Joan As Police Woman|Shame",
+"t": "2026-12-22T13:23:00+01:00",
+"artist": "Joan As Police Woman",
+"title": "Shame"
+},
+{
+"id": "2026-12-22T13:20|Shearwater|Slugs in Marigolds",
+"t": "2026-12-22T13:20:00+01:00",
+"artist": "Shearwater",
+"title": "Slugs in Marigolds"
+},
 {
 "id": "2026-12-22T13:16|The Drums feat. Mareux|It Didn't Matter",
 "t": "2026-12-22T13:16:00+01:00",
@@ -9182,18 +9202,6 @@
 "t": "2026-12-15T13:33:00+01:00",
 "artist": "White Light; Bogaert, Jo",
 "title": "I want you to know me"
-},
-{
-"id": "2026-12-15T13:30|Aurora|All My Demons Greeting Me As A Friend",
-"t": "2026-12-15T13:30:00+01:00",
-"artist": "Aurora",
-"title": "All My Demons Greeting Me As A Friend"
-},
-{
-"id": "2026-12-15T13:24|The Strokes|The Modern Age",
-"t": "2026-12-15T13:24:00+01:00",
-"artist": "The Strokes",
-"title": "The Modern Age"
 }
 ]
 }
