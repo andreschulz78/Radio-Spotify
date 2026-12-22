@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T17:20:56.340063+01:00",
+"updated": "2026-12-22T17:32:56.340507+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T17:08:56.339734+01:00",
+"synced": "2026-12-22T17:24:56.340294+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 134
+"2026-12-22": 138
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqhxGkPIsV1UgCWXPcakSDtFyEDUR3",
+"snapshot": "AAAqiR9qCH8r7ehZ8X+44Q2VM36uLHe1",
 "playlist": [
+[
+"2026-12-22T17:16|Doja Cat|Woman",
+"spotify:track:6Uj1ctrBOjOas8xZXGqKk4"
+],
+[
+"2026-12-22T17:08|Tropic|I am the rain if you are the meadow",
+"spotify:track:5jRl6ivorWe8loqDSUOBQq"
+],
+[
+"2026-12-22T17:04|Ela Minus|They Told Us It Was Hard, But They Were Wrong",
+"spotify:track:1KjDoMXZ4pGbebp5PhQi17"
+],
 [
 "2026-12-22T16:56|The Black Keys|This Is Nowhere",
 "spotify:track:7aQx06Jx3iA9pRdixCUADJ"
@@ -3508,10 +3520,6 @@
 "spotify:track:1kjdZI17F6ONf5iluLS0in"
 ],
 [
-"2026-12-15T17:24|Massive Attack feat. Azekel|Ritual Spirit",
-"spotify:track:5jWXMkoKxn1NOvImfLqkP5"
-],
-[
 "2026-12-15T17:16|Interpol|Iron City",
 "spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
 ],
@@ -3973,6 +3981,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T17:25|Electronic|For You",
+"t": "2026-12-22T17:25:00+01:00",
+"artist": "Electronic",
+"title": "For You"
+},
+{
+"id": "2026-12-22T17:18|RAR|Kannst du bei mir bleiben?",
+"t": "2026-12-22T17:18:00+01:00",
+"artist": "RAR",
+"title": "Kannst du bei mir bleiben?"
+},
 {
 "id": "2026-12-22T17:16|Doja Cat|Woman",
 "t": "2026-12-22T17:16:00+01:00",
@@ -9384,12 +9404,6 @@
 "t": "2026-12-15T17:33:00+01:00",
 "artist": "Andrew Collberg",
 "title": "Hi Hopes (Edit)"
-},
-{
-"id": "2026-12-15T17:24|Massive Attack feat. Azekel|Ritual Spirit",
-"t": "2026-12-15T17:24:00+01:00",
-"artist": "Massive Attack feat. Azekel",
-"title": "Ritual Spirit"
 }
 ]
 }
