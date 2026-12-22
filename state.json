@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T11:13:25.856384+01:00",
+"updated": "2026-12-22T12:20:56.330717+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T11:05:25.856162+01:00",
+"synced": "2026-12-22T12:20:56.330717+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,56 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 68
+"2026-12-22": 73
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqbMq1d2RADHeEiIp3bDp6WNLnyqva",
+"snapshot": "AAAqbizfeS5JVT/jSevKV1ro/fgcfSq+",
 "playlist": [
+[
+"2026-12-22T12:16|Fiona Apple|Ladies",
+"spotify:track:0jH0IsCBGackT3RmHBbSUI"
+],
+[
+"2026-12-22T12:08|Get Well Soon|Siri, What Ruined The West ?",
+"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
+],
+[
+"2026-12-22T12:05|Isabelle Pabst|Vom Spaß",
+"spotify:track:1OndaUHu07HOHEgS1tSbCO"
+],
+[
+"2026-12-22T11:57|Madonna|Danceteria",
+"spotify:track:6oFNBxTVpYNpNCRehH05Ly"
+],
+[
+"2026-12-22T11:52|Homeboy Sandman|Do Your Own Thing",
+"spotify:track:6bgfYlHaDeBUqbglft3PbD"
+],
+[
+"2026-12-22T11:46|Overmono feat. Ruthven|Gem Lingo (ovr now)",
+"spotify:track:6dSqM0tWJPlchpmGrEwC1c"
+],
+[
+"2026-12-22T11:41|Pet Shop Boys|It doesn't often snow at Christmas (New Version)",
+"spotify:track:44AgEW2ob2grRLyBeNy0LT"
+],
+[
+"2026-12-22T11:35|Maiiah & Angels Of Libra|Obey (Radio Edit)",
+"spotify:track:2rXe4KLLV2pgHQt15YJMHo"
+],
+[
+"2026-12-22T11:19|Everything But The Girl|Scala",
+"spotify:track:1U4lEylsCne4GKNndGv8d8"
+],
+[
+"2026-12-22T11:09|Matt Berninger|Bonnet Of Pins (Radio-Edit)",
+"spotify:track:0hLFRJetaM0qj09lyyJ9a5"
+],
+[
+"2026-12-22T11:05|Tyler Ballgame|I Believe In Love",
+"spotify:track:6AtEQ14ER32D5Fk8QzIp3t"
+],
 [
 "2026-12-22T10:55|Still Corners|Mystery Road",
 "spotify:track:7F3hWAsgUJJ0iybQriKG1S"
@@ -3460,10 +3504,6 @@
 "spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
 ],
 [
-"2026-12-15T12:20|Lie Ning|Echo",
-"spotify:track:39rdOcmqMFRCoxaFLSXB00"
-],
-[
 "2026-12-15T12:17|Regina Spektor|Hotel Song",
 "spotify:track:2AqmtgKAp7scMFisn3j6ma"
 ],
@@ -3725,6 +3765,84 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T12:16|Fiona Apple|Ladies",
+"t": "2026-12-22T12:16:00+01:00",
+"artist": "Fiona Apple",
+"title": "Ladies"
+},
+{
+"id": "2026-12-22T12:08|Get Well Soon|Siri, What Ruined The West ?",
+"t": "2026-12-22T12:08:00+01:00",
+"artist": "Get Well Soon",
+"title": "Siri, What Ruined The West ?"
+},
+{
+"id": "2026-12-22T12:05|Isabelle Pabst|Vom Spaß",
+"t": "2026-12-22T12:05:00+01:00",
+"artist": "Isabelle Pabst",
+"title": "Vom Spaß"
+},
+{
+"id": "2026-12-22T11:57|Madonna|Danceteria",
+"t": "2026-12-22T11:57:00+01:00",
+"artist": "Madonna",
+"title": "Danceteria"
+},
+{
+"id": "2026-12-22T11:52|Homeboy Sandman|Do Your Own Thing",
+"t": "2026-12-22T11:52:00+01:00",
+"artist": "Homeboy Sandman",
+"title": "Do Your Own Thing"
+},
+{
+"id": "2026-12-22T11:46|Overmono feat. Ruthven|Gem Lingo (ovr now)",
+"t": "2026-12-22T11:46:00+01:00",
+"artist": "Overmono feat. Ruthven",
+"title": "Gem Lingo (ovr now)"
+},
+{
+"id": "2026-12-22T11:41|Pet Shop Boys|It doesn't often snow at Christmas (New Version)",
+"t": "2026-12-22T11:41:00+01:00",
+"artist": "Pet Shop Boys",
+"title": "It doesn't often snow at Christmas (New Version)"
+},
+{
+"id": "2026-12-22T11:35|Maiiah & Angels Of Libra|Obey (Radio Edit)",
+"t": "2026-12-22T11:35:00+01:00",
+"artist": "Maiiah & Angels Of Libra",
+"title": "Obey (Radio Edit)"
+},
+{
+"id": "2026-12-22T11:32|N.E.R.D.|She Wants To Move",
+"t": "2026-12-22T11:32:00+01:00",
+"artist": "N.E.R.D.",
+"title": "She Wants To Move"
+},
+{
+"id": "2026-12-22T11:25|Portishead|The Rip",
+"t": "2026-12-22T11:25:00+01:00",
+"artist": "Portishead",
+"title": "The Rip"
+},
+{
+"id": "2026-12-22T11:22|Suzanne Vega|Caramel",
+"t": "2026-12-22T11:22:00+01:00",
+"artist": "Suzanne Vega",
+"title": "Caramel"
+},
+{
+"id": "2026-12-22T11:19|Everything But The Girl|Scala",
+"t": "2026-12-22T11:19:00+01:00",
+"artist": "Everything But The Girl",
+"title": "Scala"
+},
+{
+"id": "2026-12-22T11:09|Matt Berninger|Bonnet Of Pins (Radio-Edit)",
+"t": "2026-12-22T11:09:00+01:00",
+"artist": "Matt Berninger",
+"title": "Bonnet Of Pins (Radio-Edit)"
+},
 {
 "id": "2026-12-22T11:05|Tyler Ballgame|I Believe In Love",
 "t": "2026-12-22T11:05:00+01:00",
@@ -9040,78 +9158,6 @@
 "t": "2026-12-15T12:25:00+01:00",
 "artist": "Nightmares On Wax feat. Mozez",
 "title": "You Wish (Abbey Road Fuzz Gospel Version)"
-},
-{
-"id": "2026-12-15T12:20|Lie Ning|Echo",
-"t": "2026-12-15T12:20:00+01:00",
-"artist": "Lie Ning",
-"title": "Echo"
-},
-{
-"id": "2026-12-15T12:17|Regina Spektor|Hotel Song",
-"t": "2026-12-15T12:17:00+01:00",
-"artist": "Regina Spektor",
-"title": "Hotel Song"
-},
-{
-"id": "2026-12-15T12:09|Genesis Owusu|Human Again",
-"t": "2026-12-15T12:09:00+01:00",
-"artist": "Genesis Owusu",
-"title": "Human Again"
-},
-{
-"id": "2026-12-15T12:05|Avalon Emerson|Astrology Poisoning",
-"t": "2026-12-15T12:05:00+01:00",
-"artist": "Avalon Emerson",
-"title": "Astrology Poisoning"
-},
-{
-"id": "2026-12-15T11:56|Cat Power|3,6,9",
-"t": "2026-12-15T11:56:00+01:00",
-"artist": "Cat Power",
-"title": "3,6,9"
-},
-{
-"id": "2026-12-15T11:50|Japan|Quiet Life",
-"t": "2026-12-15T11:50:00+01:00",
-"artist": "Japan",
-"title": "Quiet Life"
-},
-{
-"id": "2026-12-15T11:47|Jessy Lanza|Midnight Ontario",
-"t": "2026-12-15T11:47:00+01:00",
-"artist": "Jessy Lanza",
-"title": "Midnight Ontario"
-},
-{
-"id": "2026-12-15T11:36|Yard Act|Janey Said (Edit)",
-"t": "2026-12-15T11:36:00+01:00",
-"artist": "Yard Act",
-"title": "Janey Said (Edit)"
-},
-{
-"id": "2026-12-15T11:32|Lauren Faith|Feels",
-"t": "2026-12-15T11:32:00+01:00",
-"artist": "Lauren Faith",
-"title": "Feels"
-},
-{
-"id": "2026-12-15T11:27|Leon Bridges|Light The Way",
-"t": "2026-12-15T11:27:00+01:00",
-"artist": "Leon Bridges",
-"title": "Light The Way"
-},
-{
-"id": "2026-12-15T11:21|Laura Marling|Goodbye England (Covered In Snow)",
-"t": "2026-12-15T11:21:00+01:00",
-"artist": "Laura Marling",
-"title": "Goodbye England (Covered In Snow)"
-},
-{
-"id": "2026-12-15T11:18|Django Django feat. Self Esteem|Complete Me (Radio edit)",
-"t": "2026-12-15T11:18:00+01:00",
-"artist": "Django Django feat. Self Esteem",
-"title": "Complete Me (Radio edit)"
 }
 ]
 }
