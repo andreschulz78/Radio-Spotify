@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-22T17:44:56.340800+01:00",
+"updated": "2026-12-22T17:56:56.341210+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-22T17:40:56.340713+01:00",
+"synced": "2026-12-22T17:56:56.341210+01:00",
 "pruned": "2026-12-22",
 "calls": {
 "2026-12-15": 147,
@@ -13,12 +13,24 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 141
+"2026-12-22": 144
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqihL7kV8gs5IDCtNFKvP/OZAp17mm",
+"snapshot": "AAAqjN8+qmVAmROVA5IHY0mIl48JshsX",
 "playlist": [
+[
+"2026-12-22T17:49|Kurtis Wells|A song about the sun",
+"spotify:track:3yVfX4uOLz0lVhHsXxFNTV"
+],
+[
+"2026-12-22T17:46|Alexander IV & IYAMAH|About Us",
+"spotify:track:0c3tXpFKZilDSR3yAphPZt"
+],
+[
+"2026-12-22T17:37|Yazmin Lacey feat. TYSON|Water",
+"spotify:track:0iPRaGu0MkIfLHRjFfWedg"
+],
 [
 "2026-12-22T17:34|Gil Scott-Heron|Lady Day And John Coltrane",
 "spotify:track:7aLn70gMnbTCVGoIro42Kd"
@@ -3504,10 +3516,6 @@
 "spotify:track:4Qmm1kIX3RO1DKdsYQbLK0"
 ],
 [
-"2026-12-15T17:56|Pet Shop Boys|Opportunities (Let's Make Lots Of Money)",
-"spotify:track:4jgdKiZhbD6BlVMhCf4NJH"
-],
-[
 "2026-12-15T17:51|Eilis Frawley|Taken, Never Erased",
 "spotify:track:5a3IV4xiA81Ucn98CHtJzb"
 ],
@@ -3989,6 +3997,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-22T17:49|Kurtis Wells|A song about the sun",
+"t": "2026-12-22T17:49:00+01:00",
+"artist": "Kurtis Wells",
+"title": "A song about the sun"
+},
+{
+"id": "2026-12-22T17:46|Alexander IV & IYAMAH|About Us",
+"t": "2026-12-22T17:46:00+01:00",
+"artist": "Alexander IV & IYAMAH",
+"title": "About Us"
+},
+{
+"id": "2026-12-22T17:37|Yazmin Lacey feat. TYSON|Water",
+"t": "2026-12-22T17:37:00+01:00",
+"artist": "Yazmin Lacey feat. TYSON",
+"title": "Water"
+},
 {
 "id": "2026-12-22T17:34|Gil Scott-Heron|Lady Day And John Coltrane",
 "t": "2026-12-22T17:34:00+01:00",
@@ -9382,24 +9408,6 @@
 "t": "2026-12-15T18:05:00+01:00",
 "artist": "Death Cab For Cutie",
 "title": "Crooked Teeth"
-},
-{
-"id": "2026-12-15T17:56|Pet Shop Boys|Opportunities (Let's Make Lots Of Money)",
-"t": "2026-12-15T17:56:00+01:00",
-"artist": "Pet Shop Boys",
-"title": "Opportunities (Let's Make Lots Of Money)"
-},
-{
-"id": "2026-12-15T17:51|Eilis Frawley|Taken, Never Erased",
-"t": "2026-12-15T17:51:00+01:00",
-"artist": "Eilis Frawley",
-"title": "Taken, Never Erased"
-},
-{
-"id": "2026-12-15T17:47|Coconut Records|West Coast",
-"t": "2026-12-15T17:47:00+01:00",
-"artist": "Coconut Records",
-"title": "West Coast"
 }
 ]
 }
