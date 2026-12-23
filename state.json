@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T08:20:55.539105+01:00",
+"updated": "2026-12-23T08:32:55.539366+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T08:08:55.538655+01:00",
+"synced": "2026-12-23T08:24:55.539186+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,20 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 24
+"2026-12-23": 27
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqryZHQo/hdhO0/optCzIuQe9QcUcq",
+"snapshot": "AAAqsPJgbgQfoaexNIBnII6Ay33ydoJ0",
 "playlist": [
+[
+"2026-12-23T08:13|Wallners|Movie Stars",
+"spotify:track:7xesRbRs3O1MLOgWqMSN7a"
+],
+[
+"2026-12-23T08:04|Paul Wetz|Tanz in deiner Wohnung",
+"spotify:track:1HK0OkZNHBGUwG4BkcydKB"
+],
 [
 "2026-12-23T07:55|Father John Misty|Josh Tillman And The Accidental Dose",
 "spotify:track:4z435sYvVQUQvPigimFynt"
@@ -3565,6 +3573,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T08:25|Malky|History Of Broken Hearts",
+"t": "2026-12-23T08:25:00+01:00",
+"artist": "Malky",
+"title": "History Of Broken Hearts"
+},
+{
+"id": "2026-12-23T08:23|Linka Moja|Men R Dogs",
+"t": "2026-12-23T08:23:00+01:00",
+"artist": "Linka Moja",
+"title": "Men R Dogs"
+},
+{
+"id": "2026-12-23T08:17|Aretha Franklin|Winter wonderland",
+"t": "2026-12-23T08:17:00+01:00",
+"artist": "Aretha Franklin",
+"title": "Winter wonderland"
+},
 {
 "id": "2026-12-23T08:13|Wallners|Movie Stars",
 "t": "2026-12-23T08:13:00+01:00",
@@ -8856,12 +8882,6 @@
 "t": "2026-12-16T08:33:00+01:00",
 "artist": "Slut",
 "title": "For The Soul There Is No Hospital"
-},
-{
-"id": "2026-12-16T08:25|Alewya|Cairo FM",
-"t": "2026-12-16T08:25:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
 }
 ]
 }
