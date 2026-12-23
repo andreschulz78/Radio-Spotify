@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T19:02:50.369993+01:00",
+"updated": "2026-12-23T19:14:50.370351+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T18:50:50.369650+01:00",
+"synced": "2026-12-23T19:06:50.370114+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,24 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 140
+"2026-12-23": 143
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAq40Vw9Fs/96DaE1khmwkQCz0oo5sR",
+"snapshot": "AAAq5XrK7tzeclBpSvf10wwTIyhkbpb2",
 "playlist": [
+[
+"2026-12-23T18:56|Aimee Mann|Calling On Mary",
+"spotify:track:6p3ALSuvSRnUyNSplcRdAc"
+],
+[
+"2026-12-23T18:52|Yalta Club|Slow Souls",
+"spotify:track:3pRsbIB3H2H1UQJea1D8Xy"
+],
+[
+"2026-12-23T18:48|Liam Gallagher|All You're Dreaming Of",
+"spotify:track:17Xof0GRZZfS7ZgjUJ27pH"
+],
 [
 "2026-12-23T18:44|Amanda Blank|DJ",
 "spotify:track:6630jJm4hZc35rtcj8SxIc"
@@ -54,6 +66,10 @@
 [
 "2026-12-23T17:49|Cream|I feel free",
 "spotify:track:62nYkaIBesfvQSSwTjPnYS"
+],
+[
+"2026-12-23T17:46|Der Assistent|Wenn der Scirocco weht",
+"spotify:track:47SXo5LShY0vl9Pd3Pv2q8"
 ],
 [
 "2026-12-23T17:37|Slut|For The Soul There Is No Hospital",
@@ -3961,6 +3977,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T18:56|Aimee Mann|Calling On Mary",
+"t": "2026-12-23T18:56:00+01:00",
+"artist": "Aimee Mann",
+"title": "Calling On Mary"
+},
 {
 "id": "2026-12-23T18:52|Yalta Club|Slow Souls",
 "t": "2026-12-23T18:52:00+01:00",
@@ -9282,12 +9304,6 @@
 "t": "2026-12-16T19:26:00+01:00",
 "artist": "Sade",
 "title": "Nothing Can Come Between Us"
-},
-{
-"id": "2026-12-16T19:08|Johnny Marr|Hi Hello",
-"t": "2026-12-16T19:08:00+01:00",
-"artist": "Johnny Marr",
-"title": "Hi Hello"
 }
 ]
 }
