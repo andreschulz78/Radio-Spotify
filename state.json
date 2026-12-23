@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T14:01:08.871270+01:00",
+"updated": "2026-12-23T14:13:08.871647+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 87
+"2026-12-23": 89
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3789,6 +3789,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T14:05|Get Well Soon|Funny Treats",
+"t": "2026-12-23T14:05:00+01:00",
+"artist": "Get Well Soon",
+"title": "Funny Treats"
+},
 {
 "id": "2026-12-23T13:57|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
 "t": "2026-12-23T13:57:00+01:00",
@@ -9074,18 +9080,6 @@
 "t": "2026-12-16T14:15:00+01:00",
 "artist": "Arlo Parks",
 "title": "2SIDED"
-},
-{
-"id": "2026-12-16T14:08|Primal Scream|Country Girl",
-"t": "2026-12-16T14:08:00+01:00",
-"artist": "Primal Scream",
-"title": "Country Girl"
-},
-{
-"id": "2026-12-16T14:05|Leon Bridges|Light The Way",
-"t": "2026-12-16T14:05:00+01:00",
-"artist": "Leon Bridges",
-"title": "Light The Way"
 }
 ]
 }
