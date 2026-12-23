@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T08:32:55.539366+01:00",
+"updated": "2026-12-23T08:44:55.539673+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T08:24:55.539186+01:00",
+"synced": "2026-12-23T08:40:55.539572+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,28 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 27
+"2026-12-23": 30
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqsPJgbgQfoaexNIBnII6Ay33ydoJ0",
+"snapshot": "AAAqsb0c52Tv8/xqmca6jzqUsTinZbYo",
 "playlist": [
+[
+"2026-12-23T08:33|Depeche Mode|Strangelove",
+"spotify:track:2dQd2qrFB5VtuUMp45G41p"
+],
+[
+"2026-12-23T08:25|Malky|History Of Broken Hearts",
+"spotify:track:6455K4NH35yAhHmbvNouKl"
+],
+[
+"2026-12-23T08:23|Linka Moja|Men R Dogs",
+"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
+],
+[
+"2026-12-23T08:17|Aretha Franklin|Winter wonderland",
+"spotify:track:3svlCHYt8YCtAYXjKhrpUs"
+],
 [
 "2026-12-23T08:13|Wallners|Movie Stars",
 "spotify:track:7xesRbRs3O1MLOgWqMSN7a"
@@ -3573,6 +3589,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T08:33|Depeche Mode|Strangelove",
+"t": "2026-12-23T08:33:00+01:00",
+"artist": "Depeche Mode",
+"title": "Strangelove"
+},
 {
 "id": "2026-12-23T08:25|Malky|History Of Broken Hearts",
 "t": "2026-12-23T08:25:00+01:00",
@@ -8870,18 +8892,6 @@
 "t": "2026-12-16T08:49:00+01:00",
 "artist": "Ben Watt",
 "title": "Nathaniel"
-},
-{
-"id": "2026-12-16T08:42|Natalie Bergmann|White Oak (Kosta G. Remix)",
-"t": "2026-12-16T08:42:00+01:00",
-"artist": "Natalie Bergmann",
-"title": "White Oak (Kosta G. Remix)"
-},
-{
-"id": "2026-12-16T08:33|Slut|For The Soul There Is No Hospital",
-"t": "2026-12-16T08:33:00+01:00",
-"artist": "Slut",
-"title": "For The Soul There Is No Hospital"
 }
 ]
 }
