@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T14:13:08.871647+01:00",
+"updated": "2026-12-23T14:25:08.872057+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T14:01:08.871270+01:00",
+"synced": "2026-12-23T14:17:08.871752+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,20 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 89
+"2026-12-23": 91
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqy/bE4hlA89crDPbfjMmpW4l8Sygw",
+"snapshot": "AAAqzKIb4/cX1l4cjYWCgK0xSf8aoqBC",
 "playlist": [
+[
+"2026-12-23T14:08|Austra|Bittersweet",
+"spotify:track:3pCriLGrMVAJ2JB3iISziX"
+],
+[
+"2026-12-23T14:05|Get Well Soon|Funny Treats",
+"spotify:track:3ShmkCFuDfn2u1mh145IwP"
+],
 [
 "2026-12-23T13:57|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
 "spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
@@ -3789,6 +3797,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T14:22|Avalon Emerson|Eden",
+"t": "2026-12-23T14:22:00+01:00",
+"artist": "Avalon Emerson",
+"title": "Eden"
+},
+{
+"id": "2026-12-23T14:19|Humane|Rescue Me",
+"t": "2026-12-23T14:19:00+01:00",
+"artist": "Humane",
+"title": "Rescue Me"
+},
+{
+"id": "2026-12-23T14:15|Benjamin Clementine|In Fact You Know You Gotto Go",
+"t": "2026-12-23T14:15:00+01:00",
+"artist": "Benjamin Clementine",
+"title": "In Fact You Know You Gotto Go"
+},
+{
+"id": "2026-12-23T14:08|Austra|Bittersweet",
+"t": "2026-12-23T14:08:00+01:00",
+"artist": "Austra",
+"title": "Bittersweet"
+},
 {
 "id": "2026-12-23T14:05|Get Well Soon|Funny Treats",
 "t": "2026-12-23T14:05:00+01:00",
@@ -9062,24 +9094,6 @@
 "t": "2026-12-16T14:27:00+01:00",
 "artist": "Fontaines D.C.",
 "title": "Marianne"
-},
-{
-"id": "2026-12-16T14:23|The RAH Band|Clouds Across The Moon",
-"t": "2026-12-16T14:23:00+01:00",
-"artist": "The RAH Band",
-"title": "Clouds Across The Moon"
-},
-{
-"id": "2026-12-16T14:18|Nick Cave & The Bad Seeds|Wild God (Radio Edit)",
-"t": "2026-12-16T14:18:00+01:00",
-"artist": "Nick Cave & The Bad Seeds",
-"title": "Wild God (Radio Edit)"
-},
-{
-"id": "2026-12-16T14:15|Arlo Parks|2SIDED",
-"t": "2026-12-16T14:15:00+01:00",
-"artist": "Arlo Parks",
-"title": "2SIDED"
 }
 ]
 }
