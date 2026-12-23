@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T09:20:55.540622+01:00",
+"updated": "2026-12-23T09:32:55.541017+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T09:12:55.540347+01:00",
+"synced": "2026-12-23T09:28:55.540933+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,20 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 33
+"2026-12-23": 37
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqs4ZoxQom6rr2bLDdF+O+ttjhwX2a",
+"snapshot": "AAAqtm3JhQIqUug1RecY+5wfwOOxg4k0",
 "playlist": [
+[
+"2026-12-23T09:18|Arab Strap|Compersion, Pt. 1",
+"spotify:track:6mAqKr8RdFIkY3JVD7J5En"
+],
+[
+"2026-12-23T09:14|The Drums feat. Mareux|It Didn't Matter",
+"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
 [
 "2026-12-23T09:05|TTRRUUCES|Sensations Of Cool",
 "spotify:track:2LDYJE4Xo4EG5ewhec5Kcr"
@@ -3436,10 +3444,6 @@
 "spotify:track:76iRkapw7dHIlJhSoy7PCv"
 ],
 [
-"2026-12-16T09:28|Novelist feat. Jorja Smith|Answered Prayer",
-"spotify:track:2Vbujfub1FKFLN8QuZuVBB"
-],
-[
 "2026-12-16T09:21|Bill Withers|Ain't no sunshine",
 "spotify:track:1k1Bqnv2R0uJXQN4u6LKYt"
 ],
@@ -3605,6 +3609,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T09:24|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
+"t": "2026-12-23T09:24:00+01:00",
+"artist": "Dahi feat. Kendrick Lamar & Amber Mark",
+"title": "How To Pray"
+},
+{
+"id": "2026-12-23T09:18|Arab Strap|Compersion, Pt. 1",
+"t": "2026-12-23T09:18:00+01:00",
+"artist": "Arab Strap",
+"title": "Compersion, Pt. 1"
+},
 {
 "id": "2026-12-23T09:14|The Drums feat. Mareux|It Didn't Matter",
 "t": "2026-12-23T09:14:00+01:00",
@@ -8896,18 +8912,6 @@
 "t": "2026-12-16T09:35:00+01:00",
 "artist": "Tikhet",
 "title": "Burndowner"
-},
-{
-"id": "2026-12-16T09:28|Novelist feat. Jorja Smith|Answered Prayer",
-"t": "2026-12-16T09:28:00+01:00",
-"artist": "Novelist feat. Jorja Smith",
-"title": "Answered Prayer"
-},
-{
-"id": "2026-12-16T09:21|Bill Withers|Ain't no sunshine",
-"t": "2026-12-16T09:21:00+01:00",
-"artist": "Bill Withers",
-"title": "Ain't no sunshine"
 }
 ]
 }
