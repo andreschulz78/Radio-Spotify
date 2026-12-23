@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T05:04:43.865933+01:00",
+"updated": "2026-12-23T05:16:43.866297+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T04:00:43.864132+01:00",
+"synced": "2026-12-23T05:12:43.866168+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -12,12 +12,20 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 176
+"2026-12-22": 179
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqnzY2QNz8cpjtMxzI+uwrqg9V4iTG",
+"snapshot": "AAAqoL72z7nUb3WiH2/fX8l9WQgziYbP",
 "playlist": [
+[
+"2026-12-23T05:07|Fuffifufzich|New Era",
+"spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
+],
+[
+"2026-12-23T05:03|Pet Shop Boys|Feel (Radio Edit)",
+"spotify:track:0itChQbLvxQzEk3wp6nEMP"
+],
 [
 "2026-12-22T20:42|Erdmöbel feat. Maren Eggert|Lametta",
 "spotify:track:0xM6CgT8RLQu2zKA9IuzNi"
@@ -3452,6 +3460,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T05:10|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
+"t": "2026-12-23T05:10:00+01:00",
+"artist": "Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar",
+"title": "Orange County"
+},
+{
+"id": "2026-12-23T05:07|Fuffifufzich|New Era",
+"t": "2026-12-23T05:07:00+01:00",
+"artist": "Fuffifufzich",
+"title": "New Era"
+},
+{
+"id": "2026-12-23T05:03|Pet Shop Boys|Feel (Radio Edit)",
+"t": "2026-12-23T05:03:00+01:00",
+"artist": "Pet Shop Boys",
+"title": "Feel (Radio Edit)"
+},
 {
 "id": "2026-12-22T20:42|Erdmöbel feat. Maren Eggert|Lametta",
 "t": "2026-12-22T20:42:00+01:00",
@@ -8737,18 +8763,6 @@
 "t": "2026-12-16T05:19:00+01:00",
 "artist": "Fionn Regan",
 "title": "Your love is Like Wine (Solstice Mix)"
-},
-{
-"id": "2026-12-16T05:15|Freedom Fry|She Fell In Love On The Dance Floor",
-"t": "2026-12-16T05:15:00+01:00",
-"artist": "Freedom Fry",
-"title": "She Fell In Love On The Dance Floor"
-},
-{
-"id": "2026-12-16T05:07|Arcade Fire|Headlights Look Like Diamonds",
-"t": "2026-12-16T05:07:00+01:00",
-"artist": "Arcade Fire",
-"title": "Headlights Look Like Diamonds"
 }
 ]
 }
