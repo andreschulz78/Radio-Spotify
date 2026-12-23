@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T05:28:43.866580+01:00",
+"updated": "2026-12-23T05:40:43.866907+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -12,7 +12,8 @@
 "2026-12-19": 78,
 "2026-12-20": 109,
 "2026-12-21": 143,
-"2026-12-22": 188
+"2026-12-22": 188,
+"2026-12-23": 1
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3464,6 +3465,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T05:37|William Shatner & Joe Louis Walker|Little Drummer Boy",
+"t": "2026-12-23T05:37:00+01:00",
+"artist": "William Shatner & Joe Louis Walker",
+"title": "Little Drummer Boy"
+},
+{
+"id": "2026-12-23T05:31|Damien Jurado|Silver Timothy",
+"t": "2026-12-23T05:31:00+01:00",
+"artist": "Damien Jurado",
+"title": "Silver Timothy"
+},
+{
+"id": "2026-12-23T05:24|Emma-Jean Thackray|Save Me",
+"t": "2026-12-23T05:24:00+01:00",
+"artist": "Emma-Jean Thackray",
+"title": "Save Me"
+},
 {
 "id": "2026-12-23T05:20|The Smashing Pumpkins|Christmastime",
 "t": "2026-12-23T05:20:00+01:00",
@@ -8749,18 +8768,6 @@
 "t": "2026-12-16T05:43:00+01:00",
 "artist": "Jim James",
 "title": "Come Again"
-},
-{
-"id": "2026-12-16T05:40|Sufjan Stevens|That Was The Worst Christmas Ever!",
-"t": "2026-12-16T05:40:00+01:00",
-"artist": "Sufjan Stevens",
-"title": "That Was The Worst Christmas Ever!"
-},
-{
-"id": "2026-12-16T05:33|Villagers|Mountain Out Of A Molehill",
-"t": "2026-12-16T05:33:00+01:00",
-"artist": "Villagers",
-"title": "Mountain Out Of A Molehill"
 }
 ]
 }
