@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T14:37:08.872413+01:00",
+"updated": "2026-12-23T14:49:08.872712+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T14:33:08.872303+01:00",
+"synced": "2026-12-23T14:49:08.872712+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,20 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 92
+"2026-12-23": 94
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqzVeZVov60siow02cmU4GWoHDz3dj",
+"snapshot": "AAAqzk5qMjRj0HVGtdbFF6HpSYQlLwQk",
 "playlist": [
+[
+"2026-12-23T14:36|Skinshape|Amnesia",
+"spotify:track:4klXNhkUAwkLVErG0QMjsT"
+],
+[
+"2026-12-23T14:32|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
+"spotify:track:7yoMPzWspldzHkGNhTGEgw"
+],
 [
 "2026-12-23T14:27|The Big Moon|F.O.R.E.V.E.R",
 "spotify:track:0UaPOdi1O83vr1oTXaGqgx"
@@ -3813,6 +3821,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T14:36|Skinshape|Amnesia",
+"t": "2026-12-23T14:36:00+01:00",
+"artist": "Skinshape",
+"title": "Amnesia"
+},
 {
 "id": "2026-12-23T14:32|Shari Vari, Helena Ratka, Sophia Kennedy|Fluch",
 "t": "2026-12-23T14:32:00+01:00",
@@ -9092,18 +9106,6 @@
 "t": "2026-12-16T14:55:00+01:00",
 "artist": "Jun Miyake",
 "title": "Lillies Of The Valley"
-},
-{
-"id": "2026-12-16T14:47|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
-"t": "2026-12-16T14:47:00+01:00",
-"artist": "Nightmares On Wax feat. Mozez",
-"title": "You Wish (Abbey Road Fuzz Gospel Version)"
-},
-{
-"id": "2026-12-16T14:44|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
-"t": "2026-12-16T14:44:00+01:00",
-"artist": "Dahi feat. Kendrick Lamar & Amber Mark",
-"title": "How To Pray"
 }
 ]
 }
