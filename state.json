@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T15:01:08.873081+01:00",
+"updated": "2026-12-23T15:13:08.873391+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T14:49:08.872712+01:00",
+"synced": "2026-12-23T15:05:08.873184+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,28 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 96
+"2026-12-23": 98
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqzk5qMjRj0HVGtdbFF6HpSYQlLwQk",
+"snapshot": "AAAqz3HglWMKSHbN3648NHmGqcjOqZHK",
 "playlist": [
+[
+"2026-12-23T14:58|Tracey Thorn|Maybe This Christmas",
+"spotify:track:57fmGdDOZKPI1uFIymlXNH"
+],
+[
+"2026-12-23T14:52|The Zombies|She's Not There",
+"spotify:track:5BATmTqGopeifUzHN2bE0f"
+],
+[
+"2026-12-23T14:49|Sinkane|Let Me Know (Radio Edit)",
+"spotify:track:0VG1zfFYYFWIxbn7yIP4SQ"
+],
+[
+"2026-12-23T14:45|The Cure|A Fragile Thing",
+"spotify:track:17k0Dwj1nr2VnES26230lJ"
+],
 [
 "2026-12-23T14:36|Skinshape|Amnesia",
 "spotify:track:4klXNhkUAwkLVErG0QMjsT"
@@ -3821,6 +3837,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T15:07|Bat For Lashes|Pearl's Dream",
+"t": "2026-12-23T15:07:00+01:00",
+"artist": "Bat For Lashes",
+"title": "Pearl's Dream"
+},
+{
+"id": "2026-12-23T14:58|Tracey Thorn|Maybe This Christmas",
+"t": "2026-12-23T14:58:00+01:00",
+"artist": "Tracey Thorn",
+"title": "Maybe This Christmas"
+},
 {
 "id": "2026-12-23T14:52|The Zombies|She's Not There",
 "t": "2026-12-23T14:52:00+01:00",
@@ -9106,18 +9134,6 @@
 "t": "2026-12-16T15:18:00+01:00",
 "artist": "Beirut",
 "title": "Guericke's Unicorn"
-},
-{
-"id": "2026-12-16T15:10|Dekker|Pick It Up, Put It Back",
-"t": "2026-12-16T15:10:00+01:00",
-"artist": "Dekker",
-"title": "Pick It Up, Put It Back"
-},
-{
-"id": "2026-12-16T15:06|Nightbus|Angles Mortz",
-"t": "2026-12-16T15:06:00+01:00",
-"artist": "Nightbus",
-"title": "Angles Mortz"
 }
 ]
 }
