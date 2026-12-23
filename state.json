@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T09:32:55.541017+01:00",
+"updated": "2026-12-23T09:44:55.541305+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T09:28:55.540933+01:00",
+"synced": "2026-12-23T09:44:55.541305+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,24 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 37
+"2026-12-23": 39
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqtm3JhQIqUug1RecY+5wfwOOxg4k0",
+"snapshot": "AAAqtxnHHhtVq8t53VGEUP8/+WJk8YYg",
 "playlist": [
+[
+"2026-12-23T09:34|Nichtseattle|Sind die Lichter angezündet",
+"spotify:track:3ziN1WBvXpiB452CPecAhO"
+],
+[
+"2026-12-23T09:27|Lydmor & Bon Homme|Things We Do For Love",
+"spotify:track:7KlskNeNUcJKjdQfMSspvH"
+],
+[
+"2026-12-23T09:24|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
+"spotify:track:5M8eNQ6wLYPT9D60hbcxVU"
+],
 [
 "2026-12-23T09:18|Arab Strap|Compersion, Pt. 1",
 "spotify:track:6mAqKr8RdFIkY3JVD7J5En"
@@ -3609,6 +3621,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T09:34|Nichtseattle|Sind die Lichter angezündet",
+"t": "2026-12-23T09:34:00+01:00",
+"artist": "Nichtseattle",
+"title": "Sind die Lichter angezündet"
+},
+{
+"id": "2026-12-23T09:27|Lydmor & Bon Homme|Things We Do For Love",
+"t": "2026-12-23T09:27:00+01:00",
+"artist": "Lydmor & Bon Homme",
+"title": "Things We Do For Love"
+},
 {
 "id": "2026-12-23T09:24|Dahi feat. Kendrick Lamar & Amber Mark|How To Pray",
 "t": "2026-12-23T09:24:00+01:00",
@@ -8900,18 +8924,6 @@
 "t": "2026-12-16T09:47:00+01:00",
 "artist": "Nia Archives",
 "title": "Dance With Me 2nite"
-},
-{
-"id": "2026-12-16T09:43|Caribou|Never Come Back",
-"t": "2026-12-16T09:43:00+01:00",
-"artist": "Caribou",
-"title": "Never Come Back"
-},
-{
-"id": "2026-12-16T09:35|Tikhet|Burndowner",
-"t": "2026-12-16T09:35:00+01:00",
-"artist": "Tikhet",
-"title": "Burndowner"
 }
 ]
 }
