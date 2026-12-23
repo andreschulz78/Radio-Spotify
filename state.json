@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T13:13:08.869819+01:00",
+"updated": "2026-12-23T13:25:08.870169+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 78
+"2026-12-23": 79
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3749,6 +3749,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T13:19|Texas|Inner Smile",
+"t": "2026-12-23T13:19:00+01:00",
+"artist": "Texas",
+"title": "Inner Smile"
+},
+{
+"id": "2026-12-23T13:16|Sharon Van Etten|2000 Miles",
+"t": "2026-12-23T13:16:00+01:00",
+"artist": "Sharon Van Etten",
+"title": "2000 Miles"
+},
+{
+"id": "2026-12-23T13:08|Donkey Kid|Goldmine",
+"t": "2026-12-23T13:08:00+01:00",
+"artist": "Donkey Kid",
+"title": "Goldmine"
+},
 {
 "id": "2026-12-23T13:05|Sophie Hunger|Alpha venom",
 "t": "2026-12-23T13:05:00+01:00",
@@ -9022,24 +9040,6 @@
 "t": "2026-12-16T13:27:00+01:00",
 "artist": "Boxed In",
 "title": "All Your Love Is Gone"
-},
-{
-"id": "2026-12-16T13:24|Christine And The Queens feat. Dam-Funk|Girlfriend",
-"t": "2026-12-16T13:24:00+01:00",
-"artist": "Christine And The Queens feat. Dam-Funk",
-"title": "Girlfriend"
-},
-{
-"id": "2026-12-16T13:20|Sparkling & COMA|It Won't Be Like This Forever",
-"t": "2026-12-16T13:20:00+01:00",
-"artist": "Sparkling & COMA",
-"title": "It Won't Be Like This Forever"
-},
-{
-"id": "2026-12-16T13:17|Fuffifufzich|New Era",
-"t": "2026-12-16T13:17:00+01:00",
-"artist": "Fuffifufzich",
-"title": "New Era"
 }
 ]
 }
