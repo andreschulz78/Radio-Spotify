@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T10:32:55.542616+01:00",
+"updated": "2026-12-23T10:44:55.542949+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 49
+"2026-12-23": 53
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3645,6 +3645,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T10:34|Kutiman & Dekel|Hope",
+"t": "2026-12-23T10:34:00+01:00",
+"artist": "Kutiman & Dekel",
+"title": "Hope"
+},
+{
+"id": "2026-12-23T10:30|Die Sterne|Das bißchen besser",
+"t": "2026-12-23T10:30:00+01:00",
+"artist": "Die Sterne",
+"title": "Das bißchen besser"
+},
 {
 "id": "2026-12-23T10:24|Blonde Redhead|Snowman (Radio Edit)",
 "t": "2026-12-23T10:24:00+01:00",
@@ -8924,18 +8936,6 @@
 "t": "2026-12-16T10:47:00+01:00",
 "artist": "Jamie Drake",
 "title": "Easy Target"
-},
-{
-"id": "2026-12-16T10:43|Kelis & André 3000|Millionaire",
-"t": "2026-12-16T10:43:00+01:00",
-"artist": "Kelis & André 3000",
-"title": "Millionaire"
-},
-{
-"id": "2026-12-16T10:33|Mother Soki|Much Cry, Little Wool",
-"t": "2026-12-16T10:33:00+01:00",
-"artist": "Mother Soki",
-"title": "Much Cry, Little Wool"
 }
 ]
 }
