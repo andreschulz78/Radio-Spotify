@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T10:44:55.542949+01:00",
+"updated": "2026-12-23T10:56:55.543346+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T10:32:55.542616+01:00",
+"synced": "2026-12-23T10:48:55.543075+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,20 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 53
+"2026-12-23": 54
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqujRedkz1z6Il9vx9T+x8Ga/cDf/N",
+"snapshot": "AAAqu7ub5zhA7b5tEVaJEpm6+4axWYyK",
 "playlist": [
+[
+"2026-12-23T10:34|Kutiman & Dekel|Hope",
+"spotify:track:4gFA57bNxMSqRk3q0vALkl"
+],
+[
+"2026-12-23T10:30|Die Sterne|Das bißchen besser",
+"spotify:track:2rKkLCOy0r4ky4MuO8IInT"
+],
 [
 "2026-12-23T10:24|Blonde Redhead|Snowman (Radio Edit)",
 "spotify:track:6lDkK9SaKn11NR439ryM3j"
@@ -3645,6 +3653,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T10:51|Who Made Who|Keep Me In My Plane",
+"t": "2026-12-23T10:51:00+01:00",
+"artist": "Who Made Who",
+"title": "Keep Me In My Plane"
+},
+{
+"id": "2026-12-23T10:46|Jadu Heart|Thats Life",
+"t": "2026-12-23T10:46:00+01:00",
+"artist": "Jadu Heart",
+"title": "Thats Life"
+},
 {
 "id": "2026-12-23T10:34|Kutiman & Dekel|Hope",
 "t": "2026-12-23T10:34:00+01:00",
@@ -8918,24 +8938,6 @@
 "t": "2026-12-16T11:06:00+01:00",
 "artist": "DJ Koze",
 "title": "Spiralen (Radio Edit)"
-},
-{
-"id": "2026-12-16T10:56|Fat Freddy's Drop|Razor",
-"t": "2026-12-16T10:56:00+01:00",
-"artist": "Fat Freddy's Drop",
-"title": "Razor"
-},
-{
-"id": "2026-12-16T10:49|Hard-Fi|Watch Me Fall Apart",
-"t": "2026-12-16T10:49:00+01:00",
-"artist": "Hard-Fi",
-"title": "Watch Me Fall Apart"
-},
-{
-"id": "2026-12-16T10:47|Jamie Drake|Easy Target",
-"t": "2026-12-16T10:47:00+01:00",
-"artist": "Jamie Drake",
-"title": "Easy Target"
 }
 ]
 }
