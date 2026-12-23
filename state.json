@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T10:08:55.541942+01:00",
+"updated": "2026-12-23T10:20:55.542256+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T10:00:55.541710+01:00",
+"synced": "2026-12-23T10:16:55.542141+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,16 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 45
+"2026-12-23": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAquGrESc+7yBaN17t5kAv91ZqQHb9+",
+"snapshot": "AAAquc6sgqu0WsJP9tvy2Ny2gdo5cAov",
 "playlist": [
+[
+"2026-12-23T10:05|Cold War Kids|Fine fine fine",
+"spotify:track:0fvtMOegAfCezmHDLJdmHl"
+],
 [
 "2026-12-23T09:46|Blink-182|I won't be home for Christmas",
 "spotify:track:41olw7iIGVyds8dnSR9pb0"
@@ -3629,6 +3633,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T10:14|Orchester Ennio Morricone|The Good, The Bad And The Ugly",
+"t": "2026-12-23T10:14:00+01:00",
+"artist": "Orchester Ennio Morricone",
+"title": "The Good, The Bad And The Ugly"
+},
+{
+"id": "2026-12-23T10:05|Cold War Kids|Fine fine fine",
+"t": "2026-12-23T10:05:00+01:00",
+"artist": "Cold War Kids",
+"title": "Fine fine fine"
+},
 {
 "id": "2026-12-23T09:54|Kate Bush|Sexual Healing",
 "t": "2026-12-23T09:54:00+01:00",
@@ -8914,18 +8930,6 @@
 "t": "2026-12-16T10:22:00+01:00",
 "artist": "Homeboy Sandman",
 "title": "Do Your Own Thing"
-},
-{
-"id": "2026-12-16T10:18|Haerts|Shivering",
-"t": "2026-12-16T10:18:00+01:00",
-"artist": "Haerts",
-"title": "Shivering"
-},
-{
-"id": "2026-12-16T10:09|Nick Mulvey|Brother To You",
-"t": "2026-12-16T10:09:00+01:00",
-"artist": "Nick Mulvey",
-"title": "Brother To You"
 }
 ]
 }
