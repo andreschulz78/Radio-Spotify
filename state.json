@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T09:56:55.541582+01:00",
+"updated": "2026-12-23T10:08:55.541942+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T09:44:55.541305+01:00",
+"synced": "2026-12-23T10:00:55.541710+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,20 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 42
+"2026-12-23": 45
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqtxnHHhtVq8t53VGEUP8/+WJk8YYg",
+"snapshot": "AAAquGrESc+7yBaN17t5kAv91ZqQHb9+",
 "playlist": [
+[
+"2026-12-23T09:46|Blink-182|I won't be home for Christmas",
+"spotify:track:41olw7iIGVyds8dnSR9pb0"
+],
+[
+"2026-12-23T09:41|Maverick Sabre|These Days - Mav's Version",
+"spotify:track:5tdoeMu0Jbp6Sc4PNzZ80w"
+],
 [
 "2026-12-23T09:34|Nichtseattle|Sind die Lichter angezündet",
 "spotify:track:3ziN1WBvXpiB452CPecAhO"
@@ -3621,6 +3629,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T09:54|Kate Bush|Sexual Healing",
+"t": "2026-12-23T09:54:00+01:00",
+"artist": "Kate Bush",
+"title": "Sexual Healing"
+},
 {
 "id": "2026-12-23T09:46|Blink-182|I won't be home for Christmas",
 "t": "2026-12-23T09:46:00+01:00",
@@ -8912,18 +8926,6 @@
 "t": "2026-12-16T10:09:00+01:00",
 "artist": "Nick Mulvey",
 "title": "Brother To You"
-},
-{
-"id": "2026-12-16T10:06|Donkey Kid|Goldmine",
-"t": "2026-12-16T10:06:00+01:00",
-"artist": "Donkey Kid",
-"title": "Goldmine"
-},
-{
-"id": "2026-12-16T09:57|Nichtseattle|Sind die Lichter angezündet",
-"t": "2026-12-16T09:57:00+01:00",
-"artist": "Nichtseattle",
-"title": "Sind die Lichter angezündet"
 }
 ]
 }
