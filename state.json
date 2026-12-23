@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T17:49:08.878388+01:00",
+"updated": "2026-12-23T18:50:50.369650+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T17:45:08.878264+01:00",
+"synced": "2026-12-23T18:50:50.369650+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,48 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 133
+"2026-12-23": 137
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAq4p3IAqBAj/pMINgUWB1/IkG5epNQ",
+"snapshot": "AAAq40Vw9Fs/96DaE1khmwkQCz0oo5sR",
 "playlist": [
+[
+"2026-12-23T18:44|Amanda Blank|DJ",
+"spotify:track:6630jJm4hZc35rtcj8SxIc"
+],
+[
+"2026-12-23T18:40|Blondie Vs. The Doors|Rapture Riders",
+"spotify:track:0D6qZlc6vNR7PDW2RKGPsV"
+],
+[
+"2026-12-23T18:32|Yard Act|Janey Said (Edit)",
+"spotify:track:0mV0B0SbcF6CMSdDyDNYpR"
+],
+[
+"2026-12-23T18:24|1-800 Girls feat. Art School Girlfriend|sometimes",
+"spotify:track:4akb3UnPEbDpUBc8JdQ5ED"
+],
+[
+"2026-12-23T18:17|Ibibio Sound Machine|Love",
+"spotify:track:0JGa4KrhqriWUuPcni3I8D"
+],
+[
+"2026-12-23T18:14|Pastor T. L. Barrett And The Youth For Christ Choir|Like A Ship",
+"spotify:track:4Oq0AUVncfWa2rD0idz6oV"
+],
+[
+"2026-12-23T18:06|Zoot Woman|Ordinary Face",
+"spotify:track:0TuwixNKNy4RnqHe5B287A"
+],
+[
+"2026-12-23T17:55|Tears For Fears|Shout",
+"spotify:track:6UQDkQdtvj3f7F7edAsqda"
+],
+[
+"2026-12-23T17:49|Cream|I feel free",
+"spotify:track:62nYkaIBesfvQSSwTjPnYS"
+],
 [
 "2026-12-23T17:37|Slut|For The Soul There Is No Hospital",
 "spotify:track:5mnuzWflnGcWcPVzmUfNcP"
@@ -3925,6 +3961,66 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T18:44|Amanda Blank|DJ",
+"t": "2026-12-23T18:44:00+01:00",
+"artist": "Amanda Blank",
+"title": "DJ"
+},
+{
+"id": "2026-12-23T18:40|Blondie Vs. The Doors|Rapture Riders",
+"t": "2026-12-23T18:40:00+01:00",
+"artist": "Blondie Vs. The Doors",
+"title": "Rapture Riders"
+},
+{
+"id": "2026-12-23T18:32|Yard Act|Janey Said (Edit)",
+"t": "2026-12-23T18:32:00+01:00",
+"artist": "Yard Act",
+"title": "Janey Said (Edit)"
+},
+{
+"id": "2026-12-23T18:24|1-800 Girls feat. Art School Girlfriend|sometimes",
+"t": "2026-12-23T18:24:00+01:00",
+"artist": "1-800 Girls feat. Art School Girlfriend",
+"title": "sometimes"
+},
+{
+"id": "2026-12-23T18:17|Ibibio Sound Machine|Love",
+"t": "2026-12-23T18:17:00+01:00",
+"artist": "Ibibio Sound Machine",
+"title": "Love"
+},
+{
+"id": "2026-12-23T18:14|Pastor T. L. Barrett And The Youth For Christ Choir|Like A Ship",
+"t": "2026-12-23T18:14:00+01:00",
+"artist": "Pastor T. L. Barrett And The Youth For Christ Choir",
+"title": "Like A Ship"
+},
+{
+"id": "2026-12-23T18:06|Zoot Woman|Ordinary Face",
+"t": "2026-12-23T18:06:00+01:00",
+"artist": "Zoot Woman",
+"title": "Ordinary Face"
+},
+{
+"id": "2026-12-23T17:55|Tears For Fears|Shout",
+"t": "2026-12-23T17:55:00+01:00",
+"artist": "Tears For Fears",
+"title": "Shout"
+},
+{
+"id": "2026-12-23T17:49|Cream|I feel free",
+"t": "2026-12-23T17:49:00+01:00",
+"artist": "Cream",
+"title": "I feel free"
+},
+{
+"id": "2026-12-23T17:46|Der Assistent|Wenn der Scirocco weht",
+"t": "2026-12-23T17:46:00+01:00",
+"artist": "Der Assistent",
+"title": "Wenn der Scirocco weht"
+},
 {
 "id": "2026-12-23T17:37|Slut|For The Soul There Is No Hospital",
 "t": "2026-12-23T17:37:00+01:00",
@@ -9186,66 +9282,6 @@
 "t": "2026-12-16T18:56:00+01:00",
 "artist": "Propellerheads feat. Shirley Bassey",
 "title": "History Repeating"
-},
-{
-"id": "2026-12-16T18:49|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-12-16T18:49:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
-},
-{
-"id": "2026-12-16T18:45|Mumford & Sons|Winter winds",
-"t": "2026-12-16T18:45:00+01:00",
-"artist": "Mumford & Sons",
-"title": "Winter winds"
-},
-{
-"id": "2026-12-16T18:42|Serebii|Even In The Quiet",
-"t": "2026-12-16T18:42:00+01:00",
-"artist": "Serebii",
-"title": "Even In The Quiet"
-},
-{
-"id": "2026-12-16T18:36|Blur|Out Of Time",
-"t": "2026-12-16T18:36:00+01:00",
-"artist": "Blur",
-"title": "Out Of Time"
-},
-{
-"id": "2026-12-16T18:33|The Black Keys|The Night Before",
-"t": "2026-12-16T18:33:00+01:00",
-"artist": "The Black Keys",
-"title": "The Night Before"
-},
-{
-"id": "2026-12-16T18:24|Lola Young|Messy",
-"t": "2026-12-16T18:24:00+01:00",
-"artist": "Lola Young",
-"title": "Messy"
-},
-{
-"id": "2026-12-16T18:16|SOFY|50/50",
-"t": "2026-12-16T18:16:00+01:00",
-"artist": "SOFY",
-"title": "50/50"
-},
-{
-"id": "2026-12-16T18:06|Hot Chip|Eleanor (Edit)",
-"t": "2026-12-16T18:06:00+01:00",
-"artist": "Hot Chip",
-"title": "Eleanor (Edit)"
-},
-{
-"id": "2026-12-16T17:57|Jonathan Personne|Un Homme Sans Visage",
-"t": "2026-12-16T17:57:00+01:00",
-"artist": "Jonathan Personne",
-"title": "Un Homme Sans Visage"
-},
-{
-"id": "2026-12-16T17:50|Kevin Morby|PBJ (Edit)",
-"t": "2026-12-16T17:50:00+01:00",
-"artist": "Kevin Morby",
-"title": "PBJ (Edit)"
 }
 ]
 }
