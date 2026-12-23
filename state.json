@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T12:13:08.868204+01:00",
+"updated": "2026-12-23T12:25:08.868520+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T12:08:55.545385+01:00",
+"synced": "2026-12-23T12:25:08.868520+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,28 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 68
+"2026-12-23": 71
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqwhbo99ts3dSNxzK2MUwHT18C2Xok",
+"snapshot": "AAAqw9/FoiWRHaw8ompEw8mVEMjJ+JeM",
 "playlist": [
+[
+"2026-12-23T12:22|54 Ultra|Tell Me",
+"spotify:track:6iXIvHGsLMJ89TuW1S9E3C"
+],
+[
+"2026-12-23T12:19|Sublime|What I Got",
+"spotify:track:3B4q6KbHbGV51HO3GznBFF"
+],
+[
+"2026-12-23T12:15|Schiller (mit Heppner)|Dream of you",
+"spotify:track:4TMhynFW4A4yCrm38hGy3g"
+],
+[
+"2026-12-23T12:05|Sepalot|Never Give Up",
+"spotify:track:6WQKv8HGRnIdzdgPvd5CWF"
+],
 [
 "2026-12-23T11:56|Elton John|Your Song",
 "spotify:track:6Tfw0QTw4K24OTlvyx2fbi"
@@ -3697,6 +3713,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T12:22|54 Ultra|Tell Me",
+"t": "2026-12-23T12:22:00+01:00",
+"artist": "54 Ultra",
+"title": "Tell Me"
+},
+{
+"id": "2026-12-23T12:19|Sublime|What I Got",
+"t": "2026-12-23T12:19:00+01:00",
+"artist": "Sublime",
+"title": "What I Got"
+},
+{
+"id": "2026-12-23T12:15|Schiller (mit Heppner)|Dream of you",
+"t": "2026-12-23T12:15:00+01:00",
+"artist": "Schiller (mit Heppner)",
+"title": "Dream of you"
+},
 {
 "id": "2026-12-23T12:05|Sepalot|Never Give Up",
 "t": "2026-12-23T12:05:00+01:00",
@@ -8964,24 +8998,6 @@
 "t": "2026-12-16T12:31:00+01:00",
 "artist": "Jungle",
 "title": "Time"
-},
-{
-"id": "2026-12-16T12:23|Massive Attack|Unfinished Sympathy",
-"t": "2026-12-16T12:23:00+01:00",
-"artist": "Massive Attack",
-"title": "Unfinished Sympathy"
-},
-{
-"id": "2026-12-16T12:20|Red Hot Chili Peppers|La la la la la la la la",
-"t": "2026-12-16T12:20:00+01:00",
-"artist": "Red Hot Chili Peppers",
-"title": "La la la la la la la la"
-},
-{
-"id": "2026-12-16T12:16|Louis Ottley|Jeffrey's Son",
-"t": "2026-12-16T12:16:00+01:00",
-"artist": "Louis Ottley",
-"title": "Jeffrey's Son"
 }
 ]
 }
