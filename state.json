@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T05:40:43.866907+01:00",
+"updated": "2026-12-23T05:52:43.867206+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T05:28:43.866580+01:00",
+"synced": "2026-12-23T05:44:43.866991+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,24 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 1
+"2026-12-23": 2
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqpQQBZ3Lq0Jvb6vpO/LKXbglXml3m",
+"snapshot": "AAAqpoMZ26xBugz6bKd7rLkauLvSrfqZ",
 "playlist": [
+[
+"2026-12-23T05:37|William Shatner & Joe Louis Walker|Little Drummer Boy",
+"spotify:track:7mgpRrYy5hfEAQOrOICokR"
+],
+[
+"2026-12-23T05:31|Damien Jurado|Silver Timothy",
+"spotify:track:46iw6SS724kQx9ejQxzfqu"
+],
+[
+"2026-12-23T05:24|Emma-Jean Thackray|Save Me",
+"spotify:track:6cyceLjnnc8JzkhhqGTbGz"
+],
 [
 "2026-12-23T05:16|The Avalanches feat. Karen O|Blue Shadows",
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
@@ -3465,6 +3477,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T05:43|Eilis Frawley|Taken, Never Erased",
+"t": "2026-12-23T05:43:00+01:00",
+"artist": "Eilis Frawley",
+"title": "Taken, Never Erased"
+},
+{
+"id": "2026-12-23T05:40|Anderson .Paak & Cordae|A Good Day",
+"t": "2026-12-23T05:40:00+01:00",
+"artist": "Anderson .Paak & Cordae",
+"title": "A Good Day"
+},
 {
 "id": "2026-12-23T05:37|William Shatner & Joe Louis Walker|Little Drummer Boy",
 "t": "2026-12-23T05:37:00+01:00",
@@ -8756,18 +8780,6 @@
 "t": "2026-12-16T05:53:00+01:00",
 "artist": "Queen",
 "title": "Another One Bites The Dust"
-},
-{
-"id": "2026-12-16T05:49|Bonobo feat. Joy Crookes|Always on Your Side",
-"t": "2026-12-16T05:49:00+01:00",
-"artist": "Bonobo feat. Joy Crookes",
-"title": "Always on Your Side"
-},
-{
-"id": "2026-12-16T05:43|Jim James|Come Again",
-"t": "2026-12-16T05:43:00+01:00",
-"artist": "Jim James",
-"title": "Come Again"
 }
 ]
 }
