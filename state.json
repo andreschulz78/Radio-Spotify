@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T11:44:55.544756+01:00",
+"updated": "2026-12-23T11:56:55.545046+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T11:36:55.544510+01:00",
+"synced": "2026-12-23T11:52:55.544950+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,24 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 63
+"2026-12-23": 66
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqwJlkps+XLdSxiVH0cP4IRAOnWh60",
+"snapshot": "AAAqwcxTmqQZSTG5Bkyg08DldUuukSuR",
 "playlist": [
+[
+"2026-12-23T11:47|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
+],
+[
+"2026-12-23T11:43|Telquist|Taste",
+"spotify:track:2IGMKD129xDQFdghIDwdVZ"
+],
+[
+"2026-12-23T11:35|Jamie Cullum|I'm All Over You",
+"spotify:track:293HNAjpy1wlDwFADrua2u"
+],
 [
 "2026-12-23T11:30|OY|Le Jour Sans Peur Arrive",
 "spotify:track:2awKRozZvZ0ZZ8Z2un8DNf"
@@ -3677,6 +3689,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T11:50|Chinese American Bear|Dance Dance Dance (Edit)",
+"t": "2026-12-23T11:50:00+01:00",
+"artist": "Chinese American Bear",
+"title": "Dance Dance Dance (Edit)"
+},
+{
+"id": "2026-12-23T11:47|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"t": "2026-12-23T11:47:00+01:00",
+"artist": "Sassy 009 feat. Blood Orange",
+"title": "Tell Me (Jam City Remix) (Edit)"
+},
+{
+"id": "2026-12-23T11:43|Telquist|Taste",
+"t": "2026-12-23T11:43:00+01:00",
+"artist": "Telquist",
+"title": "Taste"
+},
 {
 "id": "2026-12-23T11:35|Jamie Cullum|I'm All Over You",
 "t": "2026-12-23T11:35:00+01:00",
@@ -8944,24 +8974,6 @@
 "t": "2026-12-16T12:05:00+01:00",
 "artist": "Delinquent Habits",
 "title": "Here Come The Horns"
-},
-{
-"id": "2026-12-16T11:55|Hot Chip|Random Violence (Radio Edit)",
-"t": "2026-12-16T11:55:00+01:00",
-"artist": "Hot Chip",
-"title": "Random Violence (Radio Edit)"
-},
-{
-"id": "2026-12-16T11:50|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
-"t": "2026-12-16T11:50:00+01:00",
-"artist": "Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson",
-"title": "Rush"
-},
-{
-"id": "2026-12-16T11:46|Bob Dylan|I Want You",
-"t": "2026-12-16T11:46:00+01:00",
-"artist": "Bob Dylan",
-"title": "I Want You"
 }
 ]
 }
