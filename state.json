@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T10:20:55.542256+01:00",
+"updated": "2026-12-23T10:32:55.542616+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T10:16:55.542141+01:00",
+"synced": "2026-12-23T10:32:55.542616+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,24 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 48
+"2026-12-23": 49
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAquc6sgqu0WsJP9tvy2Ny2gdo5cAov",
+"snapshot": "AAAqujRedkz1z6Il9vx9T+x8Ga/cDf/N",
 "playlist": [
+[
+"2026-12-23T10:24|Blonde Redhead|Snowman (Radio Edit)",
+"spotify:track:6lDkK9SaKn11NR439ryM3j"
+],
+[
+"2026-12-23T10:21|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
+[
+"2026-12-23T10:14|Orchester Ennio Morricone|The Good, The Bad And The Ugly",
+"spotify:track:1JSIWsJfxOji0FrxFcxdCK"
+],
 [
 "2026-12-23T10:05|Cold War Kids|Fine fine fine",
 "spotify:track:0fvtMOegAfCezmHDLJdmHl"
@@ -3633,6 +3645,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T10:24|Blonde Redhead|Snowman (Radio Edit)",
+"t": "2026-12-23T10:24:00+01:00",
+"artist": "Blonde Redhead",
+"title": "Snowman (Radio Edit)"
+},
+{
+"id": "2026-12-23T10:21|Ibeyi|Hurry Hurry",
+"t": "2026-12-23T10:21:00+01:00",
+"artist": "Ibeyi",
+"title": "Hurry Hurry"
+},
 {
 "id": "2026-12-23T10:14|Orchester Ennio Morricone|The Good, The Bad And The Ugly",
 "t": "2026-12-23T10:14:00+01:00",
@@ -8912,24 +8936,6 @@
 "t": "2026-12-16T10:33:00+01:00",
 "artist": "Mother Soki",
 "title": "Much Cry, Little Wool"
-},
-{
-"id": "2026-12-16T10:31|Portugal. The Man feat. Edgar Winter|Champ (Edit)",
-"t": "2026-12-16T10:31:00+01:00",
-"artist": "Portugal. The Man feat. Edgar Winter",
-"title": "Champ (Edit)"
-},
-{
-"id": "2026-12-16T10:24|Crowded House|Weather With You",
-"t": "2026-12-16T10:24:00+01:00",
-"artist": "Crowded House",
-"title": "Weather With You"
-},
-{
-"id": "2026-12-16T10:22|Homeboy Sandman|Do Your Own Thing",
-"t": "2026-12-16T10:22:00+01:00",
-"artist": "Homeboy Sandman",
-"title": "Do Your Own Thing"
 }
 ]
 }
