@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T19:26:50.370669+01:00",
+"updated": "2026-12-23T19:38:50.371004+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T19:22:50.370576+01:00",
+"synced": "2026-12-23T19:38:50.371004+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,20 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 145
+"2026-12-23": 146
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAq5p8N1ZMAc8sPYt6CTekzdXT2WwH1",
+"snapshot": "AAAq53MSFgT3/GHwJ5tH24MyuAIkNZrl",
 "playlist": [
+[
+"2026-12-23T19:31|Tessa Rose Jackson|Built To Collide",
+"spotify:track:69saRCWp2ov8jBLOprFAfE"
+],
+[
+"2026-12-23T19:21|Alexander IV & IYAMAH|About Us",
+"spotify:track:0c3tXpFKZilDSR3yAphPZt"
+],
 [
 "2026-12-23T19:06|David Bowie|Golden Years",
 "spotify:track:4JRem7xHp2l0kmUvt9zCKu"
@@ -3981,6 +3989,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T19:31|Tessa Rose Jackson|Built To Collide",
+"t": "2026-12-23T19:31:00+01:00",
+"artist": "Tessa Rose Jackson",
+"title": "Built To Collide"
+},
 {
 "id": "2026-12-23T19:21|Alexander IV & IYAMAH|About Us",
 "t": "2026-12-23T19:21:00+01:00",
