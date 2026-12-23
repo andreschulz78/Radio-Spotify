@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T08:08:55.538655+01:00",
+"updated": "2026-12-23T08:20:55.539105+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 23
+"2026-12-23": 24
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3565,6 +3565,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T08:13|Wallners|Movie Stars",
+"t": "2026-12-23T08:13:00+01:00",
+"artist": "Wallners",
+"title": "Movie Stars"
+},
+{
+"id": "2026-12-23T08:04|Paul Wetz|Tanz in deiner Wohnung",
+"t": "2026-12-23T08:04:00+01:00",
+"artist": "Paul Wetz",
+"title": "Tanz in deiner Wohnung"
+},
 {
 "id": "2026-12-23T07:55|Father John Misty|Josh Tillman And The Accidental Dose",
 "t": "2026-12-23T07:55:00+01:00",
@@ -8850,18 +8862,6 @@
 "t": "2026-12-16T08:25:00+01:00",
 "artist": "Alewya",
 "title": "Cairo FM"
-},
-{
-"id": "2026-12-16T08:19|Tenfold Loadstar|Sun And Rain",
-"t": "2026-12-16T08:19:00+01:00",
-"artist": "Tenfold Loadstar",
-"title": "Sun And Rain"
-},
-{
-"id": "2026-12-16T08:14|Peter Fox|Tilt !",
-"t": "2026-12-16T08:14:00+01:00",
-"artist": "Peter Fox",
-"title": "Tilt !"
 }
 ]
 }
