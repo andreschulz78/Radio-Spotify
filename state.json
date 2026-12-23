@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T13:25:08.870169+01:00",
+"updated": "2026-12-23T13:37:08.870597+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T13:13:08.869819+01:00",
+"synced": "2026-12-23T13:29:08.870258+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,24 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 79
+"2026-12-23": 81
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqx09cGEfbB099FIjm1t42jLB78yjx",
+"snapshot": "AAAqyG2RPy6AI93G7sMf6+9QnHo1WtsA",
 "playlist": [
+[
+"2026-12-23T13:19|Texas|Inner Smile",
+"spotify:track:0bN78ecTh4bb2hGt4BSzN4"
+],
+[
+"2026-12-23T13:16|Sharon Van Etten|2000 Miles",
+"spotify:track:1CmWAnDKY4W13XRH6dC5XX"
+],
+[
+"2026-12-23T13:08|Donkey Kid|Goldmine",
+"spotify:track:69FHTmDAbvdCOlRqV49R3L"
+],
 [
 "2026-12-23T13:05|Sophie Hunger|Alpha venom",
 "spotify:track:7kPNFnV1HQCqJkjTm1bOFe"
@@ -3749,6 +3761,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T13:31|Leon Bridges|Talk it over",
+"t": "2026-12-23T13:31:00+01:00",
+"artist": "Leon Bridges",
+"title": "Talk it over"
+},
+{
+"id": "2026-12-23T13:23|Madrugada|Vocal",
+"t": "2026-12-23T13:23:00+01:00",
+"artist": "Madrugada",
+"title": "Vocal"
+},
 {
 "id": "2026-12-23T13:19|Texas|Inner Smile",
 "t": "2026-12-23T13:19:00+01:00",
@@ -9022,24 +9046,6 @@
 "t": "2026-12-16T13:42:00+01:00",
 "artist": "Blonde Redhead",
 "title": "Snowman (Radio Edit)"
-},
-{
-"id": "2026-12-16T13:37|Ibeyi|Hurry Hurry",
-"t": "2026-12-16T13:37:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
-},
-{
-"id": "2026-12-16T13:33|Pet Shop Boys|Leaving",
-"t": "2026-12-16T13:33:00+01:00",
-"artist": "Pet Shop Boys",
-"title": "Leaving"
-},
-{
-"id": "2026-12-16T13:27|Boxed In|All Your Love Is Gone",
-"t": "2026-12-16T13:27:00+01:00",
-"artist": "Boxed In",
-"title": "All Your Love Is Gone"
 }
 ]
 }
