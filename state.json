@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T07:44:55.538029+01:00",
+"updated": "2026-12-23T07:56:55.538378+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T07:36:55.537840+01:00",
+"synced": "2026-12-23T07:52:55.538281+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,16 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 20
+"2026-12-23": 21
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqreH9NecuYwOm4IBJAyHUg19FwJG0",
+"snapshot": "AAAqrqAg3VYReC+VdyeZgH0970NsAGQw",
 "playlist": [
+[
+"2026-12-23T07:41|Lana Del Rey|West Coast",
+"spotify:track:63Lg0ZiNxedzbub29hv6VT"
+],
 [
 "2026-12-23T07:33|SOFY|50/50",
 "spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
@@ -3553,6 +3557,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T07:48|Bleachers|Blood Brothers",
+"t": "2026-12-23T07:48:00+01:00",
+"artist": "Bleachers",
+"title": "Blood Brothers"
+},
+{
+"id": "2026-12-23T07:41|Lana Del Rey|West Coast",
+"t": "2026-12-23T07:41:00+01:00",
+"artist": "Lana Del Rey",
+"title": "West Coast"
+},
 {
 "id": "2026-12-23T07:33|SOFY|50/50",
 "t": "2026-12-23T07:33:00+01:00",
@@ -8838,24 +8854,6 @@
 "t": "2026-12-16T08:06:00+01:00",
 "artist": "Get Well Soon",
 "title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-16T07:56|Matilda Mann|Just Because",
-"t": "2026-12-16T07:56:00+01:00",
-"artist": "Matilda Mann",
-"title": "Just Because"
-},
-{
-"id": "2026-12-16T07:50|Sam Burton|I'm A Stranger",
-"t": "2026-12-16T07:50:00+01:00",
-"artist": "Sam Burton",
-"title": "I'm A Stranger"
-},
-{
-"id": "2026-12-16T07:45|Burt Bacherach|The Bell, That Couldn't Jingle",
-"t": "2026-12-16T07:45:00+01:00",
-"artist": "Burt Bacherach",
-"title": "The Bell, That Couldn't Jingle"
 }
 ]
 }
