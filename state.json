@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T07:56:55.538378+01:00",
+"updated": "2026-12-23T08:08:55.538655+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T07:52:55.538281+01:00",
+"synced": "2026-12-23T08:08:55.538655+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,20 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 21
+"2026-12-23": 23
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqrqAg3VYReC+VdyeZgH0970NsAGQw",
+"snapshot": "AAAqryZHQo/hdhO0/optCzIuQe9QcUcq",
 "playlist": [
+[
+"2026-12-23T07:55|Father John Misty|Josh Tillman And The Accidental Dose",
+"spotify:track:4z435sYvVQUQvPigimFynt"
+],
+[
+"2026-12-23T07:48|Bleachers|Blood Brothers",
+"spotify:track:7aMdmpShbYFRbdJigosY7C"
+],
 [
 "2026-12-23T07:41|Lana Del Rey|West Coast",
 "spotify:track:63Lg0ZiNxedzbub29hv6VT"
@@ -3557,6 +3565,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T07:55|Father John Misty|Josh Tillman And The Accidental Dose",
+"t": "2026-12-23T07:55:00+01:00",
+"artist": "Father John Misty",
+"title": "Josh Tillman And The Accidental Dose"
+},
 {
 "id": "2026-12-23T07:48|Bleachers|Blood Brothers",
 "t": "2026-12-23T07:48:00+01:00",
@@ -8848,12 +8862,6 @@
 "t": "2026-12-16T08:14:00+01:00",
 "artist": "Peter Fox",
 "title": "Tilt !"
-},
-{
-"id": "2026-12-16T08:06|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-16T08:06:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
 }
 ]
 }
