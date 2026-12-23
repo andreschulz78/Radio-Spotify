@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-23T09:08:55.540246+01:00",
+"updated": "2026-12-23T09:20:55.540622+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-23T08:56:55.539964+01:00",
+"synced": "2026-12-23T09:12:55.540347+01:00",
 "pruned": "2026-12-23",
 "calls": {
 "2026-12-16": 115,
@@ -13,12 +13,20 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 32
+"2026-12-23": 33
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAqsvcAbLDjvhnlkawho1nQXTEVEjwg",
+"snapshot": "AAAqs4ZoxQom6rr2bLDdF+O+ttjhwX2a",
 "playlist": [
+[
+"2026-12-23T09:05|TTRRUUCES|Sensations Of Cool",
+"spotify:track:2LDYJE4Xo4EG5ewhec5Kcr"
+],
+[
+"2026-12-23T08:54|Joe Cocker|With a little help from my friends",
+"spotify:track:0YZ3J8xzGwLOg4yEgST1YK"
+],
 [
 "2026-12-23T08:47|Hot Chip|Random Violence (Radio Edit)",
 "spotify:track:0T3vTM8KUAwGMukdAhNVj2"
@@ -3597,6 +3605,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-23T09:14|The Drums feat. Mareux|It Didn't Matter",
+"t": "2026-12-23T09:14:00+01:00",
+"artist": "The Drums feat. Mareux",
+"title": "It Didn't Matter"
+},
+{
+"id": "2026-12-23T09:05|TTRRUUCES|Sensations Of Cool",
+"t": "2026-12-23T09:05:00+01:00",
+"artist": "TTRRUUCES",
+"title": "Sensations Of Cool"
+},
 {
 "id": "2026-12-23T08:54|Joe Cocker|With a little help from my friends",
 "t": "2026-12-23T08:54:00+01:00",
@@ -8888,12 +8908,6 @@
 "t": "2026-12-16T09:21:00+01:00",
 "artist": "Bill Withers",
 "title": "Ain't no sunshine"
-},
-{
-"id": "2026-12-16T09:15|Aurora|All My Demons Greeting Me As A Friend",
-"t": "2026-12-16T09:15:00+01:00",
-"artist": "Aurora",
-"title": "All My Demons Greeting Me As A Friend"
 }
 ]
 }
