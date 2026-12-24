@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T11:35:15.198892+01:00",
+"updated": "2026-12-24T11:47:15.199341+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T11:27:15.198667+01:00",
+"synced": "2026-12-24T11:43:15.199176+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,28 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 59
+"2026-12-24": 61
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArF6dtABNmuMm0sYSCrU6cDVToCeYW",
+"snapshot": "AAArGTpphCnMMVNYUUTc2a4y3mWkhLVO",
 "playlist": [
+[
+"2026-12-24T11:34|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-12-24T11:31|Janelle Monáe feat. Big Boi|Tightrope",
+"spotify:track:1ljzHUgt2SU2ADkhfa9eBC"
+],
+[
+"2026-12-24T11:27|Linka Moja|Men R Dogs",
+"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
+],
+[
+"2026-12-24T11:23|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"spotify:track:7KdcqWI6cLahL9BZW2OQvV"
+],
 [
 "2026-12-24T11:18|Prince|Another Lonely Christmas",
 "spotify:track:0ZSkK9t4ARZaGOCRKOJy6v"
@@ -3480,10 +3496,6 @@
 "spotify:track:1H89j9NLse1E0Kmjb3tzW6"
 ],
 [
-"2026-12-17T11:43|R.E.M.|Imitation Of Life",
-"spotify:track:32kmXl5F8I3XDVKNfwwM4J"
-],
-[
 "2026-12-17T11:39|Die Höchste Eisenbahn feat. Judith Holofernes|Vergangenheit",
 "spotify:track:0l2VxuE9VO8oaPg9UkVRYj"
 ],
@@ -3697,6 +3709,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T11:39|Prince|Another Lonely Christmas",
+"t": "2026-12-24T11:39:00+01:00",
+"artist": "Prince",
+"title": "Another Lonely Christmas"
+},
+{
+"id": "2026-12-24T11:34|Bonaparte|KiOSKO",
+"t": "2026-12-24T11:34:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
 {
 "id": "2026-12-24T11:31|Janelle Monáe feat. Big Boi|Tightrope",
 "t": "2026-12-24T11:31:00+01:00",
@@ -9078,24 +9102,6 @@
 "t": "2026-12-17T11:50:00+01:00",
 "artist": "Midlake",
 "title": "Feast Of Carrion"
-},
-{
-"id": "2026-12-17T11:47|Friedberg|Goodwife",
-"t": "2026-12-17T11:47:00+01:00",
-"artist": "Friedberg",
-"title": "Goodwife"
-},
-{
-"id": "2026-12-17T11:43|R.E.M.|Imitation Of Life",
-"t": "2026-12-17T11:43:00+01:00",
-"artist": "R.E.M.",
-"title": "Imitation Of Life"
-},
-{
-"id": "2026-12-17T11:39|Die Höchste Eisenbahn feat. Judith Holofernes|Vergangenheit",
-"t": "2026-12-17T11:39:00+01:00",
-"artist": "Die Höchste Eisenbahn feat. Judith Holofernes",
-"title": "Vergangenheit"
 }
 ]
 }
