@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T08:23:15.192892+01:00",
+"updated": "2026-12-24T08:35:15.193243+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T08:15:15.192671+01:00",
+"synced": "2026-12-24T08:31:15.193133+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 33
+"2026-12-24": 35
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArBwTdl2E9xgOAPYFT7ZWOCqZ+BCkf",
+"snapshot": "AAArCMQuAlqlnlzQLDHF727IS2qH7cxz",
 "playlist": [
+[
+"2026-12-24T08:27|Michael Nau|Love Survive",
+"spotify:track:5XCnAmFG9w8XH8TTaTuqFU"
+],
+[
+"2026-12-24T08:16|Cat Power|The Greatest",
+"spotify:track:3GyzPfywfhUx4VaurgUzLg"
+],
 [
 "2026-12-24T08:11|The Big Moon|F.O.R.E.V.E.R",
 "spotify:track:0UaPOdi1O83vr1oTXaGqgx"
@@ -3601,6 +3609,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T08:32|Harry Styles|Aperture",
+"t": "2026-12-24T08:32:00+01:00",
+"artist": "Harry Styles",
+"title": "Aperture"
+},
+{
+"id": "2026-12-24T08:27|Michael Nau|Love Survive",
+"t": "2026-12-24T08:27:00+01:00",
+"artist": "Michael Nau",
+"title": "Love Survive"
+},
 {
 "id": "2026-12-24T08:16|Cat Power|The Greatest",
 "t": "2026-12-24T08:16:00+01:00",
@@ -8994,12 +9014,6 @@
 "t": "2026-12-17T08:36:00+01:00",
 "artist": "Chinese American Bear",
 "title": "Dance Dance Dance (Edit)"
-},
-{
-"id": "2026-12-17T08:26|Fee Aviv|Nothing",
-"t": "2026-12-17T08:26:00+01:00",
-"artist": "Fee Aviv",
-"title": "Nothing"
 }
 ]
 }
