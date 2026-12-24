@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T09:47:15.195356+01:00",
+"updated": "2026-12-24T09:59:15.195738+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T09:35:15.195026+01:00",
+"synced": "2026-12-24T09:51:15.195469+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,28 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 43
+"2026-12-24": 44
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArD68CMvbwo/DsM1QvD5g39mO9HM8w",
+"snapshot": "AAArEKv1uDECNWHFE4YWzUUqs1TUgjAQ",
 "playlist": [
+[
+"2026-12-24T09:43|James Blake|Make something up",
+"spotify:track:64OIDldq25VvelMStZiDvy"
+],
+[
+"2026-12-24T09:35|Kelela|the bridge (feat. PinkPantheress)",
+"spotify:track:4Og22Djtd18AVqNgijpLsX"
+],
+[
+"2026-12-24T09:31|The Cardigans|My Favourite Game",
+"spotify:track:0Ui05Ov0s4PnRc4JI3Pilg"
+],
+[
+"2026-12-24T09:27|Alexander IV & IYAMAH|About Us",
+"spotify:track:0c3tXpFKZilDSR3yAphPZt"
+],
 [
 "2026-12-24T09:23|Benjamin Clementine|In Fact You Know You Gotto Go",
 "spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
@@ -3633,6 +3649,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T09:48|Tom Petty & The Heartbreakers|Christmas All Over Again",
+"t": "2026-12-24T09:48:00+01:00",
+"artist": "Tom Petty & The Heartbreakers",
+"title": "Christmas All Over Again"
+},
+{
+"id": "2026-12-24T09:43|James Blake|Make something up",
+"t": "2026-12-24T09:43:00+01:00",
+"artist": "James Blake",
+"title": "Make something up"
+},
 {
 "id": "2026-12-24T09:35|Kelela|the bridge (feat. PinkPantheress)",
 "t": "2026-12-24T09:35:00+01:00",
@@ -9020,18 +9048,6 @@
 "t": "2026-12-17T10:06:00+01:00",
 "artist": "Keshavara",
 "title": "Oracular"
-},
-{
-"id": "2026-12-17T09:57|Ibeyi|Sister 2 Sister",
-"t": "2026-12-17T09:57:00+01:00",
-"artist": "Ibeyi",
-"title": "Sister 2 Sister"
-},
-{
-"id": "2026-12-17T09:51|Helgi Jonsson|Darkest Part of Town",
-"t": "2026-12-17T09:51:00+01:00",
-"artist": "Helgi Jonsson",
-"title": "Darkest Part of Town"
 }
 ]
 }
