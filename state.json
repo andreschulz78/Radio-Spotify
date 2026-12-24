@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T12:40:02.425533+01:00",
+"updated": "2026-12-24T12:52:02.425875+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T12:32:02.425278+01:00",
+"synced": "2026-12-24T12:48:02.425770+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 71
+"2026-12-24": 75
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArHLvqGLfIEgc7UnYH8o2Y4GRLjbrG",
+"snapshot": "AAArHRYSxLQmmG2QGArk4uazFj69TMgT",
 "playlist": [
+[
+"2026-12-24T12:39|Mother Soki|Thicken",
+"spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
+],
+[
+"2026-12-24T12:30|Aurora|All My Demons Greeting Me As A Friend",
+"spotify:track:5O1tikYb6HKrP5cxSQv0iV"
+],
 [
 "2026-12-24T12:27|Talisco|Stay (Before The Picture Fades)",
 "spotify:track:4lsn9FjW1G9r7OAFyW2KJ7"
@@ -3757,6 +3765,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T12:45|Smith & Burrows|As The Snowflakes Fall",
+"t": "2026-12-24T12:45:00+01:00",
+"artist": "Smith & Burrows",
+"title": "As The Snowflakes Fall"
+},
+{
+"id": "2026-12-24T12:39|Mother Soki|Thicken",
+"t": "2026-12-24T12:39:00+01:00",
+"artist": "Mother Soki",
+"title": "Thicken"
+},
 {
 "id": "2026-12-24T12:30|Aurora|All My Demons Greeting Me As A Friend",
 "t": "2026-12-24T12:30:00+01:00",
@@ -9132,24 +9152,6 @@
 "t": "2026-12-17T12:55:00+01:00",
 "artist": "The Big Moon",
 "title": "F.O.R.E.V.E.R"
-},
-{
-"id": "2026-12-17T12:50|St. Vincent|Fast Slow Disco",
-"t": "2026-12-17T12:50:00+01:00",
-"artist": "St. Vincent",
-"title": "Fast Slow Disco"
-},
-{
-"id": "2026-12-17T12:46|Steely Dan|Do It Again",
-"t": "2026-12-17T12:46:00+01:00",
-"artist": "Steely Dan",
-"title": "Do It Again"
-},
-{
-"id": "2026-12-17T12:42|Lady Wray|Time",
-"t": "2026-12-17T12:42:00+01:00",
-"artist": "Lady Wray",
-"title": "Time"
 }
 ]
 }
