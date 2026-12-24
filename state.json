@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T19:38:26.708421+01:00",
+"updated": "2026-12-24T19:50:26.708776+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9106,12 +9106,6 @@
 "t": "2026-12-17T19:57:00+01:00",
 "artist": "Joe Jackson",
 "title": "Geraldine And John"
-},
-{
-"id": "2026-12-17T19:39|Dorsey Brothers Orchestra|Anything Goes by Cole Porter",
-"t": "2026-12-17T19:39:00+01:00",
-"artist": "Dorsey Brothers Orchestra",
-"title": "Anything Goes by Cole Porter"
 }
 ]
 }
