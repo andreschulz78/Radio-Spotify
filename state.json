@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T15:04:02.429579+01:00",
+"updated": "2026-12-24T15:16:02.429934+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T15:00:02.429469+01:00",
+"synced": "2026-12-24T15:16:02.429934+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,24 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 91
+"2026-12-24": 95
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArJYtFVBXHE1UAISF0RiscUFlcNZrM",
+"snapshot": "AAArJlEyvh0RrUSdHp35nwdU3450I7K0",
 "playlist": [
+[
+"2026-12-24T15:13|Chinese American Bear|Dance Dance Dance (Edit)",
+"spotify:track:3Ct3ro3LnsTHjeRVPNSG5s"
+],
+[
+"2026-12-24T15:08|Otis Redding|16 Merry Christmas, Baby 1",
+"spotify:track:4STCTQ1h0VuWfvDyhGOxkv"
+],
+[
+"2026-12-24T14:56|The Pogues & Kirsty MacCall|Fairytale Of New York",
+"spotify:track:3VTNVsTTu05dmTsVFrmGpK"
+],
 [
 "2026-12-24T14:51|Madness|It Must Be Love (aus \"Neus vom Wixxer\")",
 "spotify:track:6geYhM2pMnCh3ToTnvL5A4"
@@ -3821,6 +3833,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T15:13|Chinese American Bear|Dance Dance Dance (Edit)",
+"t": "2026-12-24T15:13:00+01:00",
+"artist": "Chinese American Bear",
+"title": "Dance Dance Dance (Edit)"
+},
+{
+"id": "2026-12-24T15:08|Otis Redding|16 Merry Christmas, Baby 1",
+"t": "2026-12-24T15:08:00+01:00",
+"artist": "Otis Redding",
+"title": "16 Merry Christmas, Baby 1"
+},
+{
+"id": "2026-12-24T14:56|The Pogues & Kirsty MacCall|Fairytale Of New York",
+"t": "2026-12-24T14:56:00+01:00",
+"artist": "The Pogues & Kirsty MacCall",
+"title": "Fairytale Of New York"
+},
 {
 "id": "2026-12-24T14:51|Madness|It Must Be Love (aus \"Neus vom Wixxer\")",
 "t": "2026-12-24T14:51:00+01:00",
@@ -9160,18 +9190,6 @@
 "t": "2026-12-17T15:19:00+01:00",
 "artist": "Ayele",
 "title": "Fractured (Radio Edit)"
-},
-{
-"id": "2026-12-17T15:11|Novelist feat. Jorja Smith|Answered Prayer",
-"t": "2026-12-17T15:11:00+01:00",
-"artist": "Novelist feat. Jorja Smith",
-"title": "Answered Prayer"
-},
-{
-"id": "2026-12-17T15:07|The Charlatans|Oh Vanity",
-"t": "2026-12-17T15:07:00+01:00",
-"artist": "The Charlatans",
-"title": "Oh Vanity"
 }
 ]
 }
