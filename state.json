@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T09:11:15.194341+01:00",
+"updated": "2026-12-24T09:23:15.194679+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T09:03:15.194083+01:00",
+"synced": "2026-12-24T09:19:15.194571+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 37
+"2026-12-24": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArCidy6+sRa1170Mb2GELbI5j7Nn7U",
+"snapshot": "AAArDNcrWjbhip19ShckwN4q87xTxecm",
 "playlist": [
+[
+"2026-12-24T09:04|The Big Pink|Velvet",
+"spotify:track:4azu66e5fQL44JgGOBsxrT"
+],
+[
+"2026-12-24T08:58|Nia Archives|Vertical",
+"spotify:track:0ecQazzKkndVD8Ry9Orp9Q"
+],
 [
 "2026-12-24T08:53|Bronson feat. Lau.ra|Heart Attack",
 "spotify:track:4F8wogXmIgCXEsi1FK0gH4"
@@ -3488,10 +3496,6 @@
 "spotify:track:4f50UTC41M2Ah5itifSGE5"
 ],
 [
-"2026-12-17T09:19|Archive|Bullets",
-"spotify:track:5zxJ3BZyd6BK2gX4b2RnB4"
-],
-[
 "2026-12-17T09:16|Linka Moja|Men R Dogs",
 "spotify:track:7AgfOLYDB7GrgIWg60PBw7"
 ],
@@ -3625,6 +3629,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T09:17|Pip Millett|Tomorrow Will Come",
+"t": "2026-12-24T09:17:00+01:00",
+"artist": "Pip Millett",
+"title": "Tomorrow Will Come"
+},
 {
 "id": "2026-12-24T09:04|The Big Pink|Velvet",
 "t": "2026-12-24T09:04:00+01:00",
@@ -9018,18 +9028,6 @@
 "t": "2026-12-17T09:26:00+01:00",
 "artist": "Steve Lacy",
 "title": "Show You Me"
-},
-{
-"id": "2026-12-17T09:19|Archive|Bullets",
-"t": "2026-12-17T09:19:00+01:00",
-"artist": "Archive",
-"title": "Bullets"
-},
-{
-"id": "2026-12-17T09:16|Linka Moja|Men R Dogs",
-"t": "2026-12-17T09:16:00+01:00",
-"artist": "Linka Moja",
-"title": "Men R Dogs"
 }
 ]
 }
