@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T16:40:02.432357+01:00",
+"updated": "2026-12-24T16:52:02.432681+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T16:36:02.432219+01:00",
+"synced": "2026-12-24T16:52:02.432681+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,16 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 110
+"2026-12-24": 112
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArKyzbAmRd157RoXVpw/cFwrW/Yzss",
+"snapshot": "AAArLNiJjlH2CNL1fje2TdTSPuEJV+CF",
 "playlist": [
+[
+"2026-12-24T16:41|Jon Rauhouse Orcchestra feat. Rachel Flotard|He's Stuck In The Chimney Again",
+"spotify:track:6KpjvIrMHP9m8qts7YhjFv"
+],
 [
 "2026-12-24T16:31|Leon Bridges|Talk it over",
 "spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
@@ -3869,6 +3873,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T16:41|Jon Rauhouse Orcchestra feat. Rachel Flotard|He's Stuck In The Chimney Again",
+"t": "2026-12-24T16:41:00+01:00",
+"artist": "Jon Rauhouse Orcchestra feat. Rachel Flotard",
+"title": "He's Stuck In The Chimney Again"
+},
 {
 "id": "2026-12-24T16:31|Leon Bridges|Talk it over",
 "t": "2026-12-24T16:31:00+01:00",
@@ -9208,24 +9218,6 @@
 "t": "2026-12-17T16:56:00+01:00",
 "artist": "Get Well Soon",
 "title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-17T16:49|Odd Beholder|Your Emancipation",
-"t": "2026-12-17T16:49:00+01:00",
-"artist": "Odd Beholder",
-"title": "Your Emancipation"
-},
-{
-"id": "2026-12-17T16:45|UCHE YARA|Hello Hello",
-"t": "2026-12-17T16:45:00+01:00",
-"artist": "UCHE YARA",
-"title": "Hello Hello"
-},
-{
-"id": "2026-12-17T16:41|Justin Timberlake|SexyBack",
-"t": "2026-12-17T16:41:00+01:00",
-"artist": "Justin Timberlake",
-"title": "SexyBack"
 }
 ]
 }
