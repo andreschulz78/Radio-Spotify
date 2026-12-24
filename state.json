@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T10:47:15.197332+01:00",
+"updated": "2026-12-24T10:59:15.197791+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T10:39:15.197074+01:00",
+"synced": "2026-12-24T10:55:15.197641+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 52
+"2026-12-24": 54
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArFGRnuaK7M9KWgwSgVYvhEkG51wGM",
+"snapshot": "AAArFXox/wj87INBGbjNmxapg8nvamCy",
 "playlist": [
+[
+"2026-12-24T10:53|Mallrat|Rockstar",
+"spotify:track:1bWNUisC7ZCZrNKwx0zQvT"
+],
+[
+"2026-12-24T10:50|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
 [
 "2026-12-24T10:31|COMA|Beyond You And Me (feat. Dillon) (Ada Remix)",
 "spotify:track:7JVeERbAaBfHrr0mR484ZR"
@@ -3673,6 +3681,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T10:53|Mallrat|Rockstar",
+"t": "2026-12-24T10:53:00+01:00",
+"artist": "Mallrat",
+"title": "Rockstar"
+},
+{
+"id": "2026-12-24T10:50|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2026-12-24T10:50:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
 {
 "id": "2026-12-24T10:36|Lemmy Kilmister feat. Billy Gibbons & Dave Grohl|Run Rudolph Run",
 "t": "2026-12-24T10:36:00+01:00",
@@ -9060,24 +9080,6 @@
 "t": "2026-12-17T11:07:00+01:00",
 "artist": "Black Marble",
 "title": "Jim Carol New Year"
-},
-{
-"id": "2026-12-17T10:57|Bilderbuch|Baby Junkie",
-"t": "2026-12-17T10:57:00+01:00",
-"artist": "Bilderbuch",
-"title": "Baby Junkie"
-},
-{
-"id": "2026-12-17T10:52|Peki Momés|Ahşap Kutu",
-"t": "2026-12-17T10:52:00+01:00",
-"artist": "Peki Momés",
-"title": "Ahşap Kutu"
-},
-{
-"id": "2026-12-17T10:49|Little Dragon|Slugs Of Love (Radio Edit)",
-"t": "2026-12-17T10:49:00+01:00",
-"artist": "Little Dragon",
-"title": "Slugs Of Love (Radio Edit)"
 }
 ]
 }
