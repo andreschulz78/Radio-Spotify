@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T14:40:02.428924+01:00",
+"updated": "2026-12-24T14:52:02.429258+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T14:28:02.428583+01:00",
+"synced": "2026-12-24T14:44:02.429031+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,16 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 88
+"2026-12-24": 89
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArI2AqmwS71U8c+l1hQ2xH4GXxwPEA",
+"snapshot": "AAArJH3CiS2il04BlymEt79+RL1app1W",
 "playlist": [
+[
+"2026-12-24T14:26|Manic Street Preachers|So Why So Sad",
+"spotify:track:1QyXXC80E4tV6y1H2ABLGe"
+],
 [
 "2026-12-24T14:15|marita|sex and the city",
 "spotify:track:4J9eqODp1SExKCervFPXcB"
@@ -3809,6 +3813,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T14:44|Fionn Regan|Your love is Like Wine (Solstice Mix)",
+"t": "2026-12-24T14:44:00+01:00",
+"artist": "Fionn Regan",
+"title": "Your love is Like Wine (Solstice Mix)"
+},
 {
 "id": "2026-12-24T14:33|XTC|Thanks For Christmas",
 "t": "2026-12-24T14:33:00+01:00",
@@ -9160,24 +9170,6 @@
 "t": "2026-12-17T14:53:00+01:00",
 "artist": "Alli Neumann",
 "title": "Vom anderen Stern"
-},
-{
-"id": "2026-12-17T14:50|J.Bernardt|Love Is On My Mind",
-"t": "2026-12-17T14:50:00+01:00",
-"artist": "J.Bernardt",
-"title": "Love Is On My Mind"
-},
-{
-"id": "2026-12-17T14:45|Hot Chip|Random Violence (Radio Edit)",
-"t": "2026-12-17T14:45:00+01:00",
-"artist": "Hot Chip",
-"title": "Random Violence (Radio Edit)"
-},
-{
-"id": "2026-12-17T14:41|Bob Marley|Small Axe",
-"t": "2026-12-17T14:41:00+01:00",
-"artist": "Bob Marley",
-"title": "Small Axe"
 }
 ]
 }
