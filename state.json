@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T12:28:02.425165+01:00",
+"updated": "2026-12-24T12:40:02.425533+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T12:16:02.424858+01:00",
+"synced": "2026-12-24T12:32:02.425278+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,28 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 69
+"2026-12-24": 71
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArG11cbXlk9v8jBHY6Jbhew8uB4SHY",
+"snapshot": "AAArHLvqGLfIEgc7UnYH8o2Y4GRLjbrG",
 "playlist": [
+[
+"2026-12-24T12:27|Talisco|Stay (Before The Picture Fades)",
+"spotify:track:4lsn9FjW1G9r7OAFyW2KJ7"
+],
+[
+"2026-12-24T12:23|Uwade|Step Into Christmas",
+"spotify:track:2BUFsQC2hXK2ipd9jr6ByI"
+],
+[
+"2026-12-24T12:19|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
+"spotify:track:5l4Gq3UC0dHKSExIf5xD9N"
+],
+[
+"2026-12-24T12:16|Laura Lee & the Jettes|Glutamat",
+"spotify:track:3FA7Ar7sZpSRpS0hHoicHD"
+],
 [
 "2026-12-24T12:12|Sufjan Stevens|Get Behind Me, Santa",
 "spotify:track:1Zyyi3VfnbVPt6IlodhXKx"
@@ -3741,6 +3757,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T12:30|Aurora|All My Demons Greeting Me As A Friend",
+"t": "2026-12-24T12:30:00+01:00",
+"artist": "Aurora",
+"title": "All My Demons Greeting Me As A Friend"
+},
+{
+"id": "2026-12-24T12:27|Talisco|Stay (Before The Picture Fades)",
+"t": "2026-12-24T12:27:00+01:00",
+"artist": "Talisco",
+"title": "Stay (Before The Picture Fades)"
+},
+{
+"id": "2026-12-24T12:23|Uwade|Step Into Christmas",
+"t": "2026-12-24T12:23:00+01:00",
+"artist": "Uwade",
+"title": "Step Into Christmas"
+},
 {
 "id": "2026-12-24T12:19|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
 "t": "2026-12-24T12:19:00+01:00",
@@ -9116,24 +9150,6 @@
 "t": "2026-12-17T12:42:00+01:00",
 "artist": "Lady Wray",
 "title": "Time"
-},
-{
-"id": "2026-12-17T12:39|Kelela|the bridge (feat. PinkPantheress)",
-"t": "2026-12-17T12:39:00+01:00",
-"artist": "Kelela",
-"title": "the bridge (feat. PinkPantheress)"
-},
-{
-"id": "2026-12-17T12:35|Luca Sapio|How Did We Lose It",
-"t": "2026-12-17T12:35:00+01:00",
-"artist": "Luca Sapio",
-"title": "How Did We Lose It"
-},
-{
-"id": "2026-12-17T12:31|Vera Sola|The Line",
-"t": "2026-12-17T12:31:00+01:00",
-"artist": "Vera Sola",
-"title": "The Line"
 }
 ]
 }
