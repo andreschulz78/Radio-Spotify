@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T06:35:15.189650+01:00",
+"updated": "2026-12-24T06:47:15.189999+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T06:23:15.189272+01:00",
+"synced": "2026-12-24T06:39:15.189766+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,24 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 11
+"2026-12-24": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAq/BLUTfSvhd4CBnsl+3R2m227o6EQ",
+"snapshot": "AAAq/eXIOxX3j88J+7lN1xWR1kvmTVCv",
 "playlist": [
+[
+"2026-12-24T06:30|Ramones|Merry Christmas (I don't want to fight tonight)",
+"spotify:track:6HA6r647BX7lOIDzQ3PBb9"
+],
+[
+"2026-12-24T06:26|Wir sind Helden|Aurelie",
+"spotify:track:6vugYRjEYHJ3nsGP5kScpf"
+],
+[
+"2026-12-24T06:22|Bloc Party|Sex Magik",
+"spotify:track:05AAV0htDcbXA3a1dRGcPx"
+],
 [
 "2026-12-24T06:15|Overmono feat. Ruthven|Gem Lingo (ovr now)",
 "spotify:track:6dSqM0tWJPlchpmGrEwC1c"
@@ -3529,6 +3541,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T06:41|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"t": "2026-12-24T06:41:00+01:00",
+"artist": "Natalie Bergmann",
+"title": "White Oak (Kosta G. Remix)"
+},
+{
+"id": "2026-12-24T06:33|Sofie Royer|Cowboy Mouth",
+"t": "2026-12-24T06:33:00+01:00",
+"artist": "Sofie Royer",
+"title": "Cowboy Mouth"
+},
+{
+"id": "2026-12-24T06:30|Ramones|Merry Christmas (I don't want to fight tonight)",
+"t": "2026-12-24T06:30:00+01:00",
+"artist": "Ramones",
+"title": "Merry Christmas (I don't want to fight tonight)"
+},
 {
 "id": "2026-12-24T06:26|Wir sind Helden|Aurelie",
 "t": "2026-12-24T06:26:00+01:00",
@@ -8886,12 +8916,6 @@
 "t": "2026-12-17T06:49:00+01:00",
 "artist": "Odd Beholder",
 "title": "Insecurities"
-},
-{
-"id": "2026-12-17T06:43|Moderat|Bad Kingdom",
-"t": "2026-12-17T06:43:00+01:00",
-"artist": "Moderat",
-"title": "Bad Kingdom"
 }
 ]
 }
