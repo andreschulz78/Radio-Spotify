@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T05:43:02.177174+01:00",
+"updated": "2026-12-24T05:55:02.177449+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T05:35:02.176948+01:00",
+"synced": "2026-12-24T05:51:02.177363+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,24 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 2
+"2026-12-24": 5
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAq+JqI+4aFdXs1wHe/NWc3xuhzovoB",
+"snapshot": "AAAq+amJ1CX2ONP0mWmGhl+0NMLBrt+C",
 "playlist": [
+[
+"2026-12-24T05:44|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"spotify:track:1pDiRrLro0tlhsPSexB3Zv"
+],
+[
+"2026-12-24T05:40|Slade|Merry X-mas Everybody",
+"spotify:track:3noyDtJyrCdjFy2sPTqS8p"
+],
+[
+"2026-12-24T05:35|Tuvaband|Im Safely Passing in Time",
+"spotify:track:4j4DRKqZ0wUeKMLSkFZ8O5"
+],
 [
 "2026-12-24T05:32|The Killers|When You Were Young",
 "spotify:track:70wYA8oYHoMzhRRkARoMhU"
@@ -3497,6 +3509,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T05:53|Tracey Thorn|Maybe This Christmas",
+"t": "2026-12-24T05:53:00+01:00",
+"artist": "Tracey Thorn",
+"title": "Maybe This Christmas"
+},
+{
+"id": "2026-12-24T05:49|Adele|I'll Be Waiting",
+"t": "2026-12-24T05:49:00+01:00",
+"artist": "Adele",
+"title": "I'll Be Waiting"
+},
+{
+"id": "2026-12-24T05:44|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
+"t": "2026-12-24T05:44:00+01:00",
+"artist": "Sassy 009 feat. Blood Orange",
+"title": "Tell Me (Jam City Remix) (Edit)"
+},
+{
+"id": "2026-12-24T05:40|Slade|Merry X-mas Everybody",
+"t": "2026-12-24T05:40:00+01:00",
+"artist": "Slade",
+"title": "Merry X-mas Everybody"
+},
 {
 "id": "2026-12-24T05:35|Tuvaband|Im Safely Passing in Time",
 "t": "2026-12-24T05:35:00+01:00",
@@ -8836,18 +8872,6 @@
 "t": "2026-12-17T05:57:00+01:00",
 "artist": "Basement Jaxx",
 "title": "Just 1 Kiss"
-},
-{
-"id": "2026-12-17T05:52|Marmaduke Duke|Kid Gloves",
-"t": "2026-12-17T05:52:00+01:00",
-"artist": "Marmaduke Duke",
-"title": "Kid Gloves"
-},
-{
-"id": "2026-12-17T05:46|Aaron|Blouson noir",
-"t": "2026-12-17T05:46:00+01:00",
-"artist": "Aaron",
-"title": "Blouson noir"
 }
 ]
 }
