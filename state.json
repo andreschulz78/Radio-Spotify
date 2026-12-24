@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T10:59:15.197791+01:00",
+"updated": "2026-12-24T11:11:15.198133+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T10:55:15.197641+01:00",
+"synced": "2026-12-24T11:11:15.198133+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 54
+"2026-12-24": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArFXox/wj87INBGbjNmxapg8nvamCy",
+"snapshot": "AAArFulOBr9Q0EAGiWdYeNymLsQJESyv",
 "playlist": [
+[
+"2026-12-24T11:06|Still Blank|Ain't Quite Right (Edit)",
+"spotify:track:5nWOtBZtVpDEhPBhDZzudd"
+],
+[
+"2026-12-24T10:57|Badly Drawn Boy|Donna & Blitzen",
+"spotify:track:1EDDDVccqt7QymhQAaqSOr"
+],
 [
 "2026-12-24T10:53|Mallrat|Rockstar",
 "spotify:track:1bWNUisC7ZCZrNKwx0zQvT"
@@ -3681,6 +3689,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T11:06|Still Blank|Ain't Quite Right (Edit)",
+"t": "2026-12-24T11:06:00+01:00",
+"artist": "Still Blank",
+"title": "Ain't Quite Right (Edit)"
+},
+{
+"id": "2026-12-24T10:57|Badly Drawn Boy|Donna & Blitzen",
+"t": "2026-12-24T10:57:00+01:00",
+"artist": "Badly Drawn Boy",
+"title": "Donna & Blitzen"
+},
 {
 "id": "2026-12-24T10:53|Mallrat|Rockstar",
 "t": "2026-12-24T10:53:00+01:00",
@@ -9068,18 +9088,6 @@
 "t": "2026-12-17T11:19:00+01:00",
 "artist": "Natalie Bergmann",
 "title": "White Oak (Kosta G. Remix)"
-},
-{
-"id": "2026-12-17T11:10|Tash Sultana|Jungle (Edit)",
-"t": "2026-12-17T11:10:00+01:00",
-"artist": "Tash Sultana",
-"title": "Jungle (Edit)"
-},
-{
-"id": "2026-12-17T11:07|Black Marble|Jim Carol New Year",
-"t": "2026-12-17T11:07:00+01:00",
-"artist": "Black Marble",
-"title": "Jim Carol New Year"
 }
 ]
 }
