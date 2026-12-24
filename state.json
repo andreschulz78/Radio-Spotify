@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T08:59:15.193977+01:00",
+"updated": "2026-12-24T09:11:15.194341+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T08:47:15.193637+01:00",
+"synced": "2026-12-24T09:03:15.194083+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 36
+"2026-12-24": 37
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArCUAhw2iOb51ukzyT5oZuBYx0Dqfk",
+"snapshot": "AAArCidy6+sRa1170Mb2GELbI5j7Nn7U",
 "playlist": [
+[
+"2026-12-24T08:53|Bronson feat. Lau.ra|Heart Attack",
+"spotify:track:4F8wogXmIgCXEsi1FK0gH4"
+],
+[
+"2026-12-24T08:49|Fatboy Slim|Praise You",
+"spotify:track:1FS21kclHQ2vVi3U1ZxETc"
+],
 [
 "2026-12-24T08:42|OY|Le Jour Sans Peur Arrive",
 "spotify:track:2awKRozZvZ0ZZ8Z2un8DNf"
@@ -3617,6 +3625,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T09:04|The Big Pink|Velvet",
+"t": "2026-12-24T09:04:00+01:00",
+"artist": "The Big Pink",
+"title": "Velvet"
+},
+{
+"id": "2026-12-24T08:58|Nia Archives|Vertical",
+"t": "2026-12-24T08:58:00+01:00",
+"artist": "Nia Archives",
+"title": "Vertical"
+},
 {
 "id": "2026-12-24T08:53|Bronson feat. Lau.ra|Heart Attack",
 "t": "2026-12-24T08:53:00+01:00",
@@ -9010,12 +9030,6 @@
 "t": "2026-12-17T09:16:00+01:00",
 "artist": "Linka Moja",
 "title": "Men R Dogs"
-},
-{
-"id": "2026-12-17T09:06|Smidley feat. Lucy Dacus|Capstone",
-"t": "2026-12-17T09:06:00+01:00",
-"artist": "Smidley feat. Lucy Dacus",
-"title": "Capstone"
 }
 ]
 }
