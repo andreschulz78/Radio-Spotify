@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T16:16:02.431655+01:00",
+"updated": "2026-12-24T16:28:02.431943+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T16:04:02.431285+01:00",
+"synced": "2026-12-24T16:20:02.431752+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,16 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 105
+"2026-12-24": 109
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArKVtfNqV4n7OTdMATn+JfGp66JcsT",
+"snapshot": "AAArKrtOKouTKUCKc08nNB8i5HPDFnsM",
 "playlist": [
+[
+"2026-12-24T16:12|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
 [
 "2026-12-24T15:54|Gregory Isaacs|Get Ready",
 "spotify:track:6AG2oTiecShwxM03nydD7E"
@@ -3857,6 +3861,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T16:22|The Hives & Cyndi Lauper|A Christmas Duel",
+"t": "2026-12-24T16:22:00+01:00",
+"artist": "The Hives & Cyndi Lauper",
+"title": "A Christmas Duel"
+},
+{
+"id": "2026-12-24T16:18|Macy Gray & Vonda Shepard|Winter Wonderland",
+"t": "2026-12-24T16:18:00+01:00",
+"artist": "Macy Gray & Vonda Shepard",
+"title": "Winter Wonderland"
+},
 {
 "id": "2026-12-24T16:12|Ibeyi|Hurry Hurry",
 "t": "2026-12-24T16:12:00+01:00",
@@ -9202,18 +9218,6 @@
 "t": "2026-12-17T16:34:00+01:00",
 "artist": "Biig Piig",
 "title": "Liquorice"
-},
-{
-"id": "2026-12-17T16:22|Anne Clark|Our Darkness",
-"t": "2026-12-17T16:22:00+01:00",
-"artist": "Anne Clark",
-"title": "Our Darkness"
-},
-{
-"id": "2026-12-17T16:19|Lizzo|Juice",
-"t": "2026-12-17T16:19:00+01:00",
-"artist": "Lizzo",
-"title": "Juice"
 }
 ]
 }
