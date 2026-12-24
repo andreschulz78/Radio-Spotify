@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T14:52:02.429258+01:00",
+"updated": "2026-12-24T15:04:02.429579+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T14:44:02.429031+01:00",
+"synced": "2026-12-24T15:00:02.429469+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 89
+"2026-12-24": 91
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArJH3CiS2il04BlymEt79+RL1app1W",
+"snapshot": "AAArJYtFVBXHE1UAISF0RiscUFlcNZrM",
 "playlist": [
+[
+"2026-12-24T14:51|Madness|It Must Be Love (aus \"Neus vom Wixxer\")",
+"spotify:track:6geYhM2pMnCh3ToTnvL5A4"
+],
+[
+"2026-12-24T14:44|Fionn Regan|Your love is Like Wine (Solstice Mix)",
+"spotify:track:5R3ReFp3QKhrEqA6q3vQ1E"
+],
 [
 "2026-12-24T14:26|Manic Street Preachers|So Why So Sad",
 "spotify:track:1QyXXC80E4tV6y1H2ABLGe"
@@ -3813,6 +3821,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T14:51|Madness|It Must Be Love (aus \"Neus vom Wixxer\")",
+"t": "2026-12-24T14:51:00+01:00",
+"artist": "Madness",
+"title": "It Must Be Love (aus \"Neus vom Wixxer\")"
+},
 {
 "id": "2026-12-24T14:44|Fionn Regan|Your love is Like Wine (Solstice Mix)",
 "t": "2026-12-24T14:44:00+01:00",
@@ -9158,18 +9172,6 @@
 "t": "2026-12-17T15:07:00+01:00",
 "artist": "The Charlatans",
 "title": "Oh Vanity"
-},
-{
-"id": "2026-12-17T14:59|Elvis Costello|Welcome To The Working Week",
-"t": "2026-12-17T14:59:00+01:00",
-"artist": "Elvis Costello",
-"title": "Welcome To The Working Week"
-},
-{
-"id": "2026-12-17T14:53|Alli Neumann|Vom anderen Stern",
-"t": "2026-12-17T14:53:00+01:00",
-"artist": "Alli Neumann",
-"title": "Vom anderen Stern"
 }
 ]
 }
