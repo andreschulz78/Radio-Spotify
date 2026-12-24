@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T14:28:02.428583+01:00",
+"updated": "2026-12-24T14:40:02.428924+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 87
+"2026-12-24": 88
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3809,6 +3809,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T14:33|XTC|Thanks For Christmas",
+"t": "2026-12-24T14:33:00+01:00",
+"artist": "XTC",
+"title": "Thanks For Christmas"
+},
+{
+"id": "2026-12-24T14:26|Manic Street Preachers|So Why So Sad",
+"t": "2026-12-24T14:26:00+01:00",
+"artist": "Manic Street Preachers",
+"title": "So Why So Sad"
+},
 {
 "id": "2026-12-24T14:15|marita|sex and the city",
 "t": "2026-12-24T14:15:00+01:00",
@@ -9166,24 +9178,6 @@
 "t": "2026-12-17T14:41:00+01:00",
 "artist": "Bob Marley",
 "title": "Small Axe"
-},
-{
-"id": "2026-12-17T14:38|JJerome87|Brush Me Like A Horse",
-"t": "2026-12-17T14:38:00+01:00",
-"artist": "JJerome87",
-"title": "Brush Me Like A Horse"
-},
-{
-"id": "2026-12-17T14:35|Jimi Tenor|Ready To Take Off!",
-"t": "2026-12-17T14:35:00+01:00",
-"artist": "Jimi Tenor",
-"title": "Ready To Take Off!"
-},
-{
-"id": "2026-12-17T14:29|!!! (Chk Chk Chk)|AM/FM",
-"t": "2026-12-17T14:29:00+01:00",
-"artist": "!!! (Chk Chk Chk)",
-"title": "AM/FM"
 }
 ]
 }
