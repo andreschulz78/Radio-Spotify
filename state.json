@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T05:07:02.176204+01:00",
+"updated": "2026-12-24T05:19:02.176510+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T05:03:02.176082+01:00",
+"synced": "2026-12-24T05:19:02.176510+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -12,12 +12,24 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 170
+"2026-12-23": 173
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAq9sUaIMY1FyvvUmEf2WZF0jki6ujP",
+"snapshot": "AAAq9xRALfi+Bd6Uj4hf1u2z/NWfZfQ2",
 "playlist": [
+[
+"2026-12-24T05:11|Beastie Boys|Intergalactic",
+"spotify:track:5fpizYGbi5IQoEraj6FP0R"
+],
+[
+"2026-12-24T05:07|Moonlight Breakfast|If Not Now, Then When?!",
+"spotify:track:7rqjXsHITwfxR5XoKIGsaJ"
+],
+[
+"2026-12-24T05:03|Kronstad 23|Høytrykk",
+"spotify:track:6B44D99N2FplJvlfUBIdzV"
+],
 [
 "2026-12-23T20:53|Jordan Rakei|Enemies",
 "spotify:track:0X9GwAax0c0HPe3iIoDVW6"
@@ -3468,6 +3480,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T05:11|Beastie Boys|Intergalactic",
+"t": "2026-12-24T05:11:00+01:00",
+"artist": "Beastie Boys",
+"title": "Intergalactic"
+},
+{
+"id": "2026-12-24T05:07|Moonlight Breakfast|If Not Now, Then When?!",
+"t": "2026-12-24T05:07:00+01:00",
+"artist": "Moonlight Breakfast",
+"title": "If Not Now, Then When?!"
+},
+{
+"id": "2026-12-24T05:03|Kronstad 23|Høytrykk",
+"t": "2026-12-24T05:03:00+01:00",
+"artist": "Kronstad 23",
+"title": "Høytrykk"
+},
 {
 "id": "2026-12-23T20:53|Jordan Rakei|Enemies",
 "t": "2026-12-23T20:53:00+01:00",
@@ -8795,24 +8825,6 @@
 "t": "2026-12-17T05:24:00+01:00",
 "artist": "Theophilus London feat. Ariel Pink",
 "title": "Revenge"
-},
-{
-"id": "2026-12-17T05:19|Richard de Bordeaux & Daniel Beretta|La drogue",
-"t": "2026-12-17T05:19:00+01:00",
-"artist": "Richard de Bordeaux & Daniel Beretta",
-"title": "La drogue"
-},
-{
-"id": "2026-12-17T05:14|Absolute Beginner|Hammerhart",
-"t": "2026-12-17T05:14:00+01:00",
-"artist": "Absolute Beginner",
-"title": "Hammerhart"
-},
-{
-"id": "2026-12-17T05:08|Donkey Kid|Goldmine",
-"t": "2026-12-17T05:08:00+01:00",
-"artist": "Donkey Kid",
-"title": "Goldmine"
 }
 ]
 }
