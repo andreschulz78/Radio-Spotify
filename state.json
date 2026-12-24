@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T10:11:15.196146+01:00",
+"updated": "2026-12-24T10:23:15.196527+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T10:07:15.196023+01:00",
+"synced": "2026-12-24T10:23:15.196527+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 45
+"2026-12-24": 49
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArEbv91kzDUnyALR3rEyIIOGbCCaav",
+"snapshot": "AAArE8l1QPTY0H+JLCucTXDTq0NEfR1M",
 "playlist": [
+[
+"2026-12-24T10:08|La Roux|Bulletproof",
+"spotify:track:3kMrazSvILsgcwtidZd1Qd"
+],
+[
+"2026-12-24T10:04|Get Well Soon|Siri, What Ruined The West ?",
+"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
+],
 [
 "2026-12-24T09:55|Automatic|Shadowplay",
 "spotify:track:0pT1m2UpNBliUb6W7S7YzA"
@@ -3488,10 +3496,6 @@
 "spotify:track:5L4wkEs9zcqdbTr08e50nz"
 ],
 [
-"2026-12-17T10:23|Kevin Morby|PBJ (Edit)",
-"spotify:track:5rjtzSA5VBWg7zmuOGg5Dz"
-],
-[
 "2026-12-17T10:20|Fugees|Ready Or Not",
 "spotify:track:3vZO25GdYuqFrR1kzZADnp"
 ],
@@ -3653,6 +3657,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T10:08|La Roux|Bulletproof",
+"t": "2026-12-24T10:08:00+01:00",
+"artist": "La Roux",
+"title": "Bulletproof"
+},
 {
 "id": "2026-12-24T10:04|Get Well Soon|Siri, What Ruined The West ?",
 "t": "2026-12-24T10:04:00+01:00",
@@ -9040,18 +9050,6 @@
 "t": "2026-12-17T10:27:00+01:00",
 "artist": "Wanda",
 "title": "Ciao Baby"
-},
-{
-"id": "2026-12-17T10:23|Kevin Morby|PBJ (Edit)",
-"t": "2026-12-17T10:23:00+01:00",
-"artist": "Kevin Morby",
-"title": "PBJ (Edit)"
-},
-{
-"id": "2026-12-17T10:20|Fugees|Ready Or Not",
-"t": "2026-12-17T10:20:00+01:00",
-"artist": "Fugees",
-"title": "Ready Or Not"
 }
 ]
 }
