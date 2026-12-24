@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T11:23:15.198550+01:00",
+"updated": "2026-12-24T11:35:15.198892+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T11:11:15.198133+01:00",
+"synced": "2026-12-24T11:27:15.198667+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 55
+"2026-12-24": 59
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArFulOBr9Q0EAGiWdYeNymLsQJESyv",
+"snapshot": "AAArF6dtABNmuMm0sYSCrU6cDVToCeYW",
 "playlist": [
+[
+"2026-12-24T11:18|Prince|Another Lonely Christmas",
+"spotify:track:0ZSkK9t4ARZaGOCRKOJy6v"
+],
+[
+"2026-12-24T11:09|blackwave. feat. David Ngyah|Elusive",
+"spotify:track:4mbOTHs6heygME9uDHg0mf"
+],
 [
 "2026-12-24T11:06|Still Blank|Ain't Quite Right (Edit)",
 "spotify:track:5nWOtBZtVpDEhPBhDZzudd"
@@ -3689,6 +3697,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T11:31|Janelle Monáe feat. Big Boi|Tightrope",
+"t": "2026-12-24T11:31:00+01:00",
+"artist": "Janelle Monáe feat. Big Boi",
+"title": "Tightrope"
+},
+{
+"id": "2026-12-24T11:27|Linka Moja|Men R Dogs",
+"t": "2026-12-24T11:27:00+01:00",
+"artist": "Linka Moja",
+"title": "Men R Dogs"
+},
+{
+"id": "2026-12-24T11:23|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"t": "2026-12-24T11:23:00+01:00",
+"artist": "INNENRÄUME",
+"title": "Zwischen den Spuren (Radio Edit)"
+},
+{
+"id": "2026-12-24T11:18|Prince|Another Lonely Christmas",
+"t": "2026-12-24T11:18:00+01:00",
+"artist": "Prince",
+"title": "Another Lonely Christmas"
+},
 {
 "id": "2026-12-24T11:09|blackwave. feat. David Ngyah|Elusive",
 "t": "2026-12-24T11:09:00+01:00",
@@ -9064,24 +9096,6 @@
 "t": "2026-12-17T11:39:00+01:00",
 "artist": "Die Höchste Eisenbahn feat. Judith Holofernes",
 "title": "Vergangenheit"
-},
-{
-"id": "2026-12-17T11:34|Getdown Services|I Cant Die Like That",
-"t": "2026-12-17T11:34:00+01:00",
-"artist": "Getdown Services",
-"title": "I Cant Die Like That"
-},
-{
-"id": "2026-12-17T11:31|SOFY|50/50",
-"t": "2026-12-17T11:31:00+01:00",
-"artist": "SOFY",
-"title": "50/50"
-},
-{
-"id": "2026-12-17T11:26|Fionn Regan|Your love is Like Wine (Solstice Mix)",
-"t": "2026-12-17T11:26:00+01:00",
-"artist": "Fionn Regan",
-"title": "Your love is Like Wine (Solstice Mix)"
 }
 ]
 }
