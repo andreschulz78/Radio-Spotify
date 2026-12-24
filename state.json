@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T05:19:02.176510+01:00",
+"updated": "2026-12-24T05:31:02.176844+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -12,7 +12,8 @@
 "2026-12-20": 109,
 "2026-12-21": 143,
 "2026-12-22": 188,
-"2026-12-23": 173
+"2026-12-23": 175,
+"2026-12-24": 0
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3480,6 +3481,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T05:24|Black Pumas|More than a Love Song (Radio Edit)",
+"t": "2026-12-24T05:24:00+01:00",
+"artist": "Black Pumas",
+"title": "More than a Love Song (Radio Edit)"
+},
+{
+"id": "2026-12-24T05:20|The Ronettes|Sleigh Ride",
+"t": "2026-12-24T05:20:00+01:00",
+"artist": "The Ronettes",
+"title": "Sleigh Ride"
+},
+{
+"id": "2026-12-24T05:16|Leon Bridges|Light The Way",
+"t": "2026-12-24T05:16:00+01:00",
+"artist": "Leon Bridges",
+"title": "Light The Way"
+},
 {
 "id": "2026-12-24T05:11|Beastie Boys|Intergalactic",
 "t": "2026-12-24T05:11:00+01:00",
@@ -8813,18 +8832,6 @@
 "t": "2026-12-17T05:33:00+01:00",
 "artist": "Jagwar Ma",
 "title": "Come Save Me"
-},
-{
-"id": "2026-12-17T05:28|Django Django|Cameos",
-"t": "2026-12-17T05:28:00+01:00",
-"artist": "Django Django",
-"title": "Cameos"
-},
-{
-"id": "2026-12-17T05:24|Theophilus London feat. Ariel Pink|Revenge",
-"t": "2026-12-17T05:24:00+01:00",
-"artist": "Theophilus London feat. Ariel Pink",
-"title": "Revenge"
 }
 ]
 }
