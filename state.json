@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T13:28:02.426856+01:00",
+"updated": "2026-12-24T13:40:02.427251+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T13:20:02.426660+01:00",
+"synced": "2026-12-24T13:36:02.427108+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,20 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 80
+"2026-12-24": 81
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArH4tq4RjqZRKLcWyVggoub9BVwZ3v",
+"snapshot": "AAArIPJ+HYeStsDMx486THGPIHyD0JLP",
 "playlist": [
+[
+"2026-12-24T13:28|Will Butler|Anna",
+"spotify:track:7MFlxP5myxy1k52juOUITD"
+],
+[
+"2026-12-24T13:17|Tikhet|Burndowner",
+"spotify:track:76iRkapw7dHIlJhSoy7PCv"
+],
 [
 "2026-12-24T13:12|Die B-Migos|In meiner Hose wohnt ein Iltis",
 "spotify:track:0CiImSC9ZCxleVvlJpeZfW"
@@ -3785,6 +3793,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T13:37|Bob Dylan|Must Be Santa",
+"t": "2026-12-24T13:37:00+01:00",
+"artist": "Bob Dylan",
+"title": "Must Be Santa"
+},
+{
+"id": "2026-12-24T13:28|Will Butler|Anna",
+"t": "2026-12-24T13:28:00+01:00",
+"artist": "Will Butler",
+"title": "Anna"
+},
 {
 "id": "2026-12-24T13:21|Eels|Christmas Is Going To The Dog",
 "t": "2026-12-24T13:21:00+01:00",
@@ -9166,24 +9186,6 @@
 "t": "2026-12-17T13:44:00+01:00",
 "artist": "Tank And The Bangas",
 "title": "Ain’t That Deep"
-},
-{
-"id": "2026-12-17T13:39|Weezer|Say It Ain't So",
-"t": "2026-12-17T13:39:00+01:00",
-"artist": "Weezer",
-"title": "Say It Ain't So"
-},
-{
-"id": "2026-12-17T13:35|Agnes Obel|Laymelli (Edit)",
-"t": "2026-12-17T13:35:00+01:00",
-"artist": "Agnes Obel",
-"title": "Laymelli (Edit)"
-},
-{
-"id": "2026-12-17T13:31|Django Django|Shake And Tremble",
-"t": "2026-12-17T13:31:00+01:00",
-"artist": "Django Django",
-"title": "Shake And Tremble"
 }
 ]
 }
