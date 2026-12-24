@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T05:55:02.177449+01:00",
+"updated": "2026-12-24T06:07:02.177806+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T05:51:02.177363+01:00",
+"synced": "2026-12-24T06:07:02.177806+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,24 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 5
+"2026-12-24": 8
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAq+amJ1CX2ONP0mWmGhl+0NMLBrt+C",
+"snapshot": "AAAq+x8AK4xTeu2Jo8+IBtyjue82G4mK",
 "playlist": [
+[
+"2026-12-24T05:56|Bilderbuch|Eine Nacht in Manila",
+"spotify:track:5IdwM8zLcb5VzoN6T5iRmV"
+],
+[
+"2026-12-24T05:53|Tracey Thorn|Maybe This Christmas",
+"spotify:track:57fmGdDOZKPI1uFIymlXNH"
+],
+[
+"2026-12-24T05:49|Adele|I'll Be Waiting",
+"spotify:track:773cLidAUtw54fMCqWQzSa"
+],
 [
 "2026-12-24T05:44|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
 "spotify:track:1pDiRrLro0tlhsPSexB3Zv"
@@ -3464,10 +3476,6 @@
 "spotify:track:7aMdmpShbYFRbdJigosY7C"
 ],
 [
-"2026-12-17T06:07|Poliça|Carlines",
-"spotify:track:3yuU8d8ckQ1SeLNSynIurJ"
-],
-[
 "2026-12-17T05:57|Basement Jaxx|Just 1 Kiss",
 "spotify:track:0TOrK1IFmjgyLMXNHjFkyg"
 ],
@@ -3509,6 +3517,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T05:56|Bilderbuch|Eine Nacht in Manila",
+"t": "2026-12-24T05:56:00+01:00",
+"artist": "Bilderbuch",
+"title": "Eine Nacht in Manila"
+},
 {
 "id": "2026-12-24T05:53|Tracey Thorn|Maybe This Christmas",
 "t": "2026-12-24T05:53:00+01:00",
@@ -8860,18 +8874,6 @@
 "t": "2026-12-17T06:15:00+01:00",
 "artist": "Bleachers",
 "title": "Blood Brothers"
-},
-{
-"id": "2026-12-17T06:07|Poliça|Carlines",
-"t": "2026-12-17T06:07:00+01:00",
-"artist": "Poliça",
-"title": "Carlines"
-},
-{
-"id": "2026-12-17T05:57|Basement Jaxx|Just 1 Kiss",
-"t": "2026-12-17T05:57:00+01:00",
-"artist": "Basement Jaxx",
-"title": "Just 1 Kiss"
 }
 ]
 }
