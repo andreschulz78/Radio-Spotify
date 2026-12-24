@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T08:11:15.192554+01:00",
+"updated": "2026-12-24T08:23:15.192892+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T07:59:15.192141+01:00",
+"synced": "2026-12-24T08:15:15.192671+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,24 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 30
+"2026-12-24": 33
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArBgfTP+gc3l2NjwLNoB4mRbTLtIDB",
+"snapshot": "AAArBwTdl2E9xgOAPYFT7ZWOCqZ+BCkf",
 "playlist": [
+[
+"2026-12-24T08:11|The Big Moon|F.O.R.E.V.E.R",
+"spotify:track:0UaPOdi1O83vr1oTXaGqgx"
+],
+[
+"2026-12-24T08:04|Albert Hammond Jr.|Back To The 101",
+"spotify:track:750iyp8W6PCcCC7TtYy9Tf"
+],
+[
+"2026-12-24T07:56|Michael Kiwanuka|Cold Little Heart",
+"spotify:track:0qprlw0jfsW4H9cG0FFE0Z"
+],
 [
 "2026-12-24T07:51|The Style Council|Walls Come Tumbling Down",
 "spotify:track:7AayClH118cFwnChCu0rRc"
@@ -3589,6 +3601,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T08:16|Cat Power|The Greatest",
+"t": "2026-12-24T08:16:00+01:00",
+"artist": "Cat Power",
+"title": "The Greatest"
+},
+{
+"id": "2026-12-24T08:11|The Big Moon|F.O.R.E.V.E.R",
+"t": "2026-12-24T08:11:00+01:00",
+"artist": "The Big Moon",
+"title": "F.O.R.E.V.E.R"
+},
 {
 "id": "2026-12-24T08:04|Albert Hammond Jr.|Back To The 101",
 "t": "2026-12-24T08:04:00+01:00",
@@ -8976,18 +9000,6 @@
 "t": "2026-12-17T08:26:00+01:00",
 "artist": "Fee Aviv",
 "title": "Nothing"
-},
-{
-"id": "2026-12-17T08:18|The B-52's|Love Shack",
-"t": "2026-12-17T08:18:00+01:00",
-"artist": "The B-52's",
-"title": "Love Shack"
-},
-{
-"id": "2026-12-17T08:14|Bonobo|Shokoufeh",
-"t": "2026-12-17T08:14:00+01:00",
-"artist": "Bonobo",
-"title": "Shokoufeh"
 }
 ]
 }
