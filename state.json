@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-24T05:31:02.176844+01:00",
+"updated": "2026-12-24T05:43:02.177174+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-24T05:19:02.176510+01:00",
+"synced": "2026-12-24T05:35:02.176948+01:00",
 "pruned": "2026-12-24",
 "calls": {
 "2026-12-17": 171,
@@ -13,12 +13,28 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 0
+"2026-12-24": 2
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAq9xRALfi+Bd6Uj4hf1u2z/NWfZfQ2",
+"snapshot": "AAAq+JqI+4aFdXs1wHe/NWc3xuhzovoB",
 "playlist": [
+[
+"2026-12-24T05:32|The Killers|When You Were Young",
+"spotify:track:70wYA8oYHoMzhRRkARoMhU"
+],
+[
+"2026-12-24T05:28|Sana Sana Musica|Hay Que Volver",
+"spotify:track:28mufThIo9s1UELlx8Todx"
+],
+[
+"2026-12-24T05:24|Black Pumas|More than a Love Song (Radio Edit)",
+"spotify:track:75Bc1mWdIfftfh2qCYpNxA"
+],
+[
+"2026-12-24T05:16|Leon Bridges|Light The Way",
+"spotify:track:3G1hTUddM2diIyYA0yy9kS"
+],
 [
 "2026-12-24T05:11|Beastie Boys|Intergalactic",
 "spotify:track:5fpizYGbi5IQoEraj6FP0R"
@@ -3481,6 +3497,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-24T05:35|Tuvaband|Im Safely Passing in Time",
+"t": "2026-12-24T05:35:00+01:00",
+"artist": "Tuvaband",
+"title": "Im Safely Passing in Time"
+},
+{
+"id": "2026-12-24T05:32|The Killers|When You Were Young",
+"t": "2026-12-24T05:32:00+01:00",
+"artist": "The Killers",
+"title": "When You Were Young"
+},
+{
+"id": "2026-12-24T05:28|Sana Sana Musica|Hay Que Volver",
+"t": "2026-12-24T05:28:00+01:00",
+"artist": "Sana Sana Musica",
+"title": "Hay Que Volver"
+},
 {
 "id": "2026-12-24T05:24|Black Pumas|More than a Love Song (Radio Edit)",
 "t": "2026-12-24T05:24:00+01:00",
@@ -8814,24 +8848,6 @@
 "t": "2026-12-17T05:46:00+01:00",
 "artist": "Aaron",
 "title": "Blouson noir"
-},
-{
-"id": "2026-12-17T05:43|Bonaparte|KiOSKO",
-"t": "2026-12-17T05:43:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
-},
-{
-"id": "2026-12-17T05:39|Frank Sinatra|I Got Plenty Of Nothing (I Got Plenty O' Nuttin')",
-"t": "2026-12-17T05:39:00+01:00",
-"artist": "Frank Sinatra",
-"title": "I Got Plenty Of Nothing (I Got Plenty O' Nuttin')"
-},
-{
-"id": "2026-12-17T05:33|Jagwar Ma|Come Save Me",
-"t": "2026-12-17T05:33:00+01:00",
-"artist": "Jagwar Ma",
-"title": "Come Save Me"
 }
 ]
 }
