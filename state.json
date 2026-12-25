@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T07:22:49.298955+01:00",
+"updated": "2026-12-25T07:34:49.299280+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T07:10:49.298590+01:00",
+"synced": "2026-12-25T07:26:49.299039+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,28 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 13
+"2026-12-25": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArPX0ahfCNesCo37WrX3dNKXrzjb1L",
+"snapshot": "AAArPozDLcrzJZCGS4Z5ddhLprVH5cRO",
 "playlist": [
+[
+"2026-12-25T07:19|Travis|Re-offender",
+"spotify:track:5jZilEwR4vea6OOYXoxqO0"
+],
+[
+"2026-12-25T07:15|Joy Crookes|When You Were Mine",
+"spotify:track:05NwKm5My3fS780CUUDJFy"
+],
+[
+"2026-12-25T07:10|Sons Of Sevilla|Midnight Glow",
+"spotify:track:1dEbGqZ0AzCdRPhXPsVVyw"
+],
+[
+"2026-12-25T07:06|Kevin Morby|PBJ (Edit)",
+"spotify:track:5rjtzSA5VBWg7zmuOGg5Dz"
+],
 [
 "2026-12-25T07:04|Samantha Crain|Dragonfly",
 "spotify:track:2Z5DIhqjCI1MarKVEuV2hZ"
@@ -3377,6 +3393,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T07:23|Tomberlin|Wasted",
+"t": "2026-12-25T07:23:00+01:00",
+"artist": "Tomberlin",
+"title": "Wasted"
+},
+{
+"id": "2026-12-25T07:19|Travis|Re-offender",
+"t": "2026-12-25T07:19:00+01:00",
+"artist": "Travis",
+"title": "Re-offender"
+},
 {
 "id": "2026-12-25T07:15|Joy Crookes|When You Were Mine",
 "t": "2026-12-25T07:15:00+01:00",
@@ -8488,24 +8516,6 @@
 "t": "2026-12-18T07:38:00+01:00",
 "artist": "Tomte",
 "title": "Ich sang die ganze Zeit von dir"
-},
-{
-"id": "2026-12-18T07:33|Belle & Sebastian|She's Losing It",
-"t": "2026-12-18T07:33:00+01:00",
-"artist": "Belle & Sebastian",
-"title": "She's Losing It"
-},
-{
-"id": "2026-12-18T07:27|Homeboy Sandman|Do Your Own Thing",
-"t": "2026-12-18T07:27:00+01:00",
-"artist": "Homeboy Sandman",
-"title": "Do Your Own Thing"
-},
-{
-"id": "2026-12-18T07:24|Queens Of The Stone Age feat. Nikki Lane|Easy Street",
-"t": "2026-12-18T07:24:00+01:00",
-"artist": "Queens Of The Stone Age feat. Nikki Lane",
-"title": "Easy Street"
 }
 ]
 }
