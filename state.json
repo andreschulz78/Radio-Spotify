@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T15:02:59.997154+01:00",
+"updated": "2026-12-25T15:14:59.997441+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T14:54:59.996987+01:00",
+"synced": "2026-12-25T15:10:59.997343+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 132
+"2026-12-25": 134
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArYPTZIiftl19/oJ6OjaxJqVi/p3+q",
+"snapshot": "AAArYddPeG1ZSnedi04yNfMnRwrl7GQz",
 "playlist": [
+[
+"2026-12-25T15:05|Eartha Kitt|Santa Baby",
+"spotify:track:3EO3fBZjoiiNPozbdplKJf"
+],
+[
+"2026-12-25T14:56|Marika Hackman|Driving Under Stars",
+"spotify:track:0HotR5MIbpuG5FJs1pqhZ5"
+],
 [
 "2026-12-25T14:50|Michael Bublé|It's beginning to look a lot like Christmas",
 "spotify:track:3it2BvJfyhPEWF3kD2TZJ1"
@@ -3657,6 +3665,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T15:05|Eartha Kitt|Santa Baby",
+"t": "2026-12-25T15:05:00+01:00",
+"artist": "Eartha Kitt",
+"title": "Santa Baby"
+},
 {
 "id": "2026-12-25T14:56|Marika Hackman|Driving Under Stars",
 "t": "2026-12-25T14:56:00+01:00",
@@ -8816,18 +8830,6 @@
 "t": "2026-12-18T15:17:00+01:00",
 "artist": "Louie Austen",
 "title": "Amore"
-},
-{
-"id": "2026-12-18T15:07|Keshavara|Satori",
-"t": "2026-12-18T15:07:00+01:00",
-"artist": "Keshavara",
-"title": "Satori"
-},
-{
-"id": "2026-12-18T15:04|Just Jack|Starz In Their Eyes",
-"t": "2026-12-18T15:04:00+01:00",
-"artist": "Just Jack",
-"title": "Starz In Their Eyes"
 }
 ]
 }
