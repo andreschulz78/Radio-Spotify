@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T16:14:59.998919+01:00",
+"updated": "2026-12-25T16:26:59.999237+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T16:06:59.998730+01:00",
+"synced": "2026-12-25T16:22:59.999149+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 145
+"2026-12-25": 148
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArZQ/HXPDKSU/kDZlrh8mLyAjLGANw",
+"snapshot": "AAArZifuEUC7E5uGqBNBQaig8Bj7fsU2",
 "playlist": [
+[
+"2026-12-25T16:10|Shakin' Stevens|Merry Christmas Everyone",
+"spotify:track:1I4y3LiIAmElbZ222ja36Y"
+],
+[
+"2026-12-25T16:05|Die Roten Rosen|Weihnachtsmann vom Dach",
+"spotify:track:3PwusS1GnhbxnsXe7Gfo9a"
+],
 [
 "2026-12-25T15:58|Aurora Lacasa, Frank Schöbel, Odette, Dominique|Wir haben einen Weihnachtsbaum",
 "spotify:track:3fPnXqyN8PjLPFagoIBiGc"
@@ -3677,6 +3685,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T16:20|Brenda Lee|Rockin' Around The Christmas Tree",
+"t": "2026-12-25T16:20:00+01:00",
+"artist": "Brenda Lee",
+"title": "Rockin' Around The Christmas Tree"
+},
+{
+"id": "2026-12-25T16:10|Shakin' Stevens|Merry Christmas Everyone",
+"t": "2026-12-25T16:10:00+01:00",
+"artist": "Shakin' Stevens",
+"title": "Merry Christmas Everyone"
+},
 {
 "id": "2026-12-25T16:05|Die Roten Rosen|Weihnachtsmann vom Dach",
 "t": "2026-12-25T16:05:00+01:00",
@@ -8830,12 +8850,6 @@
 "t": "2026-12-18T16:31:00+01:00",
 "artist": "Blur",
 "title": "There's No Other Way"
-},
-{
-"id": "2026-12-18T16:23|Wilco|If I Ever Was A Child",
-"t": "2026-12-18T16:23:00+01:00",
-"artist": "Wilco",
-"title": "If I Ever Was A Child"
 }
 ]
 }
