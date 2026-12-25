@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T10:46:49.304693+01:00",
+"updated": "2026-12-25T10:58:49.305019+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T10:38:49.304488+01:00",
+"synced": "2026-12-25T10:54:49.304939+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 58
+"2026-12-25": 62
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArSxVKUeSXpaSf8QCXCEsHqehRSR9t",
+"snapshot": "AAArTPy1wmAV5neAriusD8+aiTzYDyx0",
 "playlist": [
+[
+"2026-12-25T10:42|El Vez|Feliz Navidad",
+"spotify:track:79HjzWum0xKMnUSZvytgmM"
+],
+[
+"2026-12-25T10:36|Die Toten Hosen|Willi's weiße Weihnacht",
+"spotify:track:4XxSDYmPYmeV4qWcvTUE4T"
+],
 [
 "2026-12-25T10:30|Tracey Thorn|Joy",
 "spotify:track:23v83HjCAt9PlwQ8A2lEHT"
@@ -3517,6 +3525,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T10:49|Bing Crosby feat. David Bowie & London Symphony Orchestra|Peace On Earth / Little Drummer Boy",
+"t": "2026-12-25T10:49:00+01:00",
+"artist": "Bing Crosby feat. David Bowie & London Symphony Orchestra",
+"title": "Peace On Earth / Little Drummer Boy"
+},
+{
+"id": "2026-12-25T10:45|Miles Davis|Blue Xmas (Blue Christmas)",
+"t": "2026-12-25T10:45:00+01:00",
+"artist": "Miles Davis",
+"title": "Blue Xmas (Blue Christmas)"
+},
 {
 "id": "2026-12-25T10:42|El Vez|Feliz Navidad",
 "t": "2026-12-25T10:42:00+01:00",
@@ -8670,24 +8690,6 @@
 "t": "2026-12-18T11:06:00+01:00",
 "artist": "Joel Sarakula",
 "title": "They Can't Catch Me"
-},
-{
-"id": "2026-12-18T10:57|El Michels Affair|Lavender Buds",
-"t": "2026-12-18T10:57:00+01:00",
-"artist": "El Michels Affair",
-"title": "Lavender Buds"
-},
-{
-"id": "2026-12-18T10:52|Still Corners|The Creeps",
-"t": "2026-12-18T10:52:00+01:00",
-"artist": "Still Corners",
-"title": "The Creeps"
-},
-{
-"id": "2026-12-18T10:47|Bruce Springsteen|I'm On Fire",
-"t": "2026-12-18T10:47:00+01:00",
-"artist": "Bruce Springsteen",
-"title": "I'm On Fire"
 }
 ]
 }
