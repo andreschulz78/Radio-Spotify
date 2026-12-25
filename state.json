@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T13:38:59.995096+01:00",
+"updated": "2026-12-25T13:50:59.995410+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T13:34:59.995009+01:00",
+"synced": "2026-12-25T13:50:59.995410+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 107
+"2026-12-25": 111
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArWcPKz0kI6UMtpxjIRyQNcHKr9PWG",
+"snapshot": "AAArWsH8yVTECd/WqCbmRZoCEP5ezsN4",
 "playlist": [
+[
+"2026-12-25T13:39|Fleet Foxes|White Winter Hymnal",
+"spotify:track:1FrautEtRpRhBHaHgkFn6S"
+],
+[
+"2026-12-25T13:36|Frank Sinatra|Jingle bells",
+"spotify:track:4HEOgBHRCExyYVeTyrXsnL"
+],
 [
 "2026-12-25T13:27|Dresdner Kreuzchor|Stille Nacht, heilige Nacht",
 "spotify:track:4rXTxkK6q4LLBIUbZs1mcH"
@@ -3613,6 +3621,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T13:46|Tom Petty & The Heartbreakers|Christmas All Over Again",
+"t": "2026-12-25T13:46:00+01:00",
+"artist": "Tom Petty & The Heartbreakers",
+"title": "Christmas All Over Again"
+},
+{
+"id": "2026-12-25T13:39|Fleet Foxes|White Winter Hymnal",
+"t": "2026-12-25T13:39:00+01:00",
+"artist": "Fleet Foxes",
+"title": "White Winter Hymnal"
+},
+{
+"id": "2026-12-25T13:36|Frank Sinatra|Jingle bells",
+"t": "2026-12-25T13:36:00+01:00",
+"artist": "Frank Sinatra",
+"title": "Jingle bells"
+},
 {
 "id": "2026-12-25T13:27|Dresdner Kreuzchor|Stille Nacht, heilige Nacht",
 "t": "2026-12-25T13:27:00+01:00",
@@ -8772,18 +8798,6 @@
 "t": "2026-12-18T13:54:00+01:00",
 "artist": "Moscoman feat. Tom Sanders",
 "title": "What Do We Care"
-},
-{
-"id": "2026-12-18T13:48|Pip Millett|Tomorrow Will Come",
-"t": "2026-12-18T13:48:00+01:00",
-"artist": "Pip Millett",
-"title": "Tomorrow Will Come"
-},
-{
-"id": "2026-12-18T13:44|OutKast|Roses",
-"t": "2026-12-18T13:44:00+01:00",
-"artist": "OutKast",
-"title": "Roses"
 }
 ]
 }
