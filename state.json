@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T09:34:49.302603+01:00",
+"updated": "2026-12-25T09:46:49.302949+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 43
+"2026-12-25": 45
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3489,6 +3489,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T09:31|Kurtis Blow|Christmas Rappin' (Maxi)",
+"t": "2026-12-25T09:31:00+01:00",
+"artist": "Kurtis Blow",
+"title": "Christmas Rappin' (Maxi)"
+},
 {
 "id": "2026-12-25T09:26|Broilers|Grauer Schnee",
 "t": "2026-12-25T09:26:00+01:00",
@@ -8642,18 +8648,6 @@
 "t": "2026-12-18T09:59:00+01:00",
 "artist": "Kitty Solaris",
 "title": "Follow the Beatniks"
-},
-{
-"id": "2026-12-18T09:42|Kings Of Convenience|Misread",
-"t": "2026-12-18T09:42:00+01:00",
-"artist": "Kings Of Convenience",
-"title": "Misread"
-},
-{
-"id": "2026-12-18T09:35|Phoenix|Lisztomania (Radio Edit)",
-"t": "2026-12-18T09:35:00+01:00",
-"artist": "Phoenix",
-"title": "Lisztomania (Radio Edit)"
 }
 ]
 }
