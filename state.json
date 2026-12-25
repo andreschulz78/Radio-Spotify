@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T19:45:31.692903+01:00",
+"updated": "2026-12-25T19:57:31.693263+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9032,12 +9032,6 @@
 "t": "2026-12-18T20:06:00+01:00",
 "artist": "Chinchilla",
 "title": "The Chain"
-},
-{
-"id": "2026-12-18T19:56|Charles & Eddie|Would I Lie To You?",
-"t": "2026-12-18T19:56:00+01:00",
-"artist": "Charles & Eddie",
-"title": "Would I Lie To You?"
 }
 ]
 }
