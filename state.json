@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T06:46:49.297926+01:00",
+"updated": "2026-12-25T06:58:49.298265+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T06:38:49.297706+01:00",
+"synced": "2026-12-25T06:54:49.298156+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 9
+"2026-12-25": 10
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArO5N/zBhVyLv7vIEKQ+9EShnWsRRg",
+"snapshot": "AAArPK0jC4SrSc/ZaXwQ8PVgGYRVdJaA",
 "playlist": [
+[
+"2026-12-25T06:41|Dave Matthews Band|Crash Into Me",
+"spotify:track:77pOyJP8PK4XoUr80TqJjr"
+],
+[
+"2026-12-25T06:35|Bonaparte|Château Lafite",
+"spotify:track:1mvJBRTXJWPFrPRQQeIxHW"
+],
 [
 "2026-12-25T06:28|Rio Kosta|One With You",
 "spotify:track:4UA9BY8JQInSZIn8I1XztA"
@@ -3353,6 +3361,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T06:50|Kim Gordon|Play Me",
+"t": "2026-12-25T06:50:00+01:00",
+"artist": "Kim Gordon",
+"title": "Play Me"
+},
 {
 "id": "2026-12-25T06:41|Dave Matthews Band|Crash Into Me",
 "t": "2026-12-25T06:41:00+01:00",
@@ -8458,24 +8472,6 @@
 "t": "2026-12-18T07:05:00+01:00",
 "artist": "Beatsteaks",
 "title": "Dead Man"
-},
-{
-"id": "2026-12-18T06:56|Waldeck|Make My Day",
-"t": "2026-12-18T06:56:00+01:00",
-"artist": "Waldeck",
-"title": "Make My Day"
-},
-{
-"id": "2026-12-18T06:50|Obongjayar|Sweet Danger",
-"t": "2026-12-18T06:50:00+01:00",
-"artist": "Obongjayar",
-"title": "Sweet Danger"
-},
-{
-"id": "2026-12-18T06:47|Hot Chip feat. Beth Ditto|Me In Your Head (Radio Edit)",
-"t": "2026-12-18T06:47:00+01:00",
-"artist": "Hot Chip feat. Beth Ditto",
-"title": "Me In Your Head (Radio Edit)"
 }
 ]
 }
