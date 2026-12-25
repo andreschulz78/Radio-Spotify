@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T20:21:31.693986+01:00",
+"updated": "2026-12-25T20:33:31.694325+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T19:25:31.692252+01:00",
+"synced": "2026-12-25T20:25:31.694088+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,11 +13,11 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 181
+"2026-12-25": 182
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArbzc7YS1/qNMo0NAN9YRNt3o9plxM",
+"snapshot": "AAArcAf4qbpD3efbm0y1Q1SU3V2hRlG5",
 "playlist": [
 [
 "2026-12-25T18:50|John Lennon|Happy Xmas (War Is Over)",
@@ -3338,10 +3338,6 @@
 [
 "2026-12-18T20:29|Red Hot Chili Peppers|Californication (Edit)",
 "spotify:track:34KTEhpPjq6IAgQg2yzJAL"
-],
-[
-"2026-12-18T20:25|Carol Schuler feat. Del Fume|Tired Heart",
-"spotify:track:42A3yixqQBURKKllo3Ygkq"
 ],
 [
 "2026-12-18T20:19|Alessi Brothers|Seabird",
@@ -9008,18 +9004,6 @@
 "t": "2026-12-18T20:39:00+01:00",
 "artist": "Ex:Re",
 "title": "Sleep"
-},
-{
-"id": "2026-12-18T20:29|Red Hot Chili Peppers|Californication (Edit)",
-"t": "2026-12-18T20:29:00+01:00",
-"artist": "Red Hot Chili Peppers",
-"title": "Californication (Edit)"
-},
-{
-"id": "2026-12-18T20:25|Carol Schuler feat. Del Fume|Tired Heart",
-"t": "2026-12-18T20:25:00+01:00",
-"artist": "Carol Schuler feat. Del Fume",
-"title": "Tired Heart"
 }
 ]
 }
