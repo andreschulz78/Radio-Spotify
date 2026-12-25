@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T13:14:59.994515+01:00",
+"updated": "2026-12-25T13:26:59.994794+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T13:02:59.994195+01:00",
+"synced": "2026-12-25T13:18:59.994611+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,16 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 100
+"2026-12-25": 105
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArV8r7EoZMpWULwKE8fleU5p/NjkPO",
+"snapshot": "AAArWGmv+orCPElirG5TU3in+KtOUJCy",
 "playlist": [
+[
+"2026-12-25T13:05|AC/DC|Mistress for Christmas",
+"spotify:track:6xwxKqCIdrs0RDWkmFxzZs"
+],
 [
 "2026-12-25T12:55|Knorkator|Weihnachtsschimpfe",
 "spotify:track:2i59h0iPR4kORnxAr0vBNL"
@@ -3601,6 +3605,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T13:22|John Williams & Chorus|Carol Of The Bells (Home Alone Soundtrack)",
+"t": "2026-12-25T13:22:00+01:00",
+"artist": "John Williams & Chorus",
+"title": "Carol Of The Bells (Home Alone Soundtrack)"
+},
+{
+"id": "2026-12-25T13:19|Chuck Berry|Run Rudolph run",
+"t": "2026-12-25T13:19:00+01:00",
+"artist": "Chuck Berry",
+"title": "Run Rudolph run"
+},
+{
+"id": "2026-12-25T13:09|The Jackson Five|Santa Claus is coming to town",
+"t": "2026-12-25T13:09:00+01:00",
+"artist": "The Jackson Five",
+"title": "Santa Claus is coming to town"
+},
 {
 "id": "2026-12-25T13:05|AC/DC|Mistress for Christmas",
 "t": "2026-12-25T13:05:00+01:00",
@@ -8760,18 +8782,6 @@
 "t": "2026-12-18T13:29:00+01:00",
 "artist": "2raumwohnung",
 "title": "Lass die Pferde frei (Radio Edit)"
-},
-{
-"id": "2026-12-18T13:22|Automatic|Shadowplay",
-"t": "2026-12-18T13:22:00+01:00",
-"artist": "Automatic",
-"title": "Shadowplay"
-},
-{
-"id": "2026-12-18T13:19|Whirlpool Productions|The Cold Song",
-"t": "2026-12-18T13:19:00+01:00",
-"artist": "Whirlpool Productions",
-"title": "The Cold Song"
 }
 ]
 }
