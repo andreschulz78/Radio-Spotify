@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T12:02:59.992596+01:00",
+"updated": "2026-12-25T12:14:59.992926+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T11:58:59.992502+01:00",
+"synced": "2026-12-25T12:14:59.992926+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 81
+"2026-12-25": 85
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArUJqWn3hKwUOUZonETYQQNKmvkz3f",
+"snapshot": "AAArVH/vbed9j5jHxm8nWS9JeTsBVqxe",
 "playlist": [
+[
+"2026-12-25T12:05|Beatsteaks|Merry Xmas everybody",
+"spotify:track:3rQPME2hICN7eZdpzdb6LJ"
+],
+[
+"2026-12-25T11:56|Sinéad O'Connor|Silent Night",
+"spotify:track:2RAF2PyN7pJ7rhTTxk3zpj"
+],
 [
 "2026-12-25T11:51|Erdmöbel|Weihnachten",
 "spotify:track:29PLK9jXS0jgldg4zLW3L2"
@@ -3312,10 +3320,6 @@
 "spotify:track:3FdJLESuBrb3B9Fh9We3Fl"
 ],
 [
-"2026-12-18T12:14|New German Cinema|Water Drops",
-"spotify:track:65SwobxDwUigYvd91PIAuF"
-],
-[
 "2026-12-18T12:05|Boy Harsher|Tough Luck (When You Don't Call)",
 "spotify:track:109AVLNWp2BnTXTzF4j6XE"
 ],
@@ -3565,6 +3569,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T12:05|Beatsteaks|Merry Xmas everybody",
+"t": "2026-12-25T12:05:00+01:00",
+"artist": "Beatsteaks",
+"title": "Merry Xmas everybody"
+},
 {
 "id": "2026-12-25T11:56|Sinéad O'Connor|Silent Night",
 "t": "2026-12-25T11:56:00+01:00",
@@ -8730,18 +8740,6 @@
 "t": "2026-12-18T12:23:00+01:00",
 "artist": "Dottie Andersson",
 "title": "Wind That Makes The Subway Sound"
-},
-{
-"id": "2026-12-18T12:14|New German Cinema|Water Drops",
-"t": "2026-12-18T12:14:00+01:00",
-"artist": "New German Cinema",
-"title": "Water Drops"
-},
-{
-"id": "2026-12-18T12:05|Boy Harsher|Tough Luck (When You Don't Call)",
-"t": "2026-12-18T12:05:00+01:00",
-"artist": "Boy Harsher",
-"title": "Tough Luck (When You Don't Call)"
 }
 ]
 }
