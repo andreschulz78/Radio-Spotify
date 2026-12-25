@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T06:58:49.298265+01:00",
+"updated": "2026-12-25T07:10:49.298590+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T06:54:49.298156+01:00",
+"synced": "2026-12-25T07:10:49.298590+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,28 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 10
+"2026-12-25": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArPK0jC4SrSc/ZaXwQ8PVgGYRVdJaA",
+"snapshot": "AAArPX0ahfCNesCo37WrX3dNKXrzjb1L",
 "playlist": [
+[
+"2026-12-25T07:04|Samantha Crain|Dragonfly",
+"spotify:track:2Z5DIhqjCI1MarKVEuV2hZ"
+],
+[
+"2026-12-25T06:57|Whitney|Kansas",
+"spotify:track:0x0OjST3CNulTlhzLybBc9"
+],
+[
+"2026-12-25T06:52|CECI feat. Lords of Lounge|Honey Honey",
+"spotify:track:1I3D3G5pwYFKNYGIYTLRCq"
+],
+[
+"2026-12-25T06:50|Kim Gordon|Play Me",
+"spotify:track:3r8jMGukBwtwapk6C8QrA3"
+],
 [
 "2026-12-25T06:41|Dave Matthews Band|Crash Into Me",
 "spotify:track:77pOyJP8PK4XoUr80TqJjr"
@@ -3361,6 +3377,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T07:04|Samantha Crain|Dragonfly",
+"t": "2026-12-25T07:04:00+01:00",
+"artist": "Samantha Crain",
+"title": "Dragonfly"
+},
+{
+"id": "2026-12-25T06:57|Whitney|Kansas",
+"t": "2026-12-25T06:57:00+01:00",
+"artist": "Whitney",
+"title": "Kansas"
+},
+{
+"id": "2026-12-25T06:52|CECI feat. Lords of Lounge|Honey Honey",
+"t": "2026-12-25T06:52:00+01:00",
+"artist": "CECI feat. Lords of Lounge",
+"title": "Honey Honey"
+},
 {
 "id": "2026-12-25T06:50|Kim Gordon|Play Me",
 "t": "2026-12-25T06:50:00+01:00",
@@ -8466,12 +8500,6 @@
 "t": "2026-12-18T07:12:00+01:00",
 "artist": "Fleet Foxes",
 "title": "Angel In The Snow"
-},
-{
-"id": "2026-12-18T07:05|Beatsteaks|Dead Man",
-"t": "2026-12-18T07:05:00+01:00",
-"artist": "Beatsteaks",
-"title": "Dead Man"
 }
 ]
 }
