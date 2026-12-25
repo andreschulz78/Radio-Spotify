@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T15:38:59.998045+01:00",
+"updated": "2026-12-25T15:50:59.998332+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T15:34:59.997940+01:00",
+"synced": "2026-12-25T15:50:59.998332+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 137
+"2026-12-25": 140
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArYtIw8y7oAwcx4GYkRrwasDKujKU9",
+"snapshot": "AAArY0/Q6fBbimcMtiYTLt7p7aHORP3G",
 "playlist": [
+[
+"2026-12-25T15:42|Element Of Crime|Weihnachten",
+"spotify:track:4G2OMtkOu7UJFcbLFmwmhw"
+],
+[
+"2026-12-25T15:33|Basement 5|Last White Christmas",
+"spotify:track:1APFKvXYMDkZwNQc7rwZzF"
+],
 [
 "2026-12-25T15:05|Eartha Kitt|Santa Baby",
 "spotify:track:3EO3fBZjoiiNPozbdplKJf"
@@ -3661,6 +3669,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T15:42|Element Of Crime|Weihnachten",
+"t": "2026-12-25T15:42:00+01:00",
+"artist": "Element Of Crime",
+"title": "Weihnachten"
+},
+{
+"id": "2026-12-25T15:38|The Ronettes|Sleigh Ride",
+"t": "2026-12-25T15:38:00+01:00",
+"artist": "The Ronettes",
+"title": "Sleigh Ride"
+},
 {
 "id": "2026-12-25T15:33|Basement 5|Last White Christmas",
 "t": "2026-12-25T15:33:00+01:00",
@@ -8814,12 +8834,6 @@
 "t": "2026-12-18T15:51:00+01:00",
 "artist": "Wet Leg",
 "title": "pokemon"
-},
-{
-"id": "2026-12-18T15:48|Broken Bells|The High Road",
-"t": "2026-12-18T15:48:00+01:00",
-"artist": "Broken Bells",
-"title": "The High Road"
 }
 ]
 }
