@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T11:10:49.305310+01:00",
+"updated": "2026-12-25T11:22:49.305639+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 67
+"2026-12-25": 69
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3537,6 +3537,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T11:14|The Free Design|Close your mouth (It's Christmas)",
+"t": "2026-12-25T11:14:00+01:00",
+"artist": "The Free Design",
+"title": "Close your mouth (It's Christmas)"
+},
 {
 "id": "2026-12-25T11:04|Coldplay|Christmas Lights",
 "t": "2026-12-25T11:04:00+01:00",
@@ -8708,12 +8714,6 @@
 "t": "2026-12-18T11:23:00+01:00",
 "artist": "Amy Winehouse",
 "title": "I Saw Mommy Kissing Santa Claus"
-},
-{
-"id": "2026-12-18T11:17|Fontaines D.C.|Japan",
-"t": "2026-12-18T11:17:00+01:00",
-"artist": "Fontaines D.C.",
-"title": "Japan"
 }
 ]
 }
