@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T09:58:49.303274+01:00",
+"updated": "2026-12-25T10:10:49.303828+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T09:50:49.303051+01:00",
+"synced": "2026-12-25T10:06:49.303740+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 48
+"2026-12-25": 51
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArSDs1T8OobtUd3wSqhsxXf8AfYcqH",
+"snapshot": "AAArSXjdnUD35AMAc6EABMCNEh4AJDnj",
 "playlist": [
+[
+"2026-12-25T09:55|Low|Long Way Around the Sea",
+"spotify:track:5lipCYTlNhJ5U8CbwJ731r"
+],
+[
+"2026-12-25T09:50|The Darkness|Christmas time (Don't let the bells end)",
+"spotify:track:6CFaXCTcip2BhzKetDKR6b"
+],
 [
 "2026-12-25T09:46|The Greedies|A Merry Jingle",
 "spotify:track:7Llj2T7PPLNMkoEPEgWxEo"
@@ -3493,6 +3501,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T10:06|Faber|Heiligabig ich bin bsoffe",
+"t": "2026-12-25T10:06:00+01:00",
+"artist": "Faber",
+"title": "Heiligabig ich bin bsoffe"
+},
+{
+"id": "2026-12-25T09:55|Low|Long Way Around the Sea",
+"t": "2026-12-25T09:55:00+01:00",
+"artist": "Low",
+"title": "Long Way Around the Sea"
+},
 {
 "id": "2026-12-25T09:50|The Darkness|Christmas time (Don't let the bells end)",
 "t": "2026-12-25T09:50:00+01:00",
@@ -8652,18 +8672,6 @@
 "t": "2026-12-18T10:14:00+01:00",
 "artist": "The Prodigy",
 "title": "Firestarter"
-},
-{
-"id": "2026-12-18T10:07|Leon Bridges|Talk it over",
-"t": "2026-12-18T10:07:00+01:00",
-"artist": "Leon Bridges",
-"title": "Talk it over"
-},
-{
-"id": "2026-12-18T09:59|Kitty Solaris|Follow the Beatniks",
-"t": "2026-12-18T09:59:00+01:00",
-"artist": "Kitty Solaris",
-"title": "Follow the Beatniks"
 }
 ]
 }
