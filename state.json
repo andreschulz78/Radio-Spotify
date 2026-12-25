@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T12:26:59.993253+01:00",
+"updated": "2026-12-25T12:38:59.993562+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T12:14:59.992926+01:00",
+"synced": "2026-12-25T12:30:59.993363+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 86
+"2026-12-25": 89
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArVH/vbed9j5jHxm8nWS9JeTsBVqxe",
+"snapshot": "AAArVdNt6Kn1UvaVhmm3/7h9+5JRmNaW",
 "playlist": [
+[
+"2026-12-25T12:21|Elton John|Step into Christmas",
+"spotify:track:6sBWmE23q6xQHlnEZ8jYPT"
+],
+[
+"2026-12-25T12:10|Karel Svoboda|Drei Haselnüsse für Aschenbrödel (Titelthema)",
+"spotify:track:0lQUcdbllruP3TSVrsNGnC"
+],
 [
 "2026-12-25T12:05|Beatsteaks|Merry Xmas everybody",
 "spotify:track:3rQPME2hICN7eZdpzdb6LJ"
@@ -3569,6 +3577,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T12:29|Enno Bunger|O je, Tannenbaum!",
+"t": "2026-12-25T12:29:00+01:00",
+"artist": "Enno Bunger",
+"title": "O je, Tannenbaum!"
+},
 {
 "id": "2026-12-25T12:21|Elton John|Step into Christmas",
 "t": "2026-12-25T12:21:00+01:00",
@@ -8728,24 +8742,6 @@
 "t": "2026-12-18T12:44:00+01:00",
 "artist": "Elfi",
 "title": "A2"
-},
-{
-"id": "2026-12-18T12:38|The Damned|Life Goes On",
-"t": "2026-12-18T12:38:00+01:00",
-"artist": "The Damned",
-"title": "Life Goes On"
-},
-{
-"id": "2026-12-18T12:32|Zoot Woman|Taken It All",
-"t": "2026-12-18T12:32:00+01:00",
-"artist": "Zoot Woman",
-"title": "Taken It All"
-},
-{
-"id": "2026-12-18T12:27|Fun Lovin' Criminals|Scooby Snacks",
-"t": "2026-12-18T12:27:00+01:00",
-"artist": "Fun Lovin' Criminals",
-"title": "Scooby Snacks"
 }
 ]
 }
