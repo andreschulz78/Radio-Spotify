@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T18:45:31.691043+01:00",
+"updated": "2026-12-25T18:57:31.691382+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T18:37:31.690836+01:00",
+"synced": "2026-12-25T18:53:31.691299+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,24 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 175
+"2026-12-25": 178
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArbPkN4wDuyQ/QmT/9ru0T4rnPfK/D",
+"snapshot": "AAArbQnl6vNtF/mKo/HKDeJFxTHH5gWz",
 "playlist": [
+[
+"2026-12-25T18:45|Wham!|Last Christmas",
+"spotify:track:73OZT1XgLleDwperqGjWH4"
+],
+[
+"2026-12-25T18:41|Chris Rea|Driving home for Christmas",
+"spotify:track:2TXUjpTBXJWPL1BCAXJWfI"
+],
+[
+"2026-12-25T18:38|Ramones|Merry Christmas (I don't want to fight tonight)",
+"spotify:track:6HA6r647BX7lOIDzQ3PBb9"
+],
 [
 "2026-12-25T18:31|Mariah Carey|All I want for Christmas is you",
 "spotify:track:0bYg9bo50gSsH3LtXe2SQn"
@@ -3765,6 +3777,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T18:50|John Lennon|Happy Xmas (War Is Over)",
+"t": "2026-12-25T18:50:00+01:00",
+"artist": "John Lennon",
+"title": "Happy Xmas (War Is Over)"
+},
+{
+"id": "2026-12-25T18:45|Wham!|Last Christmas",
+"t": "2026-12-25T18:45:00+01:00",
+"artist": "Wham!",
+"title": "Last Christmas"
+},
 {
 "id": "2026-12-25T18:41|Chris Rea|Driving home for Christmas",
 "t": "2026-12-25T18:41:00+01:00",
@@ -9032,12 +9056,6 @@
 "t": "2026-12-18T19:08:00+01:00",
 "artist": "Sports Team",
 "title": "The Drop"
-},
-{
-"id": "2026-12-18T18:56|Lily Allen|Dallas Major",
-"t": "2026-12-18T18:56:00+01:00",
-"artist": "Lily Allen",
-"title": "Dallas Major"
 }
 ]
 }
