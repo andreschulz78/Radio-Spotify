@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T11:34:49.306003+01:00",
+"updated": "2026-12-25T11:38:59.991994+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 73
+"2026-12-25": 74
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3549,6 +3549,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T11:29|Ryuichi Sakamoto|Merry Christmas, Mr. Lawrence (Piano)",
+"t": "2026-12-25T11:29:00+01:00",
+"artist": "Ryuichi Sakamoto",
+"title": "Merry Christmas, Mr. Lawrence (Piano)"
+},
 {
 "id": "2026-12-25T11:23|Rundfunk-Kinderchor Berlin|Sind die Lichter angezündet",
 "t": "2026-12-25T11:23:00+01:00",
@@ -8714,12 +8720,6 @@
 "t": "2026-12-18T11:44:00+01:00",
 "artist": "Farin Urlaub Racing Team",
 "title": "Die perfekte Diktatur"
-},
-{
-"id": "2026-12-18T11:35|Coldplay|Don't Panic",
-"t": "2026-12-18T11:35:00+01:00",
-"artist": "Coldplay",
-"title": "Don't Panic"
 }
 ]
 }
