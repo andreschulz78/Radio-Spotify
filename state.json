@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T14:02:59.995752+01:00",
+"updated": "2026-12-25T14:14:59.996027+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T13:50:59.995410+01:00",
+"synced": "2026-12-25T14:06:59.995845+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 112
+"2026-12-25": 116
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArWsH8yVTECd/WqCbmRZoCEP5ezsN4",
+"snapshot": "AAArXBSuc+aNBd6UAA/ctUfebklt9uzg",
 "playlist": [
+[
+"2026-12-25T13:57|Flake Lorenz|Happy Xmas (War Is Over)",
+"spotify:track:4zKXGYnaw7izfDEMBHyHbp"
+],
+[
+"2026-12-25T13:54|Sido|Weihnachtssong",
+"spotify:track:6WThOl17i45JZvEzjQmyPk"
+],
 [
 "2026-12-25T13:39|Fleet Foxes|White Winter Hymnal",
 "spotify:track:1FrautEtRpRhBHaHgkFn6S"
@@ -3304,10 +3312,6 @@
 "spotify:track:4YnHY5YzUWMBY8fRLTooKC"
 ],
 [
-"2026-12-18T14:06|Bilderbuch|Bungalow",
-"spotify:track:0xCXcq4y44uHJtJ7zZDF3d"
-],
-[
 "2026-12-18T13:57|Sirens Of Lesbos|Pala",
 "spotify:track:3nAqjMD9ckDroe4qo5ELmw"
 ],
@@ -3621,6 +3625,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T14:09|Vince Guaraldi Trio|O Tannenbaum",
+"t": "2026-12-25T14:09:00+01:00",
+"artist": "Vince Guaraldi Trio",
+"title": "O Tannenbaum"
+},
+{
+"id": "2026-12-25T14:05|Tracey Thorn|Tinsel and lights",
+"t": "2026-12-25T14:05:00+01:00",
+"artist": "Tracey Thorn",
+"title": "Tinsel and lights"
+},
+{
+"id": "2026-12-25T13:57|Flake Lorenz|Happy Xmas (War Is Over)",
+"t": "2026-12-25T13:57:00+01:00",
+"artist": "Flake Lorenz",
+"title": "Happy Xmas (War Is Over)"
+},
 {
 "id": "2026-12-25T13:54|Sido|Weihnachtssong",
 "t": "2026-12-25T13:54:00+01:00",
@@ -8774,24 +8796,6 @@
 "t": "2026-12-18T14:20:00+01:00",
 "artist": "ÄTNA",
 "title": "Hiatus"
-},
-{
-"id": "2026-12-18T14:14|Interpol|Iron City",
-"t": "2026-12-18T14:14:00+01:00",
-"artist": "Interpol",
-"title": "Iron City"
-},
-{
-"id": "2026-12-18T14:11|Lloyd Cole & The Commotions|Perfect Skin",
-"t": "2026-12-18T14:11:00+01:00",
-"artist": "Lloyd Cole & The Commotions",
-"title": "Perfect Skin"
-},
-{
-"id": "2026-12-18T14:06|Bilderbuch|Bungalow",
-"t": "2026-12-18T14:06:00+01:00",
-"artist": "Bilderbuch",
-"title": "Bungalow"
 }
 ]
 }
