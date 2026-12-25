@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T14:26:59.996314+01:00",
+"updated": "2026-12-25T14:38:59.996626+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T14:22:59.996212+01:00",
+"synced": "2026-12-25T14:38:59.996626+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,24 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 120
+"2026-12-25": 123
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArXjOXRAv9erXT3Z8pRAp6/VsgpdAF",
+"snapshot": "AAArX3mkLGG1ZvZXX6ATmyHpo7GpJ9wm",
 "playlist": [
+[
+"2026-12-25T14:33|Bobby Helms|Jingle Bell Rock",
+"spotify:track:4ZVqi1LXc17GM97iOZZzvc"
+],
+[
+"2026-12-25T14:24|The Yobs|C-H-R-I-S-T-M-A-S / Gloria (ab 01:10)",
+"spotify:track:3vPqxaYfe4Yt4rkR8Ku7Q6"
+],
+[
+"2026-12-25T14:22|Dean Martin|Let It Snow, Let It Snow, Let It Snow",
+"spotify:track:2uFaJJtFpPDc5Pa95XzTvg"
+],
 [
 "2026-12-25T14:09|Vince Guaraldi Trio|O Tannenbaum",
 "spotify:track:4YhY2qHdBmSX33uj8ms0oq"
@@ -3629,6 +3641,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T14:33|Bobby Helms|Jingle Bell Rock",
+"t": "2026-12-25T14:33:00+01:00",
+"artist": "Bobby Helms",
+"title": "Jingle Bell Rock"
+},
+{
+"id": "2026-12-25T14:24|The Yobs|C-H-R-I-S-T-M-A-S / Gloria (ab 01:10)",
+"t": "2026-12-25T14:24:00+01:00",
+"artist": "The Yobs",
+"title": "C-H-R-I-S-T-M-A-S / Gloria (ab 01:10)"
+},
 {
 "id": "2026-12-25T14:22|Dean Martin|Let It Snow, Let It Snow, Let It Snow",
 "t": "2026-12-25T14:22:00+01:00",
@@ -8776,24 +8800,6 @@
 "t": "2026-12-18T14:40:00+01:00",
 "artist": "Everyone Says Hi",
 "title": "Walking In The Air"
-},
-{
-"id": "2026-12-18T14:36|Tessa Rose Jackson|Built To Collide",
-"t": "2026-12-18T14:36:00+01:00",
-"artist": "Tessa Rose Jackson",
-"title": "Built To Collide"
-},
-{
-"id": "2026-12-18T14:32|Interpol|Iron City",
-"t": "2026-12-18T14:32:00+01:00",
-"artist": "Interpol",
-"title": "Iron City"
-},
-{
-"id": "2026-12-18T14:29|Prince and The Revolution|Pop Life",
-"t": "2026-12-18T14:29:00+01:00",
-"artist": "Prince and The Revolution",
-"title": "Pop Life"
 }
 ]
 }
