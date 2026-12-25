@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T14:14:59.996027+01:00",
+"updated": "2026-12-25T14:26:59.996314+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T14:06:59.995845+01:00",
+"synced": "2026-12-25T14:22:59.996212+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 116
+"2026-12-25": 120
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArXBSuc+aNBd6UAA/ctUfebklt9uzg",
+"snapshot": "AAArXjOXRAv9erXT3Z8pRAp6/VsgpdAF",
 "playlist": [
+[
+"2026-12-25T14:09|Vince Guaraldi Trio|O Tannenbaum",
+"spotify:track:4YhY2qHdBmSX33uj8ms0oq"
+],
+[
+"2026-12-25T14:05|Tracey Thorn|Tinsel and lights",
+"spotify:track:58BSNexBo8skoqpcVErYHN"
+],
 [
 "2026-12-25T13:57|Flake Lorenz|Happy Xmas (War Is Over)",
 "spotify:track:4zKXGYnaw7izfDEMBHyHbp"
@@ -3296,10 +3304,6 @@
 "spotify:track:5s7qgpkydPCRvmpb4f16sw"
 ],
 [
-"2026-12-18T14:22|Superspace|Superspace Feeling (House Version)",
-"spotify:track:56MlBSxFS5xsgDQSVVpJwc"
-],
-[
 "2026-12-18T14:20|ÄTNA|Hiatus",
 "spotify:track:6mAJTxk3J3ifwnCKKjKBMK"
 ],
@@ -3625,6 +3629,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T14:22|Dean Martin|Let It Snow, Let It Snow, Let It Snow",
+"t": "2026-12-25T14:22:00+01:00",
+"artist": "Dean Martin",
+"title": "Let It Snow, Let It Snow, Let It Snow"
+},
 {
 "id": "2026-12-25T14:09|Vince Guaraldi Trio|O Tannenbaum",
 "t": "2026-12-25T14:09:00+01:00",
@@ -8784,18 +8794,6 @@
 "t": "2026-12-18T14:29:00+01:00",
 "artist": "Prince and The Revolution",
 "title": "Pop Life"
-},
-{
-"id": "2026-12-18T14:22|Superspace|Superspace Feeling (House Version)",
-"t": "2026-12-18T14:22:00+01:00",
-"artist": "Superspace",
-"title": "Superspace Feeling (House Version)"
-},
-{
-"id": "2026-12-18T14:20|ÄTNA|Hiatus",
-"t": "2026-12-18T14:20:00+01:00",
-"artist": "ÄTNA",
-"title": "Hiatus"
 }
 ]
 }
