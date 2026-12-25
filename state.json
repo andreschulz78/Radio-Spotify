@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T09:10:49.301857+01:00",
+"updated": "2026-12-25T09:22:49.302165+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T09:02:49.301664+01:00",
+"synced": "2026-12-25T09:18:49.302044+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 34
+"2026-12-25": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArRb2cTX4Y/dodharp90yG3jCK4zOb",
+"snapshot": "AAArRpwV1VaH0uWV6m9UJixWgG8OjvMO",
 "playlist": [
+[
+"2026-12-25T09:10|Ella Fitzgerald|Sleigh Ride",
+"spotify:track:5rYQbfJ8Mpv5UlBRxqeLUX"
+],
+[
+"2026-12-25T09:05|Bing Crosby|Mele Kalikimaka",
+"spotify:track:7h82KCgPdZrKuUtyQwcLZn"
+],
 [
 "2026-12-25T08:58|Jungle|Carry On",
 "spotify:track:5qx7XFScCKSzEaxzlubxa2"
@@ -3469,6 +3477,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T09:17|Rundfunk Jugendchor Wernigerode|Tausend Sterne sind ein Dom",
+"t": "2026-12-25T09:17:00+01:00",
+"artist": "Rundfunk Jugendchor Wernigerode",
+"title": "Tausend Sterne sind ein Dom"
+},
+{
+"id": "2026-12-25T09:10|Ella Fitzgerald|Sleigh Ride",
+"t": "2026-12-25T09:10:00+01:00",
+"artist": "Ella Fitzgerald",
+"title": "Sleigh Ride"
+},
 {
 "id": "2026-12-25T09:05|Bing Crosby|Mele Kalikimaka",
 "t": "2026-12-25T09:05:00+01:00",
@@ -8616,18 +8636,6 @@
 "t": "2026-12-18T09:29:00+01:00",
 "artist": "Getdown Services",
 "title": "Dr. Christmas"
-},
-{
-"id": "2026-12-18T09:20|Two Medicine|Gold",
-"t": "2026-12-18T09:20:00+01:00",
-"artist": "Two Medicine",
-"title": "Gold"
-},
-{
-"id": "2026-12-18T09:15|Keane|This Is The Last Time",
-"t": "2026-12-18T09:15:00+01:00",
-"artist": "Keane",
-"title": "This Is The Last Time"
 }
 ]
 }
