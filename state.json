@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T04:54:39.032641+01:00",
+"updated": "2026-12-25T05:06:39.032948+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T04:02:39.031127+01:00",
+"synced": "2026-12-25T05:06:39.032948+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -12,11 +12,11 @@
 "2026-12-21": 143,
 "2026-12-22": 188,
 "2026-12-23": 175,
-"2026-12-24": 129
+"2026-12-24": 131
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArNq5i7qqST2UO+4mI9LB2w2OOTJI0",
+"snapshot": "AAArN/AhoLpxBlWZ0/FCsiAviYjQMAt8",
 "playlist": [
 [
 "2026-12-24T16:54|Band Aid|Do they know it's Christmas?",
@@ -3329,10 +3329,6 @@
 [
 "2026-12-18T05:13|Die Höchste Eisenbahn|Lisbeth",
 "spotify:track:4kVBgIvaITebDRJmaXRhWx"
-],
-[
-"2026-12-18T05:06|Hooverphonic|Jackie Cane",
-"spotify:track:7i8W6NWXHHIqkjHSou5EBF"
 ],
 [
 "2026-12-18T05:03|Ghost Woman|The End of a Gun",
@@ -8511,18 +8507,6 @@
 "t": "2026-12-18T05:13:00+01:00",
 "artist": "Die Höchste Eisenbahn",
 "title": "Lisbeth"
-},
-{
-"id": "2026-12-18T05:06|Hooverphonic|Jackie Cane",
-"t": "2026-12-18T05:06:00+01:00",
-"artist": "Hooverphonic",
-"title": "Jackie Cane"
-},
-{
-"id": "2026-12-18T05:03|Ghost Woman|The End of a Gun",
-"t": "2026-12-18T05:03:00+01:00",
-"artist": "Ghost Woman",
-"title": "The End of a Gun"
 }
 ]
 }
