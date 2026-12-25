@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T19:21:31.692135+01:00",
+"updated": "2026-12-25T19:33:31.692540+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T19:09:31.691735+01:00",
+"synced": "2026-12-25T19:25:31.692252+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,11 +13,11 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 179
+"2026-12-25": 181
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArbsOe77BB2VD201FVynd6rAhWAep3",
+"snapshot": "AAArbzc7YS1/qNMo0NAN9YRNt3o9plxM",
 "playlist": [
 [
 "2026-12-25T18:50|John Lennon|Happy Xmas (War Is Over)",
@@ -3358,10 +3358,6 @@
 [
 "2026-12-18T19:38|Rosalía feat. Yahritza y su Esencia|La perla",
 "spotify:track:4oVO4fGNRRvEn0CRuFO4qv"
-],
-[
-"2026-12-18T19:25|Carol Schuler feat. Del Fume|Agent Meltdown",
-"spotify:track:1HoWXsL7a9FvTpqfNNAQhl"
 ],
 [
 "2026-12-18T19:08|Sports Team|The Drop",
@@ -9048,12 +9044,6 @@
 "t": "2026-12-18T19:38:00+01:00",
 "artist": "Rosalía feat. Yahritza y su Esencia",
 "title": "La perla"
-},
-{
-"id": "2026-12-18T19:25|Carol Schuler feat. Del Fume|Agent Meltdown",
-"t": "2026-12-18T19:25:00+01:00",
-"artist": "Carol Schuler feat. Del Fume",
-"title": "Agent Meltdown"
 }
 ]
 }
