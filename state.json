@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T10:58:49.305019+01:00",
+"updated": "2026-12-25T11:10:49.305310+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T10:54:49.304939+01:00",
+"synced": "2026-12-25T11:10:49.305310+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,24 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 62
+"2026-12-25": 67
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArTPy1wmAV5neAriusD8+aiTzYDyx0",
+"snapshot": "AAArTT4DGG1lBgR+39Ch6x4XnlI1WDmX",
 "playlist": [
+[
+"2026-12-25T11:04|Coldplay|Christmas Lights",
+"spotify:track:4fzyvSu73BhGvi96p2zwjL"
+],
+[
+"2026-12-25T10:57|Darlene Love|Christmas (Baby Please Come Home)",
+"spotify:track:36pKb2tz3WWQwo6ObBI61J"
+],
+[
+"2026-12-25T10:49|Bing Crosby feat. David Bowie & London Symphony Orchestra|Peace On Earth / Little Drummer Boy",
+"spotify:track:10pmjIlKCeEhXy7OLZ6EGS"
+],
 [
 "2026-12-25T10:42|El Vez|Feliz Navidad",
 "spotify:track:79HjzWum0xKMnUSZvytgmM"
@@ -3525,6 +3537,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T11:04|Coldplay|Christmas Lights",
+"t": "2026-12-25T11:04:00+01:00",
+"artist": "Coldplay",
+"title": "Christmas Lights"
+},
+{
+"id": "2026-12-25T10:57|Darlene Love|Christmas (Baby Please Come Home)",
+"t": "2026-12-25T10:57:00+01:00",
+"artist": "Darlene Love",
+"title": "Christmas (Baby Please Come Home)"
+},
+{
+"id": "2026-12-25T10:54|The Eels|Christmas is going to the dogs",
+"t": "2026-12-25T10:54:00+01:00",
+"artist": "The Eels",
+"title": "Christmas is going to the dogs"
+},
 {
 "id": "2026-12-25T10:49|Bing Crosby feat. David Bowie & London Symphony Orchestra|Peace On Earth / Little Drummer Boy",
 "t": "2026-12-25T10:49:00+01:00",
@@ -8684,12 +8714,6 @@
 "t": "2026-12-18T11:17:00+01:00",
 "artist": "Fontaines D.C.",
 "title": "Japan"
-},
-{
-"id": "2026-12-18T11:06|Joel Sarakula|They Can't Catch Me",
-"t": "2026-12-18T11:06:00+01:00",
-"artist": "Joel Sarakula",
-"title": "They Can't Catch Me"
 }
 ]
 }
