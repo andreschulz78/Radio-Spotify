@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T15:50:59.998332+01:00",
+"updated": "2026-12-25T16:02:59.998634+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 140
+"2026-12-25": 141
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3669,6 +3669,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T15:55|Aurora Lacasa, Frank Schöbel, Odette, Dominique|Weihnachten in Familie",
+"t": "2026-12-25T15:55:00+01:00",
+"artist": "Aurora Lacasa, Frank Schöbel, Odette, Dominique",
+"title": "Weihnachten in Familie"
+},
+{
+"id": "2026-12-25T15:50|Sufjan Stevens|That Was The Worst Christmas Ever!",
+"t": "2026-12-25T15:50:00+01:00",
+"artist": "Sufjan Stevens",
+"title": "That Was The Worst Christmas Ever!"
+},
 {
 "id": "2026-12-25T15:42|Element Of Crime|Weihnachten",
 "t": "2026-12-25T15:42:00+01:00",
@@ -8822,18 +8834,6 @@
 "t": "2026-12-18T16:06:00+01:00",
 "artist": "Supershy feat. Roberta Flack",
 "title": "Feel Like Makin' Love"
-},
-{
-"id": "2026-12-18T15:57|Ibeyi|Hurry Hurry",
-"t": "2026-12-18T15:57:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
-},
-{
-"id": "2026-12-18T15:51|Wet Leg|pokemon",
-"t": "2026-12-18T15:51:00+01:00",
-"artist": "Wet Leg",
-"title": "pokemon"
 }
 ]
 }
