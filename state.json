@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T17:15:00.000449+01:00",
+"updated": "2026-12-25T18:21:31.690384+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T17:11:00.000355+01:00",
+"synced": "2026-12-25T18:21:31.690384+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,36 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 158
+"2026-12-25": 163
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAraRyVuLnEFtqlBAl9OQprgFMV+SNc",
+"snapshot": "AAAranyXSvpgPGJwZt/Tudu4smHRSD7q",
 "playlist": [
+[
+"2026-12-25T18:14|Queen|Thank God it's Christmas",
+"spotify:track:2AEjZQblAZwdbcYA1qiexM"
+],
+[
+"2026-12-25T18:06|Band Aid|Do they know it's Christmas?",
+"spotify:track:4Yg2w0P29BBBMixyeNjDtj"
+],
+[
+"2026-12-25T17:57|low|Just like christmas",
+"spotify:track:4zMP6aieSmWQNFdp3O4Owv"
+],
+[
+"2026-12-25T17:52|RUN-D.M.C.|Christmas in Hollis",
+"spotify:track:41onDks2UPbyjer5fMeUWf"
+],
+[
+"2026-12-25T17:47|Frankie Goes To Hollywood|The power of love",
+"spotify:track:1GbyYL0B0Mjn3kSbrEwKKI"
+],
+[
+"2026-12-25T17:42|Tom Waits|Christmas Card From A Hooker In Minneapolis",
+"spotify:track:1geXKG0V8tnsM4KXoErs8C"
+],
 [
 "2026-12-25T17:04|José Feliciano|Feliz Navidad",
 "spotify:track:3rLAEFEQyNq0I9BFq4P3XG"
@@ -3713,6 +3737,72 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T18:14|Queen|Thank God it's Christmas",
+"t": "2026-12-25T18:14:00+01:00",
+"artist": "Queen",
+"title": "Thank God it's Christmas"
+},
+{
+"id": "2026-12-25T18:06|Band Aid|Do they know it's Christmas?",
+"t": "2026-12-25T18:06:00+01:00",
+"artist": "Band Aid",
+"title": "Do they know it's Christmas?"
+},
+{
+"id": "2026-12-25T17:57|low|Just like christmas",
+"t": "2026-12-25T17:57:00+01:00",
+"artist": "low",
+"title": "Just like christmas"
+},
+{
+"id": "2026-12-25T17:52|RUN-D.M.C.|Christmas in Hollis",
+"t": "2026-12-25T17:52:00+01:00",
+"artist": "RUN-D.M.C.",
+"title": "Christmas in Hollis"
+},
+{
+"id": "2026-12-25T17:47|Frankie Goes To Hollywood|The power of love",
+"t": "2026-12-25T17:47:00+01:00",
+"artist": "Frankie Goes To Hollywood",
+"title": "The power of love"
+},
+{
+"id": "2026-12-25T17:42|Tom Waits|Christmas Card From A Hooker In Minneapolis",
+"t": "2026-12-25T17:42:00+01:00",
+"artist": "Tom Waits",
+"title": "Christmas Card From A Hooker In Minneapolis"
+},
+{
+"id": "2026-12-25T17:37|Nat \"King\" Cole Trio|The Christmas Song (Merry Christmas to you)",
+"t": "2026-12-25T17:37:00+01:00",
+"artist": "Nat \"King\" Cole Trio",
+"title": "The Christmas Song (Merry Christmas to you)"
+},
+{
+"id": "2026-12-25T17:31|Rolf und seine Freunde|In der Weihnachtsbäckerei",
+"t": "2026-12-25T17:31:00+01:00",
+"artist": "Rolf und seine Freunde",
+"title": "In der Weihnachtsbäckerei"
+},
+{
+"id": "2026-12-25T17:20|Die Fantastischen Vier|Frohes Fest",
+"t": "2026-12-25T17:20:00+01:00",
+"artist": "Die Fantastischen Vier",
+"title": "Frohes Fest"
+},
+{
+"id": "2026-12-25T17:14|Paul McCartney|Wonderful Christmas Time",
+"t": "2026-12-25T17:14:00+01:00",
+"artist": "Paul McCartney",
+"title": "Wonderful Christmas Time"
+},
+{
+"id": "2026-12-25T17:11|Elvis Presley|Blue Christmas",
+"t": "2026-12-25T17:11:00+01:00",
+"artist": "Elvis Presley",
+"title": "Blue Christmas"
+},
 {
 "id": "2026-12-25T17:04|José Feliciano|Feliz Navidad",
 "t": "2026-12-25T17:04:00+01:00",
