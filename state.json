@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T09:22:49.302165+01:00",
+"updated": "2026-12-25T09:34:49.302603+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T09:18:49.302044+01:00",
+"synced": "2026-12-25T09:34:49.302603+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,24 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 40
+"2026-12-25": 43
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArRpwV1VaH0uWV6m9UJixWgG8OjvMO",
+"snapshot": "AAArRwrkwDy8NgGLObmhmmgO09t6HOS/",
 "playlist": [
+[
+"2026-12-25T09:26|Broilers|Grauer Schnee",
+"spotify:track:7xvGLzYrzfmchyaM3TgRN7"
+],
+[
+"2026-12-25T09:20|Jimmy Eat World|12.23.95",
+"spotify:track:63NB5Pvwl6CDt8VFlmiwSh"
+],
+[
+"2026-12-25T09:17|Rundfunk Jugendchor Wernigerode|Tausend Sterne sind ein Dom",
+"spotify:track:5GQgHv1Nab8vhja43TGyO1"
+],
 [
 "2026-12-25T09:10|Ella Fitzgerald|Sleigh Ride",
 "spotify:track:5rYQbfJ8Mpv5UlBRxqeLUX"
@@ -3477,6 +3489,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T09:26|Broilers|Grauer Schnee",
+"t": "2026-12-25T09:26:00+01:00",
+"artist": "Broilers",
+"title": "Grauer Schnee"
+},
+{
+"id": "2026-12-25T09:20|Jimmy Eat World|12.23.95",
+"t": "2026-12-25T09:20:00+01:00",
+"artist": "Jimmy Eat World",
+"title": "12.23.95"
+},
 {
 "id": "2026-12-25T09:17|Rundfunk Jugendchor Wernigerode|Tausend Sterne sind ein Dom",
 "t": "2026-12-25T09:17:00+01:00",
@@ -8630,12 +8654,6 @@
 "t": "2026-12-18T09:35:00+01:00",
 "artist": "Phoenix",
 "title": "Lisztomania (Radio Edit)"
-},
-{
-"id": "2026-12-18T09:29|Getdown Services|Dr. Christmas",
-"t": "2026-12-18T09:29:00+01:00",
-"artist": "Getdown Services",
-"title": "Dr. Christmas"
 }
 ]
 }
