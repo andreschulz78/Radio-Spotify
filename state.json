@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T08:22:49.300492+01:00",
+"updated": "2026-12-25T08:34:49.300820+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T08:14:49.300287+01:00",
+"synced": "2026-12-25T08:30:49.300718+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,24 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 24
+"2026-12-25": 25
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArQUkTeReBLQNMHC+9iOg2MY85NavF",
+"snapshot": "AAArQuispBg7DO4osefWrK1czl8PF+EH",
 "playlist": [
+[
+"2026-12-25T08:25|Fleetwood Mac|Dreams",
+"spotify:track:5TDZyWDfbQFQJabbPwImVY"
+],
+[
+"2026-12-25T08:16|Angus & Julia Stone|Grizzly Bear",
+"spotify:track:76wTnZ82Skxxxi3uj6sFVs"
+],
+[
+"2026-12-25T08:11|The Dandy Warhols|You Were The Last High",
+"spotify:track:2uZZH1YrSVaCgOZlC8j8Mp"
+],
 [
 "2026-12-25T08:04|UCHE YARA|Hello Hello",
 "spotify:track:3hadpAb0vS5uYSrfidLaDr"
@@ -3437,6 +3449,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T08:25|Fleetwood Mac|Dreams",
+"t": "2026-12-25T08:25:00+01:00",
+"artist": "Fleetwood Mac",
+"title": "Dreams"
+},
 {
 "id": "2026-12-25T08:16|Angus & Julia Stone|Grizzly Bear",
 "t": "2026-12-25T08:16:00+01:00",
@@ -8578,18 +8596,6 @@
 "t": "2026-12-18T08:43:00+01:00",
 "artist": "Marteria",
 "title": "Sad Holiday (Schwarzer Sand)"
-},
-{
-"id": "2026-12-18T08:34|Ciara Lea|Feel It",
-"t": "2026-12-18T08:34:00+01:00",
-"artist": "Ciara Lea",
-"title": "Feel It"
-},
-{
-"id": "2026-12-18T08:26|A Tribe Called Quest feat. Norman Cook|I Left My Wallet In El Segundo",
-"t": "2026-12-18T08:26:00+01:00",
-"artist": "A Tribe Called Quest feat. Norman Cook",
-"title": "I Left My Wallet In El Segundo"
 }
 ]
 }
