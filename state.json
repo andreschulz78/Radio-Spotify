@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T12:38:59.993562+01:00",
+"updated": "2026-12-25T12:50:59.993894+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T12:30:59.993363+01:00",
+"synced": "2026-12-25T12:46:59.993790+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,28 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 89
+"2026-12-25": 94
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArVdNt6Kn1UvaVhmm3/7h9+5JRmNaW",
+"snapshot": "AAArVlbAek+GSKmNYLeCZzIINQxohMZE",
 "playlist": [
+[
+"2026-12-25T12:42|The Kinks|Father Christmas",
+"spotify:track:300ihUL4ZFeE9S42mksb8f"
+],
+[
+"2026-12-25T12:39|The Yobs|Rub a Dum Dum",
+"spotify:track:0SuQ7IEDDze2cTYQz4F4jT"
+],
+[
+"2026-12-25T12:35|Bob Dylan|Must be Santa",
+"spotify:track:26H5lCAcFqSSZHGi5iFm71"
+],
+[
+"2026-12-25T12:29|Enno Bunger|O je, Tannenbaum!",
+"spotify:track:6XtTYQZAbRQ0IYxwPmRUFt"
+],
 [
 "2026-12-25T12:21|Elton John|Step into Christmas",
 "spotify:track:6sBWmE23q6xQHlnEZ8jYPT"
@@ -3577,6 +3593,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T12:42|The Kinks|Father Christmas",
+"t": "2026-12-25T12:42:00+01:00",
+"artist": "The Kinks",
+"title": "Father Christmas"
+},
+{
+"id": "2026-12-25T12:39|The Yobs|Rub a Dum Dum",
+"t": "2026-12-25T12:39:00+01:00",
+"artist": "The Yobs",
+"title": "Rub a Dum Dum"
+},
+{
+"id": "2026-12-25T12:35|Bob Dylan|Must be Santa",
+"t": "2026-12-25T12:35:00+01:00",
+"artist": "Bob Dylan",
+"title": "Must be Santa"
+},
 {
 "id": "2026-12-25T12:29|Enno Bunger|O je, Tannenbaum!",
 "t": "2026-12-25T12:29:00+01:00",
@@ -8736,12 +8770,6 @@
 "t": "2026-12-18T12:52:00+01:00",
 "artist": "Sinkane",
 "title": "Let Me Know (Radio Edit)"
-},
-{
-"id": "2026-12-18T12:44|Elfi|A2",
-"t": "2026-12-18T12:44:00+01:00",
-"artist": "Elfi",
-"title": "A2"
 }
 ]
 }
