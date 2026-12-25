@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T07:34:49.299280+01:00",
+"updated": "2026-12-25T07:46:49.299592+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T07:26:49.299039+01:00",
+"synced": "2026-12-25T07:42:49.299486+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,28 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 14
+"2026-12-25": 18
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArPozDLcrzJZCGS4Z5ddhLprVH5cRO",
+"snapshot": "AAArP7ZRDNjpTGJsSidzz6qv/YqClhlt",
 "playlist": [
+[
+"2026-12-25T07:33|Mother Soki|Much Cry, Little Wool",
+"spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
+],
+[
+"2026-12-25T07:30|Kate Moth|Overnight Sensation",
+"spotify:track:3aS1aJBRmpaquAoLmuGvBy"
+],
+[
+"2026-12-25T07:26|Emiliana Torrini|Tookah",
+"spotify:track:4uuunOWA9f6WyOEuqcFeuJ"
+],
+[
+"2026-12-25T07:23|Tomberlin|Wasted",
+"spotify:track:5MnLof1o5Wu4hX5zWgMjZY"
+],
 [
 "2026-12-25T07:19|Travis|Re-offender",
 "spotify:track:5jZilEwR4vea6OOYXoxqO0"
@@ -3393,6 +3409,36 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T07:42|Die Sterne|Universal Tellerwäscher",
+"t": "2026-12-25T07:42:00+01:00",
+"artist": "Die Sterne",
+"title": "Universal Tellerwäscher"
+},
+{
+"id": "2026-12-25T07:38|Kurt Vile|Pretty Pimpin",
+"t": "2026-12-25T07:38:00+01:00",
+"artist": "Kurt Vile",
+"title": "Pretty Pimpin"
+},
+{
+"id": "2026-12-25T07:33|Mother Soki|Much Cry, Little Wool",
+"t": "2026-12-25T07:33:00+01:00",
+"artist": "Mother Soki",
+"title": "Much Cry, Little Wool"
+},
+{
+"id": "2026-12-25T07:30|Kate Moth|Overnight Sensation",
+"t": "2026-12-25T07:30:00+01:00",
+"artist": "Kate Moth",
+"title": "Overnight Sensation"
+},
+{
+"id": "2026-12-25T07:26|Emiliana Torrini|Tookah",
+"t": "2026-12-25T07:26:00+01:00",
+"artist": "Emiliana Torrini",
+"title": "Tookah"
+},
 {
 "id": "2026-12-25T07:23|Tomberlin|Wasted",
 "t": "2026-12-25T07:23:00+01:00",
@@ -8510,12 +8556,6 @@
 "t": "2026-12-18T07:48:00+01:00",
 "artist": "Austra",
 "title": "Bittersweet"
-},
-{
-"id": "2026-12-18T07:38|Tomte|Ich sang die ganze Zeit von dir",
-"t": "2026-12-18T07:38:00+01:00",
-"artist": "Tomte",
-"title": "Ich sang die ganze Zeit von dir"
 }
 ]
 }
