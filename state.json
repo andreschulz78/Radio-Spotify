@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T19:57:31.693263+01:00",
+"updated": "2026-12-25T20:09:31.693591+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -9026,12 +9026,6 @@
 "t": "2026-12-18T20:19:00+01:00",
 "artist": "Alessi Brothers",
 "title": "Seabird"
-},
-{
-"id": "2026-12-18T20:06|Chinchilla|The Chain",
-"t": "2026-12-18T20:06:00+01:00",
-"artist": "Chinchilla",
-"title": "The Chain"
 }
 ]
 }
