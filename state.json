@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T13:26:59.994794+01:00",
+"updated": "2026-12-25T13:38:59.995096+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T13:18:59.994611+01:00",
+"synced": "2026-12-25T13:34:59.995009+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 105
+"2026-12-25": 107
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArWGmv+orCPElirG5TU3in+KtOUJCy",
+"snapshot": "AAArWcPKz0kI6UMtpxjIRyQNcHKr9PWG",
 "playlist": [
+[
+"2026-12-25T13:27|Dresdner Kreuzchor|Stille Nacht, heilige Nacht",
+"spotify:track:4rXTxkK6q4LLBIUbZs1mcH"
+],
+[
+"2026-12-25T13:22|John Williams & Chorus|Carol Of The Bells (Home Alone Soundtrack)",
+"spotify:track:4tHqQMWSqmL6YjXwsqthDI"
+],
 [
 "2026-12-25T13:05|AC/DC|Mistress for Christmas",
 "spotify:track:6xwxKqCIdrs0RDWkmFxzZs"
@@ -3605,6 +3613,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T13:27|Dresdner Kreuzchor|Stille Nacht, heilige Nacht",
+"t": "2026-12-25T13:27:00+01:00",
+"artist": "Dresdner Kreuzchor",
+"title": "Stille Nacht, heilige Nacht"
+},
 {
 "id": "2026-12-25T13:22|John Williams & Chorus|Carol Of The Bells (Home Alone Soundtrack)",
 "t": "2026-12-25T13:22:00+01:00",
@@ -8770,18 +8784,6 @@
 "t": "2026-12-18T13:44:00+01:00",
 "artist": "OutKast",
 "title": "Roses"
-},
-{
-"id": "2026-12-18T13:32|Yndling|Time Time Time (I'm in the Palm of Your Hand)",
-"t": "2026-12-18T13:32:00+01:00",
-"artist": "Yndling",
-"title": "Time Time Time (I'm in the Palm of Your Hand)"
-},
-{
-"id": "2026-12-18T13:29|2raumwohnung|Lass die Pferde frei (Radio Edit)",
-"t": "2026-12-18T13:29:00+01:00",
-"artist": "2raumwohnung",
-"title": "Lass die Pferde frei (Radio Edit)"
 }
 ]
 }
