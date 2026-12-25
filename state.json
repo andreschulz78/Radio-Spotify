@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T10:22:49.304113+01:00",
+"updated": "2026-12-25T10:34:49.304400+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8672,24 +8672,6 @@
 "t": "2026-12-18T10:37:00+01:00",
 "artist": "Phoebe Bridgers",
 "title": "Lost Boys (Radio Edit)"
-},
-{
-"id": "2026-12-18T10:31|J.Bernardt|Love Is On My Mind",
-"t": "2026-12-18T10:31:00+01:00",
-"artist": "J.Bernardt",
-"title": "Love Is On My Mind"
-},
-{
-"id": "2026-12-18T10:26|The Black Keys|I Forgot To Be Your Lover",
-"t": "2026-12-18T10:26:00+01:00",
-"artist": "The Black Keys",
-"title": "I Forgot To Be Your Lover"
-},
-{
-"id": "2026-12-18T10:23|Laura Lee & the Jettes|Glutamat",
-"t": "2026-12-18T10:23:00+01:00",
-"artist": "Laura Lee & the Jettes",
-"title": "Glutamat"
 }
 ]
 }
