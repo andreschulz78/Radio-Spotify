@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T05:30:39.033558+01:00",
+"updated": "2026-12-25T05:42:39.033876+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T05:06:39.032948+01:00",
+"synced": "2026-12-25T05:38:39.033793+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,11 +13,11 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 0
+"2026-12-25": 1
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArN/AhoLpxBlWZ0/FCsiAviYjQMAt8",
+"snapshot": "AAArOMaDAHw2r8atfYP4iUaFJzAck3Fe",
 "playlist": [
 [
 "2026-12-24T16:54|Band Aid|Do they know it's Christmas?",
@@ -3306,10 +3306,6 @@
 [
 "2026-12-18T05:42|Molly Burch|Holiday Dreaming",
 "spotify:track:5YwmvRkHtpKVQz8BUOvsgR"
-],
-[
-"2026-12-18T05:38|Apollo Four Forty (Apollo 440)|Stop The Rock",
-"spotify:track:47Wv7knmg7C9ISkSuTcxo3"
 ],
 [
 "2026-12-18T05:32|Miike Snow|Black & Blue",
@@ -8466,24 +8462,6 @@
 "t": "2026-12-18T05:47:00+01:00",
 "artist": "Travis",
 "title": "Bus"
-},
-{
-"id": "2026-12-18T05:42|Molly Burch|Holiday Dreaming",
-"t": "2026-12-18T05:42:00+01:00",
-"artist": "Molly Burch",
-"title": "Holiday Dreaming"
-},
-{
-"id": "2026-12-18T05:38|Apollo Four Forty (Apollo 440)|Stop The Rock",
-"t": "2026-12-18T05:38:00+01:00",
-"artist": "Apollo Four Forty (Apollo 440)",
-"title": "Stop The Rock"
-},
-{
-"id": "2026-12-18T05:32|Miike Snow|Black & Blue",
-"t": "2026-12-18T05:32:00+01:00",
-"artist": "Miike Snow",
-"title": "Black & Blue"
 }
 ]
 }
