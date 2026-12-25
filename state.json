@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T14:50:59.996899+01:00",
+"updated": "2026-12-25T15:02:59.997154+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T14:38:59.996626+01:00",
+"synced": "2026-12-25T14:54:59.996987+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,28 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 129
+"2026-12-25": 132
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArX3mkLGG1ZvZXX6ATmyHpo7GpJ9wm",
+"snapshot": "AAArYPTZIiftl19/oJ6OjaxJqVi/p3+q",
 "playlist": [
+[
+"2026-12-25T14:50|Michael Bublé|It's beginning to look a lot like Christmas",
+"spotify:track:3it2BvJfyhPEWF3kD2TZJ1"
+],
+[
+"2026-12-25T14:44|Saint Etienne|I was born on Christmas day",
+"spotify:track:3Pz1QzHgrNJlgiRQk1e9K5"
+],
+[
+"2026-12-25T14:41|Judy Garland|Have yourself a merry little Christmas",
+"spotify:track:030mot3ZKR3oskfMsqDB2R"
+],
+[
+"2026-12-25T14:36|The Killers|Don't shoot me Santa",
+"spotify:track:0VnM98fVPYamafDoW7yza7"
+],
 [
 "2026-12-25T14:33|Bobby Helms|Jingle Bell Rock",
 "spotify:track:4ZVqi1LXc17GM97iOZZzvc"
@@ -3641,6 +3657,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T14:56|Marika Hackman|Driving Under Stars",
+"t": "2026-12-25T14:56:00+01:00",
+"artist": "Marika Hackman",
+"title": "Driving Under Stars"
+},
+{
+"id": "2026-12-25T14:50|Michael Bublé|It's beginning to look a lot like Christmas",
+"t": "2026-12-25T14:50:00+01:00",
+"artist": "Michael Bublé",
+"title": "It's beginning to look a lot like Christmas"
+},
 {
 "id": "2026-12-25T14:44|Saint Etienne|I was born on Christmas day",
 "t": "2026-12-25T14:44:00+01:00",
@@ -8800,12 +8828,6 @@
 "t": "2026-12-18T15:04:00+01:00",
 "artist": "Just Jack",
 "title": "Starz In Their Eyes"
-},
-{
-"id": "2026-12-18T14:56|Bonaparte|KiOSKO",
-"t": "2026-12-18T14:56:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
 }
 ]
 }
