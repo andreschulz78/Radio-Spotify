@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T11:22:49.305639+01:00",
+"updated": "2026-12-25T11:34:49.306003+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T11:10:49.305310+01:00",
+"synced": "2026-12-25T11:26:49.305775+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,24 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 69
+"2026-12-25": 73
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArTT4DGG1lBgR+39Ch6x4XnlI1WDmX",
+"snapshot": "AAArTgdtDqc2Jd0OZqoE3ZRCubYni/d4",
 "playlist": [
+[
+"2026-12-25T11:23|Rundfunk-Kinderchor Berlin|Sind die Lichter angezündet",
+"spotify:track:1HuCxYLgPr6D8SipretX1m"
+],
+[
+"2026-12-25T11:17|Sara Bareilles & Ingrid Michaelson|Winter Song",
+"spotify:track:3dSKTUE46UbfYaEjDWhiCg"
+],
+[
+"2026-12-25T11:14|The Free Design|Close your mouth (It's Christmas)",
+"spotify:track:6CklLQU8PfnbQZJ3VPJjYX"
+],
 [
 "2026-12-25T11:04|Coldplay|Christmas Lights",
 "spotify:track:4fzyvSu73BhGvi96p2zwjL"
@@ -3537,6 +3549,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T11:23|Rundfunk-Kinderchor Berlin|Sind die Lichter angezündet",
+"t": "2026-12-25T11:23:00+01:00",
+"artist": "Rundfunk-Kinderchor Berlin",
+"title": "Sind die Lichter angezündet"
+},
+{
+"id": "2026-12-25T11:17|Sara Bareilles & Ingrid Michaelson|Winter Song",
+"t": "2026-12-25T11:17:00+01:00",
+"artist": "Sara Bareilles & Ingrid Michaelson",
+"title": "Winter Song"
+},
 {
 "id": "2026-12-25T11:14|The Free Design|Close your mouth (It's Christmas)",
 "t": "2026-12-25T11:14:00+01:00",
@@ -8696,24 +8720,6 @@
 "t": "2026-12-18T11:35:00+01:00",
 "artist": "Coldplay",
 "title": "Don't Panic"
-},
-{
-"id": "2026-12-18T11:30|Tikhet|Burndowner",
-"t": "2026-12-18T11:30:00+01:00",
-"artist": "Tikhet",
-"title": "Burndowner"
-},
-{
-"id": "2026-12-18T11:27|Grim104|Monstera",
-"t": "2026-12-18T11:27:00+01:00",
-"artist": "Grim104",
-"title": "Monstera"
-},
-{
-"id": "2026-12-18T11:23|Amy Winehouse|I Saw Mommy Kissing Santa Claus",
-"t": "2026-12-18T11:23:00+01:00",
-"artist": "Amy Winehouse",
-"title": "I Saw Mommy Kissing Santa Claus"
 }
 ]
 }
