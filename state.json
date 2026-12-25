@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T11:50:59.992318+01:00",
+"updated": "2026-12-25T12:02:59.992596+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T11:42:59.992105+01:00",
+"synced": "2026-12-25T11:58:59.992502+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,20 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 77
+"2026-12-25": 81
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArT5Zu+IiGwCbU+bISH9rCm0oE3a/y",
+"snapshot": "AAArUJqWn3hKwUOUZonETYQQNKmvkz3f",
 "playlist": [
+[
+"2026-12-25T11:51|Erdmöbel|Weihnachten",
+"spotify:track:29PLK9jXS0jgldg4zLW3L2"
+],
+[
+"2026-12-25T11:47|Scott Matthew feat. Sia|Silent nights",
+"spotify:track:6fpBziiBcHXSFWLdvd1rjw"
+],
 [
 "2026-12-25T11:36|NOFX|Xmas Has Been X'ed",
 "spotify:track:0DO2PZ9FR23Ul3MYMkYrXn"
@@ -3557,6 +3565,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T11:56|Sinéad O'Connor|Silent Night",
+"t": "2026-12-25T11:56:00+01:00",
+"artist": "Sinéad O'Connor",
+"title": "Silent Night"
+},
+{
+"id": "2026-12-25T11:51|Erdmöbel|Weihnachten",
+"t": "2026-12-25T11:51:00+01:00",
+"artist": "Erdmöbel",
+"title": "Weihnachten"
+},
 {
 "id": "2026-12-25T11:47|Scott Matthew feat. Sia|Silent nights",
 "t": "2026-12-25T11:47:00+01:00",
@@ -8722,12 +8742,6 @@
 "t": "2026-12-18T12:05:00+01:00",
 "artist": "Boy Harsher",
 "title": "Tough Luck (When You Don't Call)"
-},
-{
-"id": "2026-12-18T11:56|The Dissociatives|Young Man, Old Man",
-"t": "2026-12-18T11:56:00+01:00",
-"artist": "The Dissociatives",
-"title": "Young Man, Old Man"
 }
 ]
 }
