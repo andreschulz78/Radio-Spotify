@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T07:46:49.299592+01:00",
+"updated": "2026-12-25T07:58:49.299872+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T07:42:49.299486+01:00",
+"synced": "2026-12-25T07:58:49.299872+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,28 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 18
+"2026-12-25": 20
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArP7ZRDNjpTGJsSidzz6qv/YqClhlt",
+"snapshot": "AAArQEv0+YB733abG0BG/qfus7K33swQ",
 "playlist": [
+[
+"2026-12-25T07:52|MiA.|Linker Haken",
+"spotify:track:2ExYpZvG3nJmNEhqZBYEKv"
+],
+[
+"2026-12-25T07:48|Yael Naim|Let It Transform You",
+"spotify:track:4bPc6kFwklv6xbjlIkSCsT"
+],
+[
+"2026-12-25T07:42|Die Sterne|Universal Tellerwäscher",
+"spotify:track:4t9VOkZmUf98M7CnaD3vG1"
+],
+[
+"2026-12-25T07:38|Kurt Vile|Pretty Pimpin",
+"spotify:track:47cNDW1xyM03mT2kseO41a"
+],
 [
 "2026-12-25T07:33|Mother Soki|Much Cry, Little Wool",
 "spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
@@ -3409,6 +3425,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T07:52|MiA.|Linker Haken",
+"t": "2026-12-25T07:52:00+01:00",
+"artist": "MiA.",
+"title": "Linker Haken"
+},
+{
+"id": "2026-12-25T07:48|Yael Naim|Let It Transform You",
+"t": "2026-12-25T07:48:00+01:00",
+"artist": "Yael Naim",
+"title": "Let It Transform You"
+},
 {
 "id": "2026-12-25T07:42|Die Sterne|Universal Tellerwäscher",
 "t": "2026-12-25T07:42:00+01:00",
@@ -8538,24 +8566,6 @@
 "t": "2026-12-18T08:06:00+01:00",
 "artist": "Jungle",
 "title": "The Wave"
-},
-{
-"id": "2026-12-18T07:57|Stella feat. Redinho|Titanic",
-"t": "2026-12-18T07:57:00+01:00",
-"artist": "Stella feat. Redinho",
-"title": "Titanic"
-},
-{
-"id": "2026-12-18T07:50|Train|Drops of Jupiter (Tell me)",
-"t": "2026-12-18T07:50:00+01:00",
-"artist": "Train",
-"title": "Drops of Jupiter (Tell me)"
-},
-{
-"id": "2026-12-18T07:48|Austra|Bittersweet",
-"t": "2026-12-18T07:48:00+01:00",
-"artist": "Austra",
-"title": "Bittersweet"
 }
 ]
 }
