@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T05:58:49.296508+01:00",
+"updated": "2026-12-25T06:10:49.296829+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T05:38:39.033793+01:00",
+"synced": "2026-12-25T06:06:49.296723+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,11 +13,11 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 1
+"2026-12-25": 2
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArOMaDAHw2r8atfYP4iUaFJzAck3Fe",
+"snapshot": "AAArOVd7EBlFVuW/6yAw0MveXKoZvI3Q",
 "playlist": [
 [
 "2026-12-24T16:54|Band Aid|Do they know it's Christmas?",
@@ -3288,10 +3288,6 @@
 "spotify:track:3Fj47GNK2kUF0uaEDgXLaD"
 ],
 [
-"2026-12-18T06:06|Peter Fox feat. Bensh|Blackbirds BLN",
-"spotify:track:14dljs5rff8glkgZJrkf0l"
-],
-[
 "2026-12-18T05:57|Mother Soki|Much Cry, Little Wool",
 "spotify:track:2YwVYsnmnSdiFYMBBk5sXF"
 ],
@@ -3333,6 +3329,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T06:04|Thus Love|In Tandem",
+"t": "2026-12-25T06:04:00+01:00",
+"artist": "Thus Love",
+"title": "In Tandem"
+},
 {
 "id": "2026-12-24T16:54|Band Aid|Do they know it's Christmas?",
 "t": "2026-12-24T16:54:00+01:00",
@@ -8438,12 +8440,6 @@
 "t": "2026-12-18T06:12:00+01:00",
 "artist": "Billie Eilish",
 "title": "Wish You Were Gay"
-},
-{
-"id": "2026-12-18T06:06|Peter Fox feat. Bensh|Blackbirds BLN",
-"t": "2026-12-18T06:06:00+01:00",
-"artist": "Peter Fox feat. Bensh",
-"title": "Blackbirds BLN"
 }
 ]
 }
