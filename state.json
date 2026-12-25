@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T12:14:59.992926+01:00",
+"updated": "2026-12-25T12:26:59.993253+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 85
+"2026-12-25": 86
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3569,6 +3569,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T12:21|Elton John|Step into Christmas",
+"t": "2026-12-25T12:21:00+01:00",
+"artist": "Elton John",
+"title": "Step into Christmas"
+},
+{
+"id": "2026-12-25T12:10|Karel Svoboda|Drei Haselnüsse für Aschenbrödel (Titelthema)",
+"t": "2026-12-25T12:10:00+01:00",
+"artist": "Karel Svoboda",
+"title": "Drei Haselnüsse für Aschenbrödel (Titelthema)"
+},
 {
 "id": "2026-12-25T12:05|Beatsteaks|Merry Xmas everybody",
 "t": "2026-12-25T12:05:00+01:00",
@@ -8734,12 +8746,6 @@
 "t": "2026-12-18T12:27:00+01:00",
 "artist": "Fun Lovin' Criminals",
 "title": "Scooby Snacks"
-},
-{
-"id": "2026-12-18T12:23|Dottie Andersson|Wind That Makes The Subway Sound",
-"t": "2026-12-18T12:23:00+01:00",
-"artist": "Dottie Andersson",
-"title": "Wind That Makes The Subway Sound"
 }
 ]
 }
