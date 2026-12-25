@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T08:10:49.300162+01:00",
+"updated": "2026-12-25T08:22:49.300492+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T07:58:49.299872+01:00",
+"synced": "2026-12-25T08:14:49.300287+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,24 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 20
+"2026-12-25": 24
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArQEv0+YB733abG0BG/qfus7K33swQ",
+"snapshot": "AAArQUkTeReBLQNMHC+9iOg2MY85NavF",
 "playlist": [
+[
+"2026-12-25T08:04|UCHE YARA|Hello Hello",
+"spotify:track:3hadpAb0vS5uYSrfidLaDr"
+],
+[
+"2026-12-25T07:57|Donkey Kid|Goldmine",
+"spotify:track:69FHTmDAbvdCOlRqV49R3L"
+],
+[
+"2026-12-25T07:54|Grinderman|Palaces Of Montezuma",
+"spotify:track:0enI706jL6wsQS5QGPMeKf"
+],
 [
 "2026-12-25T07:52|MiA.|Linker Haken",
 "spotify:track:2ExYpZvG3nJmNEhqZBYEKv"
@@ -3425,6 +3437,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T08:16|Angus & Julia Stone|Grizzly Bear",
+"t": "2026-12-25T08:16:00+01:00",
+"artist": "Angus & Julia Stone",
+"title": "Grizzly Bear"
+},
+{
+"id": "2026-12-25T08:11|The Dandy Warhols|You Were The Last High",
+"t": "2026-12-25T08:11:00+01:00",
+"artist": "The Dandy Warhols",
+"title": "You Were The Last High"
+},
 {
 "id": "2026-12-25T08:04|UCHE YARA|Hello Hello",
 "t": "2026-12-25T08:04:00+01:00",
@@ -8566,18 +8590,6 @@
 "t": "2026-12-18T08:26:00+01:00",
 "artist": "A Tribe Called Quest feat. Norman Cook",
 "title": "I Left My Wallet In El Segundo"
-},
-{
-"id": "2026-12-18T08:19|Steve Miller Band|The Joker",
-"t": "2026-12-18T08:19:00+01:00",
-"artist": "Steve Miller Band",
-"title": "The Joker"
-},
-{
-"id": "2026-12-18T08:15|Chris Malinchak|So Good To Me",
-"t": "2026-12-18T08:15:00+01:00",
-"artist": "Chris Malinchak",
-"title": "So Good To Me"
 }
 ]
 }
