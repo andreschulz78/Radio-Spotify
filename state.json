@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T05:42:39.033876+01:00",
+"updated": "2026-12-25T05:54:39.034181+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8450,18 +8450,6 @@
 "t": "2026-12-18T05:57:00+01:00",
 "artist": "Mother Soki",
 "title": "Much Cry, Little Wool"
-},
-{
-"id": "2026-12-18T05:50|Fontaines D.C. & ROSALIA|Where Is Gone?",
-"t": "2026-12-18T05:50:00+01:00",
-"artist": "Fontaines D.C. & ROSALIA",
-"title": "Where Is Gone?"
-},
-{
-"id": "2026-12-18T05:47|Travis|Bus",
-"t": "2026-12-18T05:47:00+01:00",
-"artist": "Travis",
-"title": "Bus"
 }
 ]
 }
