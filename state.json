@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T09:46:49.302949+01:00",
+"updated": "2026-12-25T09:58:49.303274+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T09:34:49.302603+01:00",
+"synced": "2026-12-25T09:50:49.303051+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,16 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 45
+"2026-12-25": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArRwrkwDy8NgGLObmhmmgO09t6HOS/",
+"snapshot": "AAArSDs1T8OobtUd3wSqhsxXf8AfYcqH",
 "playlist": [
+[
+"2026-12-25T09:46|The Greedies|A Merry Jingle",
+"spotify:track:7Llj2T7PPLNMkoEPEgWxEo"
+],
 [
 "2026-12-25T09:26|Broilers|Grauer Schnee",
 "spotify:track:7xvGLzYrzfmchyaM3TgRN7"
@@ -3489,6 +3493,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T09:50|The Darkness|Christmas time (Don't let the bells end)",
+"t": "2026-12-25T09:50:00+01:00",
+"artist": "The Darkness",
+"title": "Christmas time (Don't let the bells end)"
+},
+{
+"id": "2026-12-25T09:46|The Greedies|A Merry Jingle",
+"t": "2026-12-25T09:46:00+01:00",
+"artist": "The Greedies",
+"title": "A Merry Jingle"
+},
 {
 "id": "2026-12-25T09:31|Kurtis Blow|Christmas Rappin' (Maxi)",
 "t": "2026-12-25T09:31:00+01:00",
