@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T16:02:59.998634+01:00",
+"updated": "2026-12-25T16:14:59.998919+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T15:50:59.998332+01:00",
+"synced": "2026-12-25T16:06:59.998730+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,24 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 141
+"2026-12-25": 145
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArY0/Q6fBbimcMtiYTLt7p7aHORP3G",
+"snapshot": "AAArZQ/HXPDKSU/kDZlrh8mLyAjLGANw",
 "playlist": [
+[
+"2026-12-25T15:58|Aurora Lacasa, Frank Schöbel, Odette, Dominique|Wir haben einen Weihnachtsbaum",
+"spotify:track:3fPnXqyN8PjLPFagoIBiGc"
+],
+[
+"2026-12-25T15:55|Aurora Lacasa, Frank Schöbel, Odette, Dominique|Weihnachten in Familie",
+"spotify:track:0E291PKOZ1kU0VV31uYjws"
+],
+[
+"2026-12-25T15:50|Sufjan Stevens|That Was The Worst Christmas Ever!",
+"spotify:track:6iabiOyIuzZ96Tk6KyYCRp"
+],
 [
 "2026-12-25T15:42|Element Of Crime|Weihnachten",
 "spotify:track:4G2OMtkOu7UJFcbLFmwmhw"
@@ -3284,10 +3296,6 @@
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
 ],
 [
-"2026-12-18T16:06|Supershy feat. Roberta Flack|Feel Like Makin' Love",
-"spotify:track:1cFZIDLjGngrmH6lnyprOA"
-],
-[
 "2026-12-18T15:57|Ibeyi|Hurry Hurry",
 "spotify:track:4BGA7VW330Eu1kaFNi98cG"
 ],
@@ -3669,6 +3677,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T16:05|Die Roten Rosen|Weihnachtsmann vom Dach",
+"t": "2026-12-25T16:05:00+01:00",
+"artist": "Die Roten Rosen",
+"title": "Weihnachtsmann vom Dach"
+},
+{
+"id": "2026-12-25T15:58|Aurora Lacasa, Frank Schöbel, Odette, Dominique|Wir haben einen Weihnachtsbaum",
+"t": "2026-12-25T15:58:00+01:00",
+"artist": "Aurora Lacasa, Frank Schöbel, Odette, Dominique",
+"title": "Wir haben einen Weihnachtsbaum"
+},
 {
 "id": "2026-12-25T15:55|Aurora Lacasa, Frank Schöbel, Odette, Dominique|Weihnachten in Familie",
 "t": "2026-12-25T15:55:00+01:00",
@@ -8816,24 +8836,6 @@
 "t": "2026-12-18T16:23:00+01:00",
 "artist": "Wilco",
 "title": "If I Ever Was A Child"
-},
-{
-"id": "2026-12-18T16:14|Phillip Boa And The Voodooclub|Punch & Judy Club",
-"t": "2026-12-18T16:14:00+01:00",
-"artist": "Phillip Boa And The Voodooclub",
-"title": "Punch & Judy Club"
-},
-{
-"id": "2026-12-18T16:11|The Avalanches feat. Karen O|Blue Shadows",
-"t": "2026-12-18T16:11:00+01:00",
-"artist": "The Avalanches feat. Karen O",
-"title": "Blue Shadows"
-},
-{
-"id": "2026-12-18T16:06|Supershy feat. Roberta Flack|Feel Like Makin' Love",
-"t": "2026-12-18T16:06:00+01:00",
-"artist": "Supershy feat. Roberta Flack",
-"title": "Feel Like Makin' Love"
 }
 ]
 }
