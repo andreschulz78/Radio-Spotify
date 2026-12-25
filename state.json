@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T16:50:59.999854+01:00",
+"updated": "2026-12-25T17:03:00.000148+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T16:38:59.999573+01:00",
+"synced": "2026-12-25T16:54:59.999994+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,16 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 154
+"2026-12-25": 156
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArZ/CkhNKyDvf8WsrREKvnoVF21DBw",
+"snapshot": "AAAraC6W/b2AosjgUPXxKkhZEdXZJq7D",
 "playlist": [
+[
+"2026-12-25T16:45|Sia|Snowman",
+"spotify:track:3hAkRbeNu0CsRqJJfVfdl0"
+],
 [
 "2026-12-25T16:27|LCD Soundsystem|Christmas Will Break Your Heart",
 "spotify:track:0dMGq0YUOik1rMZicB96Qa"
@@ -3697,6 +3701,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T16:57|Vince Guaraldi Trio|Christmas Time Is Here",
+"t": "2026-12-25T16:57:00+01:00",
+"artist": "Vince Guaraldi Trio",
+"title": "Christmas Time Is Here"
+},
+{
+"id": "2026-12-25T16:50|The Waitresses|Christmas Wrapping (Album Version)",
+"t": "2026-12-25T16:50:00+01:00",
+"artist": "The Waitresses",
+"title": "Christmas Wrapping (Album Version)"
+},
 {
 "id": "2026-12-25T16:45|Sia|Snowman",
 "t": "2026-12-25T16:45:00+01:00",
@@ -8856,18 +8872,6 @@
 "t": "2026-12-18T18:56:00+01:00",
 "artist": "Lily Allen",
 "title": "Dallas Major"
-},
-{
-"id": "2026-12-18T16:55|Underworld|Dirty Epic",
-"t": "2026-12-18T16:55:00+01:00",
-"artist": "Underworld",
-"title": "Dirty Epic"
-},
-{
-"id": "2026-12-18T16:51|Moloko|Familiar Feelings",
-"t": "2026-12-18T16:51:00+01:00",
-"artist": "Moloko",
-"title": "Familiar Feelings"
 }
 ]
 }
