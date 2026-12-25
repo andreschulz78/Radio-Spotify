@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-25T10:10:49.303828+01:00",
+"updated": "2026-12-25T10:22:49.304113+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-25T10:06:49.303740+01:00",
+"synced": "2026-12-25T10:22:49.304113+01:00",
 "pruned": "2026-12-25",
 "calls": {
 "2026-12-18": 162,
@@ -13,12 +13,24 @@
 "2026-12-22": 188,
 "2026-12-23": 175,
 "2026-12-24": 131,
-"2026-12-25": 51
+"2026-12-25": 54
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArSXjdnUD35AMAc6EABMCNEh4AJDnj",
+"snapshot": "AAArSr5KSST5F6N2rsl08gL0zxQvaQTB",
 "playlist": [
+[
+"2026-12-25T10:15|Girl In Red|Two Queens In A king Sized Bed",
+"spotify:track:2dP8R44P2Lo3hdyevbYFfy"
+],
+[
+"2026-12-25T10:09|Smith & Burrows|As The Snowflakes Fall",
+"spotify:track:2Hz57u4brnuNIJqRc2p3Rz"
+],
+[
+"2026-12-25T10:06|Faber|Heiligabig ich bin bsoffe",
+"spotify:track:1t4wtjaPlnpIYlFD8I4hpX"
+],
 [
 "2026-12-25T09:55|Low|Long Way Around the Sea",
 "spotify:track:5lipCYTlNhJ5U8CbwJ731r"
@@ -3501,6 +3513,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-25T10:15|Girl In Red|Two Queens In A king Sized Bed",
+"t": "2026-12-25T10:15:00+01:00",
+"artist": "Girl In Red",
+"title": "Two Queens In A king Sized Bed"
+},
+{
+"id": "2026-12-25T10:09|Smith & Burrows|As The Snowflakes Fall",
+"t": "2026-12-25T10:09:00+01:00",
+"artist": "Smith & Burrows",
+"title": "As The Snowflakes Fall"
+},
 {
 "id": "2026-12-25T10:06|Faber|Heiligabig ich bin bsoffe",
 "t": "2026-12-25T10:06:00+01:00",
@@ -8666,12 +8690,6 @@
 "t": "2026-12-18T10:23:00+01:00",
 "artist": "Laura Lee & the Jettes",
 "title": "Glutamat"
-},
-{
-"id": "2026-12-18T10:14|The Prodigy|Firestarter",
-"t": "2026-12-18T10:14:00+01:00",
-"artist": "The Prodigy",
-"title": "Firestarter"
 }
 ]
 }
