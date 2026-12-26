@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T09:05:53.524665+01:00",
+"updated": "2026-12-26T09:17:53.525176+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8718,12 +8718,6 @@
 "t": "2026-12-19T09:22:00+01:00",
 "artist": "Baxter Dury",
 "title": "Mr W4"
-},
-{
-"id": "2026-12-19T09:08|Kurtis Blow|Christmas Rappin'",
-"t": "2026-12-19T09:08:00+01:00",
-"artist": "Kurtis Blow",
-"title": "Christmas Rappin'"
 }
 ]
 }
