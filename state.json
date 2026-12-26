@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T07:17:53.521068+01:00",
+"updated": "2026-12-26T07:29:53.521511+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-26T07:09:53.520823+01:00",
+"synced": "2026-12-26T07:25:53.521355+01:00",
 "pruned": "2026-12-26",
 "calls": {
 "2026-12-19": 78,
@@ -13,12 +13,32 @@
 "2026-12-23": 175,
 "2026-12-24": 131,
 "2026-12-25": 197,
-"2026-12-26": 14
+"2026-12-26": 16
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArfw/U92EA4KcgEFfBEQ5SoqIMYJeI",
+"snapshot": "AAArgAYs5T+gb1U+rZhfJapR4v+X5Hge",
 "playlist": [
+[
+"2026-12-26T07:20|Alewya|Cairo FM",
+"spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
+[
+"2026-12-26T07:19|Sofi O|Breezin 4ever",
+"spotify:track:317uzShQHVqZ3aEseBTolK"
+],
+[
+"2026-12-26T07:12|Neil Young feat. Linda Ronstadt|Harvest Moon",
+"spotify:track:5l9c6bJmzvftumhz4TMPgk"
+],
+[
+"2026-12-26T07:07|Sepalot Quartet|Ride In Joy",
+"spotify:track:0OV2x1WqJE7nrx31dnwc2h"
+],
+[
+"2026-12-26T07:04|Amilli|Warning Signs",
+"spotify:track:1Fj3PeeNmoLHaYLJcDTO5d"
+],
 [
 "2026-12-26T06:57|Tessa Rose Jackson|Built To Collide",
 "spotify:track:69saRCWp2ov8jBLOprFAfE"
@@ -3381,6 +3401,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-26T07:20|Alewya|Cairo FM",
+"t": "2026-12-26T07:20:00+01:00",
+"artist": "Alewya",
+"title": "Cairo FM"
+},
+{
+"id": "2026-12-26T07:19|Sofi O|Breezin 4ever",
+"t": "2026-12-26T07:19:00+01:00",
+"artist": "Sofi O",
+"title": "Breezin 4ever"
+},
+{
+"id": "2026-12-26T07:12|Neil Young feat. Linda Ronstadt|Harvest Moon",
+"t": "2026-12-26T07:12:00+01:00",
+"artist": "Neil Young feat. Linda Ronstadt",
+"title": "Harvest Moon"
+},
 {
 "id": "2026-12-26T07:07|Sepalot Quartet|Ride In Joy",
 "t": "2026-12-26T07:07:00+01:00",
@@ -8594,18 +8632,6 @@
 "t": "2026-12-19T07:33:00+01:00",
 "artist": "US3",
 "title": "You Can't Hold Me Down"
-},
-{
-"id": "2026-12-19T07:26|Kerala Dust|How the light gets in",
-"t": "2026-12-19T07:26:00+01:00",
-"artist": "Kerala Dust",
-"title": "How the light gets in"
-},
-{
-"id": "2026-12-19T07:23|Deki Alem|Mr Man",
-"t": "2026-12-19T07:23:00+01:00",
-"artist": "Deki Alem",
-"title": "Mr Man"
 }
 ]
 }
