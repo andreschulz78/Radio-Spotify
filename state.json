@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T10:53:53.528059+01:00",
+"updated": "2026-12-26T11:05:53.528443+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-26T10:49:53.527944+01:00",
+"synced": "2026-12-26T11:05:53.528443+01:00",
 "pruned": "2026-12-26",
 "calls": {
 "2026-12-19": 78,
@@ -13,11 +13,11 @@
 "2026-12-23": 175,
 "2026-12-24": 131,
 "2026-12-25": 197,
-"2026-12-26": 42
+"2026-12-26": 43
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArjZbsz/3XUcNkKtx6VJwH/bFRqS4s",
+"snapshot": "AAArjpEdsYLtxb5IgOFt5Ldp8AektpNy",
 "playlist": [
 [
 "2026-12-26T08:56|Kings Of Convenience|I Don't Know What I Can Save You From",
@@ -3282,10 +3282,6 @@
 [
 "2026-12-19T11:08|Claudja Barry|Love For The Sake Of Love",
 "spotify:track:5SjL7cp1L5nhXzBH88tG4R"
-],
-[
-"2026-12-19T11:05|Gorillaz feat. Daley|Doncamatic",
-"spotify:track:6bSvoQtBJQNRuUJpPAtFCf"
 ],
 [
 "2026-12-19T10:56|Ladytron|City Of Angels",
@@ -8594,18 +8590,6 @@
 "t": "2026-12-19T11:08:00+01:00",
 "artist": "Claudja Barry",
 "title": "Love For The Sake Of Love"
-},
-{
-"id": "2026-12-19T11:05|Gorillaz feat. Daley|Doncamatic",
-"t": "2026-12-19T11:05:00+01:00",
-"artist": "Gorillaz feat. Daley",
-"title": "Doncamatic"
-},
-{
-"id": "2026-12-19T10:56|Ladytron|City Of Angels",
-"t": "2026-12-19T10:56:00+01:00",
-"artist": "Ladytron",
-"title": "City Of Angels"
 }
 ]
 }
