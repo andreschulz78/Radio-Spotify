@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T12:10:05.117266+01:00",
+"updated": "2026-12-26T12:22:05.117565+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8522,12 +8522,6 @@
 "t": "2026-12-19T12:28:00+01:00",
 "artist": "Bilderbuch",
 "title": "Baby Junkie"
-},
-{
-"id": "2026-12-19T12:17|low|Just like christmas",
-"t": "2026-12-19T12:17:00+01:00",
-"artist": "low",
-"title": "Just like christmas"
 }
 ]
 }
