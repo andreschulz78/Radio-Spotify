@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T10:05:53.526634+01:00",
+"updated": "2026-12-26T10:17:53.526956+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-26T09:45:53.526012+01:00",
+"synced": "2026-12-26T10:17:53.526956+01:00",
 "pruned": "2026-12-26",
 "calls": {
 "2026-12-19": 78,
@@ -13,11 +13,11 @@
 "2026-12-23": 175,
 "2026-12-24": 131,
 "2026-12-25": 197,
-"2026-12-26": 35
+"2026-12-26": 38
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAriqkDESHnbfyn40RopI/FG7jA9EaT",
+"snapshot": "AAAri6i0RQsfpJHJfr4dfqh0f2v/0kmA",
 "playlist": [
 [
 "2026-12-26T08:56|Kings Of Convenience|I Don't Know What I Can Save You From",
@@ -3314,10 +3314,6 @@
 [
 "2026-12-19T10:21|Aphrodite's Child|The four horsemen",
 "spotify:track:5FgQkEcqMXCqFdcsEx143b"
-],
-[
-"2026-12-19T10:17|Philipp Johann Thimm|Have You Ever (feat. KOKA)",
-"spotify:track:4W2O5dHVnDH6suuhh0PjAS"
 ],
 [
 "2026-12-19T10:08|Jadu Heart|I'm A Kid",
@@ -8654,18 +8650,6 @@
 "t": "2026-12-19T10:21:00+01:00",
 "artist": "Aphrodite's Child",
 "title": "The four horsemen"
-},
-{
-"id": "2026-12-19T10:17|Philipp Johann Thimm|Have You Ever (feat. KOKA)",
-"t": "2026-12-19T10:17:00+01:00",
-"artist": "Philipp Johann Thimm",
-"title": "Have You Ever (feat. KOKA)"
-},
-{
-"id": "2026-12-19T10:08|Jadu Heart|I'm A Kid",
-"t": "2026-12-19T10:08:00+01:00",
-"artist": "Jadu Heart",
-"title": "I'm A Kid"
 }
 ]
 }
