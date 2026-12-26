@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T06:17:53.518829+01:00",
+"updated": "2026-12-26T06:29:53.519192+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-26T06:05:53.518361+01:00",
+"synced": "2026-12-26T06:21:53.518976+01:00",
 "pruned": "2026-12-26",
 "calls": {
 "2026-12-19": 78,
@@ -13,12 +13,28 @@
 "2026-12-23": 175,
 "2026-12-24": 131,
 "2026-12-25": 197,
-"2026-12-26": 3
+"2026-12-26": 4
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAreyqOrgAe0GXiz7RQ0/CZYat0wdT0",
+"snapshot": "AAArfJ8DrfWqsH/d5A0Oz4f1Mr5fKgVM",
 "playlist": [
+[
+"2026-12-26T06:17|Yalta Club|Slow Souls",
+"spotify:track:3pRsbIB3H2H1UQJea1D8Xy"
+],
+[
+"2026-12-26T06:13|Phoenix feat. Bill Murray|Alone On Christmas Day",
+"spotify:track:55hegxxW3LKBS9AUw8tzVG"
+],
+[
+"2026-12-26T06:09|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
+[
+"2026-12-26T06:07|Phil Collins|I'm Not Moving",
+"spotify:track:0muKe5uk0XYXJDInP7A4Ht"
+],
 [
 "2026-12-26T06:03|Ruti|Luh Luh Love",
 "spotify:track:2GrcwGYt4V1yP7Yjx32udG"
@@ -3325,6 +3341,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-26T06:20|Dillinger|Cocaine In My Brain",
+"t": "2026-12-26T06:20:00+01:00",
+"artist": "Dillinger",
+"title": "Cocaine In My Brain"
+},
+{
+"id": "2026-12-26T06:17|Yalta Club|Slow Souls",
+"t": "2026-12-26T06:17:00+01:00",
+"artist": "Yalta Club",
+"title": "Slow Souls"
+},
 {
 "id": "2026-12-26T06:13|Phoenix feat. Bill Murray|Alone On Christmas Day",
 "t": "2026-12-26T06:13:00+01:00",
@@ -8520,18 +8548,6 @@
 "t": "2026-12-19T06:31:00+01:00",
 "artist": "OY",
 "title": "Le Jour Sans Peur Arrive"
-},
-{
-"id": "2026-12-19T06:26|UFOs|UFO (Radio Edit)",
-"t": "2026-12-19T06:26:00+01:00",
-"artist": "UFOs",
-"title": "UFO (Radio Edit)"
-},
-{
-"id": "2026-12-19T06:22|Planningtorock feat. Romy|The One",
-"t": "2026-12-19T06:22:00+01:00",
-"artist": "Planningtorock feat. Romy",
-"title": "The One"
 }
 ]
 }
