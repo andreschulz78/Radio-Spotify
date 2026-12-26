@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T06:41:53.519538+01:00",
+"updated": "2026-12-26T06:53:53.520122+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-26T06:37:53.519412+01:00",
+"synced": "2026-12-26T06:53:53.520122+01:00",
 "pruned": "2026-12-26",
 "calls": {
 "2026-12-19": 78,
@@ -13,12 +13,28 @@
 "2026-12-23": 175,
 "2026-12-24": 131,
 "2026-12-25": 197,
-"2026-12-26": 6
+"2026-12-26": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArfcNSmlX6saAZwitIJtWgBjuSsRad",
+"snapshot": "AAArfu2H7htu91/U6yrVSUT/UVyiIU7y",
 "playlist": [
+[
+"2026-12-26T06:47|Nourished by Time|When The War Is Over",
+"spotify:track:6CSpmRlGT82RrGNJotD9gJ"
+],
+[
+"2026-12-26T06:41|Keshavara|Moondram Sevi",
+"spotify:track:0jpeIdUkge4S8dMS0nkZ6r"
+],
+[
+"2026-12-26T06:37|Robyn|Ever Again",
+"spotify:track:5bEkgzy1BYXM9rWu0Edyze"
+],
+[
+"2026-12-26T06:33|El Michels Affair|Lavender Buds",
+"spotify:track:3755f0ihUO09qh3dg7AH5A"
+],
 [
 "2026-12-26T06:30|54 Ultra|Tell Me",
 "spotify:track:6iXIvHGsLMJ89TuW1S9E3C"
@@ -3353,6 +3369,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-26T06:47|Nourished by Time|When The War Is Over",
+"t": "2026-12-26T06:47:00+01:00",
+"artist": "Nourished by Time",
+"title": "When The War Is Over"
+},
+{
+"id": "2026-12-26T06:41|Keshavara|Moondram Sevi",
+"t": "2026-12-26T06:41:00+01:00",
+"artist": "Keshavara",
+"title": "Moondram Sevi"
+},
 {
 "id": "2026-12-26T06:37|Robyn|Ever Again",
 "t": "2026-12-26T06:37:00+01:00",
@@ -8560,18 +8588,6 @@
 "t": "2026-12-19T06:57:00+01:00",
 "artist": "KT Tunstall",
 "title": "Black Horse & The Cherry Tree"
-},
-{
-"id": "2026-12-19T06:52|Austra|Lose It",
-"t": "2026-12-19T06:52:00+01:00",
-"artist": "Austra",
-"title": "Lose It"
-},
-{
-"id": "2026-12-19T06:45|Keshavara|Oracular",
-"t": "2026-12-19T06:45:00+01:00",
-"artist": "Keshavara",
-"title": "Oracular"
 }
 ]
 }
