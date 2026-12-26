@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T07:29:53.521511+01:00",
+"updated": "2026-12-26T07:41:53.521941+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-26T07:25:53.521355+01:00",
+"synced": "2026-12-26T07:41:53.521941+01:00",
 "pruned": "2026-12-26",
 "calls": {
 "2026-12-19": 78,
@@ -13,12 +13,28 @@
 "2026-12-23": 175,
 "2026-12-24": 131,
 "2026-12-25": 197,
-"2026-12-26": 16
+"2026-12-26": 20
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArgAYs5T+gb1U+rZhfJapR4v+X5Hge",
+"snapshot": "AAArgoQQEw2m404kg2QL18wHZ9qrh19x",
 "playlist": [
+[
+"2026-12-26T07:34|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
+],
+[
+"2026-12-26T07:30|Eels|Fresh Feeling",
+"spotify:track:7iNjxpUUFTG3TvssgrgKwZ"
+],
+[
+"2026-12-26T07:25|Turntablerocker|Love Supreme",
+"spotify:track:2ecJEGOg14X6SBRFVHh0qt"
+],
+[
+"2026-12-26T07:23|Junior Varsity|Bass Drum",
+"spotify:track:1OiErAa7qNhNubMkvfFpAZ"
+],
 [
 "2026-12-26T07:20|Alewya|Cairo FM",
 "spotify:track:6v7hCIRoJkuYShT0wls1gD"
@@ -3332,10 +3348,6 @@
 "spotify:track:4gFA57bNxMSqRk3q0vALkl"
 ],
 [
-"2026-12-19T07:41|Shirley Hurt|Hell Of A Life",
-"spotify:track:1CZX8egWwzBsr12SnCnIQF"
-],
-[
 "2026-12-19T07:33|US3|You Can't Hold Me Down",
 "spotify:track:366E1dYGmFM75DxX0yxlSq"
 ],
@@ -3401,6 +3413,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-26T07:34|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
+"t": "2026-12-26T07:34:00+01:00",
+"artist": "Meshell Ndegeocello feat. Cat Power",
+"title": "Don’t You Want Me"
+},
+{
+"id": "2026-12-26T07:30|Eels|Fresh Feeling",
+"t": "2026-12-26T07:30:00+01:00",
+"artist": "Eels",
+"title": "Fresh Feeling"
+},
+{
+"id": "2026-12-26T07:25|Turntablerocker|Love Supreme",
+"t": "2026-12-26T07:25:00+01:00",
+"artist": "Turntablerocker",
+"title": "Love Supreme"
+},
+{
+"id": "2026-12-26T07:23|Junior Varsity|Bass Drum",
+"t": "2026-12-26T07:23:00+01:00",
+"artist": "Junior Varsity",
+"title": "Bass Drum"
+},
 {
 "id": "2026-12-26T07:20|Alewya|Cairo FM",
 "t": "2026-12-26T07:20:00+01:00",
@@ -8620,18 +8656,6 @@
 "t": "2026-12-19T07:44:00+01:00",
 "artist": "Kutiman & Dekel",
 "title": "Hope"
-},
-{
-"id": "2026-12-19T07:41|Shirley Hurt|Hell Of A Life",
-"t": "2026-12-19T07:41:00+01:00",
-"artist": "Shirley Hurt",
-"title": "Hell Of A Life"
-},
-{
-"id": "2026-12-19T07:33|US3|You Can't Hold Me Down",
-"t": "2026-12-19T07:33:00+01:00",
-"artist": "US3",
-"title": "You Can't Hold Me Down"
 }
 ]
 }
