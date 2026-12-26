@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-26T09:41:53.525923+01:00",
+"updated": "2026-12-26T09:53:53.526218+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-26T09:01:53.524512+01:00",
+"synced": "2026-12-26T09:45:53.526012+01:00",
 "pruned": "2026-12-26",
 "calls": {
 "2026-12-19": 78,
@@ -13,11 +13,11 @@
 "2026-12-23": 175,
 "2026-12-24": 131,
 "2026-12-25": 197,
-"2026-12-26": 32
+"2026-12-26": 34
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAriWF+kaXQHFc2H8TDDDQamVS6ml8r",
+"snapshot": "AAAriqkDESHnbfyn40RopI/FG7jA9EaT",
 "playlist": [
 [
 "2026-12-26T08:56|Kings Of Convenience|I Don't Know What I Can Save You From",
@@ -3334,10 +3334,6 @@
 [
 "2026-12-19T09:49|Agnes Obel|Laymelli (Edit)",
 "spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
-],
-[
-"2026-12-19T09:45|Khruangbin|May Ninth",
-"spotify:track:5yVGW2o9LXaiiS4I3HUM3k"
 ],
 [
 "2026-12-19T09:35|Innenräume|Im Gegenlicht",
@@ -8682,18 +8678,6 @@
 "t": "2026-12-19T09:56:00+01:00",
 "artist": "Joshua Idehen",
 "title": "Could Be Forever"
-},
-{
-"id": "2026-12-19T09:49|Agnes Obel|Laymelli (Edit)",
-"t": "2026-12-19T09:49:00+01:00",
-"artist": "Agnes Obel",
-"title": "Laymelli (Edit)"
-},
-{
-"id": "2026-12-19T09:45|Khruangbin|May Ninth",
-"t": "2026-12-19T09:45:00+01:00",
-"artist": "Khruangbin",
-"title": "May Ninth"
 }
 ]
 }
