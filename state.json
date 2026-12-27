@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T07:10:41.413950+01:00",
+"updated": "2026-12-27T07:22:41.414289+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 12
+"2026-12-27": 13
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3301,6 +3301,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T07:16|Steve Lacy|Show You Me",
+"t": "2026-12-27T07:16:00+01:00",
+"artist": "Steve Lacy",
+"title": "Show You Me"
+},
+{
+"id": "2026-12-27T07:10|Joan As Police Woman|Back Again",
+"t": "2026-12-27T07:10:00+01:00",
+"artist": "Joan As Police Woman",
+"title": "Back Again"
+},
 {
 "id": "2026-12-27T07:07|Morrissey|Spent The Day In Bed",
 "t": "2026-12-27T07:07:00+01:00",
@@ -8364,18 +8376,6 @@
 "t": "2026-12-20T07:24:00+01:00",
 "artist": "Billy Paul",
 "title": "Me and Mrs. Jones"
-},
-{
-"id": "2026-12-20T07:18|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-20T07:18:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-20T07:13|Haim|Home",
-"t": "2026-12-20T07:13:00+01:00",
-"artist": "Haim",
-"title": "Home"
 }
 ]
 }
