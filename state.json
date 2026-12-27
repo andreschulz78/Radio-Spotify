@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T08:22:41.416046+01:00",
+"updated": "2026-12-27T08:34:41.416378+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T08:14:41.415819+01:00",
+"synced": "2026-12-27T08:30:41.416272+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,28 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 22
+"2026-12-27": 24
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArqkYkLubXkeX61iU9IjEiNAdJrfGj",
+"snapshot": "AAArq+myo6P18r4R/Bc+Qn+J/Kf7c+8i",
 "playlist": [
+[
+"2026-12-27T08:26|Beach Fossils|Seconds",
+"spotify:track:1tObJybm96JPKfR56vTh7m"
+],
+[
+"2026-12-27T08:21|Fontaines D.C. & ROSALIA|Where Is Gone?",
+"spotify:track:6ZH1yeWUf3Xp2XO0EZk91i"
+],
+[
+"2026-12-27T08:17|Lizzo|Juice",
+"spotify:track:68NXcaBtQoTqHTfItHUf6E"
+],
+[
+"2026-12-27T08:11|Leon Bridges|Talk it over",
+"spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
+],
 [
 "2026-12-27T08:03|The Cure|Alone (Radio Edit)",
 "spotify:track:7zHhP0CHO4cONkImJ0Oau6"
@@ -3345,6 +3361,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T08:26|Beach Fossils|Seconds",
+"t": "2026-12-27T08:26:00+01:00",
+"artist": "Beach Fossils",
+"title": "Seconds"
+},
+{
+"id": "2026-12-27T08:21|Fontaines D.C. & ROSALIA|Where Is Gone?",
+"t": "2026-12-27T08:21:00+01:00",
+"artist": "Fontaines D.C. & ROSALIA",
+"title": "Where Is Gone?"
+},
+{
+"id": "2026-12-27T08:17|Lizzo|Juice",
+"t": "2026-12-27T08:17:00+01:00",
+"artist": "Lizzo",
+"title": "Juice"
+},
 {
 "id": "2026-12-27T08:11|Leon Bridges|Talk it over",
 "t": "2026-12-27T08:11:00+01:00",
@@ -8396,24 +8430,6 @@
 "t": "2026-12-20T08:41:00+01:00",
 "artist": "Automatic",
 "title": "Shadowplay"
-},
-{
-"id": "2026-12-20T08:32|The National|Tropic Morning News (Radio Edit)",
-"t": "2026-12-20T08:32:00+01:00",
-"artist": "The National",
-"title": "Tropic Morning News (Radio Edit)"
-},
-{
-"id": "2026-12-20T08:27|Alan Braxe feat. Annie|Never Coming Back",
-"t": "2026-12-20T08:27:00+01:00",
-"artist": "Alan Braxe feat. Annie",
-"title": "Never Coming Back"
-},
-{
-"id": "2026-12-20T08:25|Mother's Cake|Love Your Smell",
-"t": "2026-12-20T08:25:00+01:00",
-"artist": "Mother's Cake",
-"title": "Love Your Smell"
 }
 ]
 }
