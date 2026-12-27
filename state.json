@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T12:14:31.821286+01:00",
+"updated": "2026-12-27T12:26:31.821641+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8536,18 +8536,6 @@
 "t": "2026-12-20T12:32:00+01:00",
 "artist": "Interpol",
 "title": "Iron City"
-},
-{
-"id": "2026-12-20T12:25|Bonaparte|KiOSKO",
-"t": "2026-12-20T12:25:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
-},
-{
-"id": "2026-12-20T12:16|Lenny Kravitz|Circus",
-"t": "2026-12-20T12:16:00+01:00",
-"artist": "Lenny Kravitz",
-"title": "Circus"
 }
 ]
 }
