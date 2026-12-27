@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T05:58:41.411808+01:00",
+"updated": "2026-12-27T06:10:41.412179+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T04:02:28.765284+01:00",
+"synced": "2026-12-27T06:06:41.412071+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,16 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 3
+"2026-12-27": 4
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArn7zj/QKKjOtTmqSz60k6FOvYlxr7",
+"snapshot": "AAAroCUh91ihgLlgRbua3oxr5jHVqmsJ",
 "playlist": [
+[
+"2026-12-27T06:03|Ayo.|Fire",
+"spotify:track:6gYpqMBJUGFxkXEus4PVQL"
+],
 [
 "2026-12-26T08:56|Kings Of Convenience|I Don't Know What I Can Save You From",
 "spotify:track:4KHO9py2dphAa5pfegUojN"
@@ -3237,6 +3241,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T06:03|Ayo.|Fire",
+"t": "2026-12-27T06:03:00+01:00",
+"artist": "Ayo.",
+"title": "Fire"
+},
 {
 "id": "2026-12-26T08:56|Kings Of Convenience|I Don't Know What I Can Save You From",
 "t": "2026-12-26T08:56:00+01:00",
@@ -8294,18 +8304,6 @@
 "t": "2026-12-20T06:11:00+01:00",
 "artist": "Fleetwood Mac",
 "title": "Peacekeeper"
-},
-{
-"id": "2026-12-20T06:07|MorMor feat. Celeste|Like Heaven",
-"t": "2026-12-20T06:07:00+01:00",
-"artist": "MorMor feat. Celeste",
-"title": "Like Heaven"
-},
-{
-"id": "2026-12-20T06:03|Nick Cave & The Bad Seeds|Breathless",
-"t": "2026-12-20T06:03:00+01:00",
-"artist": "Nick Cave & The Bad Seeds",
-"title": "Breathless"
 }
 ]
 }
