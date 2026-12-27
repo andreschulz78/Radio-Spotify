@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T09:58:41.418827+01:00",
+"updated": "2026-12-27T11:02:31.819333+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T09:50:41.418604+01:00",
+"synced": "2026-12-27T11:02:31.819333+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,52 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 37
+"2026-12-27": 42
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArspX6lX8qspAXKuwuhUmCUXnthGeE",
+"snapshot": "AAArsxVzNjapx6J5ifvgzWqL+qxTntVz",
 "playlist": [
+[
+"2026-12-27T10:55|Belle & Sebastian|We Were Beautiful",
+"spotify:track:3F361WUtUwN7ZX8DlpK4Lz"
+],
+[
+"2026-12-27T10:50|You Pretty Thing|Push It",
+"spotify:track:6EpuSwrYb3Qzj9PtTAmS1i"
+],
+[
+"2026-12-27T10:41|Sinkane|Let Me Know (Radio Edit)",
+"spotify:track:0VG1zfFYYFWIxbn7yIP4SQ"
+],
+[
+"2026-12-27T10:32|The Neville Brothers|Yellow Moon",
+"spotify:track:5azaQP9aqjy3XYwsuJ0ebJ"
+],
+[
+"2026-12-27T10:26|Darkness Falls|The Void",
+"spotify:track:7w8j2KPpOhXclBQncIICT0"
+],
+[
+"2026-12-27T10:16|Interpol|Iron City",
+"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
+[
+"2026-12-27T10:07|Marlon Magnee|People Are Afraid",
+"spotify:track:4ARZSaY13oxocIbvHBKoLi"
+],
+[
+"2026-12-27T10:04|The Pierces|Glorious",
+"spotify:track:5b8DUpEX5RVf56osNdDGp4"
+],
+[
+"2026-12-27T09:56|R.E.M.|Losing My Religion",
+"spotify:track:6bCPryuQjsts5cEybA3Nb5"
+],
+[
+"2026-12-27T09:52|A.G. Sully|Psyche",
+"spotify:track:58EdbjtDOhgX3T1IoHGt5N"
+],
 [
 "2026-12-27T09:41|Blonde Redhead|Snowman (Radio Edit)",
 "spotify:track:6lDkK9SaKn11NR439ryM3j"
@@ -3409,6 +3449,60 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T10:55|Belle & Sebastian|We Were Beautiful",
+"t": "2026-12-27T10:55:00+01:00",
+"artist": "Belle & Sebastian",
+"title": "We Were Beautiful"
+},
+{
+"id": "2026-12-27T10:50|You Pretty Thing|Push It",
+"t": "2026-12-27T10:50:00+01:00",
+"artist": "You Pretty Thing",
+"title": "Push It"
+},
+{
+"id": "2026-12-27T10:41|Sinkane|Let Me Know (Radio Edit)",
+"t": "2026-12-27T10:41:00+01:00",
+"artist": "Sinkane",
+"title": "Let Me Know (Radio Edit)"
+},
+{
+"id": "2026-12-27T10:32|The Neville Brothers|Yellow Moon",
+"t": "2026-12-27T10:32:00+01:00",
+"artist": "The Neville Brothers",
+"title": "Yellow Moon"
+},
+{
+"id": "2026-12-27T10:26|Darkness Falls|The Void",
+"t": "2026-12-27T10:26:00+01:00",
+"artist": "Darkness Falls",
+"title": "The Void"
+},
+{
+"id": "2026-12-27T10:16|Interpol|Iron City",
+"t": "2026-12-27T10:16:00+01:00",
+"artist": "Interpol",
+"title": "Iron City"
+},
+{
+"id": "2026-12-27T10:07|Marlon Magnee|People Are Afraid",
+"t": "2026-12-27T10:07:00+01:00",
+"artist": "Marlon Magnee",
+"title": "People Are Afraid"
+},
+{
+"id": "2026-12-27T10:04|The Pierces|Glorious",
+"t": "2026-12-27T10:04:00+01:00",
+"artist": "The Pierces",
+"title": "Glorious"
+},
+{
+"id": "2026-12-27T09:56|R.E.M.|Losing My Religion",
+"t": "2026-12-27T09:56:00+01:00",
+"artist": "R.E.M.",
+"title": "Losing My Religion"
+},
 {
 "id": "2026-12-27T09:52|A.G. Sully|Psyche",
 "t": "2026-12-27T09:52:00+01:00",
@@ -8424,66 +8518,6 @@
 "t": "2026-12-20T11:05:00+01:00",
 "artist": "Chet Faker",
 "title": "Over You (Radio Edit)"
-},
-{
-"id": "2026-12-20T10:57|Rubik|Laws Of Gravity",
-"t": "2026-12-20T10:57:00+01:00",
-"artist": "Rubik",
-"title": "Laws Of Gravity"
-},
-{
-"id": "2026-12-20T10:53|Super700|Old Moon",
-"t": "2026-12-20T10:53:00+01:00",
-"artist": "Super700",
-"title": "Old Moon"
-},
-{
-"id": "2026-12-20T10:50|Peter Fox|Tilt !",
-"t": "2026-12-20T10:50:00+01:00",
-"artist": "Peter Fox",
-"title": "Tilt !"
-},
-{
-"id": "2026-12-20T10:46|Buckshot LeFonque|Another Day",
-"t": "2026-12-20T10:46:00+01:00",
-"artist": "Buckshot LeFonque",
-"title": "Another Day"
-},
-{
-"id": "2026-12-20T10:40|1-800 Girls feat. Art School Girlfriend|sometimes",
-"t": "2026-12-20T10:40:00+01:00",
-"artist": "1-800 Girls feat. Art School Girlfriend",
-"title": "sometimes"
-},
-{
-"id": "2026-12-20T10:31|Dekker|Pick It Up, Put It Back",
-"t": "2026-12-20T10:31:00+01:00",
-"artist": "Dekker",
-"title": "Pick It Up, Put It Back"
-},
-{
-"id": "2026-12-20T10:26|CECI feat. Lords of Lounge|Honey Honey",
-"t": "2026-12-20T10:26:00+01:00",
-"artist": "CECI feat. Lords of Lounge",
-"title": "Honey Honey"
-},
-{
-"id": "2026-12-20T10:23|Nat \"King\" Cole feat. Cee-Lo|Lush Life",
-"t": "2026-12-20T10:23:00+01:00",
-"artist": "Nat \"King\" Cole feat. Cee-Lo",
-"title": "Lush Life"
-},
-{
-"id": "2026-12-20T10:13|Les Reines Prochaines|Opfer dieses Liedes (Wicked Game)",
-"t": "2026-12-20T10:13:00+01:00",
-"artist": "Les Reines Prochaines",
-"title": "Opfer dieses Liedes (Wicked Game)"
-},
-{
-"id": "2026-12-20T10:04|Linka Moja|Men R Dogs",
-"t": "2026-12-20T10:04:00+01:00",
-"artist": "Linka Moja",
-"title": "Men R Dogs"
 }
 ]
 }
