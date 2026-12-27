@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T11:38:31.820284+01:00",
+"updated": "2026-12-27T11:50:31.820606+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T11:34:31.820205+01:00",
+"synced": "2026-12-27T11:50:31.820606+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,28 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 48
+"2026-12-27": 49
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAruDoENWvXuHJ4HNBsRUgo0p2WmjIX",
+"snapshot": "AAAruZp8pxVeh8Eivwg03hkRM4Q4nqJC",
 "playlist": [
+[
+"2026-12-27T11:46|Pip Millett|Tomorrow Will Come",
+"spotify:track:02KMMixYbU0GrNxlqzZibF"
+],
+[
+"2026-12-27T11:42|Benjamin Clementine|In Fact You Know You Gotto Go",
+"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
+],
+[
+"2026-12-27T11:36|The Doors|Wintertime Love",
+"spotify:track:5XZKjnMgqL4fHTS5at7657"
+],
+[
+"2026-12-27T11:31|Courtney Barnett|Wonder",
+"spotify:track:5QraYxwAgy8LloNZeIiuQ5"
+],
 [
 "2026-12-27T11:25|Angela McCluskey|It's Been Done",
 "spotify:track:5N0hrACgK70wIy6SB4pgMH"
@@ -3461,6 +3477,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T11:46|Pip Millett|Tomorrow Will Come",
+"t": "2026-12-27T11:46:00+01:00",
+"artist": "Pip Millett",
+"title": "Tomorrow Will Come"
+},
+{
+"id": "2026-12-27T11:42|Benjamin Clementine|In Fact You Know You Gotto Go",
+"t": "2026-12-27T11:42:00+01:00",
+"artist": "Benjamin Clementine",
+"title": "In Fact You Know You Gotto Go"
+},
+{
+"id": "2026-12-27T11:36|The Doors|Wintertime Love",
+"t": "2026-12-27T11:36:00+01:00",
+"artist": "The Doors",
+"title": "Wintertime Love"
+},
 {
 "id": "2026-12-27T11:31|Courtney Barnett|Wonder",
 "t": "2026-12-27T11:31:00+01:00",
@@ -8518,12 +8552,6 @@
 "t": "2026-12-20T11:53:00+01:00",
 "artist": "Louis Armstrong",
 "title": "What A Wonderful World"
-},
-{
-"id": "2026-12-20T11:48|U2|Magnificent",
-"t": "2026-12-20T11:48:00+01:00",
-"artist": "U2",
-"title": "Magnificent"
 }
 ]
 }
