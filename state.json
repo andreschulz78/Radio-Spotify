@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T09:34:41.418181+01:00",
+"updated": "2026-12-27T09:46:41.418494+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3401,6 +3401,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T09:41|Blonde Redhead|Snowman (Radio Edit)",
+"t": "2026-12-27T09:41:00+01:00",
+"artist": "Blonde Redhead",
+"title": "Snowman (Radio Edit)"
+},
+{
+"id": "2026-12-27T09:32|Caravan Palace|Miracle",
+"t": "2026-12-27T09:32:00+01:00",
+"artist": "Caravan Palace",
+"title": "Miracle"
+},
 {
 "id": "2026-12-27T09:25|John Lee Hooker|The Healer",
 "t": "2026-12-27T09:25:00+01:00",
@@ -8470,18 +8482,6 @@
 "t": "2026-12-20T09:53:00+01:00",
 "artist": "Ibeyi",
 "title": "Hurry Hurry"
-},
-{
-"id": "2026-12-20T09:46|Element Of Crime|Leise rieselt der Schnee",
-"t": "2026-12-20T09:46:00+01:00",
-"artist": "Element Of Crime",
-"title": "Leise rieselt der Schnee"
-},
-{
-"id": "2026-12-20T09:42|Johnny Cash|Personal Jesus",
-"t": "2026-12-20T09:42:00+01:00",
-"artist": "Johnny Cash",
-"title": "Personal Jesus"
 }
 ]
 }
