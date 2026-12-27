@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T06:34:41.412893+01:00",
+"updated": "2026-12-27T06:46:41.413234+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T06:22:41.412554+01:00",
+"synced": "2026-12-27T06:38:41.413008+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,28 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 6
+"2026-12-27": 8
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAroZZ+xGxzgt0EmpTL94ROIl5ALujq",
+"snapshot": "AAArovSeGv8zzXF1khY/0U0yjqOh91Pm",
 "playlist": [
+[
+"2026-12-27T06:32|The Notwist|How the Story Ends",
+"spotify:track:5PSLg6pRv8oKvjTArGsay0"
+],
+[
+"2026-12-27T06:27|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
+"spotify:track:63hixy83eOlSRb4JFnmnpg"
+],
+[
+"2026-12-27T06:24|Tikhet|Trouble Is A State Of Mind",
+"spotify:track:5CGkv2xYLtHRrq5gbGlv4n"
+],
+[
+"2026-12-27T06:20|Bat For Lashes|Daniel",
+"spotify:track:3jgGvWC8icBVtEj0ZzCvBf"
+],
 [
 "2026-12-27T06:16|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
 "spotify:track:7KdcqWI6cLahL9BZW2OQvV"
@@ -3253,6 +3269,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T06:40|Classic Trucks feat. Getdown Services|One Foot In The Bardo",
+"t": "2026-12-27T06:40:00+01:00",
+"artist": "Classic Trucks feat. Getdown Services",
+"title": "One Foot In The Bardo"
+},
+{
+"id": "2026-12-27T06:36|Cari Cari|Zdarlight 1992",
+"t": "2026-12-27T06:36:00+01:00",
+"artist": "Cari Cari",
+"title": "Zdarlight 1992"
+},
+{
+"id": "2026-12-27T06:32|The Notwist|How the Story Ends",
+"t": "2026-12-27T06:32:00+01:00",
+"artist": "The Notwist",
+"title": "How the Story Ends"
+},
 {
 "id": "2026-12-27T06:27|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
 "t": "2026-12-27T06:27:00+01:00",
@@ -8292,24 +8326,6 @@
 "t": "2026-12-20T06:49:00+01:00",
 "artist": "Masha Qrella",
 "title": "DJ"
-},
-{
-"id": "2026-12-20T06:46|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
-"t": "2026-12-20T06:46:00+01:00",
-"artist": "INNENRÄUME",
-"title": "Zwischen den Spuren (Radio Edit)"
-},
-{
-"id": "2026-12-20T06:42|Jenn Grant|En Ville la Veille de Noel",
-"t": "2026-12-20T06:42:00+01:00",
-"artist": "Jenn Grant",
-"title": "En Ville la Veille de Noel"
-},
-{
-"id": "2026-12-20T06:38|The Smiths|Please, Please, Please, Let Me Get What I Want",
-"t": "2026-12-20T06:38:00+01:00",
-"artist": "The Smiths",
-"title": "Please, Please, Please, Let Me Get What I Want"
 }
 ]
 }
