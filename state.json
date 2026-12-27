@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T13:38:31.823648+01:00",
+"updated": "2026-12-27T13:50:31.823940+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T13:26:31.823345+01:00",
+"synced": "2026-12-27T13:42:31.823751+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,11 +13,11 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 61
+"2026-12-27": 63
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArvD+Ph7E6K2qPs2xdBUbtCrt+SDOj",
+"snapshot": "AAArvtA02bsBR4Aq4AFqvF9/igFM2vhi",
 "playlist": [
 [
 "2026-12-27T12:57|Get Well Soon|Seneca's Silence",
@@ -3206,10 +3206,6 @@
 [
 "2026-12-20T13:50|Ayele|Fractured (Radio Edit)",
 "spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
-],
-[
-"2026-12-20T13:42|UCHE YARA|Hello Hello",
-"spotify:track:3hadpAb0vS5uYSrfidLaDr"
 ],
 [
 "2026-12-20T13:33|Friedberg|Goodwife",
@@ -8476,18 +8472,6 @@
 "t": "2026-12-21T05:03:00+01:00",
 "artist": "Night Beats",
 "title": "New Day"
-},
-{
-"id": "2026-12-20T13:50|Ayele|Fractured (Radio Edit)",
-"t": "2026-12-20T13:50:00+01:00",
-"artist": "Ayele",
-"title": "Fractured (Radio Edit)"
-},
-{
-"id": "2026-12-20T13:42|UCHE YARA|Hello Hello",
-"t": "2026-12-20T13:42:00+01:00",
-"artist": "UCHE YARA",
-"title": "Hello Hello"
 }
 ]
 }
