@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T11:14:31.819650+01:00",
+"updated": "2026-12-27T11:26:31.819982+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T11:02:31.819333+01:00",
+"synced": "2026-12-27T11:18:31.819763+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,16 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 42
+"2026-12-27": 47
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArsxVzNjapx6J5ifvgzWqL+qxTntVz",
+"snapshot": "AAArt94LkwqqfFWn3XS+1h/Rf0E1/SXa",
 "playlist": [
+[
+"2026-12-27T11:07|Elfi|A2",
+"spotify:track:4AX1PLLr5l0HxhktmFSEk3"
+],
 [
 "2026-12-27T10:55|Belle & Sebastian|We Were Beautiful",
 "spotify:track:3F361WUtUwN7ZX8DlpK4Lz"
@@ -3244,10 +3248,6 @@
 "spotify:track:1nh7tFgkfO0Q7B6EAdUaJ2"
 ],
 [
-"2026-12-20T11:18|Keshavara|Oracular",
-"spotify:track:41sGSIiPi1QAYaL6nUWSDg"
-],
-[
 "2026-12-20T11:08|Bobby Womack|Please Forgive My Heart",
 "spotify:track:2R7pokZEaPU20gjlTVIbkL"
 ],
@@ -3449,6 +3449,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T11:17|Balu Brigada|But I Do",
+"t": "2026-12-27T11:17:00+01:00",
+"artist": "Balu Brigada",
+"title": "But I Do"
+},
+{
+"id": "2026-12-27T11:15|Elliott Smith|Between The Bars",
+"t": "2026-12-27T11:15:00+01:00",
+"artist": "Elliott Smith",
+"title": "Between The Bars"
+},
 {
 "id": "2026-12-27T11:07|Elfi|A2",
 "t": "2026-12-27T11:07:00+01:00",
@@ -8500,18 +8512,6 @@
 "t": "2026-12-20T11:32:00+01:00",
 "artist": "Peter Gabriel & Kate Bush",
 "title": "Don't Give Up"
-},
-{
-"id": "2026-12-20T11:26|Sophia Kennedy|Schenke mir ein",
-"t": "2026-12-20T11:26:00+01:00",
-"artist": "Sophia Kennedy",
-"title": "Schenke mir ein"
-},
-{
-"id": "2026-12-20T11:18|Keshavara|Oracular",
-"t": "2026-12-20T11:18:00+01:00",
-"artist": "Keshavara",
-"title": "Oracular"
 }
 ]
 }
