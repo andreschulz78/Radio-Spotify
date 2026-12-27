@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T07:46:41.414975+01:00",
+"updated": "2026-12-27T07:58:41.415364+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T07:42:41.414861+01:00",
+"synced": "2026-12-27T07:58:41.415364+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,24 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 18
+"2026-12-27": 20
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArp5h9e0MY6s89EPfFvFUa871MG35d",
+"snapshot": "AAArqa8+olFDC5u63ZWThYkBeqQIrl8r",
 "playlist": [
+[
+"2026-12-27T07:51|Agnes Obel|Laymelli (Edit)",
+"spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
+],
+[
+"2026-12-27T07:47|Joan Baez|Stones In The Road",
+"spotify:track:3lPka7FKPQZwAA6dglWdfb"
+],
+[
+"2026-12-27T07:41|Mouse On Mars|Send Me Shivers",
+"spotify:track:2rPMKShLD1ZmO7vm5nUjxL"
+],
 [
 "2026-12-27T07:35|Arctic Monkeys|Opening Night",
 "spotify:track:7HXzuAd8UNJj2yCAS0NWbB"
@@ -3240,10 +3252,6 @@
 "spotify:track:12EpYMnK9F1wAqSsOJSSdG"
 ],
 [
-"2026-12-20T07:58|Gentleman|Lonely Days",
-"spotify:track:4wNbidFbSIQQMpbpnbxx43"
-],
-[
 "2026-12-20T07:53|Sinkane|So It Goes (Radio Edit)",
 "spotify:track:54i5LZ6OJK5Qerml1Isb6o"
 ],
@@ -3329,6 +3337,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T07:51|Agnes Obel|Laymelli (Edit)",
+"t": "2026-12-27T07:51:00+01:00",
+"artist": "Agnes Obel",
+"title": "Laymelli (Edit)"
+},
+{
+"id": "2026-12-27T07:47|Joan Baez|Stones In The Road",
+"t": "2026-12-27T07:47:00+01:00",
+"artist": "Joan Baez",
+"title": "Stones In The Road"
+},
 {
 "id": "2026-12-27T07:41|Mouse On Mars|Send Me Shivers",
 "t": "2026-12-27T07:41:00+01:00",
@@ -8392,24 +8412,6 @@
 "t": "2026-12-20T08:07:00+01:00",
 "artist": "Close To Monday, Mollono.Bass, SHINE!",
 "title": "Time (Mollono.Bass & SHINE! Remix Radio Version)"
-},
-{
-"id": "2026-12-20T07:58|Gentleman|Lonely Days",
-"t": "2026-12-20T07:58:00+01:00",
-"artist": "Gentleman",
-"title": "Lonely Days"
-},
-{
-"id": "2026-12-20T07:53|Sinkane|So It Goes (Radio Edit)",
-"t": "2026-12-20T07:53:00+01:00",
-"artist": "Sinkane",
-"title": "So It Goes (Radio Edit)"
-},
-{
-"id": "2026-12-20T07:49|John Lee Hooker & Carlos Santana|Chill Out (Things Gonna Change)",
-"t": "2026-12-20T07:49:00+01:00",
-"artist": "John Lee Hooker & Carlos Santana",
-"title": "Chill Out (Things Gonna Change)"
 }
 ]
 }
