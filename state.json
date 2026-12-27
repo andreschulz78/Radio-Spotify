@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T06:10:41.412179+01:00",
+"updated": "2026-12-27T06:22:41.412554+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T06:06:41.412071+01:00",
+"synced": "2026-12-27T06:22:41.412554+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,24 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 4
+"2026-12-27": 6
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAroCUh91ihgLlgRbua3oxr5jHVqmsJ",
+"snapshot": "AAAroZZ+xGxzgt0EmpTL94ROIl5ALujq",
 "playlist": [
+[
+"2026-12-27T06:16|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"spotify:track:7KdcqWI6cLahL9BZW2OQvV"
+],
+[
+"2026-12-27T06:11|Billy Joel|Piano Man",
+"spotify:track:70C4NyhjD5OZUMzvWZ3njJ"
+],
+[
+"2026-12-27T06:06|Ásgeir|Against The Current",
+"spotify:track:5udQbIlHLaD6QRDJmv0bjX"
+],
 [
 "2026-12-27T06:03|Ayo.|Fire",
 "spotify:track:6gYpqMBJUGFxkXEus4PVQL"
@@ -3241,6 +3253,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T06:16|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"t": "2026-12-27T06:16:00+01:00",
+"artist": "INNENRÄUME",
+"title": "Zwischen den Spuren (Radio Edit)"
+},
+{
+"id": "2026-12-27T06:11|Billy Joel|Piano Man",
+"t": "2026-12-27T06:11:00+01:00",
+"artist": "Billy Joel",
+"title": "Piano Man"
+},
+{
+"id": "2026-12-27T06:06|Ásgeir|Against The Current",
+"t": "2026-12-27T06:06:00+01:00",
+"artist": "Ásgeir",
+"title": "Against The Current"
+},
 {
 "id": "2026-12-27T06:03|Ayo.|Fire",
 "t": "2026-12-27T06:03:00+01:00",
@@ -8286,24 +8316,6 @@
 "t": "2026-12-20T06:23:00+01:00",
 "artist": "Meshell Ndegeocello",
 "title": "Love"
-},
-{
-"id": "2026-12-20T06:20|Everything But The Girl|Scala",
-"t": "2026-12-20T06:20:00+01:00",
-"artist": "Everything But The Girl",
-"title": "Scala"
-},
-{
-"id": "2026-12-20T06:16|Jordan Rakei|Enemies",
-"t": "2026-12-20T06:16:00+01:00",
-"artist": "Jordan Rakei",
-"title": "Enemies"
-},
-{
-"id": "2026-12-20T06:11|Fleetwood Mac|Peacekeeper",
-"t": "2026-12-20T06:11:00+01:00",
-"artist": "Fleetwood Mac",
-"title": "Peacekeeper"
 }
 ]
 }
