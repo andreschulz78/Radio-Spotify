@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T08:58:41.417138+01:00",
+"updated": "2026-12-27T09:10:41.417508+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T08:46:41.416743+01:00",
+"synced": "2026-12-27T09:02:41.417253+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,28 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 29
+"2026-12-27": 31
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArrp3nV3fXWYjyDAm1In63KGBkVX87",
+"snapshot": "AAArr7nFf/PQQaV/CatkDNDSbe6OQZMw",
 "playlist": [
+[
+"2026-12-27T08:56|Billie Eilish|Everything I Wanted",
+"spotify:track:3ZCTVFBt2Brf31RLEnCkWJ"
+],
+[
+"2026-12-27T08:51|Yard Act|You're Gonna Need A Little Music",
+"spotify:track:43KS2LpjMVkvJdprLaoQxQ"
+],
+[
+"2026-12-27T08:47|Flora Hibberd|Bowling Ball",
+"spotify:track:2Bqy2DIYw0DXkZj8gHTg2p"
+],
+[
+"2026-12-27T08:43|Black Pumas|Colors",
+"spotify:track:7mzocQrHwKd19aLrjT3isS"
+],
 [
 "2026-12-27T08:37|Elvis Costello|Everyday I Write The Book",
 "spotify:track:1P9523tBg56NRc78lX2i4l"
@@ -3369,6 +3385,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T09:04|Hot Chip|Random Violence (Radio Edit)",
+"t": "2026-12-27T09:04:00+01:00",
+"artist": "Hot Chip",
+"title": "Random Violence (Radio Edit)"
+},
+{
+"id": "2026-12-27T08:56|Billie Eilish|Everything I Wanted",
+"t": "2026-12-27T08:56:00+01:00",
+"artist": "Billie Eilish",
+"title": "Everything I Wanted"
+},
 {
 "id": "2026-12-27T08:51|Yard Act|You're Gonna Need A Little Music",
 "t": "2026-12-27T08:51:00+01:00",
@@ -8444,12 +8472,6 @@
 "t": "2026-12-20T09:12:00+01:00",
 "artist": "Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson",
 "title": "Rush"
-},
-{
-"id": "2026-12-20T09:05|Westside Cowboy|Kick Stones (The Boys)",
-"t": "2026-12-20T09:05:00+01:00",
-"artist": "Westside Cowboy",
-"title": "Kick Stones (The Boys)"
 }
 ]
 }
