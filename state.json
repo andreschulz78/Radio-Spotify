@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T12:02:31.820943+01:00",
+"updated": "2026-12-27T12:14:31.821286+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T11:50:31.820606+01:00",
+"synced": "2026-12-27T12:06:31.821060+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,20 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 56
+"2026-12-27": 57
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAruZp8pxVeh8Eivwg03hkRM4Q4nqJC",
+"snapshot": "AAAruiarjSZUw15KGuQbH7JNsqWfn5Pd",
 "playlist": [
+[
+"2026-12-27T11:55|Archive|Wake Up Strange",
+"spotify:track:5tj3Wll27NF27YvA4XdpXd"
+],
+[
+"2026-12-27T11:50|Speech|Clocks In Sync With Mine",
+"spotify:track:5xssiw3TyjGtO6OyTcARnK"
+],
 [
 "2026-12-27T11:46|Pip Millett|Tomorrow Will Come",
 "spotify:track:02KMMixYbU0GrNxlqzZibF"
@@ -8540,18 +8548,6 @@
 "t": "2026-12-20T12:16:00+01:00",
 "artist": "Lenny Kravitz",
 "title": "Circus"
-},
-{
-"id": "2026-12-20T12:13|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"t": "2026-12-20T12:13:00+01:00",
-"artist": "Sassy 009 feat. Blood Orange",
-"title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-12-20T12:04|The Cure|In Between Days",
-"t": "2026-12-20T12:04:00+01:00",
-"artist": "The Cure",
-"title": "In Between Days"
 }
 ]
 }
