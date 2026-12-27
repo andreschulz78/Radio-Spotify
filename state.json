@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T13:26:31.823345+01:00",
+"updated": "2026-12-27T13:38:31.823648+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8488,12 +8488,6 @@
 "t": "2026-12-20T13:42:00+01:00",
 "artist": "UCHE YARA",
 "title": "Hello Hello"
-},
-{
-"id": "2026-12-20T13:33|Friedberg|Goodwife",
-"t": "2026-12-20T13:33:00+01:00",
-"artist": "Friedberg",
-"title": "Goodwife"
 }
 ]
 }
