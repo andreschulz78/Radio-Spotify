@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T11:26:31.819982+01:00",
+"updated": "2026-12-27T11:38:31.820284+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T11:18:31.819763+01:00",
+"synced": "2026-12-27T11:34:31.820205+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,24 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 47
+"2026-12-27": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArt94LkwqqfFWn3XS+1h/Rf0E1/SXa",
+"snapshot": "AAAruDoENWvXuHJ4HNBsRUgo0p2WmjIX",
 "playlist": [
+[
+"2026-12-27T11:25|Angela McCluskey|It's Been Done",
+"spotify:track:5N0hrACgK70wIy6SB4pgMH"
+],
+[
+"2026-12-27T11:17|Balu Brigada|But I Do",
+"spotify:track:4psXQLYA5iR4YyHZGAiswq"
+],
+[
+"2026-12-27T11:15|Elliott Smith|Between The Bars",
+"spotify:track:52Bg6oaos7twR7IUtEpqcE"
+],
 [
 "2026-12-27T11:07|Elfi|A2",
 "spotify:track:4AX1PLLr5l0HxhktmFSEk3"
@@ -3449,6 +3461,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T11:31|Courtney Barnett|Wonder",
+"t": "2026-12-27T11:31:00+01:00",
+"artist": "Courtney Barnett",
+"title": "Wonder"
+},
+{
+"id": "2026-12-27T11:25|Angela McCluskey|It's Been Done",
+"t": "2026-12-27T11:25:00+01:00",
+"artist": "Angela McCluskey",
+"title": "It's Been Done"
+},
 {
 "id": "2026-12-27T11:17|Balu Brigada|But I Do",
 "t": "2026-12-27T11:17:00+01:00",
@@ -8500,18 +8524,6 @@
 "t": "2026-12-20T11:48:00+01:00",
 "artist": "U2",
 "title": "Magnificent"
-},
-{
-"id": "2026-12-20T11:38|Dream Boat|Real!",
-"t": "2026-12-20T11:38:00+01:00",
-"artist": "Dream Boat",
-"title": "Real!"
-},
-{
-"id": "2026-12-20T11:32|Peter Gabriel & Kate Bush|Don't Give Up",
-"t": "2026-12-20T11:32:00+01:00",
-"artist": "Peter Gabriel & Kate Bush",
-"title": "Don't Give Up"
 }
 ]
 }
