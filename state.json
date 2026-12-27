@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T08:10:41.415733+01:00",
+"updated": "2026-12-27T08:22:41.416046+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T07:58:41.415364+01:00",
+"synced": "2026-12-27T08:14:41.415819+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,20 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 21
+"2026-12-27": 22
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArqa8+olFDC5u63ZWThYkBeqQIrl8r",
+"snapshot": "AAArqkYkLubXkeX61iU9IjEiNAdJrfGj",
 "playlist": [
+[
+"2026-12-27T08:03|The Cure|Alone (Radio Edit)",
+"spotify:track:7zHhP0CHO4cONkImJ0Oau6"
+],
+[
+"2026-12-27T07:55|Keimzeit|Ein schöner Tag",
+"spotify:track:0Ow8br2AQq3ssMGHXe37rN"
+],
 [
 "2026-12-27T07:51|Agnes Obel|Laymelli (Edit)",
 "spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
@@ -3337,6 +3345,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T08:11|Leon Bridges|Talk it over",
+"t": "2026-12-27T08:11:00+01:00",
+"artist": "Leon Bridges",
+"title": "Talk it over"
+},
 {
 "id": "2026-12-27T08:03|The Cure|Alone (Radio Edit)",
 "t": "2026-12-27T08:03:00+01:00",
@@ -8400,24 +8414,6 @@
 "t": "2026-12-20T08:25:00+01:00",
 "artist": "Mother's Cake",
 "title": "Love Your Smell"
-},
-{
-"id": "2026-12-20T08:20|The Doors|Wintertime Love",
-"t": "2026-12-20T08:20:00+01:00",
-"artist": "The Doors",
-"title": "Wintertime Love"
-},
-{
-"id": "2026-12-20T08:17|Pip Millett|Tomorrow Will Come",
-"t": "2026-12-20T08:17:00+01:00",
-"artist": "Pip Millett",
-"title": "Tomorrow Will Come"
-},
-{
-"id": "2026-12-20T08:13|2raumwohnung|Lass die Pferde frei (Radio Edit)",
-"t": "2026-12-20T08:13:00+01:00",
-"artist": "2raumwohnung",
-"title": "Lass die Pferde frei (Radio Edit)"
 }
 ]
 }
