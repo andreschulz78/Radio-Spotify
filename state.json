@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T12:38:31.821961+01:00",
+"updated": "2026-12-27T12:50:31.822297+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8524,12 +8524,6 @@
 "t": "2026-12-20T12:52:00+01:00",
 "artist": "Jamie Cullum",
 "title": "I'm All Over It"
-},
-{
-"id": "2026-12-20T12:43|Bob Dylan|Here Comes Santa Claus",
-"t": "2026-12-20T12:43:00+01:00",
-"artist": "Bob Dylan",
-"title": "Here Comes Santa Claus"
 }
 ]
 }
