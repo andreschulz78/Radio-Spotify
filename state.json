@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T09:22:41.417851+01:00",
+"updated": "2026-12-27T09:34:41.418181+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T09:18:41.417741+01:00",
+"synced": "2026-12-27T09:34:41.418181+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,20 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 33
+"2026-12-27": 35
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArsHnMSTMhLoPIjHfGOhnGOiJvRblG",
+"snapshot": "AAArsadXMdef5BoA/wfcWbi+ThYcPaSu",
 "playlist": [
+[
+"2026-12-27T09:25|John Lee Hooker|The Healer",
+"spotify:track:7Efb2PkxBWN6b0fY8PiAzU"
+],
+[
+"2026-12-27T09:15|Wallis Bird|Blossoms In The Street",
+"spotify:track:65LJHW7QJ574Z2IZBhlWRv"
+],
 [
 "2026-12-27T09:11|Ms. Dynamite|Dy-Na-My-Tee (Dynamitee)",
 "spotify:track:3cCjEDTIWSNr5stzGhiRWI"
@@ -3393,6 +3401,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T09:25|John Lee Hooker|The Healer",
+"t": "2026-12-27T09:25:00+01:00",
+"artist": "John Lee Hooker",
+"title": "The Healer"
+},
 {
 "id": "2026-12-27T09:15|Wallis Bird|Blossoms In The Street",
 "t": "2026-12-27T09:15:00+01:00",
@@ -8468,18 +8482,6 @@
 "t": "2026-12-20T09:42:00+01:00",
 "artist": "Johnny Cash",
 "title": "Personal Jesus"
-},
-{
-"id": "2026-12-20T09:32|Odd Beholder|Your Emancipation",
-"t": "2026-12-20T09:32:00+01:00",
-"artist": "Odd Beholder",
-"title": "Your Emancipation"
-},
-{
-"id": "2026-12-20T09:25|Alexander|Truth",
-"t": "2026-12-20T09:25:00+01:00",
-"artist": "Alexander",
-"title": "Truth"
 }
 ]
 }
