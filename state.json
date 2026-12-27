@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T13:14:31.822983+01:00",
+"updated": "2026-12-27T13:26:31.823345+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T13:02:31.822642+01:00",
+"synced": "2026-12-27T13:26:31.823345+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,11 +13,11 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 59
+"2026-12-27": 61
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAru6Do4YaY9kdWmim5N7rEWJJ5C2sb",
+"snapshot": "AAArvD+Ph7E6K2qPs2xdBUbtCrt+SDOj",
 "playlist": [
 [
 "2026-12-27T12:57|Get Well Soon|Seneca's Silence",
@@ -3214,10 +3214,6 @@
 [
 "2026-12-20T13:33|Friedberg|Goodwife",
 "spotify:track:1H89j9NLse1E0Kmjb3tzW6"
-],
-[
-"2026-12-20T13:26|Bulgarian Cartrader|Golden Rope",
-"spotify:track:30mL21iWL4aJ17ynNBV4aL"
 ],
 [
 "2026-12-20T13:19|Big Thief|U.F.O.F.",
@@ -8498,24 +8494,6 @@
 "t": "2026-12-20T13:33:00+01:00",
 "artist": "Friedberg",
 "title": "Goodwife"
-},
-{
-"id": "2026-12-20T13:26|Bulgarian Cartrader|Golden Rope",
-"t": "2026-12-20T13:26:00+01:00",
-"artist": "Bulgarian Cartrader",
-"title": "Golden Rope"
-},
-{
-"id": "2026-12-20T13:19|Big Thief|U.F.O.F.",
-"t": "2026-12-20T13:19:00+01:00",
-"artist": "Big Thief",
-"title": "U.F.O.F."
-},
-{
-"id": "2026-12-20T13:16|Hot Chip feat. Beth Ditto|Me In Your Head (Radio Edit)",
-"t": "2026-12-20T13:16:00+01:00",
-"artist": "Hot Chip feat. Beth Ditto",
-"title": "Me In Your Head (Radio Edit)"
 }
 ]
 }
