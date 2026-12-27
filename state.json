@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T08:34:41.416378+01:00",
+"updated": "2026-12-27T08:46:41.416743+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T08:30:41.416272+01:00",
+"synced": "2026-12-27T08:46:41.416743+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,24 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 24
+"2026-12-27": 29
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArq+myo6P18r4R/Bc+Qn+J/Kf7c+8i",
+"snapshot": "AAArrp3nV3fXWYjyDAm1In63KGBkVX87",
 "playlist": [
+[
+"2026-12-27T08:37|Elvis Costello|Everyday I Write The Book",
+"spotify:track:1P9523tBg56NRc78lX2i4l"
+],
+[
+"2026-12-27T08:33|CECI feat. Lords of Lounge|Honey Honey",
+"spotify:track:1I3D3G5pwYFKNYGIYTLRCq"
+],
+[
+"2026-12-27T08:30|Bleachers|the van",
+"spotify:track:4C2o68XUoLpjvncsNsgwjA"
+],
 [
 "2026-12-27T08:26|Beach Fossils|Seconds",
 "spotify:track:1tObJybm96JPKfR56vTh7m"
@@ -3240,10 +3252,6 @@
 "spotify:track:11jCHa5pshglw7YHSmoDYm"
 ],
 [
-"2026-12-20T08:46|Nichtseattle|Sind die Lichter angezündet",
-"spotify:track:3ziN1WBvXpiB452CPecAhO"
-],
-[
 "2026-12-20T08:41|Automatic|Shadowplay",
 "spotify:track:0pT1m2UpNBliUb6W7S7YzA"
 ],
@@ -3361,6 +3369,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T08:37|Elvis Costello|Everyday I Write The Book",
+"t": "2026-12-27T08:37:00+01:00",
+"artist": "Elvis Costello",
+"title": "Everyday I Write The Book"
+},
+{
+"id": "2026-12-27T08:33|CECI feat. Lords of Lounge|Honey Honey",
+"t": "2026-12-27T08:33:00+01:00",
+"artist": "CECI feat. Lords of Lounge",
+"title": "Honey Honey"
+},
+{
+"id": "2026-12-27T08:30|Bleachers|the van",
+"t": "2026-12-27T08:30:00+01:00",
+"artist": "Bleachers",
+"title": "the van"
+},
 {
 "id": "2026-12-27T08:26|Beach Fossils|Seconds",
 "t": "2026-12-27T08:26:00+01:00",
@@ -8418,18 +8444,6 @@
 "t": "2026-12-20T08:50:00+01:00",
 "artist": "Jonathan Jeremiah",
 "title": "Youngblood"
-},
-{
-"id": "2026-12-20T08:46|Nichtseattle|Sind die Lichter angezündet",
-"t": "2026-12-20T08:46:00+01:00",
-"artist": "Nichtseattle",
-"title": "Sind die Lichter angezündet"
-},
-{
-"id": "2026-12-20T08:41|Automatic|Shadowplay",
-"t": "2026-12-20T08:41:00+01:00",
-"artist": "Automatic",
-"title": "Shadowplay"
 }
 ]
 }
