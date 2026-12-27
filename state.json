@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T07:58:41.415364+01:00",
+"updated": "2026-12-27T08:10:41.415733+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 20
+"2026-12-27": 21
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3337,6 +3337,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T08:03|The Cure|Alone (Radio Edit)",
+"t": "2026-12-27T08:03:00+01:00",
+"artist": "The Cure",
+"title": "Alone (Radio Edit)"
+},
+{
+"id": "2026-12-27T07:55|Keimzeit|Ein schöner Tag",
+"t": "2026-12-27T07:55:00+01:00",
+"artist": "Keimzeit",
+"title": "Ein schöner Tag"
+},
 {
 "id": "2026-12-27T07:51|Agnes Obel|Laymelli (Edit)",
 "t": "2026-12-27T07:51:00+01:00",
@@ -8406,12 +8418,6 @@
 "t": "2026-12-20T08:13:00+01:00",
 "artist": "2raumwohnung",
 "title": "Lass die Pferde frei (Radio Edit)"
-},
-{
-"id": "2026-12-20T08:07|Close To Monday, Mollono.Bass, SHINE!|Time (Mollono.Bass & SHINE! Remix Radio Version)",
-"t": "2026-12-20T08:07:00+01:00",
-"artist": "Close To Monday, Mollono.Bass, SHINE!",
-"title": "Time (Mollono.Bass & SHINE! Remix Radio Version)"
 }
 ]
 }
