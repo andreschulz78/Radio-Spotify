@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T12:26:31.821641+01:00",
+"updated": "2026-12-27T12:38:31.821961+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8530,12 +8530,6 @@
 "t": "2026-12-20T12:43:00+01:00",
 "artist": "Bob Dylan",
 "title": "Here Comes Santa Claus"
-},
-{
-"id": "2026-12-20T12:32|Interpol|Iron City",
-"t": "2026-12-20T12:32:00+01:00",
-"artist": "Interpol",
-"title": "Iron City"
 }
 ]
 }
