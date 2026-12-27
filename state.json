@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T09:46:41.418494+01:00",
+"updated": "2026-12-27T09:58:41.418827+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T09:34:41.418181+01:00",
+"synced": "2026-12-27T09:50:41.418604+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,20 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 35
+"2026-12-27": 37
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArsadXMdef5BoA/wfcWbi+ThYcPaSu",
+"snapshot": "AAArspX6lX8qspAXKuwuhUmCUXnthGeE",
 "playlist": [
+[
+"2026-12-27T09:41|Blonde Redhead|Snowman (Radio Edit)",
+"spotify:track:6lDkK9SaKn11NR439ryM3j"
+],
+[
+"2026-12-27T09:32|Caravan Palace|Miracle",
+"spotify:track:5uKKPK1HAdPL3y4CEQDL7q"
+],
 [
 "2026-12-27T09:25|John Lee Hooker|The Healer",
 "spotify:track:7Efb2PkxBWN6b0fY8PiAzU"
@@ -3401,6 +3409,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T09:52|A.G. Sully|Psyche",
+"t": "2026-12-27T09:52:00+01:00",
+"artist": "A.G. Sully",
+"title": "Psyche"
+},
 {
 "id": "2026-12-27T09:41|Blonde Redhead|Snowman (Radio Edit)",
 "t": "2026-12-27T09:41:00+01:00",
@@ -8470,18 +8484,6 @@
 "t": "2026-12-20T10:04:00+01:00",
 "artist": "Linka Moja",
 "title": "Men R Dogs"
-},
-{
-"id": "2026-12-20T09:57|Yard Act|You're Gonna Need A Little Music",
-"t": "2026-12-20T09:57:00+01:00",
-"artist": "Yard Act",
-"title": "You're Gonna Need A Little Music"
-},
-{
-"id": "2026-12-20T09:53|Ibeyi|Hurry Hurry",
-"t": "2026-12-20T09:53:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
 }
 ]
 }
