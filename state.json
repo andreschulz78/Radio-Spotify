@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T09:10:41.417508+01:00",
+"updated": "2026-12-27T09:22:41.417851+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-27T09:02:41.417253+01:00",
+"synced": "2026-12-27T09:18:41.417741+01:00",
 "pruned": "2026-12-27",
 "calls": {
 "2026-12-20": 109,
@@ -13,12 +13,20 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 31
+"2026-12-27": 33
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArr7nFf/PQQaV/CatkDNDSbe6OQZMw",
+"snapshot": "AAArsHnMSTMhLoPIjHfGOhnGOiJvRblG",
 "playlist": [
+[
+"2026-12-27T09:11|Ms. Dynamite|Dy-Na-My-Tee (Dynamitee)",
+"spotify:track:3cCjEDTIWSNr5stzGhiRWI"
+],
+[
+"2026-12-27T09:04|Hot Chip|Random Violence (Radio Edit)",
+"spotify:track:0T3vTM8KUAwGMukdAhNVj2"
+],
 [
 "2026-12-27T08:56|Billie Eilish|Everything I Wanted",
 "spotify:track:3ZCTVFBt2Brf31RLEnCkWJ"
@@ -3385,6 +3393,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-27T09:15|Wallis Bird|Blossoms In The Street",
+"t": "2026-12-27T09:15:00+01:00",
+"artist": "Wallis Bird",
+"title": "Blossoms In The Street"
+},
+{
+"id": "2026-12-27T09:11|Ms. Dynamite|Dy-Na-My-Tee (Dynamitee)",
+"t": "2026-12-27T09:11:00+01:00",
+"artist": "Ms. Dynamite",
+"title": "Dy-Na-My-Tee (Dynamitee)"
+},
 {
 "id": "2026-12-27T09:04|Hot Chip|Random Violence (Radio Edit)",
 "t": "2026-12-27T09:04:00+01:00",
@@ -8460,18 +8480,6 @@
 "t": "2026-12-20T09:25:00+01:00",
 "artist": "Alexander",
 "title": "Truth"
-},
-{
-"id": "2026-12-20T09:16|Ásgeir|Against The Current",
-"t": "2026-12-20T09:16:00+01:00",
-"artist": "Ásgeir",
-"title": "Against The Current"
-},
-{
-"id": "2026-12-20T09:12|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
-"t": "2026-12-20T09:12:00+01:00",
-"artist": "Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson",
-"title": "Rush"
 }
 ]
 }
