@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T12:42:30.485121+01:00",
+"updated": "2026-12-28T12:54:30.485458+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T12:38:30.485012+01:00",
+"synced": "2026-12-28T12:54:30.485458+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,28 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 72
+"2026-12-28": 75
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr6iTUyOpe2ygpk84cY7M792wbsiva",
+"snapshot": "AAAr6xxde55pGpHKQkCG0J4pkmLbgD35",
 "playlist": [
+[
+"2026-12-28T12:46|Vangelis|End Titles",
+"spotify:track:6baN5nSUIVTsUyugSuAj7U"
+],
+[
+"2026-12-28T12:42|M83|Midnight City",
+"spotify:track:3qskhJwO5DsJzHO5n39TXj"
+],
+[
+"2026-12-28T12:39|Mike D|I Don't Care",
+"spotify:track:6ZnBdUwirE7UhqMlAlV35G"
+],
+[
+"2026-12-28T12:35|The Knife|Pass This On",
+"spotify:track:16zazjfyF5VZAHhacsm9Zk"
+],
 [
 "2026-12-28T12:30|Noga Erez|People, I hope you know the world is ending",
 "spotify:track:2T942a9KQxXVMJkHHURmnj"
@@ -3461,6 +3477,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T12:46|Vangelis|End Titles",
+"t": "2026-12-28T12:46:00+01:00",
+"artist": "Vangelis",
+"title": "End Titles"
+},
+{
+"id": "2026-12-28T12:42|M83|Midnight City",
+"t": "2026-12-28T12:42:00+01:00",
+"artist": "M83",
+"title": "Midnight City"
+},
+{
+"id": "2026-12-28T12:39|Mike D|I Don't Care",
+"t": "2026-12-28T12:39:00+01:00",
+"artist": "Mike D",
+"title": "I Don't Care"
+},
 {
 "id": "2026-12-28T12:35|The Knife|Pass This On",
 "t": "2026-12-28T12:35:00+01:00",
@@ -8392,24 +8426,6 @@
 "t": "2026-12-21T12:56:00+01:00",
 "artist": "Simen Mitlid",
 "title": "It's Okay"
-},
-{
-"id": "2026-12-21T12:52|Kae Tempest feat. Lianne La Havas|No Prizes",
-"t": "2026-12-21T12:52:00+01:00",
-"artist": "Kae Tempest feat. Lianne La Havas",
-"title": "No Prizes"
-},
-{
-"id": "2026-12-21T12:49|The Liminanas|Calentita",
-"t": "2026-12-21T12:49:00+01:00",
-"artist": "The Liminanas",
-"title": "Calentita"
-},
-{
-"id": "2026-12-21T12:43|Heaven 17|Let Me Go (12'' Extended Version)",
-"t": "2026-12-21T12:43:00+01:00",
-"artist": "Heaven 17",
-"title": "Let Me Go (12'' Extended Version)"
 }
 ]
 }
