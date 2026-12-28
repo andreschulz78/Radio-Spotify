@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T08:50:17.269969+01:00",
+"updated": "2026-12-28T09:02:17.270306+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T08:38:17.269683+01:00",
+"synced": "2026-12-28T08:54:17.270082+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,20 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 31
+"2026-12-28": 34
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr2CJ7IUWnMjwmzLuXT6vCNJvZhOtK",
+"snapshot": "AAAr2h2ZRdamonRdeD/IwYwK1fz24rL3",
 "playlist": [
+[
+"2026-12-28T08:42|Everything But The Girl|Scala",
+"spotify:track:1U4lEylsCne4GKNndGv8d8"
+],
+[
+"2026-12-28T08:33|Ella Eyre|Kintsugi",
+"spotify:track:3x6gA8SG2NB2XQ9gmgggT9"
+],
 [
 "2026-12-28T08:24|BICEP feat. SOARR|Air (Radio Edit)",
 "spotify:track:2infXICqVSUM3bbGSOgFOY"
@@ -3184,10 +3192,6 @@
 "spotify:track:4HsNsGkrYU83sIK57jvxfD"
 ],
 [
-"2026-12-21T08:54|Pet Shop Boys|Being Boring",
-"spotify:track:6utJDOqzWj8FggDp1R2Wi2"
-],
-[
 "2026-12-21T08:48|Frankie Valli|Can't Take My Eyes Off You",
 "spotify:track:0bfvHnWWOeU1U5XeKyVLbW"
 ],
@@ -3329,6 +3333,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T08:54|Soundgarden|Black Hole Sun",
+"t": "2026-12-28T08:54:00+01:00",
+"artist": "Soundgarden",
+"title": "Black Hole Sun"
+},
+{
+"id": "2026-12-28T08:48|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2026-12-28T08:48:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
 {
 "id": "2026-12-28T08:42|Everything But The Girl|Scala",
 "t": "2026-12-28T08:42:00+01:00",
@@ -8296,12 +8312,6 @@
 "t": "2026-12-21T09:04:00+01:00",
 "artist": "Leyya",
 "title": "Sometimes You're Lonely"
-},
-{
-"id": "2026-12-21T08:54|Pet Shop Boys|Being Boring",
-"t": "2026-12-21T08:54:00+01:00",
-"artist": "Pet Shop Boys",
-"title": "Being Boring"
 }
 ]
 }
