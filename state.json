@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T07:38:17.267687+01:00",
+"updated": "2026-12-28T07:50:17.268008+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T07:34:17.267577+01:00",
+"synced": "2026-12-28T07:50:17.268008+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,20 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 21
+"2026-12-28": 22
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr0iN1OuQA9AGc9PpNMdu/Z2s9dXQT",
+"snapshot": "AAAr08pZXCdlx6tS+yv9NNLjv1qEzFHb",
 "playlist": [
+[
+"2026-12-28T07:41|Interpol|Iron City",
+"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
+[
+"2026-12-28T07:34|OY|Le Jour Sans Peur Arrive",
+"spotify:track:2awKRozZvZ0ZZ8Z2un8DNf"
+],
 [
 "2026-12-28T07:26|Dove Ellis|Heaven Has No Wings",
 "spotify:track:2Y4hGtm2AwkE0zge2CrqB8"
@@ -3301,6 +3309,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T07:41|Interpol|Iron City",
+"t": "2026-12-28T07:41:00+01:00",
+"artist": "Interpol",
+"title": "Iron City"
+},
+{
+"id": "2026-12-28T07:34|OY|Le Jour Sans Peur Arrive",
+"t": "2026-12-28T07:34:00+01:00",
+"artist": "OY",
+"title": "Le Jour Sans Peur Arrive"
+},
 {
 "id": "2026-12-28T07:26|Dove Ellis|Heaven Has No Wings",
 "t": "2026-12-28T07:26:00+01:00",
@@ -8280,18 +8300,6 @@
 "t": "2026-12-21T07:52:00+01:00",
 "artist": "Sana Sana Musica",
 "title": "Hay Que Volver"
-},
-{
-"id": "2026-12-21T07:47|Oasis|Merry Xmas Everybody",
-"t": "2026-12-21T07:47:00+01:00",
-"artist": "Oasis",
-"title": "Merry Xmas Everybody"
-},
-{
-"id": "2026-12-21T07:42|Babe Rainbow|Waterfall",
-"t": "2026-12-21T07:42:00+01:00",
-"artist": "Babe Rainbow",
-"title": "Waterfall"
 }
 ]
 }
