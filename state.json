@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T08:14:17.269067+01:00",
+"updated": "2026-12-28T08:26:17.269362+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T08:06:17.268415+01:00",
+"synced": "2026-12-28T08:22:17.269292+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,20 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 25
+"2026-12-28": 30
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr1EJpO1TRZxzkPvl8K6GDuiQh3vmx",
+"snapshot": "AAAr14FGmscLbwGwD4ICIimAVibJuuLk",
 "playlist": [
+[
+"2026-12-28T08:14|SOFY|50/50",
+"spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
+],
+[
+"2026-12-28T08:06|Mayer Hawthorne|A Long Time",
+"spotify:track:5fJRHZyjnb6891ny5IOkL6"
+],
 [
 "2026-12-28T07:58|Death Cab For Cutie|Pep Talk",
 "spotify:track:3ra7fDLqfUHBWBL702fOAn"
@@ -3192,10 +3200,6 @@
 "spotify:track:4PMUCNKZptDE7RwuQazgAT"
 ],
 [
-"2026-12-21T08:22|Gabriels|Break It",
-"spotify:track:5WiVqnjVzB9tNXqeSKZgxH"
-],
-[
 "2026-12-21T08:14|Σtella|Belinda",
 "spotify:track:1rs2lOYfBKNW5OCpeTIiVf"
 ],
@@ -3317,6 +3321,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T08:17|Marteria|Welt der Wunder",
+"t": "2026-12-28T08:17:00+01:00",
+"artist": "Marteria",
+"title": "Welt der Wunder"
+},
+{
+"id": "2026-12-28T08:14|SOFY|50/50",
+"t": "2026-12-28T08:14:00+01:00",
+"artist": "SOFY",
+"title": "50/50"
+},
 {
 "id": "2026-12-28T08:06|Mayer Hawthorne|A Long Time",
 "t": "2026-12-28T08:06:00+01:00",
@@ -8284,24 +8300,6 @@
 "t": "2026-12-21T08:33:00+01:00",
 "artist": "Boy Harsher",
 "title": "Tough Luck (When You Don't Call)"
-},
-{
-"id": "2026-12-21T08:26|Greentea Peng|Whatcha Mean",
-"t": "2026-12-21T08:26:00+01:00",
-"artist": "Greentea Peng",
-"title": "Whatcha Mean"
-},
-{
-"id": "2026-12-21T08:22|Gabriels|Break It",
-"t": "2026-12-21T08:22:00+01:00",
-"artist": "Gabriels",
-"title": "Break It"
-},
-{
-"id": "2026-12-21T08:17|Yo La Tengo|It's Christmas Time",
-"t": "2026-12-21T08:17:00+01:00",
-"artist": "Yo La Tengo",
-"title": "It's Christmas Time"
 }
 ]
 }
