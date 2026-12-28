@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T13:06:30.485792+01:00",
+"updated": "2026-12-28T13:18:30.486139+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T12:54:30.485458+01:00",
+"synced": "2026-12-28T13:10:30.485916+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,24 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 77
+"2026-12-28": 81
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr6xxde55pGpHKQkCG0J4pkmLbgD35",
+"snapshot": "AAAr793tLAlRYTauEzkdSAJeJeyh7DEw",
 "playlist": [
+[
+"2026-12-28T13:05|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-12-28T12:52|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
+],
+[
+"2026-12-28T12:49|Delays|Hey Girl",
+"spotify:track:1PgqUPtsPsQxucFNLM0BxS"
+],
 [
 "2026-12-28T12:46|Vangelis|End Titles",
 "spotify:track:6baN5nSUIVTsUyugSuAj7U"
@@ -3172,10 +3184,6 @@
 "spotify:track:5cosFdrn8PBmz6eJpD00iq"
 ],
 [
-"2026-12-21T13:10|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
-"spotify:track:63hixy83eOlSRb4JFnmnpg"
-],
-[
 "2026-12-21T13:05|Serebii|Even In The Quiet",
 "spotify:track:5ZIYdecFkCGyT6Tbyk7rAq"
 ],
@@ -3477,6 +3485,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T13:08|Agnes Obel|Laymelli (Edit)",
+"t": "2026-12-28T13:08:00+01:00",
+"artist": "Agnes Obel",
+"title": "Laymelli (Edit)"
+},
+{
+"id": "2026-12-28T13:05|Bonaparte|KiOSKO",
+"t": "2026-12-28T13:05:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
 {
 "id": "2026-12-28T12:52|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
 "t": "2026-12-28T12:52:00+01:00",
@@ -8414,18 +8434,6 @@
 "t": "2026-12-21T13:19:00+01:00",
 "artist": "Alexander IV & IYAMAH",
 "title": "About Us"
-},
-{
-"id": "2026-12-21T13:17|Dope Lemon|Electric Green Lambo",
-"t": "2026-12-21T13:17:00+01:00",
-"artist": "Dope Lemon",
-"title": "Electric Green Lambo"
-},
-{
-"id": "2026-12-21T13:10|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
-"t": "2026-12-21T13:10:00+01:00",
-"artist": "The Flaming Lips",
-"title": "God Will Control The Werewolves (Radio Edit)"
 }
 ]
 }
