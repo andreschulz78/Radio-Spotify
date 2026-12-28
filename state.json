@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T11:30:30.483133+01:00",
+"updated": "2026-12-28T11:42:30.483496+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T11:18:30.482800+01:00",
+"synced": "2026-12-28T11:34:30.483259+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,20 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 61
+"2026-12-28": 62
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr4+nw8upcSVp8M3dTr8zP4uBa5yDc",
+"snapshot": "AAAr5HYvDyMGQrcAXO33xmLrBe270rg8",
 "playlist": [
+[
+"2026-12-28T11:18|Manic Street Preachers|Tsunami",
+"spotify:track:1sVgSgtodUAXcHZL5yjEV4"
+],
+[
+"2026-12-28T11:14|Orbital feat. Penelope Isles|Are You Alive?",
+"spotify:track:2uJbLXWgxBEgkUtz2Ie07l"
+],
 [
 "2026-12-28T11:08|Keshavara|Moondram Sevi",
 "spotify:track:0jpeIdUkge4S8dMS0nkZ6r"
@@ -3421,6 +3429,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T11:34|Joy Wellboy|Birds",
+"t": "2026-12-28T11:34:00+01:00",
+"artist": "Joy Wellboy",
+"title": "Birds"
+},
+{
+"id": "2026-12-28T11:28|Sylvan Esso|Right to Left",
+"t": "2026-12-28T11:28:00+01:00",
+"artist": "Sylvan Esso",
+"title": "Right to Left"
+},
 {
 "id": "2026-12-28T11:18|Manic Street Preachers|Tsunami",
 "t": "2026-12-28T11:18:00+01:00",
@@ -8364,24 +8384,6 @@
 "t": "2026-12-21T11:49:00+01:00",
 "artist": "Bangles",
 "title": "Hazy Shade Of Winter"
-},
-{
-"id": "2026-12-21T11:41|Kurt Vile|Must Be Santa",
-"t": "2026-12-21T11:41:00+01:00",
-"artist": "Kurt Vile",
-"title": "Must Be Santa"
-},
-{
-"id": "2026-12-21T11:37|Tristan Brusch|Monster",
-"t": "2026-12-21T11:37:00+01:00",
-"artist": "Tristan Brusch",
-"title": "Monster"
-},
-{
-"id": "2026-12-21T11:32|Maribou State feat. Khruangbin|Turnmills",
-"t": "2026-12-21T11:32:00+01:00",
-"artist": "Maribou State feat. Khruangbin",
-"title": "Turnmills"
 }
 ]
 }
