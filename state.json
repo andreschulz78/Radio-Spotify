@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T05:14:17.263789+01:00",
+"updated": "2026-12-28T05:26:17.264099+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T05:10:05.306810+01:00",
+"synced": "2026-12-28T05:26:17.264099+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -12,12 +12,24 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 81
+"2026-12-27": 82
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArx4UX8xY516xy3QBqZ2ZcQJP13qb0",
+"snapshot": "AAAryFwz0ES3gIgmF2AJ3+iapP5Vsz00",
 "playlist": [
+[
+"2026-12-28T05:17|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
+"spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
+],
+[
+"2026-12-28T05:11|Trentemøller feat. DíSA|Behind My Eyes",
+"spotify:track:65b9l4I5PVpXzX3Pjk1Vpy"
+],
+[
+"2026-12-28T05:06|Suede|She's In Fashion",
+"spotify:track:74HI2YocL4OtmjtMBDtX3w"
+],
 [
 "2026-12-28T05:03|Get Well Soon|Siri, What Ruined The West ?",
 "spotify:track:3XY1xxFHeGHDDt33V6GoE2"
@@ -3208,6 +3220,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T05:17|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
+"t": "2026-12-28T05:17:00+01:00",
+"artist": "DJ Seinfeld feat. TS Graye",
+"title": "U Can't Come Home (Radio Edit)"
+},
+{
+"id": "2026-12-28T05:11|Trentemøller feat. DíSA|Behind My Eyes",
+"t": "2026-12-28T05:11:00+01:00",
+"artist": "Trentemøller feat. DíSA",
+"title": "Behind My Eyes"
+},
+{
+"id": "2026-12-28T05:06|Suede|She's In Fashion",
+"t": "2026-12-28T05:06:00+01:00",
+"artist": "Suede",
+"title": "She's In Fashion"
+},
 {
 "id": "2026-12-28T05:03|Get Well Soon|Siri, What Ruined The West ?",
 "t": "2026-12-28T05:03:00+01:00",
@@ -8175,18 +8205,6 @@
 "t": "2026-12-21T05:27:00+01:00",
 "artist": "A.G. Sully",
 "title": "Psyche"
-},
-{
-"id": "2026-12-21T05:23|Hot Chip feat. yunè pinku|Fire of Mercy (Radio Edit)",
-"t": "2026-12-21T05:23:00+01:00",
-"artist": "Hot Chip feat. yunè pinku",
-"title": "Fire of Mercy (Radio Edit)"
-},
-{
-"id": "2026-12-21T05:18|Antony Szmierek|Chalk (Radio Edit)",
-"t": "2026-12-21T05:18:00+01:00",
-"artist": "Antony Szmierek",
-"title": "Chalk (Radio Edit)"
 }
 ]
 }
