@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T11:06:30.482495+01:00",
+"updated": "2026-12-28T11:18:30.482800+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T11:02:30.482385+01:00",
+"synced": "2026-12-28T11:18:30.482800+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,20 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 59
+"2026-12-28": 60
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr4jsgdfZ93jI+3JJ5lywgaBXQtwFh",
+"snapshot": "AAAr4+nw8upcSVp8M3dTr8zP4uBa5yDc",
 "playlist": [
+[
+"2026-12-28T11:08|Keshavara|Moondram Sevi",
+"spotify:track:0jpeIdUkge4S8dMS0nkZ6r"
+],
+[
+"2026-12-28T11:05|Tame Impala|No Choice",
+"spotify:track:3kI3vRDwTbYs9O8svalUWu"
+],
 [
 "2026-12-28T10:54|Cat Power|Bad Religion",
 "spotify:track:7Kx832x6sRNGRy8o40u7Mr"
@@ -3413,6 +3421,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T11:08|Keshavara|Moondram Sevi",
+"t": "2026-12-28T11:08:00+01:00",
+"artist": "Keshavara",
+"title": "Moondram Sevi"
+},
+{
+"id": "2026-12-28T11:05|Tame Impala|No Choice",
+"t": "2026-12-28T11:05:00+01:00",
+"artist": "Tame Impala",
+"title": "No Choice"
+},
 {
 "id": "2026-12-28T10:54|Cat Power|Bad Religion",
 "t": "2026-12-28T10:54:00+01:00",
@@ -8368,18 +8388,6 @@
 "t": "2026-12-21T11:20:00+01:00",
 "artist": "Commodores",
 "title": "Brick House"
-},
-{
-"id": "2026-12-21T11:17|Kaktus Einarsson feat. John Grant|Follow",
-"t": "2026-12-21T11:17:00+01:00",
-"artist": "Kaktus Einarsson feat. John Grant",
-"title": "Follow"
-},
-{
-"id": "2026-12-21T11:10|Nichtseattle|Ich mit Brille",
-"t": "2026-12-21T11:10:00+01:00",
-"artist": "Nichtseattle",
-"title": "Ich mit Brille"
 }
 ]
 }
