@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T05:26:17.264099+01:00",
+"updated": "2026-12-28T05:38:17.264439+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -12,7 +12,8 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 82
+"2026-12-27": 82,
+"2026-12-28": 2
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3220,6 +3221,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T05:31|Bombay Bicycle Club feat. Chaka Khan|Tekken 2",
+"t": "2026-12-28T05:31:00+01:00",
+"artist": "Bombay Bicycle Club feat. Chaka Khan",
+"title": "Tekken 2"
+},
+{
+"id": "2026-12-28T05:26|Alice Costelloe|How Can I",
+"t": "2026-12-28T05:26:00+01:00",
+"artist": "Alice Costelloe",
+"title": "How Can I"
+},
+{
+"id": "2026-12-28T05:23|Bleachers|Me Before You",
+"t": "2026-12-28T05:23:00+01:00",
+"artist": "Bleachers",
+"title": "Me Before You"
+},
 {
 "id": "2026-12-28T05:17|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
 "t": "2026-12-28T05:17:00+01:00",
@@ -8187,24 +8206,6 @@
 "t": "2026-12-21T05:42:00+01:00",
 "artist": "JGrrey feat. Bel Cobain",
 "title": "Take My Hand"
-},
-{
-"id": "2026-12-21T05:37|Rod Stewart|Drift Away",
-"t": "2026-12-21T05:37:00+01:00",
-"artist": "Rod Stewart",
-"title": "Drift Away"
-},
-{
-"id": "2026-12-21T05:33|SOFY|50/50",
-"t": "2026-12-21T05:33:00+01:00",
-"artist": "SOFY",
-"title": "50/50"
-},
-{
-"id": "2026-12-21T05:27|A.G. Sully|Psyche",
-"t": "2026-12-21T05:27:00+01:00",
-"artist": "A.G. Sully",
-"title": "Psyche"
 }
 ]
 }
