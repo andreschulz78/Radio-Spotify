@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T13:42:30.486806+01:00",
+"updated": "2026-12-28T13:54:30.487127+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3509,6 +3509,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T13:42|Fritz Kalkbrenner|Facing The Sun",
+"t": "2026-12-28T13:42:00+01:00",
+"artist": "Fritz Kalkbrenner",
+"title": "Facing The Sun"
+},
+{
+"id": "2026-12-28T13:39|Friedberg|Goodwife",
+"t": "2026-12-28T13:39:00+01:00",
+"artist": "Friedberg",
+"title": "Goodwife"
+},
 {
 "id": "2026-12-28T13:33|The Notwist|Projectors",
 "t": "2026-12-28T13:33:00+01:00",
@@ -8440,18 +8452,6 @@
 "t": "2026-12-21T13:56:00+01:00",
 "artist": "Jen Meets Salz",
 "title": "Offcenter Moon"
-},
-{
-"id": "2026-12-21T13:49|JJerome87|Green Velvet",
-"t": "2026-12-21T13:49:00+01:00",
-"artist": "JJerome87",
-"title": "Green Velvet"
-},
-{
-"id": "2026-12-21T13:44|Father John Misty|The Payoff (Radio Edit)",
-"t": "2026-12-21T13:44:00+01:00",
-"artist": "Father John Misty",
-"title": "The Payoff (Radio Edit)"
 }
 ]
 }
