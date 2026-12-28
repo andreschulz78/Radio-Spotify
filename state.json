@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T15:54:30.490458+01:00",
+"updated": "2026-12-28T16:06:30.490809+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T15:50:30.490355+01:00",
+"synced": "2026-12-28T16:06:30.490809+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,24 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 103
+"2026-12-28": 105
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr+nyFLuvdhA5JPyhYmxa5B7UH8ubY",
+"snapshot": "AAAr/AZmAWOyDgeflEjNSVOeu4IqMbjw",
 "playlist": [
+[
+"2026-12-28T15:56|Marvin Gaye|What's Going On",
+"spotify:track:3Um9toULmYFGCpvaIPFw7l"
+],
+[
+"2026-12-28T15:50|Melanie De Biasio|Gold Junkies",
+"spotify:track:060SpUvFgCgJbJeNbwTe63"
+],
+[
+"2026-12-28T15:47|Django Django|Cameos",
+"spotify:track:6q1og9CkTnFTTYqOSN9ed3"
+],
 [
 "2026-12-28T15:34|Zero 7|Throw It All Away",
 "spotify:track:3hcR2JhGxGZIGcUYTMg4zU"
@@ -3184,10 +3196,6 @@
 "spotify:track:0Flns2ijD0KVZN7e60FrpJ"
 ],
 [
-"2026-12-21T16:06|Sly & The Family Stone|Family Affair",
-"spotify:track:4m2puCJzXRjyjwkbtOMhj2"
-],
-[
 "2026-12-21T15:56|KT Tunstall|The Mountain",
 "spotify:track:3IWiTPGXvyTmfRO7sm0y78"
 ],
@@ -3605,6 +3613,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T15:56|Marvin Gaye|What's Going On",
+"t": "2026-12-28T15:56:00+01:00",
+"artist": "Marvin Gaye",
+"title": "What's Going On"
+},
+{
+"id": "2026-12-28T15:50|Melanie De Biasio|Gold Junkies",
+"t": "2026-12-28T15:50:00+01:00",
+"artist": "Melanie De Biasio",
+"title": "Gold Junkies"
+},
+{
+"id": "2026-12-28T15:47|Django Django|Cameos",
+"t": "2026-12-28T15:47:00+01:00",
+"artist": "Django Django",
+"title": "Cameos"
+},
 {
 "id": "2026-12-28T15:34|Zero 7|Throw It All Away",
 "t": "2026-12-28T15:34:00+01:00",
@@ -8548,18 +8574,6 @@
 "t": "2026-12-21T16:19:00+01:00",
 "artist": "Holybones",
 "title": "Saltywater"
-},
-{
-"id": "2026-12-21T16:06|Sly & The Family Stone|Family Affair",
-"t": "2026-12-21T16:06:00+01:00",
-"artist": "Sly & The Family Stone",
-"title": "Family Affair"
-},
-{
-"id": "2026-12-21T15:56|KT Tunstall|The Mountain",
-"t": "2026-12-21T15:56:00+01:00",
-"artist": "KT Tunstall",
-"title": "The Mountain"
 }
 ]
 }
