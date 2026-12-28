@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T05:38:17.264439+01:00",
+"updated": "2026-12-28T05:50:17.264774+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T05:26:17.264099+01:00",
+"synced": "2026-12-28T05:42:17.264552+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,24 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 2
+"2026-12-28": 6
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAryFwz0ES3gIgmF2AJ3+iapP5Vsz00",
+"snapshot": "AAAryi1VoOudbB6ZeA9NpvWK0RcAXMaC",
 "playlist": [
+[
+"2026-12-28T05:31|Bombay Bicycle Club feat. Chaka Khan|Tekken 2",
+"spotify:track:5F2sBRf79hjdKdlzNZ0sX2"
+],
+[
+"2026-12-28T05:26|Alice Costelloe|How Can I",
+"spotify:track:6ev5ii9Zpk67XEhdNTtY5z"
+],
+[
+"2026-12-28T05:23|Bleachers|Me Before You",
+"spotify:track:0ap1L5LS0igd0zs4erqmT3"
+],
 [
 "2026-12-28T05:17|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
 "spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
@@ -3184,10 +3196,6 @@
 "spotify:track:0jL4IvzOzEcM0lO910hZkI"
 ],
 [
-"2026-12-21T05:42|JGrrey feat. Bel Cobain|Take My Hand",
-"spotify:track:0i4SCqKHjbBrPjUX4RPRq3"
-],
-[
 "2026-12-21T05:37|Rod Stewart|Drift Away",
 "spotify:track:4FAVFgS26rbm6xaC1SsgWN"
 ],
@@ -3221,6 +3229,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T05:47|Neneh Cherry|Buffalo Stance (Edit)",
+"t": "2026-12-28T05:47:00+01:00",
+"artist": "Neneh Cherry",
+"title": "Buffalo Stance (Edit)"
+},
+{
+"id": "2026-12-28T05:41|Sam Burton|I'm A Stranger",
+"t": "2026-12-28T05:41:00+01:00",
+"artist": "Sam Burton",
+"title": "I'm A Stranger"
+},
+{
+"id": "2026-12-28T05:36|White Soxx|Versailles",
+"t": "2026-12-28T05:36:00+01:00",
+"artist": "White Soxx",
+"title": "Versailles"
+},
 {
 "id": "2026-12-28T05:31|Bombay Bicycle Club feat. Chaka Khan|Tekken 2",
 "t": "2026-12-28T05:31:00+01:00",
@@ -8194,18 +8220,6 @@
 "t": "2026-12-21T05:51:00+01:00",
 "artist": "Tikhet",
 "title": "Burndowner"
-},
-{
-"id": "2026-12-21T05:48|Fetsum|Tiger",
-"t": "2026-12-21T05:48:00+01:00",
-"artist": "Fetsum",
-"title": "Tiger"
-},
-{
-"id": "2026-12-21T05:42|JGrrey feat. Bel Cobain|Take My Hand",
-"t": "2026-12-21T05:42:00+01:00",
-"artist": "JGrrey feat. Bel Cobain",
-"title": "Take My Hand"
 }
 ]
 }
