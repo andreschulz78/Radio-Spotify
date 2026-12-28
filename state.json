@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T21:08:57.122835+01:00",
+"updated": "2026-12-28T21:20:57.123139+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T20:56:57.122482+01:00",
+"synced": "2026-12-28T21:12:57.122930+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,16 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 122
+"2026-12-28": 125
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr/sNnYP58OCviA4rllrR9Ir7QZPw+",
+"snapshot": "AAAsAcUdEjsItjIzauCI8NTB7WVhxPdF",
 "playlist": [
+[
+"2026-12-28T20:54|Austra|Bittersweet",
+"spotify:track:3pCriLGrMVAJ2JB3iISziX"
+],
 [
 "2026-12-28T20:43|The Byrds|Turn! Turn! Turn! (To everything there is a season)",
 "spotify:track:5qBqBdfTEIWJwAS0Jm2F5R"
@@ -48,12 +52,24 @@
 "spotify:track:1bPs9oNEaAEUYfCL7tH79W"
 ],
 [
+"2026-12-28T19:06|George Kranz|Din Daa Daa",
+"spotify:track:2g9NU8YoFiDwiMHGZsqGVx"
+],
+[
+"2026-12-28T18:56|The Divine Comedy|The Pop Singer's Fear Of The Pollen Count",
+"spotify:track:3AyDjsDStpmQwmTmpw4jo7"
+],
+[
 "2026-12-28T18:50|Ex:Re|Sleep",
 "spotify:track:31hSy1c6SWABIV3W1LqjMz"
 ],
 [
 "2026-12-28T18:42|Genesis Owusu|Human Again",
 "spotify:track:3uP7jqdt4haiuL4acLhrDY"
+],
+[
+"2026-12-28T18:33|Lucy Pearl|Don't Mess With My Man",
+"spotify:track:1fuygG700l3fvBvpLyQ8S5"
 ],
 [
 "2026-12-28T18:27|EELS|Congratulations To Me",
