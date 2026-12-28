@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T14:18:30.487779+01:00",
+"updated": "2026-12-28T14:30:30.488099+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T14:14:30.487669+01:00",
+"synced": "2026-12-28T14:30:30.488099+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,32 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 91
+"2026-12-28": 95
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr8+3e+ptuhrkBrukXhLNlij5Wz+7l",
+"snapshot": "AAAr9WCaCRWNBn5MDiyWly0vvLJ/VFv9",
 "playlist": [
+[
+"2026-12-28T14:25|Nilüfer Yanya|Kneel",
+"spotify:track:3zHlu8zTCOQ2R6nobGogKJ"
+],
+[
+"2026-12-28T14:20|No Doubt|Don't Speak",
+"spotify:track:6urCAbunOQI4bLhmGpX7iS"
+],
+[
+"2026-12-28T14:18|Homeboy Sandman|Do Your Own Thing",
+"spotify:track:6bgfYlHaDeBUqbglft3PbD"
+],
+[
+"2026-12-28T14:14|Tolstoys|Ringing Tone",
+"spotify:track:0IAfQCv1K5NiV3fiuw5aI5"
+],
+[
+"2026-12-28T14:09|Ian Brown|Stellify",
+"spotify:track:5bCfVGIXNWKSD4pYwFOejo"
+],
 [
 "2026-12-28T14:05|Ayele|Fractured (Radio Edit)",
 "spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
@@ -3168,10 +3188,6 @@
 "spotify:track:03gTcI9GN8PSQbZMijNXG1"
 ],
 [
-"2026-12-21T14:30|SBTRKT feat. Toro y Moi|Days Go By (Radio Edit)",
-"spotify:track:0IngWDycujRx7MPYCqImO0"
-],
-[
 "2026-12-21T14:26|Jim James|Come Again",
 "spotify:track:6S3Ao3HkuLpHffHWL8oRsz"
 ],
@@ -3533,6 +3549,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T14:25|Nilüfer Yanya|Kneel",
+"t": "2026-12-28T14:25:00+01:00",
+"artist": "Nilüfer Yanya",
+"title": "Kneel"
+},
+{
+"id": "2026-12-28T14:20|No Doubt|Don't Speak",
+"t": "2026-12-28T14:20:00+01:00",
+"artist": "No Doubt",
+"title": "Don't Speak"
+},
+{
+"id": "2026-12-28T14:18|Homeboy Sandman|Do Your Own Thing",
+"t": "2026-12-28T14:18:00+01:00",
+"artist": "Homeboy Sandman",
+"title": "Do Your Own Thing"
+},
+{
+"id": "2026-12-28T14:14|Tolstoys|Ringing Tone",
+"t": "2026-12-28T14:14:00+01:00",
+"artist": "Tolstoys",
+"title": "Ringing Tone"
+},
 {
 "id": "2026-12-28T14:09|Ian Brown|Stellify",
 "t": "2026-12-28T14:09:00+01:00",
@@ -8458,30 +8498,6 @@
 "t": "2026-12-21T14:33:00+01:00",
 "artist": "Underworld",
 "title": "Jumbo"
-},
-{
-"id": "2026-12-21T14:30|SBTRKT feat. Toro y Moi|Days Go By (Radio Edit)",
-"t": "2026-12-21T14:30:00+01:00",
-"artist": "SBTRKT feat. Toro y Moi",
-"title": "Days Go By (Radio Edit)"
-},
-{
-"id": "2026-12-21T14:26|Jim James|Come Again",
-"t": "2026-12-21T14:26:00+01:00",
-"artist": "Jim James",
-"title": "Come Again"
-},
-{
-"id": "2026-12-21T14:22|The Shins|The Rifle's Spiral",
-"t": "2026-12-21T14:22:00+01:00",
-"artist": "The Shins",
-"title": "The Rifle's Spiral"
-},
-{
-"id": "2026-12-21T14:19|Ibeyi|Hurry Hurry",
-"t": "2026-12-21T14:19:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
 }
 ]
 }
