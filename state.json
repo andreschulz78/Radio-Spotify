@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T04:58:05.306497+01:00",
+"updated": "2026-12-28T05:10:05.306810+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T04:02:05.304934+01:00",
+"synced": "2026-12-28T05:10:05.306810+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -12,12 +12,16 @@
 "2026-12-24": 131,
 "2026-12-25": 197,
 "2026-12-26": 68,
-"2026-12-27": 79
+"2026-12-27": 81
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAArxoxfiBrEAV6PLaCelq41lwLdXngQ",
+"snapshot": "AAArx4UX8xY516xy3QBqZ2ZcQJP13qb0",
 "playlist": [
+[
+"2026-12-28T05:03|Get Well Soon|Siri, What Ruined The West ?",
+"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
+],
 [
 "2026-12-27T12:57|Get Well Soon|Seneca's Silence",
 "spotify:track:65UAr9P8IqRdI3QyPeCGF7"
@@ -3204,6 +3208,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T05:03|Get Well Soon|Siri, What Ruined The West ?",
+"t": "2026-12-28T05:03:00+01:00",
+"artist": "Get Well Soon",
+"title": "Siri, What Ruined The West ?"
+},
 {
 "id": "2026-12-27T12:57|Get Well Soon|Seneca's Silence",
 "t": "2026-12-27T12:57:00+01:00",
@@ -8183,18 +8193,6 @@
 "t": "2026-12-21T05:11:00+01:00",
 "artist": "Ben Lee",
 "title": "Nothing Much Happens"
-},
-{
-"id": "2026-12-21T05:07|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-12-21T05:07:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
-},
-{
-"id": "2026-12-21T05:03|Night Beats|New Day",
-"t": "2026-12-21T05:03:00+01:00",
-"artist": "Night Beats",
-"title": "New Day"
 }
 ]
 }
