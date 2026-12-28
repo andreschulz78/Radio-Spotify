@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T07:14:17.267029+01:00",
+"updated": "2026-12-28T07:26:17.267354+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T07:02:17.266696+01:00",
+"synced": "2026-12-28T07:18:17.267143+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,20 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 17
+"2026-12-28": 20
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr0KD4VxTSvdHDshkhnZedW+Vl2+E7",
+"snapshot": "AAAr0WYdiZ5+OuZ3du3u8a2MgKdordi5",
 "playlist": [
+[
+"2026-12-28T07:13|Brittany Howard|Stay High",
+"spotify:track:10dqWdhsDBjltY1B4TPnMd"
+],
+[
+"2026-12-28T07:05|Peter Fox & 2nd Movement|Tilt !",
+"spotify:track:2MG43BjnZcOxPGmMq2W58C"
+],
 [
 "2026-12-28T06:55|Fad Gadget|Collapsing New People",
 "spotify:track:1Gl6hl9aROxra536kT0Zz3"
@@ -3281,6 +3289,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T07:23|Yazmin Lacey|Wallpaper",
+"t": "2026-12-28T07:23:00+01:00",
+"artist": "Yazmin Lacey",
+"title": "Wallpaper"
+},
+{
+"id": "2026-12-28T07:17|Daft Punk|Digital Love",
+"t": "2026-12-28T07:17:00+01:00",
+"artist": "Daft Punk",
+"title": "Digital Love"
+},
+{
+"id": "2026-12-28T07:13|Brittany Howard|Stay High",
+"t": "2026-12-28T07:13:00+01:00",
+"artist": "Brittany Howard",
+"title": "Stay High"
+},
 {
 "id": "2026-12-28T07:05|Peter Fox & 2nd Movement|Tilt !",
 "t": "2026-12-28T07:05:00+01:00",
@@ -8254,18 +8280,6 @@
 "t": "2026-12-21T07:33:00+01:00",
 "artist": "Overmono feat. Ruthven",
 "title": "Gem Lingo (ovr now)"
-},
-{
-"id": "2026-12-21T07:24|COMA|Beyond You And Me (feat. Dillon) (Ada Remix)",
-"t": "2026-12-21T07:24:00+01:00",
-"artist": "COMA",
-"title": "Beyond You And Me (feat. Dillon) (Ada Remix)"
-},
-{
-"id": "2026-12-21T07:16|Jacco Gardner|Find Yourself",
-"t": "2026-12-21T07:16:00+01:00",
-"artist": "Jacco Gardner",
-"title": "Find Yourself"
 }
 ]
 }
