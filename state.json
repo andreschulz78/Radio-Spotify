@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-28T12:30:30.484792+01:00",
+"updated": "2026-12-28T12:42:30.485121+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-28T12:22:30.484573+01:00",
+"synced": "2026-12-28T12:38:30.485012+01:00",
 "pruned": "2026-12-28",
 "calls": {
 "2026-12-21": 143,
@@ -13,12 +13,20 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 69
+"2026-12-28": 72
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAr6CVBIs7OGlOkH7R6ANtdGG/virtq",
+"snapshot": "AAAr6iTUyOpe2ygpk84cY7M792wbsiva",
 "playlist": [
+[
+"2026-12-28T12:30|Noga Erez|People, I hope you know the world is ending",
+"spotify:track:2T942a9KQxXVMJkHHURmnj"
+],
+[
+"2026-12-28T12:18|Peter Fox & 2nd Movement|Tilt !",
+"spotify:track:2MG43BjnZcOxPGmMq2W58C"
+],
 [
 "2026-12-28T12:10|Peter Fox & 2nd Movement|Tilt !",
 "spotify:track:2MG43BjnZcOxPGmMq2W58C"
@@ -3172,10 +3180,6 @@
 "spotify:track:1PFasrjMAfM0x6YihOQIIG"
 ],
 [
-"2026-12-21T12:38|Todd Terje & Bryan Ferry|Johnny And Mary",
-"spotify:track:4DpDrLYI6CQIYw1VFeBR4o"
-],
-[
 "2026-12-21T12:34|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
 "spotify:track:6QTVocXJIT6QomBx2QuBBm"
 ],
@@ -3457,6 +3461,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-28T12:35|The Knife|Pass This On",
+"t": "2026-12-28T12:35:00+01:00",
+"artist": "The Knife",
+"title": "Pass This On"
+},
+{
+"id": "2026-12-28T12:30|Noga Erez|People, I hope you know the world is ending",
+"t": "2026-12-28T12:30:00+01:00",
+"artist": "Noga Erez",
+"title": "People, I hope you know the world is ending"
+},
 {
 "id": "2026-12-28T12:18|Peter Fox & 2nd Movement|Tilt !",
 "t": "2026-12-28T12:18:00+01:00",
@@ -8394,24 +8410,6 @@
 "t": "2026-12-21T12:43:00+01:00",
 "artist": "Heaven 17",
 "title": "Let Me Go (12'' Extended Version)"
-},
-{
-"id": "2026-12-21T12:38|Todd Terje & Bryan Ferry|Johnny And Mary",
-"t": "2026-12-21T12:38:00+01:00",
-"artist": "Todd Terje & Bryan Ferry",
-"title": "Johnny And Mary"
-},
-{
-"id": "2026-12-21T12:34|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
-"t": "2026-12-21T12:34:00+01:00",
-"artist": "Ane Brun feat. Röyksopp",
-"title": "Eat The Fruit (Radio Edit)"
-},
-{
-"id": "2026-12-21T12:31|DJ Friction|Could Heaven Ever Be Like This",
-"t": "2026-12-21T12:31:00+01:00",
-"artist": "DJ Friction",
-"title": "Could Heaven Ever Be Like This"
 }
 ]
 }
