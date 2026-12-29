@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T06:29:19.904300+01:00",
+"updated": "2026-12-29T06:41:19.904630+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T06:17:19.903980+01:00",
+"synced": "2026-12-29T06:33:19.904418+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,24 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 11
+"2026-12-29": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsDm4NnejioURDurJOqU+oHLOCV5h2",
+"snapshot": "AAAsD2vr0+L/iBjBFjh2VM/X+J6WGEUb",
 "playlist": [
+[
+"2026-12-29T06:25|Junius Meyvant|Let It Pass",
+"spotify:track:5UMa3TVCmqwxCXbaToCZE8"
+],
+[
+"2026-12-29T06:18|The Strokes|Going Shopping",
+"spotify:track:4dUOhTTMy4ITIbNQKPKYFP"
+],
+[
+"2026-12-29T06:13|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
 [
 "2026-12-29T06:05|Madonna|Danceteria",
 "spotify:track:6oFNBxTVpYNpNCRehH05Ly"
@@ -3229,6 +3241,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T06:33|Andrew Bird|Make A Picture",
+"t": "2026-12-29T06:33:00+01:00",
+"artist": "Andrew Bird",
+"title": "Make A Picture"
+},
+{
+"id": "2026-12-29T06:25|Junius Meyvant|Let It Pass",
+"t": "2026-12-29T06:25:00+01:00",
+"artist": "Junius Meyvant",
+"title": "Let It Pass"
+},
 {
 "id": "2026-12-29T06:18|The Strokes|Going Shopping",
 "t": "2026-12-29T06:18:00+01:00",
@@ -8154,12 +8178,6 @@
 "t": "2026-12-22T06:42:00+01:00",
 "artist": "Courtney Barnett",
 "title": "Wonder"
-},
-{
-"id": "2026-12-22T06:34|Snow Patrol|Chasing Cars",
-"t": "2026-12-22T06:34:00+01:00",
-"artist": "Snow Patrol",
-"title": "Chasing Cars"
 }
 ]
 }
