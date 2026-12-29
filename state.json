@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T08:17:19.907288+01:00",
+"updated": "2026-12-29T08:29:19.907675+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T08:09:19.907035+01:00",
+"synced": "2026-12-29T08:25:19.907517+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,28 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 26
+"2026-12-29": 29
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsFdxDWsawZ4F8qYvshhFef+qRGAeM",
+"snapshot": "AAAsFqB9ln99m08iZ410WJ62PhGP2Tr3",
 "playlist": [
+[
+"2026-12-29T08:19|Harry Nilsson Schmilsson|Coconut",
+"spotify:track:4o5GyaeGMgDsrclBsL3au7"
+],
+[
+"2026-12-29T08:16|Pulp|Spike Island (Radio Edit)",
+"spotify:track:6g6DnHs3W4U6qMERbKwpDd"
+],
+[
+"2026-12-29T08:12|Laura Lee & the Jettes|Glutamat",
+"spotify:track:3FA7Ar7sZpSRpS0hHoicHD"
+],
+[
+"2026-12-29T08:04|Red Hot Chili Peppers|Sick Love",
+"spotify:track:6GsP3uMCd0Dn5T37C93waZ"
+],
 [
 "2026-12-29T07:55|Tropic|I am the rain if you are the meadow",
 "spotify:track:5jRl6ivorWe8loqDSUOBQq"
@@ -3289,6 +3305,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T08:19|Harry Nilsson Schmilsson|Coconut",
+"t": "2026-12-29T08:19:00+01:00",
+"artist": "Harry Nilsson Schmilsson",
+"title": "Coconut"
+},
+{
+"id": "2026-12-29T08:16|Pulp|Spike Island (Radio Edit)",
+"t": "2026-12-29T08:16:00+01:00",
+"artist": "Pulp",
+"title": "Spike Island (Radio Edit)"
+},
 {
 "id": "2026-12-29T08:12|Laura Lee & the Jettes|Glutamat",
 "t": "2026-12-29T08:12:00+01:00",
@@ -8214,18 +8242,6 @@
 "t": "2026-12-22T08:34:00+01:00",
 "artist": "Babyshambles",
 "title": "Nothing Comes To Nothing"
-},
-{
-"id": "2026-12-22T08:24|H.E.R.|Fight for you",
-"t": "2026-12-22T08:24:00+01:00",
-"artist": "H.E.R.",
-"title": "Fight for you"
-},
-{
-"id": "2026-12-22T08:20|Air|Cherry Blossom Girl",
-"t": "2026-12-22T08:20:00+01:00",
-"artist": "Air",
-"title": "Cherry Blossom Girl"
 }
 ]
 }
