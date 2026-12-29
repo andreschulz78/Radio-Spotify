@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T12:32:28.926075+01:00",
+"updated": "2026-12-29T12:44:28.926468+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T12:16:28.925566+01:00",
+"synced": "2026-12-29T12:40:28.926324+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,11 +13,11 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 51
+"2026-12-29": 52
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsH45v1dTTirUgqL2juZO/itU/yvlK",
+"snapshot": "AAAsIGTANahI6z727EmThW57OnAl6jXy",
 "playlist": [
 [
 "2026-12-29T11:28|JJerome87|Brush Me Like A Horse",
@@ -3118,10 +3118,6 @@
 [
 "2026-12-22T12:43|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
 "spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
-],
-[
-"2026-12-22T12:40|Cat Power & Coldplay|Wish I Was Here",
-"spotify:track:13doQ9lWZT2avl2iZJFV1b"
 ],
 [
 "2026-12-22T12:33|Architecture In Helsinki|Wishbone",
@@ -8262,30 +8258,6 @@
 "t": "2026-12-22T12:48:00+01:00",
 "artist": "Nina Simone",
 "title": "I wish I knew how it would feel to be free"
-},
-{
-"id": "2026-12-22T12:43|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
-"t": "2026-12-22T12:43:00+01:00",
-"artist": "Nightmares On Wax feat. Mozez",
-"title": "You Wish (Abbey Road Fuzz Gospel Version)"
-},
-{
-"id": "2026-12-22T12:40|Cat Power & Coldplay|Wish I Was Here",
-"t": "2026-12-22T12:40:00+01:00",
-"artist": "Cat Power & Coldplay",
-"title": "Wish I Was Here"
-},
-{
-"id": "2026-12-22T12:35|Ryder, Mitch|The wishlist",
-"t": "2026-12-22T12:35:00+01:00",
-"artist": "Ryder, Mitch",
-"title": "The wishlist"
-},
-{
-"id": "2026-12-22T12:33|Architecture In Helsinki|Wishbone",
-"t": "2026-12-22T12:33:00+01:00",
-"artist": "Architecture In Helsinki",
-"title": "Wishbone"
 }
 ]
 }
