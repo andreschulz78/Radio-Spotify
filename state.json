@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T17:20:28.935529+01:00",
+"updated": "2026-12-29T19:43:38.028080+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T17:20:28.935529+01:00",
+"synced": "2026-12-29T19:43:38.028080+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,76 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 87
+"2026-12-29": 91
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsMybwUpumBiDI23tI1LSbVOcOzREG",
+"snapshot": "AAAsND8rc9yFGOVmFyyfpyiKLr4XSMb7",
 "playlist": [
+[
+"2026-12-29T19:29|The Drums|I Want It All (Radio-Edit)",
+"spotify:track:3ztsXMFOvV9mp5ZSnV0T8o"
+],
+[
+"2026-12-29T19:25|Pip Millett|Tomorrow Will Come",
+"spotify:track:02KMMixYbU0GrNxlqzZibF"
+],
+[
+"2026-12-29T19:06|Nation of Language|Across That Fine Line",
+"spotify:track:5RmSsOLlpWNREJJp0Z7IMb"
+],
+[
+"2026-12-29T18:56|The Clash|Rock The Casbah",
+"spotify:track:56KqaFSGTb7ifpt16t5Y1N"
+],
+[
+"2026-12-29T18:51|Steve Lacy|Show You Me",
+"spotify:track:4f50UTC41M2Ah5itifSGE5"
+],
+[
+"2026-12-29T18:45|Wax Tailor|Que Sera",
+"spotify:track:4I1LbLy9xIFZ9sftxGSLDR"
+],
+[
+"2026-12-29T18:33|Agoria feat. Noemie & Rami Khalifé|Teardrops",
+"spotify:track:10zmZSuW7yD7r9YTJeztsw"
+],
+[
+"2026-12-29T18:24|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
+"spotify:track:63hixy83eOlSRb4JFnmnpg"
+],
+[
+"2026-12-29T18:21|Laura Lee & the Jettes|Cloud Stripping",
+"spotify:track:4mcH6gFj4qmp6k4QXraCV2"
+],
+[
+"2026-12-29T18:15|Laura Marling|Wild Fire",
+"spotify:track:6E81E4cqkdBFmxeHHJegHq"
+],
+[
+"2026-12-29T18:12|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
+[
+"2026-12-29T18:04|My Morning Jacket|Time Waited",
+"spotify:track:3dEUbj4PIm3Ci1V7acL1EI"
+],
+[
+"2026-12-29T17:55|Leonard Cohen|You Want It Darker (Paul Kalkbrenner Remix)",
+"spotify:track:7m7fvKgy2HBrVYXTZzupNt"
+],
+[
+"2026-12-29T17:38|Sophia Kennedy|Rodeo",
+"spotify:track:3AK1IvwhjvgOAWhl7wuhe6"
+],
+[
+"2026-12-29T17:26|Matilda Mann|Just Because",
+"spotify:track:6h6WgFMpWYbqekmeaXuaRl"
+],
+[
+"2026-12-29T17:20|Grim104|Monstera",
+"spotify:track:3rSiXUS27EJxisY62sEqmJ"
+],
 [
 "2026-12-29T17:13|Mother Soki|Thicken",
 "spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
@@ -3521,6 +3585,126 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T19:29|The Drums|I Want It All (Radio-Edit)",
+"t": "2026-12-29T19:29:00+01:00",
+"artist": "The Drums",
+"title": "I Want It All (Radio-Edit)"
+},
+{
+"id": "2026-12-29T19:25|Pip Millett|Tomorrow Will Come",
+"t": "2026-12-29T19:25:00+01:00",
+"artist": "Pip Millett",
+"title": "Tomorrow Will Come"
+},
+{
+"id": "2026-12-29T19:06|Nation of Language|Across That Fine Line",
+"t": "2026-12-29T19:06:00+01:00",
+"artist": "Nation of Language",
+"title": "Across That Fine Line"
+},
+{
+"id": "2026-12-29T18:56|The Clash|Rock The Casbah",
+"t": "2026-12-29T18:56:00+01:00",
+"artist": "The Clash",
+"title": "Rock The Casbah"
+},
+{
+"id": "2026-12-29T18:51|Steve Lacy|Show You Me",
+"t": "2026-12-29T18:51:00+01:00",
+"artist": "Steve Lacy",
+"title": "Show You Me"
+},
+{
+"id": "2026-12-29T18:47|WILLOW feat. St. Vincent|Pain For Fun",
+"t": "2026-12-29T18:47:00+01:00",
+"artist": "WILLOW feat. St. Vincent",
+"title": "Pain For Fun"
+},
+{
+"id": "2026-12-29T18:45|Wax Tailor|Que Sera",
+"t": "2026-12-29T18:45:00+01:00",
+"artist": "Wax Tailor",
+"title": "Que Sera"
+},
+{
+"id": "2026-12-29T18:37|Bryan Ferry|Let's Stick Together",
+"t": "2026-12-29T18:37:00+01:00",
+"artist": "Bryan Ferry",
+"title": "Let's Stick Together"
+},
+{
+"id": "2026-12-29T18:33|Agoria feat. Noemie & Rami Khalifé|Teardrops",
+"t": "2026-12-29T18:33:00+01:00",
+"artist": "Agoria feat. Noemie & Rami Khalifé",
+"title": "Teardrops"
+},
+{
+"id": "2026-12-29T18:24|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
+"t": "2026-12-29T18:24:00+01:00",
+"artist": "The Flaming Lips",
+"title": "God Will Control The Werewolves (Radio Edit)"
+},
+{
+"id": "2026-12-29T18:21|Laura Lee & the Jettes|Cloud Stripping",
+"t": "2026-12-29T18:21:00+01:00",
+"artist": "Laura Lee & the Jettes",
+"title": "Cloud Stripping"
+},
+{
+"id": "2026-12-29T18:15|Laura Marling|Wild Fire",
+"t": "2026-12-29T18:15:00+01:00",
+"artist": "Laura Marling",
+"title": "Wild Fire"
+},
+{
+"id": "2026-12-29T18:12|Ibeyi|Hurry Hurry",
+"t": "2026-12-29T18:12:00+01:00",
+"artist": "Ibeyi",
+"title": "Hurry Hurry"
+},
+{
+"id": "2026-12-29T18:04|My Morning Jacket|Time Waited",
+"t": "2026-12-29T18:04:00+01:00",
+"artist": "My Morning Jacket",
+"title": "Time Waited"
+},
+{
+"id": "2026-12-29T17:55|Leonard Cohen|You Want It Darker (Paul Kalkbrenner Remix)",
+"t": "2026-12-29T17:55:00+01:00",
+"artist": "Leonard Cohen",
+"title": "You Want It Darker (Paul Kalkbrenner Remix)"
+},
+{
+"id": "2026-12-29T17:48|Sufjan Stevens & Angelo de Augustine|Back to Oz",
+"t": "2026-12-29T17:48:00+01:00",
+"artist": "Sufjan Stevens & Angelo de Augustine",
+"title": "Back to Oz"
+},
+{
+"id": "2026-12-29T17:38|Sophia Kennedy|Rodeo",
+"t": "2026-12-29T17:38:00+01:00",
+"artist": "Sophia Kennedy",
+"title": "Rodeo"
+},
+{
+"id": "2026-12-29T17:34|Lou Reed|Walk On The Wild Side",
+"t": "2026-12-29T17:34:00+01:00",
+"artist": "Lou Reed",
+"title": "Walk On The Wild Side"
+},
+{
+"id": "2026-12-29T17:26|Matilda Mann|Just Because",
+"t": "2026-12-29T17:26:00+01:00",
+"artist": "Matilda Mann",
+"title": "Just Because"
+},
+{
+"id": "2026-12-29T17:20|Grim104|Monstera",
+"t": "2026-12-29T17:20:00+01:00",
+"artist": "Grim104",
+"title": "Monstera"
+},
 {
 "id": "2026-12-29T17:13|Mother Soki|Thicken",
 "t": "2026-12-29T17:13:00+01:00",
@@ -8164,120 +8348,6 @@
 "t": "2026-12-22T19:52:00+01:00",
 "artist": "Boy Harsher",
 "title": "Tough Luck (When You Don't Call)"
-},
-{
-"id": "2026-12-22T19:42|Joshua Idehen|Could Be Forever",
-"t": "2026-12-22T19:42:00+01:00",
-"artist": "Joshua Idehen",
-"title": "Could Be Forever"
-},
-{
-"id": "2026-12-22T19:29|Shura feat. Cassandra Jenkins|Richardson",
-"t": "2026-12-22T19:29:00+01:00",
-"artist": "Shura feat. Cassandra Jenkins",
-"title": "Richardson"
-},
-{
-"id": "2026-12-22T19:07|Twin Shadow|Five Seconds",
-"t": "2026-12-22T19:07:00+01:00",
-"artist": "Twin Shadow",
-"title": "Five Seconds"
-},
-{
-"id": "2026-12-22T18:56|U2|All I Want Is You",
-"t": "2026-12-22T18:56:00+01:00",
-"artist": "U2",
-"title": "All I Want Is You"
-},
-{
-"id": "2026-12-22T18:50|Whitney|Back To The Wind",
-"t": "2026-12-22T18:50:00+01:00",
-"artist": "Whitney",
-"title": "Back To The Wind"
-},
-{
-"id": "2026-12-22T18:46|Jeff Buckley|Lilac Wine",
-"t": "2026-12-22T18:46:00+01:00",
-"artist": "Jeff Buckley",
-"title": "Lilac Wine"
-},
-{
-"id": "2026-12-22T18:43|Peter Cruseder|Love",
-"t": "2026-12-22T18:43:00+01:00",
-"artist": "Peter Cruseder",
-"title": "Love"
-},
-{
-"id": "2026-12-22T18:39|Midlake|Feast Of Carrion",
-"t": "2026-12-22T18:39:00+01:00",
-"artist": "Midlake",
-"title": "Feast Of Carrion"
-},
-{
-"id": "2026-12-22T18:33|Diplo feat. Elderbrook & Andhim|One By One (Sofia Kourtesis Remix)",
-"t": "2026-12-22T18:33:00+01:00",
-"artist": "Diplo feat. Elderbrook & Andhim",
-"title": "One By One (Sofia Kourtesis Remix)"
-},
-{
-"id": "2026-12-22T18:25|Gus Gus|Crossfade",
-"t": "2026-12-22T18:25:00+01:00",
-"artist": "Gus Gus",
-"title": "Crossfade"
-},
-{
-"id": "2026-12-22T18:19|Meshell Ndegeocello feat. Cat Power|Don’t You Want Me",
-"t": "2026-12-22T18:19:00+01:00",
-"artist": "Meshell Ndegeocello feat. Cat Power",
-"title": "Don’t You Want Me"
-},
-{
-"id": "2026-12-22T18:09|Hot Chip|Random Violence (Radio Edit)",
-"t": "2026-12-22T18:09:00+01:00",
-"artist": "Hot Chip",
-"title": "Random Violence (Radio Edit)"
-},
-{
-"id": "2026-12-22T18:06|Mark Ronson X RAYE|Suzanne (Radio Edit)",
-"t": "2026-12-22T18:06:00+01:00",
-"artist": "Mark Ronson X RAYE",
-"title": "Suzanne (Radio Edit)"
-},
-{
-"id": "2026-12-22T17:56|WhoMadeWho|Dynasty (Roosevelt Remix)",
-"t": "2026-12-22T17:56:00+01:00",
-"artist": "WhoMadeWho",
-"title": "Dynasty (Roosevelt Remix)"
-},
-{
-"id": "2026-12-22T17:49|Kurtis Wells|A song about the sun",
-"t": "2026-12-22T17:49:00+01:00",
-"artist": "Kurtis Wells",
-"title": "A song about the sun"
-},
-{
-"id": "2026-12-22T17:46|Alexander IV & IYAMAH|About Us",
-"t": "2026-12-22T17:46:00+01:00",
-"artist": "Alexander IV & IYAMAH",
-"title": "About Us"
-},
-{
-"id": "2026-12-22T17:37|Yazmin Lacey feat. TYSON|Water",
-"t": "2026-12-22T17:37:00+01:00",
-"artist": "Yazmin Lacey feat. TYSON",
-"title": "Water"
-},
-{
-"id": "2026-12-22T17:34|Gil Scott-Heron|Lady Day And John Coltrane",
-"t": "2026-12-22T17:34:00+01:00",
-"artist": "Gil Scott-Heron",
-"title": "Lady Day And John Coltrane"
-},
-{
-"id": "2026-12-22T17:25|Electronic|For You",
-"t": "2026-12-22T17:25:00+01:00",
-"artist": "Electronic",
-"title": "For You"
 }
 ]
 }
