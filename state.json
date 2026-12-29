@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T05:41:19.902892+01:00",
+"updated": "2026-12-29T05:53:19.903239+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T05:29:19.902566+01:00",
+"synced": "2026-12-29T05:45:19.903018+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,24 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 6
+"2026-12-29": 8
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsC+waPF39ZQm7IDswMXcLNhjWePvY",
+"snapshot": "AAAsDGbd5G47JIK7TH8+7RNwNlDhQeLu",
 "playlist": [
+[
+"2026-12-29T05:40|Wild Thing|Leave Me In Peace",
+"spotify:track:3jqeHtOnHjUC8Ny8WVG5z6"
+],
+[
+"2026-12-29T05:34|Laura Marling|Gurdjieff's Daughter",
+"spotify:track:05GSDktyjmGl4j4sJoHzcq"
+],
+[
+"2026-12-29T05:25|Carole King|You've Got A Friend",
+"spotify:track:1qhp5owrFGeZ5Jgin28nwR"
+],
 [
 "2026-12-29T05:21|Ten Fé|Candidate",
 "spotify:track:5wjRZRpkGpfZHXLXuVHQaW"
@@ -3197,6 +3209,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T05:44|Benjamin Clementine|In Fact You Know You Gotto Go",
+"t": "2026-12-29T05:44:00+01:00",
+"artist": "Benjamin Clementine",
+"title": "In Fact You Know You Gotto Go"
+},
+{
+"id": "2026-12-29T05:40|Wild Thing|Leave Me In Peace",
+"t": "2026-12-29T05:40:00+01:00",
+"artist": "Wild Thing",
+"title": "Leave Me In Peace"
+},
 {
 "id": "2026-12-29T05:34|Laura Marling|Gurdjieff's Daughter",
 "t": "2026-12-29T05:34:00+01:00",
@@ -8116,24 +8140,6 @@
 "t": "2026-12-22T05:57:00+01:00",
 "artist": "Mine",
 "title": "Ich weiss es nicht"
-},
-{
-"id": "2026-12-22T05:52|One Eskimo|Kandi",
-"t": "2026-12-22T05:52:00+01:00",
-"artist": "One Eskimo",
-"title": "Kandi"
-},
-{
-"id": "2026-12-22T05:48|OY|Le Jour Sans Peur Arrive",
-"t": "2026-12-22T05:48:00+01:00",
-"artist": "OY",
-"title": "Le Jour Sans Peur Arrive"
-},
-{
-"id": "2026-12-22T05:42|Ibeyi|Hurry Hurry",
-"t": "2026-12-22T05:42:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
 }
 ]
 }
