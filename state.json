@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T06:41:19.904630+01:00",
+"updated": "2026-12-29T06:53:19.904943+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T06:33:19.904418+01:00",
+"synced": "2026-12-29T06:49:19.904835+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,20 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 12
+"2026-12-29": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsD2vr0+L/iBjBFjh2VM/X+J6WGEUb",
+"snapshot": "AAAsEMIaqAOR0hfPaP1RYgIReFWJqDtT",
 "playlist": [
+[
+"2026-12-29T06:38|Odd Beholder|Your Emancipation",
+"spotify:track:1uLBaUVurwbtHnyAlD7ExO"
+],
+[
+"2026-12-29T06:33|Andrew Bird|Make A Picture",
+"spotify:track:79nKml4A4m5KINlosGJNli"
+],
 [
 "2026-12-29T06:25|Junius Meyvant|Let It Pass",
 "spotify:track:5UMa3TVCmqwxCXbaToCZE8"
@@ -3241,6 +3249,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T06:47|Jonathan Bree|When We Met",
+"t": "2026-12-29T06:47:00+01:00",
+"artist": "Jonathan Bree",
+"title": "When We Met"
+},
+{
+"id": "2026-12-29T06:38|Odd Beholder|Your Emancipation",
+"t": "2026-12-29T06:38:00+01:00",
+"artist": "Odd Beholder",
+"title": "Your Emancipation"
+},
 {
 "id": "2026-12-29T06:33|Andrew Bird|Make A Picture",
 "t": "2026-12-29T06:33:00+01:00",
@@ -8166,18 +8186,6 @@
 "t": "2026-12-22T06:55:00+01:00",
 "artist": "Benjamin Clementine",
 "title": "In Fact You Know You Gotto Go"
-},
-{
-"id": "2026-12-22T06:47|Bruce Springsteen (live)|Santa Claus is comin' to town (live)",
-"t": "2026-12-22T06:47:00+01:00",
-"artist": "Bruce Springsteen (live)",
-"title": "Santa Claus is comin' to town (live)"
-},
-{
-"id": "2026-12-22T06:42|Courtney Barnett|Wonder",
-"t": "2026-12-22T06:42:00+01:00",
-"artist": "Courtney Barnett",
-"title": "Wonder"
 }
 ]
 }
