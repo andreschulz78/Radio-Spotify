@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T16:56:28.934745+01:00",
+"updated": "2026-12-29T17:08:28.935046+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T16:48:28.934436+01:00",
+"synced": "2026-12-29T17:04:28.934947+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,24 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 82
+"2026-12-29": 84
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsMHiwkMxkjqGKmztTT5O2pD4+tpEL",
+"snapshot": "AAAsMmnt1nqv6iR1sWJdhvaQrXEl/IKI",
 "playlist": [
+[
+"2026-12-29T16:56|Marlon Magnee|People Are Afraid",
+"spotify:track:4ARZSaY13oxocIbvHBKoLi"
+],
+[
+"2026-12-29T16:49|The Blues Brothers|Everybody Needs Somebody To Love",
+"spotify:track:1CtKHwDqsH3ctcCCI18N0g"
+],
+[
+"2026-12-29T16:46|Ciara Lea|Feel It",
+"spotify:track:2pgT2k8GEnq6ITpy3lVJmi"
+],
 [
 "2026-12-29T16:42|Peter Fox & 2nd Movement|Tilt !",
 "spotify:track:2MG43BjnZcOxPGmMq2W58C"
@@ -3044,10 +3056,6 @@
 "spotify:track:5jRl6ivorWe8loqDSUOBQq"
 ],
 [
-"2026-12-22T17:04|Ela Minus|They Told Us It Was Hard, But They Were Wrong",
-"spotify:track:1KjDoMXZ4pGbebp5PhQi17"
-],
-[
 "2026-12-22T16:56|The Black Keys|This Is Nowhere",
 "spotify:track:7aQx06Jx3iA9pRdixCUADJ"
 ],
@@ -3505,6 +3513,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T16:56|Marlon Magnee|People Are Afraid",
+"t": "2026-12-29T16:56:00+01:00",
+"artist": "Marlon Magnee",
+"title": "People Are Afraid"
+},
 {
 "id": "2026-12-29T16:49|The Blues Brothers|Everybody Needs Somebody To Love",
 "t": "2026-12-29T16:49:00+01:00",
@@ -8250,18 +8264,6 @@
 "t": "2026-12-22T17:16:00+01:00",
 "artist": "Doja Cat",
 "title": "Woman"
-},
-{
-"id": "2026-12-22T17:08|Tropic|I am the rain if you are the meadow",
-"t": "2026-12-22T17:08:00+01:00",
-"artist": "Tropic",
-"title": "I am the rain if you are the meadow"
-},
-{
-"id": "2026-12-22T17:04|Ela Minus|They Told Us It Was Hard, But They Were Wrong",
-"t": "2026-12-22T17:04:00+01:00",
-"artist": "Ela Minus",
-"title": "They Told Us It Was Hard, But They Were Wrong"
 }
 ]
 }
