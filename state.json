@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T12:20:28.925708+01:00",
+"updated": "2026-12-29T12:32:28.926075+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8286,24 +8286,6 @@
 "t": "2026-12-22T12:33:00+01:00",
 "artist": "Architecture In Helsinki",
 "title": "Wishbone"
-},
-{
-"id": "2026-12-22T12:30|Grand Island|Wish it was summer always",
-"t": "2026-12-22T12:30:00+01:00",
-"artist": "Grand Island",
-"title": "Wish it was summer always"
-},
-{
-"id": "2026-12-22T12:25|2raumwohnung|Ich hör Musik wenn ich dich seh",
-"t": "2026-12-22T12:25:00+01:00",
-"artist": "2raumwohnung",
-"title": "Ich hör Musik wenn ich dich seh"
-},
-{
-"id": "2026-12-22T12:21|Jack Johnson|My Mind Is For Sale",
-"t": "2026-12-22T12:21:00+01:00",
-"artist": "Jack Johnson",
-"title": "My Mind Is For Sale"
 }
 ]
 }
