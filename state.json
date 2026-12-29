@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T05:05:19.901908+01:00",
+"updated": "2026-12-29T05:17:19.902247+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T04:01:19.900139+01:00",
+"synced": "2026-12-29T05:13:19.902123+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -12,12 +12,16 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 133
+"2026-12-28": 136
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsCTxaFYMnTcKRy/ungGievfQEGojk",
+"snapshot": "AAAsCnp4GcxfdKFvCdRU68EKP53Q34vK",
 "playlist": [
+[
+"2026-12-29T05:03|Noah & The Whale|Blue Skies",
+"spotify:track:1gsL7hLa7Y8U3kuzhrF2kL"
+],
 [
 "2026-12-28T20:54|Austra|Bittersweet",
 "spotify:track:3pCriLGrMVAJ2JB3iISziX"
@@ -3176,6 +3180,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T05:11|Supergrass|Alright",
+"t": "2026-12-29T05:11:00+01:00",
+"artist": "Supergrass",
+"title": "Alright"
+},
+{
+"id": "2026-12-29T05:07|Aurora|All My Demons Greeting Me As A Friend",
+"t": "2026-12-29T05:07:00+01:00",
+"artist": "Aurora",
+"title": "All My Demons Greeting Me As A Friend"
+},
+{
+"id": "2026-12-29T05:03|Noah & The Whale|Blue Skies",
+"t": "2026-12-29T05:03:00+01:00",
+"artist": "Noah & The Whale",
+"title": "Blue Skies"
+},
 {
 "id": "2026-12-28T20:54|Austra|Bittersweet",
 "t": "2026-12-28T20:54:00+01:00",
@@ -8095,18 +8117,6 @@
 "t": "2026-12-22T05:22:00+01:00",
 "artist": "Kelela",
 "title": "the bridge (feat. PinkPantheress)"
-},
-{
-"id": "2026-12-22T05:16|The Rolling Stones|Anybody Seen My Baby",
-"t": "2026-12-22T05:16:00+01:00",
-"artist": "The Rolling Stones",
-"title": "Anybody Seen My Baby"
-},
-{
-"id": "2026-12-22T05:07|Vagabon|Water Me Down",
-"t": "2026-12-22T05:07:00+01:00",
-"artist": "Vagabon",
-"title": "Water Me Down"
 }
 ]
 }
