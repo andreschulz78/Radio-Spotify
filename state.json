@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T08:53:19.908237+01:00",
+"updated": "2026-12-29T09:05:19.908540+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T08:41:19.907952+01:00",
+"synced": "2026-12-29T08:57:19.908349+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,24 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 30
+"2026-12-29": 31
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsF9XWEo/LkpiepUW404vNyKvZeTd8",
+"snapshot": "AAAsGLnHm6CCSFbSM96dmfuHYDEp8oMI",
 "playlist": [
+[
+"2026-12-29T08:49|347aidan|Dancing In My Room",
+"spotify:track:6Pgmqg15yVexuOgtzuxwoX"
+],
+[
+"2026-12-29T08:43|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
+],
+[
+"2026-12-29T08:40|Keshavara|Oracular",
+"spotify:track:41sGSIiPi1QAYaL6nUWSDg"
+],
 [
 "2026-12-29T08:33|2raumwohnung|Lass die Pferde frei (Radio Edit)",
 "spotify:track:6iKF2dQJNLjEAvNjIYAreO"
@@ -3313,6 +3325,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T08:54|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
+"t": "2026-12-29T08:54:00+01:00",
+"artist": "Nightmares On Wax feat. Mozez",
+"title": "You Wish (Abbey Road Fuzz Gospel Version)"
+},
+{
+"id": "2026-12-29T08:49|347aidan|Dancing In My Room",
+"t": "2026-12-29T08:49:00+01:00",
+"artist": "347aidan",
+"title": "Dancing In My Room"
+},
 {
 "id": "2026-12-29T08:43|Nightmares On Wax feat. Mozez|You Wish (Abbey Road Fuzz Gospel Version)",
 "t": "2026-12-29T08:43:00+01:00",
@@ -8238,18 +8262,6 @@
 "t": "2026-12-22T09:10:00+01:00",
 "artist": "Pomme",
 "title": "_dec carte de noël"
-},
-{
-"id": "2026-12-22T09:04|Young Franco w/ EARTHGANG & Jafunk|Lose Control",
-"t": "2026-12-22T09:04:00+01:00",
-"artist": "Young Franco w/ EARTHGANG & Jafunk",
-"title": "Lose Control"
-},
-{
-"id": "2026-12-22T08:55|Bahamas|Christmas must be tonight",
-"t": "2026-12-22T08:55:00+01:00",
-"artist": "Bahamas",
-"title": "Christmas must be tonight"
 }
 ]
 }
