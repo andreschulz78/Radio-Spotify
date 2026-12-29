@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T05:53:19.903239+01:00",
+"updated": "2026-12-29T06:05:19.903576+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T05:45:19.903018+01:00",
+"synced": "2026-12-29T06:01:19.903467+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,28 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 8
+"2026-12-29": 9
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsDGbd5G47JIK7TH8+7RNwNlDhQeLu",
+"snapshot": "AAAsDSm1PVg8FQ/TIrWhe/YJzPObssj6",
 "playlist": [
+[
+"2026-12-29T05:57|Alexander IV & IYAMAH|About Us",
+"spotify:track:0c3tXpFKZilDSR3yAphPZt"
+],
+[
+"2026-12-29T05:53|Petite Noir|Just Breathe",
+"spotify:track:2NAcAD1dJqPB3pogSWSoUw"
+],
+[
+"2026-12-29T05:50|1-800 Girls feat. Art School Girlfriend|sometimes",
+"spotify:track:4akb3UnPEbDpUBc8JdQ5ED"
+],
+[
+"2026-12-29T05:44|Benjamin Clementine|In Fact You Know You Gotto Go",
+"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
+],
 [
 "2026-12-29T05:40|Wild Thing|Leave Me In Peace",
 "spotify:track:3jqeHtOnHjUC8Ny8WVG5z6"
@@ -3209,6 +3225,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T05:57|Alexander IV & IYAMAH|About Us",
+"t": "2026-12-29T05:57:00+01:00",
+"artist": "Alexander IV & IYAMAH",
+"title": "About Us"
+},
+{
+"id": "2026-12-29T05:53|Petite Noir|Just Breathe",
+"t": "2026-12-29T05:53:00+01:00",
+"artist": "Petite Noir",
+"title": "Just Breathe"
+},
+{
+"id": "2026-12-29T05:50|1-800 Girls feat. Art School Girlfriend|sometimes",
+"t": "2026-12-29T05:50:00+01:00",
+"artist": "1-800 Girls feat. Art School Girlfriend",
+"title": "sometimes"
+},
 {
 "id": "2026-12-29T05:44|Benjamin Clementine|In Fact You Know You Gotto Go",
 "t": "2026-12-29T05:44:00+01:00",
@@ -8128,18 +8162,6 @@
 "t": "2026-12-22T06:12:00+01:00",
 "artist": "Austra",
 "title": "Bittersweet"
-},
-{
-"id": "2026-12-22T06:04|Durand Jones & The Indications|Love Will Work It Out (feat. Aaron Frazer)",
-"t": "2026-12-22T06:04:00+01:00",
-"artist": "Durand Jones & The Indications",
-"title": "Love Will Work It Out (feat. Aaron Frazer)"
-},
-{
-"id": "2026-12-22T05:57|Mine|Ich weiss es nicht",
-"t": "2026-12-22T05:57:00+01:00",
-"artist": "Mine",
-"title": "Ich weiss es nicht"
 }
 ]
 }
