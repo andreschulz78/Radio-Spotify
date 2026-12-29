@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T19:55:38.028475+01:00",
+"updated": "2026-12-29T20:07:38.028849+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T19:43:38.028080+01:00",
+"synced": "2026-12-29T19:59:38.028595+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,20 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 98
+"2026-12-29": 103
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsND8rc9yFGOVmFyyfpyiKLr4XSMb7",
+"snapshot": "AAAsOazHQSBckpByEjut6dWK/tRE3VMv",
 "playlist": [
+[
+"2026-12-29T19:49|LCD Soundsystem|Call The Police",
+"spotify:track:51vOZQuGnqPXfU5VbTZqZb"
+],
+[
+"2026-12-29T19:46|Grace Ives|Trouble",
+"spotify:track:3IU8gx0FlYarKKA4TOgraH"
+],
 [
 "2026-12-29T19:29|The Drums|I Want It All (Radio-Edit)",
 "spotify:track:3ztsXMFOvV9mp5ZSnV0T8o"
@@ -40,8 +48,16 @@
 "spotify:track:4f50UTC41M2Ah5itifSGE5"
 ],
 [
+"2026-12-29T18:47|WILLOW feat. St. Vincent|Pain For Fun",
+"spotify:track:7MI6Tcf7xshal6W4ZHJeEG"
+],
+[
 "2026-12-29T18:45|Wax Tailor|Que Sera",
 "spotify:track:4I1LbLy9xIFZ9sftxGSLDR"
+],
+[
+"2026-12-29T18:37|Bryan Ferry|Let's Stick Together",
+"spotify:track:6y4FVJwf09ssxuRnlEgXkp"
 ],
 [
 "2026-12-29T18:33|Agoria feat. Noemie & Rami Khalifé|Teardrops",
@@ -72,8 +88,16 @@
 "spotify:track:7m7fvKgy2HBrVYXTZzupNt"
 ],
 [
+"2026-12-29T17:48|Sufjan Stevens & Angelo de Augustine|Back to Oz",
+"spotify:track:0UWXrfsHsy2LUJWEbneShb"
+],
+[
 "2026-12-29T17:38|Sophia Kennedy|Rodeo",
 "spotify:track:3AK1IvwhjvgOAWhl7wuhe6"
+],
+[
+"2026-12-29T17:34|Lou Reed|Walk On The Wild Side",
+"spotify:track:5p3JunprHCxClJjOmcLV8G"
 ],
 [
 "2026-12-29T17:26|Matilda Mann|Just Because",
@@ -3585,6 +3609,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T19:55|Sam Burton|I'm A Stranger",
+"t": "2026-12-29T19:55:00+01:00",
+"artist": "Sam Burton",
+"title": "I'm A Stranger"
+},
 {
 "id": "2026-12-29T19:49|LCD Soundsystem|Call The Police",
 "t": "2026-12-29T19:49:00+01:00",
@@ -8342,18 +8372,6 @@
 "t": "2026-12-22T20:19:00+01:00",
 "artist": "Udo Lindenberg",
 "title": "Wenn ich mir was wünschen dürfte (mit Prolog von Marlene)"
-},
-{
-"id": "2026-12-22T20:05|Dietrich, Marlene|Jonny, wenn du Geburtstag hast",
-"t": "2026-12-22T20:05:00+01:00",
-"artist": "Dietrich, Marlene",
-"title": "Jonny, wenn du Geburtstag hast"
-},
-{
-"id": "2026-12-22T19:56|Fugu|Here Today",
-"t": "2026-12-22T19:56:00+01:00",
-"artist": "Fugu",
-"title": "Here Today"
 }
 ]
 }
