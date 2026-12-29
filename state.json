@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T20:55:38.030482+01:00",
+"updated": "2026-12-29T21:07:38.030798+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T20:47:38.030285+01:00",
+"synced": "2026-12-29T21:03:38.030688+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,16 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 110
+"2026-12-29": 111
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsPCsK3NrRWwOR9W4cqYNnYb6/P2Sj",
+"snapshot": "AAAsPROsZImmBTW+Cx8MK2kuSpZngtnH",
 "playlist": [
+[
+"2026-12-29T20:52|Sueno Latino|Sueno Latino",
+"spotify:track:5rMkhxZVe5rpUBwGuTb29Y"
+],
 [
 "2026-12-29T20:39|Little Simz|Heart on fire",
 "spotify:track:5OJUTZS9QE2qem6FDsEnOM"
