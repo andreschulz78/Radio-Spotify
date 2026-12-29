@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T07:17:19.905619+01:00",
+"updated": "2026-12-29T07:29:19.905931+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T07:05:19.905287+01:00",
+"synced": "2026-12-29T07:21:19.905728+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,20 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 17
+"2026-12-29": 20
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsEY2wR91TfLdJn2HRGMClvfsPOj8a",
+"snapshot": "AAAsEpln2Q6dq4uTuA//X2c/AJ4eL5/z",
 "playlist": [
+[
+"2026-12-29T07:11|Automatic|Shadowplay",
+"spotify:track:0pT1m2UpNBliUb6W7S7YzA"
+],
+[
+"2026-12-29T07:04|Tyler Ballgame|I Believe In Love",
+"spotify:track:6AtEQ14ER32D5Fk8QzIp3t"
+],
 [
 "2026-12-29T06:57|Peter Doherty|Pot Of Gold",
 "spotify:track:2sri9YuCnOILBXugdxt5Bc"
@@ -3261,6 +3269,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T07:18|Dr. Ring-Ding & The Senior Allstars|Careless Love",
+"t": "2026-12-29T07:18:00+01:00",
+"artist": "Dr. Ring-Ding & The Senior Allstars",
+"title": "Careless Love"
+},
 {
 "id": "2026-12-29T07:11|Automatic|Shadowplay",
 "t": "2026-12-29T07:11:00+01:00",
@@ -8192,12 +8206,6 @@
 "t": "2026-12-22T07:32:00+01:00",
 "artist": "Hercules & Love Affair",
 "title": "Blind"
-},
-{
-"id": "2026-12-22T07:24|Keshavara|Moondram Sevi",
-"t": "2026-12-22T07:24:00+01:00",
-"artist": "Keshavara",
-"title": "Moondram Sevi"
 }
 ]
 }
