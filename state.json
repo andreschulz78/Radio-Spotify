@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T15:32:28.931678+01:00",
+"updated": "2026-12-29T15:44:28.932241+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T15:28:28.931574+01:00",
+"synced": "2026-12-29T15:44:28.932241+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,20 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 70
+"2026-12-29": 71
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsK756MbK6hjgalgjINKl3Kf7aJu3r",
+"snapshot": "AAAsLLyTvjC9DYlvkaFnAoVfe4i6iXkT",
 "playlist": [
+[
+"2026-12-29T15:33|Kllo|Still Here",
+"spotify:track:27E9SrEZkRdKKsEqWlYeQP"
+],
+[
+"2026-12-29T15:31|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
 [
 "2026-12-29T15:22|Manfred Krug|Morgen",
 "spotify:track:4fdSpPgEoNqd1qLd97z2fg"
@@ -3457,6 +3465,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T15:33|Kllo|Still Here",
+"t": "2026-12-29T15:33:00+01:00",
+"artist": "Kllo",
+"title": "Still Here"
+},
+{
+"id": "2026-12-29T15:31|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2026-12-29T15:31:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
 {
 "id": "2026-12-29T15:22|Manfred Krug|Morgen",
 "t": "2026-12-29T15:22:00+01:00",
@@ -8202,12 +8222,6 @@
 "t": "2026-12-22T15:49:00+01:00",
 "artist": "Westside Cowboy",
 "title": "Kick Stones (The Boys)"
-},
-{
-"id": "2026-12-22T15:34|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"t": "2026-12-22T15:34:00+01:00",
-"artist": "Sassy 009 feat. Blood Orange",
-"title": "Tell Me (Jam City Remix) (Edit)"
 }
 ]
 }
