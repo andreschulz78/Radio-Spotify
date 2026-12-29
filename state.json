@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T16:08:28.933029+01:00",
+"updated": "2026-12-29T16:20:28.933361+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T16:00:28.932764+01:00",
+"synced": "2026-12-29T16:16:28.933246+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,20 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 74
+"2026-12-29": 75
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsLfSsy3RDh2KPLD3b1TTEkpIW2HJ7",
+"snapshot": "AAAsLvLDC87p96G2ngelXDPwE1ozE785",
 "playlist": [
+[
+"2026-12-29T16:08|AGASSI|The Whole Shebang",
+"spotify:track:4KeFVLb7EQN0JFDo91QdLt"
+],
+[
+"2026-12-29T16:05|Linka Moja|Men R Dogs",
+"spotify:track:7AgfOLYDB7GrgIWg60PBw7"
+],
 [
 "2026-12-29T15:56|WhoMadeWho|Hi & Low",
 "spotify:track:0AI538nn3t6rkRGrp29ZgI"
@@ -3477,6 +3485,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T16:08|AGASSI|The Whole Shebang",
+"t": "2026-12-29T16:08:00+01:00",
+"artist": "AGASSI",
+"title": "The Whole Shebang"
+},
+{
+"id": "2026-12-29T16:05|Linka Moja|Men R Dogs",
+"t": "2026-12-29T16:05:00+01:00",
+"artist": "Linka Moja",
+"title": "Men R Dogs"
+},
 {
 "id": "2026-12-29T15:56|WhoMadeWho|Hi & Low",
 "t": "2026-12-29T15:56:00+01:00",
@@ -8222,12 +8242,6 @@
 "t": "2026-12-22T16:21:00+01:00",
 "artist": "Gossip",
 "title": "Crazy Again"
-},
-{
-"id": "2026-12-22T16:18|Keshavara|Oracular",
-"t": "2026-12-22T16:18:00+01:00",
-"artist": "Keshavara",
-"title": "Oracular"
 }
 ]
 }
