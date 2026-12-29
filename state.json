@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T05:17:19.902247+01:00",
+"updated": "2026-12-29T05:29:19.902566+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T05:13:19.902123+01:00",
+"synced": "2026-12-29T05:29:19.902566+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -12,12 +12,28 @@
 "2026-12-25": 197,
 "2026-12-26": 68,
 "2026-12-27": 82,
-"2026-12-28": 136
+"2026-12-28": 137
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsCnp4GcxfdKFvCdRU68EKP53Q34vK",
+"snapshot": "AAAsC+waPF39ZQm7IDswMXcLNhjWePvY",
 "playlist": [
+[
+"2026-12-29T05:21|Ten Fé|Candidate",
+"spotify:track:5wjRZRpkGpfZHXLXuVHQaW"
+],
+[
+"2026-12-29T05:15|Beck|It Ends Right Here",
+"spotify:track:3PmyDf7Zu4vveCnayueVYX"
+],
+[
+"2026-12-29T05:11|Supergrass|Alright",
+"spotify:track:5CQvKyzkWI7TnUu2oB9QZ0"
+],
+[
+"2026-12-29T05:07|Aurora|All My Demons Greeting Me As A Friend",
+"spotify:track:5O1tikYb6HKrP5cxSQv0iV"
+],
 [
 "2026-12-29T05:03|Noah & The Whale|Blue Skies",
 "spotify:track:1gsL7hLa7Y8U3kuzhrF2kL"
@@ -3180,6 +3196,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T05:21|Ten Fé|Candidate",
+"t": "2026-12-29T05:21:00+01:00",
+"artist": "Ten Fé",
+"title": "Candidate"
+},
+{
+"id": "2026-12-29T05:15|Beck|It Ends Right Here",
+"t": "2026-12-29T05:15:00+01:00",
+"artist": "Beck",
+"title": "It Ends Right Here"
+},
 {
 "id": "2026-12-29T05:11|Supergrass|Alright",
 "t": "2026-12-29T05:11:00+01:00",
@@ -8105,18 +8133,6 @@
 "t": "2026-12-22T05:31:00+01:00",
 "artist": "Jimmy Eat World",
 "title": "The Middle"
-},
-{
-"id": "2026-12-22T05:26|Deathsport|Dance Hall Days",
-"t": "2026-12-22T05:26:00+01:00",
-"artist": "Deathsport",
-"title": "Dance Hall Days"
-},
-{
-"id": "2026-12-22T05:22|Kelela|the bridge (feat. PinkPantheress)",
-"t": "2026-12-22T05:22:00+01:00",
-"artist": "Kelela",
-"title": "the bridge (feat. PinkPantheress)"
 }
 ]
 }
