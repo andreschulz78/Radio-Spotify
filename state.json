@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T17:08:28.935046+01:00",
+"updated": "2026-12-29T17:20:28.935529+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T17:04:28.934947+01:00",
+"synced": "2026-12-29T17:20:28.935529+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,20 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 84
+"2026-12-29": 87
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsMmnt1nqv6iR1sWJdhvaQrXEl/IKI",
+"snapshot": "AAAsMybwUpumBiDI23tI1LSbVOcOzREG",
 "playlist": [
+[
+"2026-12-29T17:13|Mother Soki|Thicken",
+"spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
+],
+[
+"2026-12-29T17:05|Kings Of Leon|Waste A Moment",
+"spotify:track:5LlsD7LdSMkGV4Iu0a2Zq0"
+],
 [
 "2026-12-29T16:56|Marlon Magnee|People Are Afraid",
 "spotify:track:4ARZSaY13oxocIbvHBKoLi"
@@ -3513,6 +3521,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T17:13|Mother Soki|Thicken",
+"t": "2026-12-29T17:13:00+01:00",
+"artist": "Mother Soki",
+"title": "Thicken"
+},
+{
+"id": "2026-12-29T17:08|Julee Cruise|It*s The End Of The World As We Know It",
+"t": "2026-12-29T17:08:00+01:00",
+"artist": "Julee Cruise",
+"title": "It*s The End Of The World As We Know It"
+},
+{
+"id": "2026-12-29T17:05|Kings Of Leon|Waste A Moment",
+"t": "2026-12-29T17:05:00+01:00",
+"artist": "Kings Of Leon",
+"title": "Waste A Moment"
+},
 {
 "id": "2026-12-29T16:56|Marlon Magnee|People Are Afraid",
 "t": "2026-12-29T16:56:00+01:00",
@@ -8252,18 +8278,6 @@
 "t": "2026-12-22T17:25:00+01:00",
 "artist": "Electronic",
 "title": "For You"
-},
-{
-"id": "2026-12-22T17:18|RAR|Kannst du bei mir bleiben?",
-"t": "2026-12-22T17:18:00+01:00",
-"artist": "RAR",
-"title": "Kannst du bei mir bleiben?"
-},
-{
-"id": "2026-12-22T17:16|Doja Cat|Woman",
-"t": "2026-12-22T17:16:00+01:00",
-"artist": "Doja Cat",
-"title": "Woman"
 }
 ]
 }
