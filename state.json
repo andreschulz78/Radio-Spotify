@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T15:56:28.932663+01:00",
+"updated": "2026-12-29T16:08:28.933029+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T15:44:28.932241+01:00",
+"synced": "2026-12-29T16:00:28.932764+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,24 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 73
+"2026-12-29": 74
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsLLyTvjC9DYlvkaFnAoVfe4i6iXkT",
+"snapshot": "AAAsLfSsy3RDh2KPLD3b1TTEkpIW2HJ7",
 "playlist": [
+[
+"2026-12-29T15:56|WhoMadeWho|Hi & Low",
+"spotify:track:0AI538nn3t6rkRGrp29ZgI"
+],
+[
+"2026-12-29T15:50|Everything But The Girl|Scala",
+"spotify:track:1U4lEylsCne4GKNndGv8d8"
+],
+[
+"2026-12-29T15:47|Phoenix|If I Ever Feel Better",
+"spotify:track:3AA8xNhDC0MpqwkGX3EP5V"
+],
 [
 "2026-12-29T15:33|Kllo|Still Here",
 "spotify:track:27E9SrEZkRdKKsEqWlYeQP"
@@ -3465,6 +3477,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T15:56|WhoMadeWho|Hi & Low",
+"t": "2026-12-29T15:56:00+01:00",
+"artist": "WhoMadeWho",
+"title": "Hi & Low"
+},
 {
 "id": "2026-12-29T15:50|Everything But The Girl|Scala",
 "t": "2026-12-29T15:50:00+01:00",
@@ -8210,18 +8228,6 @@
 "t": "2026-12-22T16:18:00+01:00",
 "artist": "Keshavara",
 "title": "Oracular"
-},
-{
-"id": "2026-12-22T16:08|Lola Young|From Down Here (Radio Edit)",
-"t": "2026-12-22T16:08:00+01:00",
-"artist": "Lola Young",
-"title": "From Down Here (Radio Edit)"
-},
-{
-"id": "2026-12-22T16:05|The Strokes|Last Nite",
-"t": "2026-12-22T16:05:00+01:00",
-"artist": "The Strokes",
-"title": "Last Nite"
 }
 ]
 }
