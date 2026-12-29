@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T16:20:28.933361+01:00",
+"updated": "2026-12-29T16:32:28.933768+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T16:16:28.933246+01:00",
+"synced": "2026-12-29T16:32:28.933768+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,24 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 75
+"2026-12-29": 79
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsLvLDC87p96G2ngelXDPwE1ozE785",
+"snapshot": "AAAsL9kLm/PWtWr26MbwHqiM5bamQjVb",
 "playlist": [
+[
+"2026-12-29T16:24|A.G. Sully|Psyche",
+"spotify:track:58EdbjtDOhgX3T1IoHGt5N"
+],
+[
+"2026-12-29T16:20|Freundeskreis|Halt dich an deiner Liebe fest",
+"spotify:track:3S8TlYX3UQv7D2xniiAyH6"
+],
+[
+"2026-12-29T16:17|Beck|Uneventful Days",
+"spotify:track:0cq5E0XfR8qiXKJEwXxORy"
+],
 [
 "2026-12-29T16:08|AGASSI|The Whole Shebang",
 "spotify:track:4KeFVLb7EQN0JFDo91QdLt"
@@ -3485,6 +3497,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T16:24|A.G. Sully|Psyche",
+"t": "2026-12-29T16:24:00+01:00",
+"artist": "A.G. Sully",
+"title": "Psyche"
+},
+{
+"id": "2026-12-29T16:20|Freundeskreis|Halt dich an deiner Liebe fest",
+"t": "2026-12-29T16:20:00+01:00",
+"artist": "Freundeskreis",
+"title": "Halt dich an deiner Liebe fest"
+},
+{
+"id": "2026-12-29T16:17|Beck|Uneventful Days",
+"t": "2026-12-29T16:17:00+01:00",
+"artist": "Beck",
+"title": "Uneventful Days"
+},
 {
 "id": "2026-12-29T16:08|AGASSI|The Whole Shebang",
 "t": "2026-12-29T16:08:00+01:00",
@@ -8230,18 +8260,6 @@
 "t": "2026-12-22T16:34:00+01:00",
 "artist": "SBTRKT feat. Ezra Koenig",
 "title": "New Dorp New York"
-},
-{
-"id": "2026-12-22T16:25|Investment|Parlament der Liebe",
-"t": "2026-12-22T16:25:00+01:00",
-"artist": "Investment",
-"title": "Parlament der Liebe"
-},
-{
-"id": "2026-12-22T16:21|Gossip|Crazy Again",
-"t": "2026-12-22T16:21:00+01:00",
-"artist": "Gossip",
-"title": "Crazy Again"
 }
 ]
 }
