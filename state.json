@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T19:43:38.028080+01:00",
+"updated": "2026-12-29T19:55:38.028475+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 91
+"2026-12-29": 98
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3585,6 +3585,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T19:49|LCD Soundsystem|Call The Police",
+"t": "2026-12-29T19:49:00+01:00",
+"artist": "LCD Soundsystem",
+"title": "Call The Police"
+},
+{
+"id": "2026-12-29T19:46|Grace Ives|Trouble",
+"t": "2026-12-29T19:46:00+01:00",
+"artist": "Grace Ives",
+"title": "Trouble"
+},
 {
 "id": "2026-12-29T19:29|The Drums|I Want It All (Radio-Edit)",
 "t": "2026-12-29T19:29:00+01:00",
@@ -8342,12 +8354,6 @@
 "t": "2026-12-22T19:56:00+01:00",
 "artist": "Fugu",
 "title": "Here Today"
-},
-{
-"id": "2026-12-22T19:52|Boy Harsher|Tough Luck (When You Don't Call)",
-"t": "2026-12-22T19:52:00+01:00",
-"artist": "Boy Harsher",
-"title": "Tough Luck (When You Don't Call)"
 }
 ]
 }
