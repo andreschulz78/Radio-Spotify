@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T09:17:19.908834+01:00",
+"updated": "2026-12-29T09:29:19.909169+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T09:13:19.908738+01:00",
+"synced": "2026-12-29T09:29:19.909169+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,24 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 33
+"2026-12-29": 35
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsGguDZzgDEq/2Q2voQ2LXcnkhh5g2",
+"snapshot": "AAAsG6CMN9H6actoE0zwWiWJqCbB9itT",
 "playlist": [
+[
+"2026-12-29T09:23|Rose Royce|Car Wash",
+"spotify:track:2pbWkjtGtjkzBdZ95GFINm"
+],
+[
+"2026-12-29T09:17|Team Scheisse|Happy End",
+"spotify:track:44LwxWpoklpUBvRqtMIRpO"
+],
+[
+"2026-12-29T09:13|Aldous Harding|Venus In The Zinnia",
+"spotify:track:6X5ARfLepGTGntuFbc2Hpo"
+],
 [
 "2026-12-29T09:06|Overmono feat. Ruthven|Gem Lingo (ovr now)",
 "spotify:track:6dSqM0tWJPlchpmGrEwC1c"
@@ -3329,6 +3341,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T09:23|Rose Royce|Car Wash",
+"t": "2026-12-29T09:23:00+01:00",
+"artist": "Rose Royce",
+"title": "Car Wash"
+},
+{
+"id": "2026-12-29T09:17|Team Scheisse|Happy End",
+"t": "2026-12-29T09:17:00+01:00",
+"artist": "Team Scheisse",
+"title": "Happy End"
+},
 {
 "id": "2026-12-29T09:13|Aldous Harding|Venus In The Zinnia",
 "t": "2026-12-29T09:13:00+01:00",
@@ -8254,18 +8278,6 @@
 "t": "2026-12-22T09:33:00+01:00",
 "artist": "Ilgen-Nur",
 "title": "Purple Moon"
-},
-{
-"id": "2026-12-22T09:24|Fleet Foxes|Helplessness Blues",
-"t": "2026-12-22T09:24:00+01:00",
-"artist": "Fleet Foxes",
-"title": "Helplessness Blues"
-},
-{
-"id": "2026-12-22T09:20|Billie Eilish|LUNCH",
-"t": "2026-12-22T09:20:00+01:00",
-"artist": "Billie Eilish",
-"title": "LUNCH"
 }
 ]
 }
