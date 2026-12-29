@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T11:56:28.925031+01:00",
+"updated": "2026-12-29T12:08:28.925358+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T11:44:28.924573+01:00",
+"synced": "2026-12-29T12:00:28.925148+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,11 +13,11 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 48
+"2026-12-29": 50
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsHBqLxiLMiXwpMrXt0nvpgJuLej75",
+"snapshot": "AAAsHs2doIWZYgfDNYT2/d8XkMCQJopI",
 "playlist": [
 [
 "2026-12-29T11:28|JJerome87|Brush Me Like A Horse",
@@ -60,8 +60,24 @@
 "spotify:track:1qRA5BS78u3gME0loMl9AA"
 ],
 [
+"2026-12-29T10:17|Einstürzende Neubauten feat. Meret Becker|Stella Maris",
+"spotify:track:7dvMhgZE2pOE7nqjhS12MY"
+],
+[
+"2026-12-29T10:09|Mitski|My Love Mine All Mine",
+"spotify:track:3vkCueOmm7xQDoJ17W1Pm3"
+],
+[
 "2026-12-29T10:05|Primal Scream|Movin' On Up",
 "spotify:track:61dwXi1UXPGK2z815A792d"
+],
+[
+"2026-12-29T09:56|Anna Calvi|Desire",
+"spotify:track:3TXRWp2YTFu4Mcscn9q5cj"
+],
+[
+"2026-12-29T09:49|Spooks|Things I've Seen",
+"spotify:track:673OnqT7JuOTkxyfa0BT0t"
 ],
 [
 "2026-12-29T09:43|Bonobo feat. Joy Crookes|Always on Your Side",
@@ -8298,24 +8314,6 @@
 "t": "2026-12-22T12:16:00+01:00",
 "artist": "Fiona Apple",
 "title": "Ladies"
-},
-{
-"id": "2026-12-22T12:08|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-22T12:08:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-22T12:05|Isabelle Pabst|Vom Spaß",
-"t": "2026-12-22T12:05:00+01:00",
-"artist": "Isabelle Pabst",
-"title": "Vom Spaß"
-},
-{
-"id": "2026-12-22T11:57|Madonna|Danceteria",
-"t": "2026-12-22T11:57:00+01:00",
-"artist": "Madonna",
-"title": "Danceteria"
 }
 ]
 }
