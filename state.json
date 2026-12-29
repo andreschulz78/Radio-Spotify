@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T15:20:28.931325+01:00",
+"updated": "2026-12-29T15:32:28.931678+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T15:12:28.931101+01:00",
+"synced": "2026-12-29T15:28:28.931574+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,12 +13,24 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 67
+"2026-12-29": 70
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsKpsHWctY8iFItYKygqNjizEMwsMs",
+"snapshot": "AAAsK756MbK6hjgalgjINKl3Kf7aJu3r",
 "playlist": [
+[
+"2026-12-29T15:22|Manfred Krug|Morgen",
+"spotify:track:4fdSpPgEoNqd1qLd97z2fg"
+],
+[
+"2026-12-29T15:18|Shout Out Louds|Impossible",
+"spotify:track:6N6PSTxRJvsQkrItKgi7ek"
+],
+[
+"2026-12-29T15:09|Lucy Dacus|Hot & Heavy",
+"spotify:track:2HqJI083DX9UDxNYGGAImf"
+],
 [
 "2026-12-29T15:06|Janelle Monáe|Turntables",
 "spotify:track:1K6s5g4URy2UfS4HNBPhGY"
@@ -3445,6 +3457,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-29T15:22|Manfred Krug|Morgen",
+"t": "2026-12-29T15:22:00+01:00",
+"artist": "Manfred Krug",
+"title": "Morgen"
+},
+{
+"id": "2026-12-29T15:18|Shout Out Louds|Impossible",
+"t": "2026-12-29T15:18:00+01:00",
+"artist": "Shout Out Louds",
+"title": "Impossible"
+},
 {
 "id": "2026-12-29T15:09|Lucy Dacus|Hot & Heavy",
 "t": "2026-12-29T15:09:00+01:00",
@@ -8184,24 +8208,6 @@
 "t": "2026-12-22T15:34:00+01:00",
 "artist": "Sassy 009 feat. Blood Orange",
 "title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-12-22T15:32|The Divine Comedy|Neapolitan Girl",
-"t": "2026-12-22T15:32:00+01:00",
-"artist": "The Divine Comedy",
-"title": "Neapolitan Girl"
-},
-{
-"id": "2026-12-22T15:26|My New Band Believe|Love Story",
-"t": "2026-12-22T15:26:00+01:00",
-"artist": "My New Band Believe",
-"title": "Love Story"
-},
-{
-"id": "2026-12-22T15:22|Bonaparte|KiOSKO",
-"t": "2026-12-22T15:22:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
 }
 ]
 }
