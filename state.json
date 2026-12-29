@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29T12:08:28.925358+01:00",
+"updated": "2026-12-29T12:20:28.925708+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-29T12:00:28.925148+01:00",
+"synced": "2026-12-29T12:16:28.925566+01:00",
 "pruned": "2026-12-29",
 "calls": {
 "2026-12-22": 188,
@@ -13,11 +13,11 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 50
+"2026-12-29": 51
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsHs2doIWZYgfDNYT2/d8XkMCQJopI",
+"snapshot": "AAAsH45v1dTTirUgqL2juZO/itU/yvlK",
 "playlist": [
 [
 "2026-12-29T11:28|JJerome87|Brush Me Like A Horse",
@@ -3138,10 +3138,6 @@
 [
 "2026-12-22T12:21|Jack Johnson|My Mind Is For Sale",
 "spotify:track:4zohK59ouRruiqESaTcOZW"
-],
-[
-"2026-12-22T12:16|Fiona Apple|Ladies",
-"spotify:track:0jH0IsCBGackT3RmHBbSUI"
 ],
 [
 "2026-12-22T12:08|Get Well Soon|Siri, What Ruined The West ?",
@@ -8308,12 +8304,6 @@
 "t": "2026-12-22T12:21:00+01:00",
 "artist": "Jack Johnson",
 "title": "My Mind Is For Sale"
-},
-{
-"id": "2026-12-22T12:16|Fiona Apple|Ladies",
-"t": "2026-12-22T12:16:00+01:00",
-"artist": "Fiona Apple",
-"title": "Ladies"
 }
 ]
 }
