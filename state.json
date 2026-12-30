@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T06:47:49.731702+01:00",
+"updated": "2026-12-30T06:59:49.731999+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T06:39:49.731511+01:00",
+"synced": "2026-12-30T06:55:49.731898+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,24 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 19
+"2026-12-30": 20
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsUOfVyq/hbYST9Ut6pUb4itLCK4EN",
+"snapshot": "AAAsUf2bTRly1Hftj6D7J2oXOx/ONz+G",
 "playlist": [
+[
+"2026-12-30T06:51|Sepalot|My Own Way",
+"spotify:track:1fZWCdpLnT98Lf5DeGkMSB"
+],
+[
+"2026-12-30T06:46|Johnny Marr|Hi Hello",
+"spotify:track:2ZKDmfp73hHLIdII19TSK1"
+],
+[
+"2026-12-30T06:42|Flora Hibberd|Bowling Ball",
+"spotify:track:2Bqy2DIYw0DXkZj8gHTg2p"
+],
 [
 "2026-12-30T06:33|Coldplay|White Shadows",
 "spotify:track:0WWz2AaqxLoO0fa9ou6Fqc"
@@ -3121,6 +3133,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T06:51|Sepalot|My Own Way",
+"t": "2026-12-30T06:51:00+01:00",
+"artist": "Sepalot",
+"title": "My Own Way"
+},
+{
+"id": "2026-12-30T06:46|Johnny Marr|Hi Hello",
+"t": "2026-12-30T06:46:00+01:00",
+"artist": "Johnny Marr",
+"title": "Hi Hello"
+},
 {
 "id": "2026-12-30T06:42|Flora Hibberd|Bowling Ball",
 "t": "2026-12-30T06:42:00+01:00",
@@ -7872,18 +7896,6 @@
 "t": "2026-12-23T07:05:00+01:00",
 "artist": "The Pogues & Kirsty MacCall",
 "title": "Fairytale Of New York"
-},
-{
-"id": "2026-12-23T06:57|Jorja Smith|Don't Leave",
-"t": "2026-12-23T06:57:00+01:00",
-"artist": "Jorja Smith",
-"title": "Don't Leave"
-},
-{
-"id": "2026-12-23T06:50|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-23T06:50:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
 }
 ]
 }
