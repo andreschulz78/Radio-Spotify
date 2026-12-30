@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T18:30:06.491385+01:00",
+"updated": "2026-12-30T18:42:06.491870+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T18:22:06.491072+01:00",
+"synced": "2026-12-30T18:38:06.491675+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,20 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 114
+"2026-12-30": 117
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsejistVEsKe+Yl/O39jLIeVz0bQye",
+"snapshot": "AAAse3DOtFGJKyRZv0SLggEfxmSJdT4E",
 "playlist": [
+[
+"2026-12-30T18:26|Patti Smith|April Fool",
+"spotify:track:7b9FS2uvbKobrnM2RyJDsB"
+],
+[
+"2026-12-30T18:22|Kevin Morby|I Have Been To The Mountain",
+"spotify:track:2umTklGNx0IiiTFFVNZNlC"
+],
 [
 "2026-12-30T18:17|THOM YORKE|Black Swan",
 "spotify:track:3R7bfoEKPkxaukeC3ZSn4o"
@@ -3577,6 +3585,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T18:34|Basia Bulat|Infamous",
+"t": "2026-12-30T18:34:00+01:00",
+"artist": "Basia Bulat",
+"title": "Infamous"
+},
 {
 "id": "2026-12-30T18:26|Patti Smith|April Fool",
 "t": "2026-12-30T18:26:00+01:00",
@@ -8346,18 +8360,6 @@
 "t": "2026-12-23T18:44:00+01:00",
 "artist": "Amanda Blank",
 "title": "DJ"
-},
-{
-"id": "2026-12-23T18:40|Blondie Vs. The Doors|Rapture Riders",
-"t": "2026-12-23T18:40:00+01:00",
-"artist": "Blondie Vs. The Doors",
-"title": "Rapture Riders"
-},
-{
-"id": "2026-12-23T18:32|Yard Act|Janey Said (Edit)",
-"t": "2026-12-23T18:32:00+01:00",
-"artist": "Yard Act",
-"title": "Janey Said (Edit)"
 }
 ]
 }
