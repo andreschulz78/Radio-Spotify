@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T20:54:06.495915+01:00",
+"updated": "2026-12-30T21:06:06.496318+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 133
+"2026-12-30": 134
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3653,6 +3653,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T20:56|Jamie Drake|Easy Target",
+"t": "2026-12-30T20:56:00+01:00",
+"artist": "Jamie Drake",
+"title": "Easy Target"
+},
+{
+"id": "2026-12-30T20:53|The Beach Boys|God Only Knows",
+"t": "2026-12-30T20:53:00+01:00",
+"artist": "The Beach Boys",
+"title": "God Only Knows"
+},
+{
+"id": "2026-12-30T20:48|Madrugada|Dreams At Midnight",
+"t": "2026-12-30T20:48:00+01:00",
+"artist": "Madrugada",
+"title": "Dreams At Midnight"
+},
 {
 "id": "2026-12-30T20:45|The National|Walk It Back",
 "t": "2026-12-30T20:45:00+01:00",
