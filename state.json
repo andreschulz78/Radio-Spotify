@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T17:54:06.490230+01:00",
+"updated": "2026-12-30T18:06:06.490570+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T17:50:06.490088+01:00",
+"synced": "2026-12-30T18:06:06.490570+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,20 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 109
+"2026-12-30": 112
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsd1cD7qEcC0+VaFl/hcn/Wnk+gTri",
+"snapshot": "AAAseV2sBprx8sYrSjzioRGxo+O9+w+l",
 "playlist": [
+[
+"2026-12-30T17:57|The The|The Whisperers",
+"spotify:track:09GiM6J3gQhTuczZT0dRX6"
+],
+[
+"2026-12-30T17:50|I Got You On Tape|Spinning For The Cause",
+"spotify:track:1o1qxAWSmAjHXStFPyqzto"
+],
 [
 "2026-12-30T17:42|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
 "spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
@@ -3056,10 +3064,6 @@
 "spotify:track:4Oq0AUVncfWa2rD0idz6oV"
 ],
 [
-"2026-12-23T18:06|Zoot Woman|Ordinary Face",
-"spotify:track:0TuwixNKNy4RnqHe5B287A"
-],
-[
 "2026-12-23T17:55|Tears For Fears|Shout",
 "spotify:track:6UQDkQdtvj3f7F7edAsqda"
 ],
@@ -3557,6 +3561,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T17:57|The The|The Whisperers",
+"t": "2026-12-30T17:57:00+01:00",
+"artist": "The The",
+"title": "The Whisperers"
+},
+{
+"id": "2026-12-30T17:50|I Got You On Tape|Spinning For The Cause",
+"t": "2026-12-30T17:50:00+01:00",
+"artist": "I Got You On Tape",
+"title": "Spinning For The Cause"
+},
 {
 "id": "2026-12-30T17:42|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
 "t": "2026-12-30T17:42:00+01:00",
@@ -8308,18 +8324,6 @@
 "t": "2026-12-23T18:14:00+01:00",
 "artist": "Pastor T. L. Barrett And The Youth For Christ Choir",
 "title": "Like A Ship"
-},
-{
-"id": "2026-12-23T18:06|Zoot Woman|Ordinary Face",
-"t": "2026-12-23T18:06:00+01:00",
-"artist": "Zoot Woman",
-"title": "Ordinary Face"
-},
-{
-"id": "2026-12-23T17:55|Tears For Fears|Shout",
-"t": "2026-12-23T17:55:00+01:00",
-"artist": "Tears For Fears",
-"title": "Shout"
 }
 ]
 }
