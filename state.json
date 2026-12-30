@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T19:30:06.493387+01:00",
+"updated": "2026-12-30T19:42:06.493809+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T19:10:06.492820+01:00",
+"synced": "2026-12-30T19:34:06.493503+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,16 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 119
+"2026-12-30": 120
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsfVlwPvNZ0Iv8hoeje4K1yDNvweDs",
+"snapshot": "AAAsfslHsSFFCUn44hv4EcMstjWrTouG",
 "playlist": [
+[
+"2026-12-30T19:26|Keane|Everybody's Changing",
+"spotify:track:2OfKkndS0V0ZhP5irwCHhy"
+],
 [
 "2026-12-30T19:07|Junior Varsity|Bass Drum",
 "spotify:track:1OiErAa7qNhNubMkvfFpAZ"
@@ -3609,6 +3613,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T19:30|Maya Jane Coles feat. Kim Ann Foxman|Burning Bright",
+"t": "2026-12-30T19:30:00+01:00",
+"artist": "Maya Jane Coles feat. Kim Ann Foxman",
+"title": "Burning Bright"
+},
+{
+"id": "2026-12-30T19:26|Keane|Everybody's Changing",
+"t": "2026-12-30T19:26:00+01:00",
+"artist": "Keane",
+"title": "Everybody's Changing"
+},
 {
 "id": "2026-12-30T19:07|Junior Varsity|Bass Drum",
 "t": "2026-12-30T19:07:00+01:00",
@@ -8366,18 +8382,6 @@
 "t": "2026-12-23T19:52:00+01:00",
 "artist": "A.G. Sully",
 "title": "Psyche"
-},
-{
-"id": "2026-12-23T19:36|Keshavara|Oracular",
-"t": "2026-12-23T19:36:00+01:00",
-"artist": "Keshavara",
-"title": "Oracular"
-},
-{
-"id": "2026-12-23T19:31|Tessa Rose Jackson|Built To Collide",
-"t": "2026-12-23T19:31:00+01:00",
-"artist": "Tessa Rose Jackson",
-"title": "Built To Collide"
 }
 ]
 }
