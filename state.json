@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T19:06:06.492685+01:00",
+"updated": "2026-12-30T19:18:06.493038+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T18:54:06.492342+01:00",
+"synced": "2026-12-30T19:10:06.492820+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,24 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 118
+"2026-12-30": 119
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsfKjqAnKZ3uIlMWRutQu6/ZFm26Dv",
+"snapshot": "AAAsfVlwPvNZ0Iv8hoeje4K1yDNvweDs",
 "playlist": [
+[
+"2026-12-30T19:07|Junior Varsity|Bass Drum",
+"spotify:track:1OiErAa7qNhNubMkvfFpAZ"
+],
+[
+"2026-12-30T18:56|Simen Mitlid|It's Okay",
+"spotify:track:549pALoY8HiYnE3QFpRw43"
+],
+[
+"2026-12-30T18:50|Alice Costelloe|How Can I",
+"spotify:track:6ev5ii9Zpk67XEhdNTtY5z"
+],
 [
 "2026-12-30T18:46|Hot Chip feat. Beth Ditto|Me In Your Head (Radio Edit)",
 "spotify:track:7vQXPJFTVl9co8Fxqeb4yq"
@@ -3597,6 +3609,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T19:07|Junior Varsity|Bass Drum",
+"t": "2026-12-30T19:07:00+01:00",
+"artist": "Junior Varsity",
+"title": "Bass Drum"
+},
 {
 "id": "2026-12-30T18:56|Simen Mitlid|It's Okay",
 "t": "2026-12-30T18:56:00+01:00",
