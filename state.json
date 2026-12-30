@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T05:59:49.730497+01:00",
+"updated": "2026-12-30T06:11:49.730825+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T05:51:49.730291+01:00",
+"synced": "2026-12-30T06:07:49.730739+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,20 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 9
+"2026-12-30": 11
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsSdmP1T3IKGGPproqxxzrfyILZlXM",
+"snapshot": "AAAsSkNsTXXaK6QMcinr7uHl7iIOvjpI",
 "playlist": [
+[
+"2026-12-30T05:56|Kelis Feat. Cee-Lo|Lil Star",
+"spotify:track:5bzxmhZ6ONvzaQbf9OjssI"
+],
+[
+"2026-12-30T05:51|New Radicals|Someday We'll Know",
+"spotify:track:5X0zqWSaSnulsbf74CrljV"
+],
 [
 "2026-12-30T05:46|Baxter Dury|Celebrate Me",
 "spotify:track:1DoGSOGAztKuqwAguSDaF8"
@@ -3097,6 +3105,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T06:05|Everyone Says Hi|Brain Freeze",
+"t": "2026-12-30T06:05:00+01:00",
+"artist": "Everyone Says Hi",
+"title": "Brain Freeze"
+},
+{
+"id": "2026-12-30T05:56|Kelis Feat. Cee-Lo|Lil Star",
+"t": "2026-12-30T05:56:00+01:00",
+"artist": "Kelis Feat. Cee-Lo",
+"title": "Lil Star"
+},
 {
 "id": "2026-12-30T05:51|New Radicals|Someday We'll Know",
 "t": "2026-12-30T05:51:00+01:00",
@@ -7854,12 +7874,6 @@
 "t": "2026-12-23T06:12:00+01:00",
 "artist": "Elfi",
 "title": "A2"
-},
-{
-"id": "2026-12-23T06:05|Vince Staples|Cotton",
-"t": "2026-12-23T06:05:00+01:00",
-"artist": "Vince Staples",
-"title": "Cotton"
 }
 ]
 }
