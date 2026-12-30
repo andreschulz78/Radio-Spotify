@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T12:43:25.463201+01:00",
+"updated": "2026-12-30T12:55:25.463535+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T12:39:25.463080+01:00",
+"synced": "2026-12-30T12:55:25.463535+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,32 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 68
+"2026-12-30": 70
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsaEil0rmKpXA8ZasuILtkQuJZ1xOT",
+"snapshot": "AAAsaS/96WtMCNLPtdUk1yrwuj0Q/R14",
 "playlist": [
+[
+"2026-12-30T12:51|Aurora|All My Demons Greeting Me As A Friend",
+"spotify:track:5O1tikYb6HKrP5cxSQv0iV"
+],
+[
+"2026-12-30T12:47|Björk|Venus As A Boy",
+"spotify:track:48oX55j4gqDw0G80KxzpaQ"
+],
+[
+"2026-12-30T12:44|Bleachers|Blood Brothers",
+"spotify:track:7aMdmpShbYFRbdJigosY7C"
+],
+[
+"2026-12-30T12:39|Prince & The New Power Generation|Money Don't Matter 2 Night",
+"spotify:track:4H5h8oKpjpxmD5oxatzApL"
+],
+[
+"2026-12-30T12:36|Róisín Murphy|The House",
+"spotify:track:1lE1Sqm0osgXclx74rWE3s"
+],
 [
 "2026-12-30T12:32|Lana Del Rey|West Coast",
 "spotify:track:63Lg0ZiNxedzbub29hv6VT"
@@ -3345,6 +3365,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T12:51|Aurora|All My Demons Greeting Me As A Friend",
+"t": "2026-12-30T12:51:00+01:00",
+"artist": "Aurora",
+"title": "All My Demons Greeting Me As A Friend"
+},
+{
+"id": "2026-12-30T12:47|Björk|Venus As A Boy",
+"t": "2026-12-30T12:47:00+01:00",
+"artist": "Björk",
+"title": "Venus As A Boy"
+},
+{
+"id": "2026-12-30T12:44|Bleachers|Blood Brothers",
+"t": "2026-12-30T12:44:00+01:00",
+"artist": "Bleachers",
+"title": "Blood Brothers"
+},
+{
+"id": "2026-12-30T12:39|Prince & The New Power Generation|Money Don't Matter 2 Night",
+"t": "2026-12-30T12:39:00+01:00",
+"artist": "Prince & The New Power Generation",
+"title": "Money Don't Matter 2 Night"
+},
 {
 "id": "2026-12-30T12:36|Róisín Murphy|The House",
 "t": "2026-12-30T12:36:00+01:00",
@@ -8102,24 +8146,6 @@
 "t": "2026-12-23T12:56:00+01:00",
 "artist": "Apparat",
 "title": "Little Feet (Radio Edit)"
-},
-{
-"id": "2026-12-23T12:52|Hollie Cook|Walking In The Sand",
-"t": "2026-12-23T12:52:00+01:00",
-"artist": "Hollie Cook",
-"title": "Walking In The Sand"
-},
-{
-"id": "2026-12-23T12:49|Nick Cave & The Bad Seeds|Song Of The Lake",
-"t": "2026-12-23T12:49:00+01:00",
-"artist": "Nick Cave & The Bad Seeds",
-"title": "Song Of The Lake"
-},
-{
-"id": "2026-12-23T12:45|El Michels Affair|Lavender Buds",
-"t": "2026-12-23T12:45:00+01:00",
-"artist": "El Michels Affair",
-"title": "Lavender Buds"
 }
 ]
 }
