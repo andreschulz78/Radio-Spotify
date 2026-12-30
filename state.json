@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T11:07:25.460042+01:00",
+"updated": "2026-12-30T11:19:25.460428+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T11:03:25.459919+01:00",
+"synced": "2026-12-30T11:19:25.460428+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,28 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 51
+"2026-12-30": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsYbAaWQWs0IaHgccAl91CP2hIcyiU",
+"snapshot": "AAAsYsM/TncNUqUYgmbUkmaPQVH5BMRj",
 "playlist": [
+[
+"2026-12-30T11:11|Bombay Bicycle Club|Shuffle",
+"spotify:track:4yYvWFUWMaKMXtoJKJnmZk"
+],
+[
+"2026-12-30T11:08|Jordan Rakei|Enemies",
+"spotify:track:0X9GwAax0c0HPe3iIoDVW6"
+],
+[
+"2026-12-30T11:05|Plushgun|Just Impolite",
+"spotify:track:3GIopTyWdeoZnTR1cXEt6K"
+],
+[
+"2026-12-30T10:57|Yalta Club|Slow Souls",
+"spotify:track:3pRsbIB3H2H1UQJea1D8Xy"
+],
 [
 "2026-12-30T10:51|Alewya|Cairo FM",
 "spotify:track:6v7hCIRoJkuYShT0wls1gD"
@@ -3273,6 +3289,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T11:11|Bombay Bicycle Club|Shuffle",
+"t": "2026-12-30T11:11:00+01:00",
+"artist": "Bombay Bicycle Club",
+"title": "Shuffle"
+},
+{
+"id": "2026-12-30T11:08|Jordan Rakei|Enemies",
+"t": "2026-12-30T11:08:00+01:00",
+"artist": "Jordan Rakei",
+"title": "Enemies"
+},
+{
+"id": "2026-12-30T11:05|Plushgun|Just Impolite",
+"t": "2026-12-30T11:05:00+01:00",
+"artist": "Plushgun",
+"title": "Just Impolite"
+},
 {
 "id": "2026-12-30T10:57|Yalta Club|Slow Souls",
 "t": "2026-12-30T10:57:00+01:00",
@@ -8042,12 +8076,6 @@
 "t": "2026-12-23T11:20:00+01:00",
 "artist": "Peter Fox & 2nd Movement",
 "title": "Tilt !"
-},
-{
-"id": "2026-12-23T11:08|Fleetwood Mac|Gypsy",
-"t": "2026-12-23T11:08:00+01:00",
-"artist": "Fleetwood Mac",
-"title": "Gypsy"
 }
 ]
 }
