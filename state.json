@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T05:23:49.729642+01:00",
+"updated": "2026-12-30T05:35:49.729923+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T05:19:49.729527+01:00",
+"synced": "2026-12-30T05:35:49.729923+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -12,12 +12,25 @@
 "2026-12-26": 68,
 "2026-12-27": 82,
 "2026-12-28": 137,
-"2026-12-29": 123
+"2026-12-29": 123,
+"2026-12-30": 5
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsR4gPFU90A8WLa7fyplGQADeR0MgM",
+"snapshot": "AAAsSIvpyud/5r/Xo5Z+cjYiuSX/+8zO",
 "playlist": [
+[
+"2026-12-30T05:31|Boy Harsher|Tough Luck (When You Don't Call)",
+"spotify:track:109AVLNWp2BnTXTzF4j6XE"
+],
+[
+"2026-12-30T05:23|Everything But The Girl|Scala",
+"spotify:track:1U4lEylsCne4GKNndGv8d8"
+],
+[
+"2026-12-30T05:18|Lily Allen|Dallas Major",
+"spotify:track:1ECugAb7Pg6UDA501YYgH9"
+],
 [
 "2026-12-30T05:12|Cass McCombs|Peace",
 "spotify:track:0HJuwBpU9bpH3Zt5r1PtNS"
@@ -3068,6 +3081,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T05:31|Boy Harsher|Tough Luck (When You Don't Call)",
+"t": "2026-12-30T05:31:00+01:00",
+"artist": "Boy Harsher",
+"title": "Tough Luck (When You Don't Call)"
+},
+{
+"id": "2026-12-30T05:27|King Gizzard & The Lizard Wizard|Hate Dancin'",
+"t": "2026-12-30T05:27:00+01:00",
+"artist": "King Gizzard & The Lizard Wizard",
+"title": "Hate Dancin'"
+},
+{
+"id": "2026-12-30T05:23|Everything But The Girl|Scala",
+"t": "2026-12-30T05:23:00+01:00",
+"artist": "Everything But The Girl",
+"title": "Scala"
+},
+{
+"id": "2026-12-30T05:18|Lily Allen|Dallas Major",
+"t": "2026-12-30T05:18:00+01:00",
+"artist": "Lily Allen",
+"title": "Dallas Major"
+},
 {
 "id": "2026-12-30T05:12|Cass McCombs|Peace",
 "t": "2026-12-30T05:12:00+01:00",
@@ -7813,18 +7850,6 @@
 "t": "2026-12-23T05:37:00+01:00",
 "artist": "William Shatner & Joe Louis Walker",
 "title": "Little Drummer Boy"
-},
-{
-"id": "2026-12-23T05:31|Damien Jurado|Silver Timothy",
-"t": "2026-12-23T05:31:00+01:00",
-"artist": "Damien Jurado",
-"title": "Silver Timothy"
-},
-{
-"id": "2026-12-23T05:24|Emma-Jean Thackray|Save Me",
-"t": "2026-12-23T05:24:00+01:00",
-"artist": "Emma-Jean Thackray",
-"title": "Save Me"
 }
 ]
 }
