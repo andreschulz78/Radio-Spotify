@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T13:19:25.464181+01:00",
+"updated": "2026-12-30T13:31:25.464524+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T13:11:25.463964+01:00",
+"synced": "2026-12-30T13:27:25.464387+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,20 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 72
+"2026-12-30": 76
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsahYs1t6zFS623kn5ySIL3arbD2LL",
+"snapshot": "AAAsa9+nVEL4lzksEwT1SUfmNTmoNDg2",
 "playlist": [
+[
+"2026-12-30T13:15|Joy Crookes|Kingdom",
+"spotify:track:0RVEAF3XFF2dZFhI8O58JF"
+],
+[
+"2026-12-30T13:10|Hot Chip|Random Violence (Radio Edit)",
+"spotify:track:0T3vTM8KUAwGMukdAhNVj2"
+],
 [
 "2026-12-30T13:06|Masha Qrella feat. Andreas Spechtl|Maschinen",
 "spotify:track:3zPfGUQSLrNwNLA8XLuHJJ"
@@ -3373,6 +3381,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T13:23|Smith, Patti; Smith, Fred|It takes time",
+"t": "2026-12-30T13:23:00+01:00",
+"artist": "Smith, Patti; Smith, Fred",
+"title": "It takes time"
+},
+{
+"id": "2026-12-30T13:15|Joy Crookes|Kingdom",
+"t": "2026-12-30T13:15:00+01:00",
+"artist": "Joy Crookes",
+"title": "Kingdom"
+},
 {
 "id": "2026-12-30T13:10|Hot Chip|Random Violence (Radio Edit)",
 "t": "2026-12-30T13:10:00+01:00",
@@ -8130,18 +8150,6 @@
 "t": "2026-12-23T13:34:00+01:00",
 "artist": "BICEP feat. SOARR",
 "title": "Air (Radio Edit)"
-},
-{
-"id": "2026-12-23T13:31|Leon Bridges|Talk it over",
-"t": "2026-12-23T13:31:00+01:00",
-"artist": "Leon Bridges",
-"title": "Talk it over"
-},
-{
-"id": "2026-12-23T13:23|Madrugada|Vocal",
-"t": "2026-12-23T13:23:00+01:00",
-"artist": "Madrugada",
-"title": "Vocal"
 }
 ]
 }
