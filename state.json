@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T11:55:25.461564+01:00",
+"updated": "2026-12-30T12:07:25.461916+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T11:51:25.461460+01:00",
+"synced": "2026-12-30T12:07:25.461916+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,20 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 62
+"2026-12-30": 63
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsZVfnXgxSUZMJNDCM+bRP5YxZFYyX",
+"snapshot": "AAAsZo10VbElS68C+m0VG0Hy8QTlAho9",
 "playlist": [
+[
+"2026-12-30T11:57|Steve Lacy|Show You Me",
+"spotify:track:4f50UTC41M2Ah5itifSGE5"
+],
+[
+"2026-12-30T11:51|Weezer|Buddy Holly",
+"spotify:track:3mwvKOyMmG77zZRunnxp9E"
+],
 [
 "2026-12-30T11:47|Kevin Morby|This Is A Photograph II",
 "spotify:track:1hj8os1Xxiuo95atpJzfCp"
@@ -3313,6 +3321,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T11:57|Steve Lacy|Show You Me",
+"t": "2026-12-30T11:57:00+01:00",
+"artist": "Steve Lacy",
+"title": "Show You Me"
+},
 {
 "id": "2026-12-30T11:51|Weezer|Buddy Holly",
 "t": "2026-12-30T11:51:00+01:00",
@@ -8088,18 +8102,6 @@
 "t": "2026-12-23T12:15:00+01:00",
 "artist": "Schiller (mit Heppner)",
 "title": "Dream of you"
-},
-{
-"id": "2026-12-23T12:05|Sepalot|Never Give Up",
-"t": "2026-12-23T12:05:00+01:00",
-"artist": "Sepalot",
-"title": "Never Give Up"
-},
-{
-"id": "2026-12-23T11:56|Elton John|Your Song",
-"t": "2026-12-23T11:56:00+01:00",
-"artist": "Elton John",
-"title": "Your Song"
 }
 ]
 }
