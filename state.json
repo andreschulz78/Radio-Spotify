@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T20:18:06.494779+01:00",
+"updated": "2026-12-30T20:30:06.495158+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T20:06:06.494456+01:00",
+"synced": "2026-12-30T20:22:06.494918+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,20 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 123
+"2026-12-30": 126
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsgPUXgtYpHW323YwOrP+YUs3Mc1m1",
+"snapshot": "AAAsgdHPoO45O9IIByh0nysNoJL/iErV",
 "playlist": [
+[
+"2026-12-30T20:15|The Patti Smith Group|Dancing Barefoot",
+"spotify:track:4kPSjEg8u1U4pg2dHHMmtf"
+],
+[
+"2026-12-30T20:06|Durand Jones & The Indications|Love Will Work It Out (feat. Aaron Frazer)",
+"spotify:track:4bQhGIHwo1ZpixP9MudUbV"
+],
 [
 "2026-12-30T19:55|Neal Francis|Hide",
 "spotify:track:197QlBcwTnJNU8DAf3BNLo"
@@ -3633,6 +3641,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T20:25|Miike Snow|Animal (Mark Ronson Remix)",
+"t": "2026-12-30T20:25:00+01:00",
+"artist": "Miike Snow",
+"title": "Animal (Mark Ronson Remix)"
+},
+{
+"id": "2026-12-30T20:15|The Patti Smith Group|Dancing Barefoot",
+"t": "2026-12-30T20:15:00+01:00",
+"artist": "The Patti Smith Group",
+"title": "Dancing Barefoot"
+},
 {
 "id": "2026-12-30T20:06|Durand Jones & The Indications|Love Will Work It Out (feat. Aaron Frazer)",
 "t": "2026-12-30T20:06:00+01:00",
@@ -8402,18 +8422,6 @@
 "t": "2026-12-23T20:38:00+01:00",
 "artist": "Friedberg",
 "title": "Goodwife"
-},
-{
-"id": "2026-12-23T20:25|Lightning Seeds|You Showed Me",
-"t": "2026-12-23T20:25:00+01:00",
-"artist": "Lightning Seeds",
-"title": "You Showed Me"
-},
-{
-"id": "2026-12-23T20:21|Zapatilla|Concrete Words",
-"t": "2026-12-23T20:21:00+01:00",
-"artist": "Zapatilla",
-"title": "Concrete Words"
 }
 ]
 }
