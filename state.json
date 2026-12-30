@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T17:06:06.488302+01:00",
+"updated": "2026-12-30T17:18:06.488817+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T17:02:06.488211+01:00",
+"synced": "2026-12-30T17:18:06.488817+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,24 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 102
+"2026-12-30": 103
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAscyJvkfibTybbNAwm0MaxhnEzRjsn",
+"snapshot": "AAAsdNGjOLQCoalJ4JKEKG1WOv0CAOUA",
 "playlist": [
+[
+"2026-12-30T17:10|Patti Smith|People Have The Power",
+"spotify:track:4GbnjrrobeVLCl1FQ5C0OY"
+],
+[
+"2026-12-30T17:05|Bonaparte|KiOSKO",
+"spotify:track:5seYGZRYuD3oPMxryJdvOk"
+],
+[
+"2026-12-30T16:58|Ben Kweller|How It Should Be (Sha Sha)",
+"spotify:track:6NmNGyQg1X0lfJhwsWjHzw"
+],
 [
 "2026-12-30T16:52|Texas|Inner Smile (Truth & Soul Mix)",
 "spotify:track:0bN78ecTh4bb2hGt4BSzN4"
@@ -3533,6 +3545,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T17:10|Patti Smith|People Have The Power",
+"t": "2026-12-30T17:10:00+01:00",
+"artist": "Patti Smith",
+"title": "People Have The Power"
+},
+{
+"id": "2026-12-30T17:05|Bonaparte|KiOSKO",
+"t": "2026-12-30T17:05:00+01:00",
+"artist": "Bonaparte",
+"title": "KiOSKO"
+},
 {
 "id": "2026-12-30T16:58|Ben Kweller|How It Should Be (Sha Sha)",
 "t": "2026-12-30T16:58:00+01:00",
@@ -8290,24 +8314,6 @@
 "t": "2026-12-23T17:25:00+01:00",
 "artist": "Tom Petty & The Heartbreakers",
 "title": "Christmas All Over Again"
-},
-{
-"id": "2026-12-23T17:14|Kelela|the bridge (feat. PinkPantheress)",
-"t": "2026-12-23T17:14:00+01:00",
-"artist": "Kelela",
-"title": "the bridge (feat. PinkPantheress)"
-},
-{
-"id": "2026-12-23T17:10|Bryan Adams|Christmas time",
-"t": "2026-12-23T17:10:00+01:00",
-"artist": "Bryan Adams",
-"title": "Christmas time"
-},
-{
-"id": "2026-12-23T17:07|Classic Trucks feat. Getdown Services|One Foot In The Bardo",
-"t": "2026-12-23T17:07:00+01:00",
-"artist": "Classic Trucks feat. Getdown Services",
-"title": "One Foot In The Bardo"
 }
 ]
 }
