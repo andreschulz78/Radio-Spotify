@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T09:07:25.456263+01:00",
+"updated": "2026-12-30T09:19:25.456613+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T08:55:25.455864+01:00",
+"synced": "2026-12-30T09:11:25.456371+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,20 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 34
+"2026-12-30": 36
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsWBTw/7nbyGUthuG6E2Ru5O+ldbsr",
+"snapshot": "AAAsWRSgMER4DvBEvGq/vMIA61uYEshk",
 "playlist": [
+[
+"2026-12-30T09:05|Nick Cave & The Bad Seeds|Nature Boy",
+"spotify:track:6pmDHODsAiR8PZtlJZnJmC"
+],
+[
+"2026-12-30T08:55|Poliça|Carlines",
+"spotify:track:3yuU8d8ckQ1SeLNSynIurJ"
+],
 [
 "2026-12-30T08:47|Patti Smith|After The Gold Rush",
 "spotify:track:6aqJhVpN3T3n2SppOM0Vh5"
@@ -3193,6 +3201,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T09:12|Pom Poko|Champion",
+"t": "2026-12-30T09:12:00+01:00",
+"artist": "Pom Poko",
+"title": "Champion"
+},
+{
+"id": "2026-12-30T09:05|Nick Cave & The Bad Seeds|Nature Boy",
+"t": "2026-12-30T09:05:00+01:00",
+"artist": "Nick Cave & The Bad Seeds",
+"title": "Nature Boy"
+},
 {
 "id": "2026-12-30T08:55|Poliça|Carlines",
 "t": "2026-12-30T08:55:00+01:00",
@@ -7938,18 +7958,6 @@
 "t": "2026-12-23T09:24:00+01:00",
 "artist": "Dahi feat. Kendrick Lamar & Amber Mark",
 "title": "How To Pray"
-},
-{
-"id": "2026-12-23T09:18|Arab Strap|Compersion, Pt. 1",
-"t": "2026-12-23T09:18:00+01:00",
-"artist": "Arab Strap",
-"title": "Compersion, Pt. 1"
-},
-{
-"id": "2026-12-23T09:14|The Drums feat. Mareux|It Didn't Matter",
-"t": "2026-12-23T09:14:00+01:00",
-"artist": "The Drums feat. Mareux",
-"title": "It Didn't Matter"
 }
 ]
 }
