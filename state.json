@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T09:55:25.457725+01:00",
+"updated": "2026-12-30T10:07:25.458092+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T09:43:25.457375+01:00",
+"synced": "2026-12-30T09:59:25.457878+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,24 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 39
+"2026-12-30": 41
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsXBqQr3eJ/knN2EM8dcpD65NDSknY",
+"snapshot": "AAAsXSEL12cIekF9Uyvtu2Vv729exjkz",
 "playlist": [
+[
+"2026-12-30T09:49|Depeche Mode|Everything Counts",
+"spotify:track:1R1vbkHj40yexphG1i7x27"
+],
+[
+"2026-12-30T09:46|Homeboy Sandman|Do Your Own Thing",
+"spotify:track:6bgfYlHaDeBUqbglft3PbD"
+],
+[
+"2026-12-30T09:42|Emma Louise|Jungle",
+"spotify:track:54zwuYIW4H4HuHGdI2jxUC"
+],
 [
 "2026-12-30T09:34|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
 "spotify:track:7KdcqWI6cLahL9BZW2OQvV"
@@ -3217,6 +3229,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T09:56|KUMMER|Der Letzte Song (Alles Wird Gut) feat. Fred Rabe",
+"t": "2026-12-30T09:56:00+01:00",
+"artist": "KUMMER",
+"title": "Der Letzte Song (Alles Wird Gut) feat. Fred Rabe"
+},
 {
 "id": "2026-12-30T09:49|Depeche Mode|Everything Counts",
 "t": "2026-12-30T09:49:00+01:00",
@@ -7974,12 +7992,6 @@
 "t": "2026-12-23T10:14:00+01:00",
 "artist": "Orchester Ennio Morricone",
 "title": "The Good, The Bad And The Ugly"
-},
-{
-"id": "2026-12-23T10:05|Cold War Kids|Fine fine fine",
-"t": "2026-12-23T10:05:00+01:00",
-"artist": "Cold War Kids",
-"title": "Fine fine fine"
 }
 ]
 }
