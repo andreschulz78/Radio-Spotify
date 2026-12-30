@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T09:31:25.457007+01:00",
+"updated": "2026-12-30T09:43:25.457375+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T09:27:25.456880+01:00",
+"synced": "2026-12-30T09:43:25.457375+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,24 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 38
+"2026-12-30": 39
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsW/3ZBu9zBQweiMPAqcJZE+hh2RCR",
+"snapshot": "AAAsXBqQr3eJ/knN2EM8dcpD65NDSknY",
 "playlist": [
+[
+"2026-12-30T09:34|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"spotify:track:7KdcqWI6cLahL9BZW2OQvV"
+],
+[
+"2026-12-30T09:26|David Bowie|Everyone Says 'Hi'",
+"spotify:track:58pKavT4l7Zuae0xo5Sj5d"
+],
+[
+"2026-12-30T09:23|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
 [
 "2026-12-30T09:18|Anderson .Paak & Cordae|A Good Day",
 "spotify:track:4CrnExkcZkg6Aek113hAWl"
@@ -3205,6 +3217,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T09:34|INNENRÄUME|Zwischen den Spuren (Radio Edit)",
+"t": "2026-12-30T09:34:00+01:00",
+"artist": "INNENRÄUME",
+"title": "Zwischen den Spuren (Radio Edit)"
+},
+{
+"id": "2026-12-30T09:26|David Bowie|Everyone Says 'Hi'",
+"t": "2026-12-30T09:26:00+01:00",
+"artist": "David Bowie",
+"title": "Everyone Says 'Hi'"
+},
 {
 "id": "2026-12-30T09:23|Ibeyi|Hurry Hurry",
 "t": "2026-12-30T09:23:00+01:00",
@@ -7950,18 +7974,6 @@
 "t": "2026-12-23T09:46:00+01:00",
 "artist": "Blink-182",
 "title": "I won't be home for Christmas"
-},
-{
-"id": "2026-12-23T09:41|Maverick Sabre|These Days - Mav's Version",
-"t": "2026-12-23T09:41:00+01:00",
-"artist": "Maverick Sabre",
-"title": "These Days - Mav's Version"
-},
-{
-"id": "2026-12-23T09:34|Nichtseattle|Sind die Lichter angezündet",
-"t": "2026-12-23T09:34:00+01:00",
-"artist": "Nichtseattle",
-"title": "Sind die Lichter angezündet"
 }
 ]
 }
