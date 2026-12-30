@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T08:43:25.455498+01:00",
+"updated": "2026-12-30T08:55:25.455864+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T08:39:25.455391+01:00",
+"synced": "2026-12-30T08:55:25.455864+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,24 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 32
+"2026-12-30": 34
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsV2mm+V+efeoq35SYmaEQJsXCqSEY",
+"snapshot": "AAAsWBTw/7nbyGUthuG6E2Ru5O+ldbsr",
 "playlist": [
+[
+"2026-12-30T08:47|Patti Smith|After The Gold Rush",
+"spotify:track:6aqJhVpN3T3n2SppOM0Vh5"
+],
+[
+"2026-12-30T08:42|Christine And The Queens|Je disparais dans tes bras",
+"spotify:track:2P96XdauZc5DlJFtlFT9Rt"
+],
+[
+"2026-12-30T08:34|Fuffifufzich|New Era",
+"spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
+],
 [
 "2026-12-30T08:25|The Beatles|Across The Universe (2009 Remastered)",
 "spotify:track:4dkoqJrP0L8FXftrMZongF"
@@ -3181,6 +3193,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T08:47|Patti Smith|After The Gold Rush",
+"t": "2026-12-30T08:47:00+01:00",
+"artist": "Patti Smith",
+"title": "After The Gold Rush"
+},
+{
+"id": "2026-12-30T08:42|Christine And The Queens|Je disparais dans tes bras",
+"t": "2026-12-30T08:42:00+01:00",
+"artist": "Christine And The Queens",
+"title": "Je disparais dans tes bras"
+},
 {
 "id": "2026-12-30T08:34|Fuffifufzich|New Era",
 "t": "2026-12-30T08:34:00+01:00",
@@ -7926,18 +7950,6 @@
 "t": "2026-12-23T09:05:00+01:00",
 "artist": "TTRRUUCES",
 "title": "Sensations Of Cool"
-},
-{
-"id": "2026-12-23T08:54|Joe Cocker|With a little help from my friends",
-"t": "2026-12-23T08:54:00+01:00",
-"artist": "Joe Cocker",
-"title": "With a little help from my friends"
-},
-{
-"id": "2026-12-23T08:47|Hot Chip|Random Violence (Radio Edit)",
-"t": "2026-12-23T08:47:00+01:00",
-"artist": "Hot Chip",
-"title": "Random Violence (Radio Edit)"
 }
 ]
 }
