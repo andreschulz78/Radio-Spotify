@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T06:59:49.731999+01:00",
+"updated": "2026-12-30T08:07:25.454301+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T06:55:49.731898+01:00",
+"synced": "2026-12-30T08:07:25.454301+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,48 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 20
+"2026-12-30": 25
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsUf2bTRly1Hftj6D7J2oXOx/ONz+G",
+"snapshot": "AAAsUnEGyvtipOypXR3EAcKbVyvmzZeu",
 "playlist": [
+[
+"2026-12-30T07:55|U2|With Or Without You",
+"spotify:track:5JGEAz15LkPoOtFHttDtVs"
+],
+[
+"2026-12-30T07:48|Tristan Brusch|Baggersee",
+"spotify:track:1dm6gJGAPtctVriOGCTqS0"
+],
+[
+"2026-12-30T07:43|Friedberg|Goodwife",
+"spotify:track:1H89j9NLse1E0Kmjb3tzW6"
+],
+[
+"2026-12-30T07:35|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"spotify:track:18PftHVAUSO5vTwdeRa7Lv"
+],
+[
+"2026-12-30T07:26|Chinese American Bear|Dance Dance Dance (Edit)",
+"spotify:track:3Ct3ro3LnsTHjeRVPNSG5s"
+],
+[
+"2026-12-30T07:18|Dekker|Pick It Up, Put It Back",
+"spotify:track:0LhuToBNSlvYc4IwVJpYWH"
+],
+[
+"2026-12-30T07:12|Patti Smith|Redondo Beach",
+"spotify:track:14NLKVg17AHF8Xr7sfxpv3"
+],
+[
+"2026-12-30T07:05|Arcade Fire|Afterlife",
+"spotify:track:7rL602DQps4QmrrjbinLzP"
+],
+[
+"2026-12-30T06:56|Sophie Hunger|She Makes President",
+"spotify:track:1Q4QAt3dezsqhVkcGpxNeH"
+],
 [
 "2026-12-30T06:51|Sepalot|My Own Way",
 "spotify:track:1fZWCdpLnT98Lf5DeGkMSB"
@@ -3133,6 +3169,60 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T07:55|U2|With Or Without You",
+"t": "2026-12-30T07:55:00+01:00",
+"artist": "U2",
+"title": "With Or Without You"
+},
+{
+"id": "2026-12-30T07:48|Tristan Brusch|Baggersee",
+"t": "2026-12-30T07:48:00+01:00",
+"artist": "Tristan Brusch",
+"title": "Baggersee"
+},
+{
+"id": "2026-12-30T07:43|Friedberg|Goodwife",
+"t": "2026-12-30T07:43:00+01:00",
+"artist": "Friedberg",
+"title": "Goodwife"
+},
+{
+"id": "2026-12-30T07:35|Natalie Bergmann|White Oak (Kosta G. Remix)",
+"t": "2026-12-30T07:35:00+01:00",
+"artist": "Natalie Bergmann",
+"title": "White Oak (Kosta G. Remix)"
+},
+{
+"id": "2026-12-30T07:26|Chinese American Bear|Dance Dance Dance (Edit)",
+"t": "2026-12-30T07:26:00+01:00",
+"artist": "Chinese American Bear",
+"title": "Dance Dance Dance (Edit)"
+},
+{
+"id": "2026-12-30T07:18|Dekker|Pick It Up, Put It Back",
+"t": "2026-12-30T07:18:00+01:00",
+"artist": "Dekker",
+"title": "Pick It Up, Put It Back"
+},
+{
+"id": "2026-12-30T07:12|Patti Smith|Redondo Beach",
+"t": "2026-12-30T07:12:00+01:00",
+"artist": "Patti Smith",
+"title": "Redondo Beach"
+},
+{
+"id": "2026-12-30T07:05|Arcade Fire|Afterlife",
+"t": "2026-12-30T07:05:00+01:00",
+"artist": "Arcade Fire",
+"title": "Afterlife"
+},
+{
+"id": "2026-12-30T06:56|Sophie Hunger|She Makes President",
+"t": "2026-12-30T06:56:00+01:00",
+"artist": "Sophie Hunger",
+"title": "She Makes President"
+},
 {
 "id": "2026-12-30T06:51|Sepalot|My Own Way",
 "t": "2026-12-30T06:51:00+01:00",
@@ -7842,60 +7932,6 @@
 "t": "2026-12-23T08:13:00+01:00",
 "artist": "Wallners",
 "title": "Movie Stars"
-},
-{
-"id": "2026-12-23T08:04|Paul Wetz|Tanz in deiner Wohnung",
-"t": "2026-12-23T08:04:00+01:00",
-"artist": "Paul Wetz",
-"title": "Tanz in deiner Wohnung"
-},
-{
-"id": "2026-12-23T07:55|Father John Misty|Josh Tillman And The Accidental Dose",
-"t": "2026-12-23T07:55:00+01:00",
-"artist": "Father John Misty",
-"title": "Josh Tillman And The Accidental Dose"
-},
-{
-"id": "2026-12-23T07:48|Bleachers|Blood Brothers",
-"t": "2026-12-23T07:48:00+01:00",
-"artist": "Bleachers",
-"title": "Blood Brothers"
-},
-{
-"id": "2026-12-23T07:41|Lana Del Rey|West Coast",
-"t": "2026-12-23T07:41:00+01:00",
-"artist": "Lana Del Rey",
-"title": "West Coast"
-},
-{
-"id": "2026-12-23T07:33|SOFY|50/50",
-"t": "2026-12-23T07:33:00+01:00",
-"artist": "SOFY",
-"title": "50/50"
-},
-{
-"id": "2026-12-23T07:26|Jonathan Jeremiah|The Stars Are Out",
-"t": "2026-12-23T07:26:00+01:00",
-"artist": "Jonathan Jeremiah",
-"title": "The Stars Are Out"
-},
-{
-"id": "2026-12-23T07:17|The National|Don't Swallow The Cap",
-"t": "2026-12-23T07:17:00+01:00",
-"artist": "The National",
-"title": "Don't Swallow The Cap"
-},
-{
-"id": "2026-12-23T07:13|Tikhet|Burndowner",
-"t": "2026-12-23T07:13:00+01:00",
-"artist": "Tikhet",
-"title": "Burndowner"
-},
-{
-"id": "2026-12-23T07:05|The Pogues & Kirsty MacCall|Fairytale Of New York",
-"t": "2026-12-23T07:05:00+01:00",
-"artist": "The Pogues & Kirsty MacCall",
-"title": "Fairytale Of New York"
 }
 ]
 }
