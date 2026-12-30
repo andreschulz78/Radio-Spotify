@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30T10:19:25.458473+01:00",
+"updated": "2026-12-30T10:31:25.458914+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-30T10:15:25.458355+01:00",
+"synced": "2026-12-30T10:31:25.458914+01:00",
 "pruned": "2026-12-30",
 "calls": {
 "2026-12-23": 175,
@@ -13,12 +13,24 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 43
+"2026-12-30": 47
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsXva1rNTmW4/2MqiV67lxKKpjMn2D",
+"snapshot": "AAAsX20RKwe7ZEawg9brcUY1hCSJ+1px",
 "playlist": [
+[
+"2026-12-30T10:24|Midlake|Acts Of Man",
+"spotify:track:2HH2AFIT2VBwEs9NMFK1aH"
+],
+[
+"2026-12-30T10:21|Nightmares On Wax feat. Haile Supreme|Own Me",
+"spotify:track:7cCPYS8WYrbSTi5JfnmSS5"
+],
+[
+"2026-12-30T10:17|Patti Smith Group|Frederick",
+"spotify:track:1AWSemPzuGu4A9lVhSsFWJ"
+],
 [
 "2026-12-30T10:07|Benjamin Clementine|In Fact You Know You Gotto Go",
 "spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
@@ -3241,6 +3253,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-30T10:24|Midlake|Acts Of Man",
+"t": "2026-12-30T10:24:00+01:00",
+"artist": "Midlake",
+"title": "Acts Of Man"
+},
+{
+"id": "2026-12-30T10:21|Nightmares On Wax feat. Haile Supreme|Own Me",
+"t": "2026-12-30T10:21:00+01:00",
+"artist": "Nightmares On Wax feat. Haile Supreme",
+"title": "Own Me"
+},
+{
+"id": "2026-12-30T10:17|Patti Smith Group|Frederick",
+"t": "2026-12-30T10:17:00+01:00",
+"artist": "Patti Smith Group",
+"title": "Frederick"
+},
 {
 "id": "2026-12-30T10:07|Benjamin Clementine|In Fact You Know You Gotto Go",
 "t": "2026-12-30T10:07:00+01:00",
@@ -7992,24 +8022,6 @@
 "t": "2026-12-23T10:34:00+01:00",
 "artist": "Kutiman & Dekel",
 "title": "Hope"
-},
-{
-"id": "2026-12-23T10:30|Die Sterne|Das bißchen besser",
-"t": "2026-12-23T10:30:00+01:00",
-"artist": "Die Sterne",
-"title": "Das bißchen besser"
-},
-{
-"id": "2026-12-23T10:24|Blonde Redhead|Snowman (Radio Edit)",
-"t": "2026-12-23T10:24:00+01:00",
-"artist": "Blonde Redhead",
-"title": "Snowman (Radio Edit)"
-},
-{
-"id": "2026-12-23T10:21|Ibeyi|Hurry Hurry",
-"t": "2026-12-23T10:21:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
 }
 ]
 }
