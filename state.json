@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T10:59:47.872668+01:00",
+"updated": "2026-12-31T11:11:47.873036+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T10:47:47.872316+01:00",
+"synced": "2026-12-31T11:03:47.872783+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,24 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 53
+"2026-12-31": 56
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsprlOhxezNENseReAHg2R+D8e/GSd",
+"snapshot": "AAAsp3LfVaUCOldskbfSHLnOQUwnW0I9",
 "playlist": [
+[
+"2026-12-31T10:57|Ibeyi|Hurry Hurry",
+"spotify:track:4BGA7VW330Eu1kaFNi98cG"
+],
+[
+"2026-12-31T10:51|Everything But The Girl|Scala",
+"spotify:track:1U4lEylsCne4GKNndGv8d8"
+],
+[
+"2026-12-31T10:48|Vince Staples|Tulsa, OK",
+"spotify:track:4lyK8sT0dLpxSBv14wtVet"
+],
 [
 "2026-12-31T10:38|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
 "spotify:track:5l4Gq3UC0dHKSExIf5xD9N"
@@ -3309,6 +3321,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T11:06|The Strokes|Going Shopping",
+"t": "2026-12-31T11:06:00+01:00",
+"artist": "The Strokes",
+"title": "Going Shopping"
+},
+{
+"id": "2026-12-31T10:57|Ibeyi|Hurry Hurry",
+"t": "2026-12-31T10:57:00+01:00",
+"artist": "Ibeyi",
+"title": "Hurry Hurry"
+},
 {
 "id": "2026-12-31T10:51|Everything But The Girl|Scala",
 "t": "2026-12-31T10:51:00+01:00",
@@ -8066,18 +8090,6 @@
 "t": "2026-12-24T11:18:00+01:00",
 "artist": "Prince",
 "title": "Another Lonely Christmas"
-},
-{
-"id": "2026-12-24T11:09|blackwave. feat. David Ngyah|Elusive",
-"t": "2026-12-24T11:09:00+01:00",
-"artist": "blackwave. feat. David Ngyah",
-"title": "Elusive"
-},
-{
-"id": "2026-12-24T11:06|Still Blank|Ain't Quite Right (Edit)",
-"t": "2026-12-24T11:06:00+01:00",
-"artist": "Still Blank",
-"title": "Ain't Quite Right (Edit)"
 }
 ]
 }
