@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T06:29:39.811378+01:00",
+"updated": "2026-12-31T06:41:39.811735+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T06:17:39.810994+01:00",
+"synced": "2026-12-31T06:33:39.811520+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,24 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 10
+"2026-12-31": 13
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAslD2EVZZ60bfVVz9eezW+8oN5Z1Je",
+"snapshot": "AAAslsXPxShnfvsmmnB7ixyezGf4n0A0",
 "playlist": [
+[
+"2026-12-31T06:26|Tikhet|Burndowner",
+"spotify:track:76iRkapw7dHIlJhSoy7PCv"
+],
+[
+"2026-12-31T06:20|Donna Blue|Solitaire",
+"spotify:track:4hySHC6Jg1SJvgJS46HBUl"
+],
+[
+"2026-12-31T06:17|Lauryn Hill|Doo Wop (That Thing)",
+"spotify:track:6otqZiIqqzzzggZdd1rKgO"
+],
 [
 "2026-12-31T06:12|Pip Millett|Tomorrow Will Come",
 "spotify:track:02KMMixYbU0GrNxlqzZibF"
@@ -3056,10 +3068,6 @@
 "spotify:track:18PftHVAUSO5vTwdeRa7Lv"
 ],
 [
-"2026-12-24T06:33|Sofie Royer|Cowboy Mouth",
-"spotify:track:7qgYR8fHsHyyS5WKvA9srS"
-],
-[
 "2026-12-24T06:30|Ramones|Merry Christmas (I don't want to fight tonight)",
 "spotify:track:6HA6r647BX7lOIDzQ3PBb9"
 ],
@@ -3137,6 +3145,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T06:32|Florence + The Machine|Dog Days Are Over",
+"t": "2026-12-31T06:32:00+01:00",
+"artist": "Florence + The Machine",
+"title": "Dog Days Are Over"
+},
+{
+"id": "2026-12-31T06:26|Tikhet|Burndowner",
+"t": "2026-12-31T06:26:00+01:00",
+"artist": "Tikhet",
+"title": "Burndowner"
+},
 {
 "id": "2026-12-31T06:20|Donna Blue|Solitaire",
 "t": "2026-12-31T06:20:00+01:00",
@@ -7888,24 +7908,6 @@
 "t": "2026-12-24T06:45:00+01:00",
 "artist": "Kings Of Leon",
 "title": "Crawl"
-},
-{
-"id": "2026-12-24T06:41|Natalie Bergmann|White Oak (Kosta G. Remix)",
-"t": "2026-12-24T06:41:00+01:00",
-"artist": "Natalie Bergmann",
-"title": "White Oak (Kosta G. Remix)"
-},
-{
-"id": "2026-12-24T06:33|Sofie Royer|Cowboy Mouth",
-"t": "2026-12-24T06:33:00+01:00",
-"artist": "Sofie Royer",
-"title": "Cowboy Mouth"
-},
-{
-"id": "2026-12-24T06:30|Ramones|Merry Christmas (I don't want to fight tonight)",
-"t": "2026-12-24T06:30:00+01:00",
-"artist": "Ramones",
-"title": "Merry Christmas (I don't want to fight tonight)"
 }
 ]
 }
