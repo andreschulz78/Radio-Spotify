@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T11:23:47.873381+01:00",
+"updated": "2026-12-31T11:35:47.873731+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T11:19:47.873260+01:00",
+"synced": "2026-12-31T11:35:47.873731+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,28 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 58
+"2026-12-31": 60
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsqALbraE9rGMUvxif+b3ff3OtVa4W",
+"snapshot": "AAAsqVpZQYMEc60OwAW79VzrSQucEiC1",
 "playlist": [
+[
+"2026-12-31T11:29|The Killers|Mr. Brightside",
+"spotify:track:003vvx7Niy0yvhvHt4a68B"
+],
+[
+"2026-12-31T11:25|Philipp Johann Thimm|Have You Ever (Parkfest-Mix)",
+"spotify:track:4W2O5dHVnDH6suuhh0PjAS"
+],
+[
+"2026-12-31T11:19|Grim104|Monstera",
+"spotify:track:3rSiXUS27EJxisY62sEqmJ"
+],
+[
+"2026-12-31T11:15|ROSALÍA feat. Björk & Yves Tumor|Berghain",
+"spotify:track:6V4ntlX6608rd3Ec5SpVhj"
+],
 [
 "2026-12-31T11:06|The Strokes|Going Shopping",
 "spotify:track:4dUOhTTMy4ITIbNQKPKYFP"
@@ -3325,6 +3341,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T11:29|The Killers|Mr. Brightside",
+"t": "2026-12-31T11:29:00+01:00",
+"artist": "The Killers",
+"title": "Mr. Brightside"
+},
+{
+"id": "2026-12-31T11:25|Philipp Johann Thimm|Have You Ever (Parkfest-Mix)",
+"t": "2026-12-31T11:25:00+01:00",
+"artist": "Philipp Johann Thimm",
+"title": "Have You Ever (Parkfest-Mix)"
+},
+{
+"id": "2026-12-31T11:19|Grim104|Monstera",
+"t": "2026-12-31T11:19:00+01:00",
+"artist": "Grim104",
+"title": "Monstera"
+},
 {
 "id": "2026-12-31T11:15|ROSALÍA feat. Björk & Yves Tumor|Berghain",
 "t": "2026-12-31T11:15:00+01:00",
@@ -8070,24 +8104,6 @@
 "t": "2026-12-24T11:39:00+01:00",
 "artist": "Prince",
 "title": "Another Lonely Christmas"
-},
-{
-"id": "2026-12-24T11:34|Bonaparte|KiOSKO",
-"t": "2026-12-24T11:34:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
-},
-{
-"id": "2026-12-24T11:31|Janelle Monáe feat. Big Boi|Tightrope",
-"t": "2026-12-24T11:31:00+01:00",
-"artist": "Janelle Monáe feat. Big Boi",
-"title": "Tightrope"
-},
-{
-"id": "2026-12-24T11:27|Linka Moja|Men R Dogs",
-"t": "2026-12-24T11:27:00+01:00",
-"artist": "Linka Moja",
-"title": "Men R Dogs"
 }
 ]
 }
