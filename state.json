@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T09:41:39.817367+01:00",
+"updated": "2026-12-31T09:53:39.817698+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T09:29:39.817020+01:00",
+"synced": "2026-12-31T09:45:39.817469+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,28 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 43
+"2026-12-31": 47
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAspM5ejo+uEkSNzrTVF8sZ7ENhzje/",
+"snapshot": "AAAspSkjLNo/ukt70ZqK9p1PDrjhHpRD",
 "playlist": [
+[
+"2026-12-31T09:43|Brazilian Girls|Don't Stop",
+"spotify:track:4JW3LBmhiIySFP6EunSgsR"
+],
+[
+"2026-12-31T09:40|Boy & Bear|Tripping Over Time",
+"spotify:track:0s3R2UEykTPuilo5QTzH7P"
+],
+[
+"2026-12-31T09:32|Sofia Portanet|I Trust",
+"spotify:track:2lZCNtNMwJHwzH0isGB2TT"
+],
+[
+"2026-12-31T09:28|semisonic|Closing Time",
+"spotify:track:6liaHE9iHh23PLVvw7lK8V"
+],
 [
 "2026-12-31T09:22|Austra|Bittersweet",
 "spotify:track:3pCriLGrMVAJ2JB3iISziX"
@@ -3257,6 +3273,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T09:43|Brazilian Girls|Don't Stop",
+"t": "2026-12-31T09:43:00+01:00",
+"artist": "Brazilian Girls",
+"title": "Don't Stop"
+},
+{
+"id": "2026-12-31T09:40|Boy & Bear|Tripping Over Time",
+"t": "2026-12-31T09:40:00+01:00",
+"artist": "Boy & Bear",
+"title": "Tripping Over Time"
+},
 {
 "id": "2026-12-31T09:32|Sofia Portanet|I Trust",
 "t": "2026-12-31T09:32:00+01:00",
@@ -8014,18 +8042,6 @@
 "t": "2026-12-24T09:55:00+01:00",
 "artist": "Automatic",
 "title": "Shadowplay"
-},
-{
-"id": "2026-12-24T09:48|Tom Petty & The Heartbreakers|Christmas All Over Again",
-"t": "2026-12-24T09:48:00+01:00",
-"artist": "Tom Petty & The Heartbreakers",
-"title": "Christmas All Over Again"
-},
-{
-"id": "2026-12-24T09:43|James Blake|Make something up",
-"t": "2026-12-24T09:43:00+01:00",
-"artist": "James Blake",
-"title": "Make something up"
 }
 ]
 }
