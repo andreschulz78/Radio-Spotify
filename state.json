@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T08:41:39.815274+01:00",
+"updated": "2026-12-31T08:53:39.815593+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 34
+"2026-12-31": 35
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3221,6 +3221,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T08:47|Die Sauna|ich liebe dich",
+"t": "2026-12-31T08:47:00+01:00",
+"artist": "Die Sauna",
+"title": "ich liebe dich"
+},
+{
+"id": "2026-12-31T08:42|Shaggy|Oh Carolina",
+"t": "2026-12-31T08:42:00+01:00",
+"artist": "Shaggy",
+"title": "Oh Carolina"
+},
+{
+"id": "2026-12-31T08:41|Sofi O|Breezin 4ever",
+"t": "2026-12-31T08:41:00+01:00",
+"artist": "Sofi O",
+"title": "Breezin 4ever"
+},
 {
 "id": "2026-12-31T08:32|Ouzo Bazooka|Going Down",
 "t": "2026-12-31T08:32:00+01:00",
@@ -7966,24 +7984,6 @@
 "t": "2026-12-24T08:58:00+01:00",
 "artist": "Nia Archives",
 "title": "Vertical"
-},
-{
-"id": "2026-12-24T08:53|Bronson feat. Lau.ra|Heart Attack",
-"t": "2026-12-24T08:53:00+01:00",
-"artist": "Bronson feat. Lau.ra",
-"title": "Heart Attack"
-},
-{
-"id": "2026-12-24T08:49|Fatboy Slim|Praise You",
-"t": "2026-12-24T08:49:00+01:00",
-"artist": "Fatboy Slim",
-"title": "Praise You"
-},
-{
-"id": "2026-12-24T08:42|OY|Le Jour Sans Peur Arrive",
-"t": "2026-12-24T08:42:00+01:00",
-"artist": "OY",
-"title": "Le Jour Sans Peur Arrive"
 }
 ]
 }
