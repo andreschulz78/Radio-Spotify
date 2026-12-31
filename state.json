@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T09:17:39.816658+01:00",
+"updated": "2026-12-31T09:29:39.817020+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T09:13:39.816538+01:00",
+"synced": "2026-12-31T09:29:39.817020+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,24 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 37
+"2026-12-31": 41
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAso+hHDZbO8WwAd0+FH9j8bXOZQpuh",
+"snapshot": "AAAspM5ejo+uEkSNzrTVF8sZ7ENhzje/",
 "playlist": [
+[
+"2026-12-31T09:22|Austra|Bittersweet",
+"spotify:track:3pCriLGrMVAJ2JB3iISziX"
+],
+[
+"2026-12-31T09:18|The Magic Numbers|Take A Chance",
+"spotify:track:52EdchAkRfsbo5H2bSFlVa"
+],
+[
+"2026-12-31T09:14|Bilderbuch|Push Reality",
+"spotify:track:7sNLEBqGGmDu6WOJQZagcD"
+],
 [
 "2026-12-31T09:05|SOFY|50/50",
 "spotify:track:16QLv8xt9nPNBZCBDm3Gkv"
@@ -3245,6 +3257,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T09:22|Austra|Bittersweet",
+"t": "2026-12-31T09:22:00+01:00",
+"artist": "Austra",
+"title": "Bittersweet"
+},
+{
+"id": "2026-12-31T09:18|The Magic Numbers|Take A Chance",
+"t": "2026-12-31T09:18:00+01:00",
+"artist": "The Magic Numbers",
+"title": "Take A Chance"
+},
+{
+"id": "2026-12-31T09:14|Bilderbuch|Push Reality",
+"t": "2026-12-31T09:14:00+01:00",
+"artist": "Bilderbuch",
+"title": "Push Reality"
+},
 {
 "id": "2026-12-31T09:05|SOFY|50/50",
 "t": "2026-12-31T09:05:00+01:00",
@@ -7996,18 +8026,6 @@
 "t": "2026-12-24T09:31:00+01:00",
 "artist": "The Cardigans",
 "title": "My Favourite Game"
-},
-{
-"id": "2026-12-24T09:27|Alexander IV & IYAMAH|About Us",
-"t": "2026-12-24T09:27:00+01:00",
-"artist": "Alexander IV & IYAMAH",
-"title": "About Us"
-},
-{
-"id": "2026-12-24T09:23|Benjamin Clementine|In Fact You Know You Gotto Go",
-"t": "2026-12-24T09:23:00+01:00",
-"artist": "Benjamin Clementine",
-"title": "In Fact You Know You Gotto Go"
 }
 ]
 }
