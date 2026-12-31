@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:11:47.880319+01:00",
+"updated": "2026-12-31T15:23:47.880670+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8128,18 +8128,6 @@
 "t": "2026-12-24T15:27:00+01:00",
 "artist": "SOFY",
 "title": "50/50"
-},
-{
-"id": "2026-12-24T15:22|Beatsteaks|Merry Xmas Everybody",
-"t": "2026-12-24T15:22:00+01:00",
-"artist": "Beatsteaks",
-"title": "Merry Xmas Everybody"
-},
-{
-"id": "2026-12-24T15:13|Chinese American Bear|Dance Dance Dance (Edit)",
-"t": "2026-12-24T15:13:00+01:00",
-"artist": "Chinese American Bear",
-"title": "Dance Dance Dance (Edit)"
 }
 ]
 }
