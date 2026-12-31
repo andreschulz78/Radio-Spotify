@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T07:17:39.812808+01:00",
+"updated": "2026-12-31T07:29:39.813164+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T07:05:39.812468+01:00",
+"synced": "2026-12-31T07:21:39.812924+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,24 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 16
+"2026-12-31": 18
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsmMrTuKkHXtgghJM0Ef10Fk0g7SzB",
+"snapshot": "AAAsmerk6Pq9PyuLauyPG2zN3nlt+hCF",
 "playlist": [
+[
+"2026-12-31T07:15|Tame Impala|Patience",
+"spotify:track:2drEUEg0TYQR6dDEHkpuPE"
+],
+[
+"2026-12-31T07:10|Benjamin Clementine|In Fact You Know You Gotto Go",
+"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
+],
+[
+"2026-12-31T07:04|Black Marble|Jim Carol New Year",
+"spotify:track:3UhXNJjt6Y0sNCEwwhoJnT"
+],
 [
 "2026-12-31T06:55|Richard Ashcroft|C'mon People (We're Making It Now)",
 "spotify:track:0el3oEi0JhpxGiaovdaeny"
@@ -3165,6 +3177,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T07:15|Tame Impala|Patience",
+"t": "2026-12-31T07:15:00+01:00",
+"artist": "Tame Impala",
+"title": "Patience"
+},
 {
 "id": "2026-12-31T07:10|Benjamin Clementine|In Fact You Know You Gotto Go",
 "t": "2026-12-31T07:10:00+01:00",
@@ -7916,18 +7934,6 @@
 "t": "2026-12-24T07:31:00+01:00",
 "artist": "Working Men's Club",
 "title": "Circumference (Radio Edit)"
-},
-{
-"id": "2026-12-24T07:26|U2|Get Out Of Your Own Way",
-"t": "2026-12-24T07:26:00+01:00",
-"artist": "U2",
-"title": "Get Out Of Your Own Way"
-},
-{
-"id": "2026-12-24T07:24|Alexandra Savior|Can't Help Myself",
-"t": "2026-12-24T07:24:00+01:00",
-"artist": "Alexandra Savior",
-"title": "Can't Help Myself"
 }
 ]
 }
