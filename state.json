@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T08:53:39.815593+01:00",
+"updated": "2026-12-31T09:05:39.816280+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T08:41:39.815274+01:00",
+"synced": "2026-12-31T08:57:39.816179+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,28 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 35
+"2026-12-31": 36
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsoeLLVhYbcdHtfStY2XbqZvZyIk6+",
+"snapshot": "AAAsoocoa6lWohiC7wLh4/YhJUhZFWO8",
 "playlist": [
+[
+"2026-12-31T08:51|Tuvaband|Im Safely Passing in Time",
+"spotify:track:4j4DRKqZ0wUeKMLSkFZ8O5"
+],
+[
+"2026-12-31T08:47|Die Sauna|ich liebe dich",
+"spotify:track:6hlw9o1GgUSSummPTKacU0"
+],
+[
+"2026-12-31T08:42|Shaggy|Oh Carolina",
+"spotify:track:7MjTPvXSAYB1NyzXLQKsMn"
+],
+[
+"2026-12-31T08:41|Sofi O|Breezin 4ever",
+"spotify:track:317uzShQHVqZ3aEseBTolK"
+],
 [
 "2026-12-31T08:32|Ouzo Bazooka|Going Down",
 "spotify:track:6LdcaTHmmIAblGZzhUfebz"
@@ -3221,6 +3237,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T08:56|Widowspeak|Everything Is Simple",
+"t": "2026-12-31T08:56:00+01:00",
+"artist": "Widowspeak",
+"title": "Everything Is Simple"
+},
+{
+"id": "2026-12-31T08:51|Tuvaband|Im Safely Passing in Time",
+"t": "2026-12-31T08:51:00+01:00",
+"artist": "Tuvaband",
+"title": "Im Safely Passing in Time"
+},
 {
 "id": "2026-12-31T08:47|Die Sauna|ich liebe dich",
 "t": "2026-12-31T08:47:00+01:00",
@@ -7972,18 +8000,6 @@
 "t": "2026-12-24T09:17:00+01:00",
 "artist": "Pip Millett",
 "title": "Tomorrow Will Come"
-},
-{
-"id": "2026-12-24T09:04|The Big Pink|Velvet",
-"t": "2026-12-24T09:04:00+01:00",
-"artist": "The Big Pink",
-"title": "Velvet"
-},
-{
-"id": "2026-12-24T08:58|Nia Archives|Vertical",
-"t": "2026-12-24T08:58:00+01:00",
-"artist": "Nia Archives",
-"title": "Vertical"
 }
 ]
 }
