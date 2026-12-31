@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T13:23:47.876925+01:00",
+"updated": "2026-12-31T13:35:47.877300+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T13:11:47.876581+01:00",
+"synced": "2026-12-31T13:27:47.877047+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,16 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 81
+"2026-12-31": 84
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsuSJqbG1LazPghAdPfgjBz9ZaxnLQ",
+"snapshot": "AAAsuvSKSRvznBfXIk/rWRaK06hbsGJI",
 "playlist": [
+[
+"2026-12-31T13:07|Kevin Morby|Javelin",
+"spotify:track:66GKPLUMYSsSWirLHvEr0q"
+],
 [
 "2026-12-31T12:57|Lola Young|From Down Here (Radio Edit)",
 "spotify:track:7Hg7l5aOygIHuaNDVFp3ox"
@@ -3365,6 +3369,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T13:33|L'Rain|Elmyra (Edit)",
+"t": "2026-12-31T13:33:00+01:00",
+"artist": "L'Rain",
+"title": "Elmyra (Edit)"
+},
+{
+"id": "2026-12-31T13:26|Jamie T|Tallahassee",
+"t": "2026-12-31T13:26:00+01:00",
+"artist": "Jamie T",
+"title": "Tallahassee"
+},
 {
 "id": "2026-12-31T13:07|Kevin Morby|Javelin",
 "t": "2026-12-31T13:07:00+01:00",
@@ -8062,12 +8078,6 @@
 "t": "2026-12-24T13:37:00+01:00",
 "artist": "Bob Dylan",
 "title": "Must Be Santa"
-},
-{
-"id": "2026-12-24T13:28|Will Butler|Anna",
-"t": "2026-12-24T13:28:00+01:00",
-"artist": "Will Butler",
-"title": "Anna"
 }
 ]
 }
