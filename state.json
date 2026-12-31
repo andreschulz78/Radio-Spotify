@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T05:29:39.809514+01:00",
+"updated": "2026-12-31T05:41:39.809873+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -12,7 +12,8 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 150
+"2026-12-30": 150,
+"2026-12-31": 2
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3096,6 +3097,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T05:32|Ásgeir Trausti|Torrent",
+"t": "2026-12-31T05:32:00+01:00",
+"artist": "Ásgeir Trausti",
+"title": "Torrent"
+},
+{
+"id": "2026-12-31T05:26|Bilderbuch|Frisbeee",
+"t": "2026-12-31T05:26:00+01:00",
+"artist": "Bilderbuch",
+"title": "Frisbeee"
+},
+{
+"id": "2026-12-31T05:24|Junior Varsity|Cross The Street",
+"t": "2026-12-31T05:24:00+01:00",
+"artist": "Junior Varsity",
+"title": "Cross The Street"
+},
 {
 "id": "2026-12-31T05:19|T. Rex|Children Of The Revolution",
 "t": "2026-12-31T05:19:00+01:00",
@@ -7847,24 +7866,6 @@
 "t": "2026-12-24T05:44:00+01:00",
 "artist": "Sassy 009 feat. Blood Orange",
 "title": "Tell Me (Jam City Remix) (Edit)"
-},
-{
-"id": "2026-12-24T05:40|Slade|Merry X-mas Everybody",
-"t": "2026-12-24T05:40:00+01:00",
-"artist": "Slade",
-"title": "Merry X-mas Everybody"
-},
-{
-"id": "2026-12-24T05:35|Tuvaband|Im Safely Passing in Time",
-"t": "2026-12-24T05:35:00+01:00",
-"artist": "Tuvaband",
-"title": "Im Safely Passing in Time"
-},
-{
-"id": "2026-12-24T05:32|The Killers|When You Were Young",
-"t": "2026-12-24T05:32:00+01:00",
-"artist": "The Killers",
-"title": "When You Were Young"
 }
 ]
 }
