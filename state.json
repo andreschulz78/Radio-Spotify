@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:47:47.879504+01:00",
+"updated": "2026-12-31T14:59:47.879896+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3421,6 +3421,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T14:48|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
+"t": "2026-12-31T14:48:00+01:00",
+"artist": "The Flaming Lips",
+"title": "God Will Control The Werewolves (Radio Edit)"
+},
 {
 "id": "2026-12-31T14:41|Kate Nash|Foundations",
 "t": "2026-12-31T14:41:00+01:00",
@@ -8136,18 +8142,6 @@
 "t": "2026-12-24T15:08:00+01:00",
 "artist": "Otis Redding",
 "title": "16 Merry Christmas, Baby 1"
-},
-{
-"id": "2026-12-24T14:56|The Pogues & Kirsty MacCall|Fairytale Of New York",
-"t": "2026-12-24T14:56:00+01:00",
-"artist": "The Pogues & Kirsty MacCall",
-"title": "Fairytale Of New York"
-},
-{
-"id": "2026-12-24T14:51|Madness|It Must Be Love (aus \"Neus vom Wixxer\")",
-"t": "2026-12-24T14:51:00+01:00",
-"artist": "Madness",
-"title": "It Must Be Love (aus \"Neus vom Wixxer\")"
 }
 ]
 }
