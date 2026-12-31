@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T05:41:39.809873+01:00",
+"updated": "2026-12-31T05:53:39.810315+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T05:29:39.809514+01:00",
+"synced": "2026-12-31T05:45:39.810013+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,32 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 2
+"2026-12-31": 5
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAskSwnlXtppQ567U9C4QKsh4ncKbX5",
+"snapshot": "AAAsklwO6ytnTDmd7VzduiD/RvDMRbCn",
 "playlist": [
+[
+"2026-12-31T05:42|Hot Chip|Random Violence (Radio Edit)",
+"spotify:track:0T3vTM8KUAwGMukdAhNVj2"
+],
+[
+"2026-12-31T05:37|Nelly Furtado|Lo Bueno Siempre Tiene Un Final",
+"spotify:track:5TtLgLHKfEXMo15V1XMKzW"
+],
+[
+"2026-12-31T05:32|Ásgeir Trausti|Torrent",
+"spotify:track:5ftKO5BN15bGlRKSQTbxpN"
+],
+[
+"2026-12-31T05:26|Bilderbuch|Frisbeee",
+"spotify:track:4pdHFzz0Yeo777w3dm9tJn"
+],
+[
+"2026-12-31T05:24|Junior Varsity|Cross The Street",
+"spotify:track:2q7ayA58xy4MfsSV1Au7Uw"
+],
 [
 "2026-12-31T05:19|T. Rex|Children Of The Revolution",
 "spotify:track:6Vo8OXQXCabNPD4z4wp7Is"
@@ -3097,6 +3117,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T05:46|Beth Ditto|In And Out",
+"t": "2026-12-31T05:46:00+01:00",
+"artist": "Beth Ditto",
+"title": "In And Out"
+},
+{
+"id": "2026-12-31T05:42|Hot Chip|Random Violence (Radio Edit)",
+"t": "2026-12-31T05:42:00+01:00",
+"artist": "Hot Chip",
+"title": "Random Violence (Radio Edit)"
+},
+{
+"id": "2026-12-31T05:37|Nelly Furtado|Lo Bueno Siempre Tiene Un Final",
+"t": "2026-12-31T05:37:00+01:00",
+"artist": "Nelly Furtado",
+"title": "Lo Bueno Siempre Tiene Un Final"
+},
 {
 "id": "2026-12-31T05:32|Ásgeir Trausti|Torrent",
 "t": "2026-12-31T05:32:00+01:00",
@@ -7848,24 +7886,6 @@
 "t": "2026-12-24T05:56:00+01:00",
 "artist": "Bilderbuch",
 "title": "Eine Nacht in Manila"
-},
-{
-"id": "2026-12-24T05:53|Tracey Thorn|Maybe This Christmas",
-"t": "2026-12-24T05:53:00+01:00",
-"artist": "Tracey Thorn",
-"title": "Maybe This Christmas"
-},
-{
-"id": "2026-12-24T05:49|Adele|I'll Be Waiting",
-"t": "2026-12-24T05:49:00+01:00",
-"artist": "Adele",
-"title": "I'll Be Waiting"
-},
-{
-"id": "2026-12-24T05:44|Sassy 009 feat. Blood Orange|Tell Me (Jam City Remix) (Edit)",
-"t": "2026-12-24T05:44:00+01:00",
-"artist": "Sassy 009 feat. Blood Orange",
-"title": "Tell Me (Jam City Remix) (Edit)"
 }
 ]
 }
