@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T19:00:41.582025+01:00",
+"updated": "2026-12-31T19:12:41.582365+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T18:48:41.581700+01:00",
+"synced": "2026-12-31T19:04:41.582147+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,11 +13,11 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 112
+"2026-12-31": 113
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsx5Rd6BVBUBNpblNZSFWHZOWbICmf",
+"snapshot": "AAAsyEjAlT5Klczqk7tRy0qqGTu2H72p",
 "playlist": [
 [
 "2026-12-31T18:39|Aphex Twin|180db_[130]",
@@ -26,6 +26,30 @@
 [
 "2026-12-31T18:32|Brainwaltzera|BouheD Trot",
 "spotify:track:3B4cV8qAlHTD4IYpqs0zO4"
+],
+[
+"2026-12-31T18:06|Andy Shauf|Quite like you",
+"spotify:track:46zMfAycgHfH8mq7cm25zX"
+],
+[
+"2026-12-31T17:55|Gil Scott-heron, Jamie XX|NY is killing me",
+"spotify:track:139cA7iNHWDjQGK1e9VPuE"
+],
+[
+"2026-12-31T17:50|Cal Tjader|Curacao",
+"spotify:track:1bq401DIP2Fvt6Cu95dZXt"
+],
+[
+"2026-12-31T17:46|DJ Python feat. Isabella Lovestory|Besos Robados",
+"spotify:track:5b7szkYFv8BDLPiHs2iPOY"
+],
+[
+"2026-12-31T17:19|Goth-Trad & Max Romeo|Babylon Fall",
+"spotify:track:6LdacI9gARtAVnJQnr9rTV"
+],
+[
+"2026-12-31T17:07|Skatebard|Agfachchrome RSX II",
+"spotify:track:7za2bHIESAb7RVIhQzwn6H"
 ],
 [
 "2026-12-31T14:48|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
