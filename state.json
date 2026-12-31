@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T05:53:39.810315+01:00",
+"updated": "2026-12-31T06:05:39.810650+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T05:45:39.810013+01:00",
+"synced": "2026-12-31T06:01:39.810541+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,24 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 5
+"2026-12-31": 7
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsklwO6ytnTDmd7VzduiD/RvDMRbCn",
+"snapshot": "AAAsk5qWgV96NEqheO1Azi6GDMNLYxl9",
 "playlist": [
+[
+"2026-12-31T05:57|Bent Fabric|Jukebox",
+"spotify:track:6jwowFWD6Dun5kmguoljDl"
+],
+[
+"2026-12-31T05:52|OY|Le Jour Sans Peur Arrive",
+"spotify:track:2awKRozZvZ0ZZ8Z2un8DNf"
+],
+[
+"2026-12-31T05:46|Beth Ditto|In And Out",
+"spotify:track:21Ca8qgNqwQoMQ9pJHfDyo"
+],
 [
 "2026-12-31T05:42|Hot Chip|Random Violence (Radio Edit)",
 "spotify:track:0T3vTM8KUAwGMukdAhNVj2"
@@ -3117,6 +3129,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T05:57|Bent Fabric|Jukebox",
+"t": "2026-12-31T05:57:00+01:00",
+"artist": "Bent Fabric",
+"title": "Jukebox"
+},
+{
+"id": "2026-12-31T05:52|OY|Le Jour Sans Peur Arrive",
+"t": "2026-12-31T05:52:00+01:00",
+"artist": "OY",
+"title": "Le Jour Sans Peur Arrive"
+},
 {
 "id": "2026-12-31T05:46|Beth Ditto|In And Out",
 "t": "2026-12-31T05:46:00+01:00",
@@ -7874,18 +7898,6 @@
 "t": "2026-12-24T06:11:00+01:00",
 "artist": "Sinkane",
 "title": "Let Me Know (Radio Edit)"
-},
-{
-"id": "2026-12-24T06:03|Chet Faker|Over You (Radio Edit)",
-"t": "2026-12-24T06:03:00+01:00",
-"artist": "Chet Faker",
-"title": "Over You (Radio Edit)"
-},
-{
-"id": "2026-12-24T05:56|Bilderbuch|Eine Nacht in Manila",
-"t": "2026-12-24T05:56:00+01:00",
-"artist": "Bilderbuch",
-"title": "Eine Nacht in Manila"
 }
 ]
 }
