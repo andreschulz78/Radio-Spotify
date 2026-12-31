@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:47:47.872316+01:00",
+"updated": "2026-12-31T10:59:47.872668+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 51
+"2026-12-31": 53
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3309,6 +3309,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T10:51|Everything But The Girl|Scala",
+"t": "2026-12-31T10:51:00+01:00",
+"artist": "Everything But The Girl",
+"title": "Scala"
+},
+{
+"id": "2026-12-31T10:48|Vince Staples|Tulsa, OK",
+"t": "2026-12-31T10:48:00+01:00",
+"artist": "Vince Staples",
+"title": "Tulsa, OK"
+},
 {
 "id": "2026-12-31T10:38|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
 "t": "2026-12-31T10:38:00+01:00",
@@ -8066,24 +8078,6 @@
 "t": "2026-12-24T11:06:00+01:00",
 "artist": "Still Blank",
 "title": "Ain't Quite Right (Edit)"
-},
-{
-"id": "2026-12-24T10:57|Badly Drawn Boy|Donna & Blitzen",
-"t": "2026-12-24T10:57:00+01:00",
-"artist": "Badly Drawn Boy",
-"title": "Donna & Blitzen"
-},
-{
-"id": "2026-12-24T10:53|Mallrat|Rockstar",
-"t": "2026-12-24T10:53:00+01:00",
-"artist": "Mallrat",
-"title": "Rockstar"
-},
-{
-"id": "2026-12-24T10:50|The Avalanches feat. Karen O|Blue Shadows",
-"t": "2026-12-24T10:50:00+01:00",
-"artist": "The Avalanches feat. Karen O",
-"title": "Blue Shadows"
 }
 ]
 }
