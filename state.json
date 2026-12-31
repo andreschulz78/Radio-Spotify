@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T15:35:47.881064+01:00",
+"updated": "2026-12-31T15:47:47.881485+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T15:27:47.880801+01:00",
+"synced": "2026-12-31T15:47:47.881485+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,11 +13,11 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 100
+"2026-12-31": 101
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsxSgMHEONm5aOeZIOp+cKmZ5+LrDV",
+"snapshot": "AAAsxtonC8ubLZyvga5qqvOMUH5ZBQMZ",
 "playlist": [
 [
 "2026-12-31T14:48|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
@@ -3038,10 +3038,6 @@
 [
 "2026-12-24T15:54|Gregory Isaacs|Get Ready",
 "spotify:track:6AG2oTiecShwxM03nydD7E"
-],
-[
-"2026-12-24T15:47|Depeche Mode|Enjoy The Silence",
-"spotify:track:4U21h8AueaOxQ30agnDk6R"
 ],
 [
 "2026-12-24T15:35|Holybones And Hak Baker|Englishman",
@@ -8100,12 +8096,6 @@
 "t": "2026-12-24T15:54:00+01:00",
 "artist": "Gregory Isaacs",
 "title": "Get Ready"
-},
-{
-"id": "2026-12-24T15:47|Depeche Mode|Enjoy The Silence",
-"t": "2026-12-24T15:47:00+01:00",
-"artist": "Depeche Mode",
-"title": "Enjoy The Silence"
 }
 ]
 }
