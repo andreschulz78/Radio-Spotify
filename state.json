@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T06:05:39.810650+01:00",
+"updated": "2026-12-31T06:17:39.810994+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T06:01:39.810541+01:00",
+"synced": "2026-12-31T06:17:39.810994+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,20 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 7
+"2026-12-31": 8
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsk5qWgV96NEqheO1Azi6GDMNLYxl9",
+"snapshot": "AAAslD2EVZZ60bfVVz9eezW+8oN5Z1Je",
 "playlist": [
+[
+"2026-12-31T06:12|Pip Millett|Tomorrow Will Come",
+"spotify:track:02KMMixYbU0GrNxlqzZibF"
+],
+[
+"2026-12-31T06:04|Westside Cowboy|Kick Stones (The Boys)",
+"spotify:track:6qIdkfxjme3OEkdgsA8ANp"
+],
 [
 "2026-12-31T05:57|Bent Fabric|Jukebox",
 "spotify:track:6jwowFWD6Dun5kmguoljDl"
@@ -3129,6 +3137,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T06:12|Pip Millett|Tomorrow Will Come",
+"t": "2026-12-31T06:12:00+01:00",
+"artist": "Pip Millett",
+"title": "Tomorrow Will Come"
+},
+{
+"id": "2026-12-31T06:04|Westside Cowboy|Kick Stones (The Boys)",
+"t": "2026-12-31T06:04:00+01:00",
+"artist": "Westside Cowboy",
+"title": "Kick Stones (The Boys)"
+},
 {
 "id": "2026-12-31T05:57|Bent Fabric|Jukebox",
 "t": "2026-12-31T05:57:00+01:00",
@@ -7886,18 +7906,6 @@
 "t": "2026-12-24T06:22:00+01:00",
 "artist": "Bloc Party",
 "title": "Sex Magik"
-},
-{
-"id": "2026-12-24T06:15|Overmono feat. Ruthven|Gem Lingo (ovr now)",
-"t": "2026-12-24T06:15:00+01:00",
-"artist": "Overmono feat. Ruthven",
-"title": "Gem Lingo (ovr now)"
-},
-{
-"id": "2026-12-24T06:11|Sinkane|Let Me Know (Radio Edit)",
-"t": "2026-12-24T06:11:00+01:00",
-"artist": "Sinkane",
-"title": "Let Me Know (Radio Edit)"
 }
 ]
 }
