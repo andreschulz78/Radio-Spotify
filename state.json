@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T06:41:39.811735+01:00",
+"updated": "2026-12-31T06:53:39.812082+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T06:33:39.811520+01:00",
+"synced": "2026-12-31T06:49:39.811969+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,20 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 13
+"2026-12-31": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAslsXPxShnfvsmmnB7ixyezGf4n0A0",
+"snapshot": "AAAsl3/HyQ92pQt6oZcGPTPqJ8ZI15k4",
 "playlist": [
+[
+"2026-12-31T06:41|Alex Hepburn|I Believe",
+"spotify:track:1GL6VxWCfDq2LEjpAL1T8I"
+],
+[
+"2026-12-31T06:32|Florence + The Machine|Dog Days Are Over",
+"spotify:track:456WNXWhDwYOSf5SpTuqxd"
+],
 [
 "2026-12-31T06:26|Tikhet|Burndowner",
 "spotify:track:76iRkapw7dHIlJhSoy7PCv"
@@ -3145,6 +3153,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T06:43|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2026-12-31T06:43:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
+{
+"id": "2026-12-31T06:41|Alex Hepburn|I Believe",
+"t": "2026-12-31T06:41:00+01:00",
+"artist": "Alex Hepburn",
+"title": "I Believe"
+},
 {
 "id": "2026-12-31T06:32|Florence + The Machine|Dog Days Are Over",
 "t": "2026-12-31T06:32:00+01:00",
@@ -7896,18 +7916,6 @@
 "t": "2026-12-24T06:56:00+01:00",
 "artist": "Jamiroquai",
 "title": "Little L"
-},
-{
-"id": "2026-12-24T06:50|Cat Power|Have Yourself A Merry Little Christmas",
-"t": "2026-12-24T06:50:00+01:00",
-"artist": "Cat Power",
-"title": "Have Yourself A Merry Little Christmas"
-},
-{
-"id": "2026-12-24T06:45|Kings Of Leon|Crawl",
-"t": "2026-12-24T06:45:00+01:00",
-"artist": "Kings Of Leon",
-"title": "Crawl"
 }
 ]
 }
