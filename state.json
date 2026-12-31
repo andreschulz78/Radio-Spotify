@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T08:05:39.814201+01:00",
+"updated": "2026-12-31T08:17:39.814543+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T07:53:39.813841+01:00",
+"synced": "2026-12-31T08:09:39.814316+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,20 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 27
+"2026-12-31": 30
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsntlxRaQO+APRIOxwyRp2Nu7bWzLA",
+"snapshot": "AAAsn208M2mnk197zOBd75molcamlBcz",
 "playlist": [
+[
+"2026-12-31T07:56|Oasis|The Hindu Times",
+"spotify:track:6wB1rQMoQrf21BZDUoaDbs"
+],
+[
+"2026-12-31T07:49|Vampire Weekend|Giving Up The Gun",
+"spotify:track:3NXjRgj22vkWCp5yzjU4af"
+],
 [
 "2026-12-31T07:43|Kings Of Convenience|Misread",
 "spotify:track:5bkcj6KvXd04DwIso3WAJ1"
@@ -3193,6 +3201,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T08:13|Kelela|the bridge (feat. PinkPantheress)",
+"t": "2026-12-31T08:13:00+01:00",
+"artist": "Kelela",
+"title": "the bridge (feat. PinkPantheress)"
+},
+{
+"id": "2026-12-31T08:04|Bloc Party|I Still Remember",
+"t": "2026-12-31T08:04:00+01:00",
+"artist": "Bloc Party",
+"title": "I Still Remember"
+},
 {
 "id": "2026-12-31T07:56|Oasis|The Hindu Times",
 "t": "2026-12-31T07:56:00+01:00",
@@ -7938,18 +7958,6 @@
 "t": "2026-12-24T08:27:00+01:00",
 "artist": "Michael Nau",
 "title": "Love Survive"
-},
-{
-"id": "2026-12-24T08:16|Cat Power|The Greatest",
-"t": "2026-12-24T08:16:00+01:00",
-"artist": "Cat Power",
-"title": "The Greatest"
-},
-{
-"id": "2026-12-24T08:11|The Big Moon|F.O.R.E.V.E.R",
-"t": "2026-12-24T08:11:00+01:00",
-"artist": "The Big Moon",
-"title": "F.O.R.E.V.E.R"
 }
 ]
 }
