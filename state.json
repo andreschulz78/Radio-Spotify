@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T04:53:39.808503+01:00",
+"updated": "2026-12-31T05:05:39.808886+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -7861,12 +7861,6 @@
 "t": "2026-12-24T05:07:00+01:00",
 "artist": "Moonlight Breakfast",
 "title": "If Not Now, Then When?!"
-},
-{
-"id": "2026-12-24T05:03|Kronstad 23|Høytrykk",
-"t": "2026-12-24T05:03:00+01:00",
-"artist": "Kronstad 23",
-"title": "Høytrykk"
 }
 ]
 }
