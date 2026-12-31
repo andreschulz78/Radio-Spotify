@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T16:23:47.882516+01:00",
+"updated": "2026-12-31T18:48:41.581700+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T15:47:47.881485+01:00",
+"synced": "2026-12-31T18:48:41.581700+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,20 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 101
+"2026-12-31": 106
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsxtonC8ubLZyvga5qqvOMUH5ZBQMZ",
+"snapshot": "AAAsx5Rd6BVBUBNpblNZSFWHZOWbICmf",
 "playlist": [
+[
+"2026-12-31T18:39|Aphex Twin|180db_[130]",
+"spotify:track:5oKbtirX6EbMMOgD2fMJ6E"
+],
+[
+"2026-12-31T18:32|Brainwaltzera|BouheD Trot",
+"spotify:track:3B4cV8qAlHTD4IYpqs0zO4"
+],
 [
 "2026-12-31T14:48|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
 "spotify:track:63hixy83eOlSRb4JFnmnpg"
@@ -3417,6 +3425,60 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T18:39|Aphex Twin|180db_[130]",
+"t": "2026-12-31T18:39:00+01:00",
+"artist": "Aphex Twin",
+"title": "180db_[130]"
+},
+{
+"id": "2026-12-31T18:32|Brainwaltzera|BouheD Trot",
+"t": "2026-12-31T18:32:00+01:00",
+"artist": "Brainwaltzera",
+"title": "BouheD Trot"
+},
+{
+"id": "2026-12-31T18:28|Singing Sweet|When I See You Smile",
+"t": "2026-12-31T18:28:00+01:00",
+"artist": "Singing Sweet",
+"title": "When I See You Smile"
+},
+{
+"id": "2026-12-31T18:06|Andy Shauf|Quite like you",
+"t": "2026-12-31T18:06:00+01:00",
+"artist": "Andy Shauf",
+"title": "Quite like you"
+},
+{
+"id": "2026-12-31T17:55|Gil Scott-heron, Jamie XX|NY is killing me",
+"t": "2026-12-31T17:55:00+01:00",
+"artist": "Gil Scott-heron, Jamie XX",
+"title": "NY is killing me"
+},
+{
+"id": "2026-12-31T17:50|Cal Tjader|Curacao",
+"t": "2026-12-31T17:50:00+01:00",
+"artist": "Cal Tjader",
+"title": "Curacao"
+},
+{
+"id": "2026-12-31T17:46|DJ Python feat. Isabella Lovestory|Besos Robados",
+"t": "2026-12-31T17:46:00+01:00",
+"artist": "DJ Python feat. Isabella Lovestory",
+"title": "Besos Robados"
+},
+{
+"id": "2026-12-31T17:19|Goth-Trad & Max Romeo|Babylon Fall",
+"t": "2026-12-31T17:19:00+01:00",
+"artist": "Goth-Trad & Max Romeo",
+"title": "Babylon Fall"
+},
+{
+"id": "2026-12-31T17:07|Skatebard|Agfachchrome RSX II",
+"t": "2026-12-31T17:07:00+01:00",
+"artist": "Skatebard",
+"title": "Agfachchrome RSX II"
+},
 {
 "id": "2026-12-31T14:48|The Flaming Lips|God Will Control The Werewolves (Radio Edit)",
 "t": "2026-12-31T14:48:00+01:00",
@@ -8042,30 +8104,6 @@
 "t": "2026-12-25T06:04:00+01:00",
 "artist": "Thus Love",
 "title": "In Tandem"
-},
-{
-"id": "2026-12-24T16:54|Band Aid|Do they know it's Christmas?",
-"t": "2026-12-24T16:54:00+01:00",
-"artist": "Band Aid",
-"title": "Do they know it's Christmas?"
-},
-{
-"id": "2026-12-24T16:49|Hannah Jadagu|My Love",
-"t": "2026-12-24T16:49:00+01:00",
-"artist": "Hannah Jadagu",
-"title": "My Love"
-},
-{
-"id": "2026-12-24T16:41|Jon Rauhouse Orcchestra feat. Rachel Flotard|He's Stuck In The Chimney Again",
-"t": "2026-12-24T16:41:00+01:00",
-"artist": "Jon Rauhouse Orcchestra feat. Rachel Flotard",
-"title": "He's Stuck In The Chimney Again"
-},
-{
-"id": "2026-12-24T16:31|Leon Bridges|Talk it over",
-"t": "2026-12-24T16:31:00+01:00",
-"artist": "Leon Bridges",
-"title": "Talk it over"
 }
 ]
 }
