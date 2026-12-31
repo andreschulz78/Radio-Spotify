@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T07:41:39.813505+01:00",
+"updated": "2026-12-31T07:53:39.813841+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T07:37:39.813397+01:00",
+"synced": "2026-12-31T07:53:39.813841+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,24 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 24
+"2026-12-31": 25
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsnRazvdk/O+5Q3GH+rwrZ+kk8Wwwh",
+"snapshot": "AAAsntlxRaQO+APRIOxwyRp2Nu7bWzLA",
 "playlist": [
+[
+"2026-12-31T07:43|Kings Of Convenience|Misread",
+"spotify:track:5bkcj6KvXd04DwIso3WAJ1"
+],
+[
+"2026-12-31T07:36|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
+"spotify:track:1BwI5snBaiYwICFPRYz12V"
+],
+[
+"2026-12-31T07:34|Balu Brigada|But I Do",
+"spotify:track:4psXQLYA5iR4YyHZGAiswq"
+],
 [
 "2026-12-31T07:31|Rex Orange County|2008",
 "spotify:track:6P9k0dC9CP1g4ZlSzQn90M"
@@ -3181,6 +3193,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T07:43|Kings Of Convenience|Misread",
+"t": "2026-12-31T07:43:00+01:00",
+"artist": "Kings Of Convenience",
+"title": "Misread"
+},
 {
 "id": "2026-12-31T07:36|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
 "t": "2026-12-31T07:36:00+01:00",
@@ -7932,24 +7950,6 @@
 "t": "2026-12-24T07:56:00+01:00",
 "artist": "Michael Kiwanuka",
 "title": "Cold Little Heart"
-},
-{
-"id": "2026-12-24T07:51|The Style Council|Walls Come Tumbling Down",
-"t": "2026-12-24T07:51:00+01:00",
-"artist": "The Style Council",
-"title": "Walls Come Tumbling Down"
-},
-{
-"id": "2026-12-24T07:48|Sylvan Esso|Right to Left",
-"t": "2026-12-24T07:48:00+01:00",
-"artist": "Sylvan Esso",
-"title": "Right to Left"
-},
-{
-"id": "2026-12-24T07:45|Hard-Fi|Can't Get Along (Without You)",
-"t": "2026-12-24T07:45:00+01:00",
-"artist": "Hard-Fi",
-"title": "Can't Get Along (Without You)"
 }
 ]
 }
