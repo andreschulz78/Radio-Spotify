@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T05:05:39.808886+01:00",
+"updated": "2026-12-31T05:17:39.809212+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T04:01:24.812638+01:00",
+"synced": "2026-12-31T05:13:39.809099+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -12,12 +12,20 @@
 "2026-12-27": 82,
 "2026-12-28": 137,
 "2026-12-29": 123,
-"2026-12-30": 144
+"2026-12-30": 146
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsj+AgoqoW1N595xgp+oKwYq5VlkWM",
+"snapshot": "AAAskADjh9mGf5YgQXJvERVDzan8tkhR",
 "playlist": [
+[
+"2026-12-31T05:07|Red Hot Chili Peppers|Otherside",
+"spotify:track:3CeYdUfGPCjKMDYyI1PpCh"
+],
+[
+"2026-12-31T05:03|Smidley feat. Lucy Dacus|Capstone",
+"spotify:track:0YosJMrYxYQP7mLXfFo0p1"
+],
 [
 "2026-12-30T20:56|Jamie Drake|Easy Target",
 "spotify:track:0IlQJgTcFIRGdnrzNvu1cN"
@@ -3080,6 +3088,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T05:07|Red Hot Chili Peppers|Otherside",
+"t": "2026-12-31T05:07:00+01:00",
+"artist": "Red Hot Chili Peppers",
+"title": "Otherside"
+},
+{
+"id": "2026-12-31T05:03|Smidley feat. Lucy Dacus|Capstone",
+"t": "2026-12-31T05:03:00+01:00",
+"artist": "Smidley feat. Lucy Dacus",
+"title": "Capstone"
+},
 {
 "id": "2026-12-30T20:56|Jamie Drake|Easy Target",
 "t": "2026-12-30T20:56:00+01:00",
@@ -7843,24 +7863,6 @@
 "t": "2026-12-24T05:20:00+01:00",
 "artist": "The Ronettes",
 "title": "Sleigh Ride"
-},
-{
-"id": "2026-12-24T05:16|Leon Bridges|Light The Way",
-"t": "2026-12-24T05:16:00+01:00",
-"artist": "Leon Bridges",
-"title": "Light The Way"
-},
-{
-"id": "2026-12-24T05:11|Beastie Boys|Intergalactic",
-"t": "2026-12-24T05:11:00+01:00",
-"artist": "Beastie Boys",
-"title": "Intergalactic"
-},
-{
-"id": "2026-12-24T05:07|Moonlight Breakfast|If Not Now, Then When?!",
-"t": "2026-12-24T05:07:00+01:00",
-"artist": "Moonlight Breakfast",
-"title": "If Not Now, Then When?!"
 }
 ]
 }
