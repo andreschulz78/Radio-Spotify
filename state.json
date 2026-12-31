@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T14:35:47.879164+01:00",
+"updated": "2026-12-31T14:47:47.879504+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T14:31:47.879035+01:00",
+"synced": "2026-12-31T14:47:47.879504+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,20 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 92
+"2026-12-31": 93
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsv2fNrApBLijtve6mukB5jbIoYRV1",
+"snapshot": "AAAswO7P1h2j1SjrAGHwosQICswar8Wb",
 "playlist": [
+[
+"2026-12-31T14:41|Kate Nash|Foundations",
+"spotify:track:3PY6DWrkuIt6LZgFesrIkJ"
+],
+[
+"2026-12-31T14:31|Sam Burton|I'm A Stranger",
+"spotify:track:4hAYraVhSzgMTdvftCcqKo"
+],
 [
 "2026-12-31T14:27|Beck|In the night",
 "spotify:track:2bZfAudzSHbqXRS1o9BBu7"
@@ -3413,6 +3421,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T14:41|Kate Nash|Foundations",
+"t": "2026-12-31T14:41:00+01:00",
+"artist": "Kate Nash",
+"title": "Foundations"
+},
 {
 "id": "2026-12-31T14:31|Sam Burton|I'm A Stranger",
 "t": "2026-12-31T14:31:00+01:00",
@@ -8134,12 +8148,6 @@
 "t": "2026-12-24T14:51:00+01:00",
 "artist": "Madness",
 "title": "It Must Be Love (aus \"Neus vom Wixxer\")"
-},
-{
-"id": "2026-12-24T14:44|Fionn Regan|Your love is Like Wine (Solstice Mix)",
-"t": "2026-12-24T14:44:00+01:00",
-"artist": "Fionn Regan",
-"title": "Your love is Like Wine (Solstice Mix)"
 }
 ]
 }
