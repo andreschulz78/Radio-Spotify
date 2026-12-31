@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T14:11:47.878430+01:00",
+"updated": "2026-12-31T14:23:47.878822+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T13:59:47.878079+01:00",
+"synced": "2026-12-31T14:15:47.878536+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,24 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 88
+"2026-12-31": 90
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsvDdN/QPqk1f+JB4cr4VLz91lW3u0",
+"snapshot": "AAAsvvhBRp+b96NKqYdftYjAd2WHMaIq",
 "playlist": [
+[
+"2026-12-31T14:06|Mike D|I Don't Care",
+"spotify:track:6ZnBdUwirE7UhqMlAlV35G"
+],
+[
+"2026-12-31T13:59|Ethan French|Reckless And Arranged - Day 56",
+"spotify:track:6H2ZSdZkYYW63UM6K2GcFh"
+],
+[
+"2026-12-31T13:53|Laura Lee & the Jettes|Glutamat",
+"spotify:track:3FA7Ar7sZpSRpS0hHoicHD"
+],
 [
 "2026-12-31T13:48|Bilderbuch|Push Reality",
 "spotify:track:7sNLEBqGGmDu6WOJQZagcD"
@@ -3044,10 +3056,6 @@
 "spotify:track:1QyXXC80E4tV6y1H2ABLGe"
 ],
 [
-"2026-12-24T14:15|marita|sex and the city",
-"spotify:track:4J9eqODp1SExKCervFPXcB"
-],
-[
 "2026-12-24T14:05|Chris Rea|Driving home for Christmas",
 "spotify:track:2TXUjpTBXJWPL1BCAXJWfI"
 ],
@@ -3389,6 +3397,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T14:15|Jack Johnson|My Mind Is For Sale",
+"t": "2026-12-31T14:15:00+01:00",
+"artist": "Jack Johnson",
+"title": "My Mind Is For Sale"
+},
 {
 "id": "2026-12-31T14:06|Mike D|I Don't Care",
 "t": "2026-12-31T14:06:00+01:00",
@@ -8098,12 +8112,6 @@
 "t": "2026-12-24T14:26:00+01:00",
 "artist": "Manic Street Preachers",
 "title": "So Why So Sad"
-},
-{
-"id": "2026-12-24T14:15|marita|sex and the city",
-"t": "2026-12-24T14:15:00+01:00",
-"artist": "marita",
-"title": "sex and the city"
 }
 ]
 }
