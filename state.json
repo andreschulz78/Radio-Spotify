@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T12:11:47.874819+01:00",
+"updated": "2026-12-31T12:23:47.875139+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T12:07:47.874712+01:00",
+"synced": "2026-12-31T12:23:47.875139+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,20 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 70
+"2026-12-31": 72
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAssbcQsoBHY8xvhkUHkHbhTpnGmE8L",
+"snapshot": "AAAssyhLRrd6FtA0+VFMGwih/r+tkAly",
 "playlist": [
+[
+"2026-12-31T12:14|Nichtseattle|Ich mit Brille",
+"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
+],
+[
+"2026-12-31T12:06|José González|A Perfect Storm",
+"spotify:track:1Db5Rcb2ij0kOl1nVInx01"
+],
 [
 "2026-12-31T11:56|The Drums feat. Mareux|It Didn't Matter",
 "spotify:track:10kxTiNUTo4nlEbH1EzoX1"
@@ -3048,10 +3056,6 @@
 "spotify:track:4lsn9FjW1G9r7OAFyW2KJ7"
 ],
 [
-"2026-12-24T12:23|Uwade|Step Into Christmas",
-"spotify:track:2BUFsQC2hXK2ipd9jr6ByI"
-],
-[
 "2026-12-24T12:19|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
 "spotify:track:5l4Gq3UC0dHKSExIf5xD9N"
 ],
@@ -3345,6 +3349,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T12:14|Nichtseattle|Ich mit Brille",
+"t": "2026-12-31T12:14:00+01:00",
+"artist": "Nichtseattle",
+"title": "Ich mit Brille"
+},
 {
 "id": "2026-12-31T12:06|José González|A Perfect Storm",
 "t": "2026-12-31T12:06:00+01:00",
@@ -8066,30 +8076,6 @@
 "t": "2026-12-24T12:27:00+01:00",
 "artist": "Talisco",
 "title": "Stay (Before The Picture Fades)"
-},
-{
-"id": "2026-12-24T12:23|Uwade|Step Into Christmas",
-"t": "2026-12-24T12:23:00+01:00",
-"artist": "Uwade",
-"title": "Step Into Christmas"
-},
-{
-"id": "2026-12-24T12:19|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
-"t": "2026-12-24T12:19:00+01:00",
-"artist": "Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar",
-"title": "Orange County"
-},
-{
-"id": "2026-12-24T12:16|Laura Lee & the Jettes|Glutamat",
-"t": "2026-12-24T12:16:00+01:00",
-"artist": "Laura Lee & the Jettes",
-"title": "Glutamat"
-},
-{
-"id": "2026-12-24T12:12|Sufjan Stevens|Get Behind Me, Santa",
-"t": "2026-12-24T12:12:00+01:00",
-"artist": "Sufjan Stevens",
-"title": "Get Behind Me, Santa"
 }
 ]
 }
