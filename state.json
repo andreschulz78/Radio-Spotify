@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T09:53:39.817698+01:00",
+"updated": "2026-12-31T10:47:47.872316+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T09:45:39.817469+01:00",
+"synced": "2026-12-31T10:47:47.872316+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,48 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 47
+"2026-12-31": 51
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAspSkjLNo/ukt70ZqK9p1PDrjhHpRD",
+"snapshot": "AAAsprlOhxezNENseReAHg2R+D8e/GSd",
 "playlist": [
+[
+"2026-12-31T10:38|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
+"spotify:track:5l4Gq3UC0dHKSExIf5xD9N"
+],
+[
+"2026-12-31T10:31|Malaria! (vs Chicks On Speed)|Kaltes, klares Wasser",
+"spotify:track:36OLEPySoXe6lOwWCi7HkH"
+],
+[
+"2026-12-31T10:25|Keshavara|Oracular",
+"spotify:track:41sGSIiPi1QAYaL6nUWSDg"
+],
+[
+"2026-12-31T10:22|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
+"spotify:track:6cB7xUxRQgx1k9WwvRNoPr"
+],
+[
+"2026-12-31T10:11|Joshua Idehen|Could Be Forever",
+"spotify:track:0ZUKth5xg7UM6Q73YhDq2w"
+],
+[
+"2026-12-31T10:05|Talking Heads|Once In A Lifetime",
+"spotify:track:1Tr4K5MU5XYE44umXGDndd"
+],
+[
+"2026-12-31T09:56|Kitty, Daisy & Lewis|Baby Bye Bye",
+"spotify:track:2p4DFeBfpaBXWCJIwsInMm"
+],
+[
+"2026-12-31T09:51|Mamas Gun|Reconnection",
+"spotify:track:1xnvZmA3sT9WazURuiQDXB"
+],
+[
+"2026-12-31T09:48|Moscoman feat. Tom Sanders|What Do We Care",
+"spotify:track:2AeJDk8SG8OmffAO7YkdDm"
+],
 [
 "2026-12-31T09:43|Brazilian Girls|Don't Stop",
 "spotify:track:4JW3LBmhiIySFP6EunSgsR"
@@ -3273,6 +3309,60 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T10:38|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
+"t": "2026-12-31T10:38:00+01:00",
+"artist": "Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar",
+"title": "Orange County"
+},
+{
+"id": "2026-12-31T10:31|Malaria! (vs Chicks On Speed)|Kaltes, klares Wasser",
+"t": "2026-12-31T10:31:00+01:00",
+"artist": "Malaria! (vs Chicks On Speed)",
+"title": "Kaltes, klares Wasser"
+},
+{
+"id": "2026-12-31T10:25|Keshavara|Oracular",
+"t": "2026-12-31T10:25:00+01:00",
+"artist": "Keshavara",
+"title": "Oracular"
+},
+{
+"id": "2026-12-31T10:22|DJ Seinfeld feat. TS Graye|U Can't Come Home (Radio Edit)",
+"t": "2026-12-31T10:22:00+01:00",
+"artist": "DJ Seinfeld feat. TS Graye",
+"title": "U Can't Come Home (Radio Edit)"
+},
+{
+"id": "2026-12-31T10:11|Joshua Idehen|Could Be Forever",
+"t": "2026-12-31T10:11:00+01:00",
+"artist": "Joshua Idehen",
+"title": "Could Be Forever"
+},
+{
+"id": "2026-12-31T10:05|Talking Heads|Once In A Lifetime",
+"t": "2026-12-31T10:05:00+01:00",
+"artist": "Talking Heads",
+"title": "Once In A Lifetime"
+},
+{
+"id": "2026-12-31T09:56|Kitty, Daisy & Lewis|Baby Bye Bye",
+"t": "2026-12-31T09:56:00+01:00",
+"artist": "Kitty, Daisy & Lewis",
+"title": "Baby Bye Bye"
+},
+{
+"id": "2026-12-31T09:51|Mamas Gun|Reconnection",
+"t": "2026-12-31T09:51:00+01:00",
+"artist": "Mamas Gun",
+"title": "Reconnection"
+},
+{
+"id": "2026-12-31T09:48|Moscoman feat. Tom Sanders|What Do We Care",
+"t": "2026-12-31T09:48:00+01:00",
+"artist": "Moscoman feat. Tom Sanders",
+"title": "What Do We Care"
+},
 {
 "id": "2026-12-31T09:43|Brazilian Girls|Don't Stop",
 "t": "2026-12-31T09:43:00+01:00",
@@ -7994,54 +8084,6 @@
 "t": "2026-12-24T10:50:00+01:00",
 "artist": "The Avalanches feat. Karen O",
 "title": "Blue Shadows"
-},
-{
-"id": "2026-12-24T10:36|Lemmy Kilmister feat. Billy Gibbons & Dave Grohl|Run Rudolph Run",
-"t": "2026-12-24T10:36:00+01:00",
-"artist": "Lemmy Kilmister feat. Billy Gibbons & Dave Grohl",
-"title": "Run Rudolph Run"
-},
-{
-"id": "2026-12-24T10:31|COMA|Beyond You And Me (feat. Dillon) (Ada Remix)",
-"t": "2026-12-24T10:31:00+01:00",
-"artist": "COMA",
-"title": "Beyond You And Me (feat. Dillon) (Ada Remix)"
-},
-{
-"id": "2026-12-24T10:26|Blackalicious|If I May",
-"t": "2026-12-24T10:26:00+01:00",
-"artist": "Blackalicious",
-"title": "If I May"
-},
-{
-"id": "2026-12-24T10:22|Jamie T|Tallahassee",
-"t": "2026-12-24T10:22:00+01:00",
-"artist": "Jamie T",
-"title": "Tallahassee"
-},
-{
-"id": "2026-12-24T10:19|The Boxer Rebellion|Weapon",
-"t": "2026-12-24T10:19:00+01:00",
-"artist": "The Boxer Rebellion",
-"title": "Weapon"
-},
-{
-"id": "2026-12-24T10:08|La Roux|Bulletproof",
-"t": "2026-12-24T10:08:00+01:00",
-"artist": "La Roux",
-"title": "Bulletproof"
-},
-{
-"id": "2026-12-24T10:04|Get Well Soon|Siri, What Ruined The West ?",
-"t": "2026-12-24T10:04:00+01:00",
-"artist": "Get Well Soon",
-"title": "Siri, What Ruined The West ?"
-},
-{
-"id": "2026-12-24T09:55|Automatic|Shadowplay",
-"t": "2026-12-24T09:55:00+01:00",
-"artist": "Automatic",
-"title": "Shadowplay"
 }
 ]
 }
