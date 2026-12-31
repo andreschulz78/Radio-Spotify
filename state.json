@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T11:59:47.874423+01:00",
+"updated": "2026-12-31T12:11:47.874819+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T11:51:47.874147+01:00",
+"synced": "2026-12-31T12:07:47.874712+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,16 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 65
+"2026-12-31": 70
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsrNw1iTfHP3n7OHpJ7iv7JQP+dn5t",
+"snapshot": "AAAssbcQsoBHY8xvhkUHkHbhTpnGmE8L",
 "playlist": [
+[
+"2026-12-31T11:56|The Drums feat. Mareux|It Didn't Matter",
+"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
 [
 "2026-12-31T11:47|Ton Steine Scherben|Halt dich an deiner Liebe fest",
 "spotify:track:0UIJh1j0OqO7se1J3JeX1X"
@@ -3060,10 +3064,6 @@
 "spotify:track:1Zyyi3VfnbVPt6IlodhXKx"
 ],
 [
-"2026-12-24T12:07|Bilderbuch|Baby Junkie",
-"spotify:track:1bPs9oNEaAEUYfCL7tH79W"
-],
-[
 "2026-12-24T12:04|Black Marble|Jim Carol New Year",
 "spotify:track:3UhXNJjt6Y0sNCEwwhoJnT"
 ],
@@ -3345,6 +3345,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T12:06|José González|A Perfect Storm",
+"t": "2026-12-31T12:06:00+01:00",
+"artist": "José González",
+"title": "A Perfect Storm"
+},
+{
+"id": "2026-12-31T11:56|The Drums feat. Mareux|It Didn't Matter",
+"t": "2026-12-31T11:56:00+01:00",
+"artist": "The Drums feat. Mareux",
+"title": "It Didn't Matter"
+},
 {
 "id": "2026-12-31T11:47|Ton Steine Scherben|Halt dich an deiner Liebe fest",
 "t": "2026-12-31T11:47:00+01:00",
@@ -8078,18 +8090,6 @@
 "t": "2026-12-24T12:12:00+01:00",
 "artist": "Sufjan Stevens",
 "title": "Get Behind Me, Santa"
-},
-{
-"id": "2026-12-24T12:07|Bilderbuch|Baby Junkie",
-"t": "2026-12-24T12:07:00+01:00",
-"artist": "Bilderbuch",
-"title": "Baby Junkie"
-},
-{
-"id": "2026-12-24T12:04|Black Marble|Jim Carol New Year",
-"t": "2026-12-24T12:04:00+01:00",
-"artist": "Black Marble",
-"title": "Jim Carol New Year"
 }
 ]
 }
