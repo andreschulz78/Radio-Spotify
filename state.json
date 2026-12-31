@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31T07:29:39.813164+01:00",
+"updated": "2026-12-31T07:41:39.813505+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2026-12-31T07:21:39.812924+01:00",
+"synced": "2026-12-31T07:37:39.813397+01:00",
 "pruned": "2026-12-31",
 "calls": {
 "2026-12-24": 131,
@@ -13,12 +13,20 @@
 "2026-12-28": 137,
 "2026-12-29": 123,
 "2026-12-30": 150,
-"2026-12-31": 18
+"2026-12-31": 24
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAsmerk6Pq9PyuLauyPG2zN3nlt+hCF",
+"snapshot": "AAAsnRazvdk/O+5Q3GH+rwrZ+kk8Wwwh",
 "playlist": [
+[
+"2026-12-31T07:31|Rex Orange County|2008",
+"spotify:track:6P9k0dC9CP1g4ZlSzQn90M"
+],
+[
+"2026-12-31T07:25|GusGus feat. VÖK|Higher",
+"spotify:track:4wRbwdXdHYs1qHSi9Un1pz"
+],
 [
 "2026-12-31T07:15|Tame Impala|Patience",
 "spotify:track:2drEUEg0TYQR6dDEHkpuPE"
@@ -3060,10 +3068,6 @@
 "spotify:track:0Qx3qKuxva1yUVaY3yz4PA"
 ],
 [
-"2026-12-24T07:37|Ayele|Fractured (Radio Edit)",
-"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
-],
-[
 "2026-12-24T07:31|Working Men's Club|Circumference (Radio Edit)",
 "spotify:track:2Xi64OY33XLXTDhUGYg5Uc"
 ],
@@ -3177,6 +3181,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2026-12-31T07:36|Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson|Rush",
+"t": "2026-12-31T07:36:00+01:00",
+"artist": "Bluestaeb feat. Rayana Jay, Ric Wilson, Kamal Wilson",
+"title": "Rush"
+},
+{
+"id": "2026-12-31T07:34|Balu Brigada|But I Do",
+"t": "2026-12-31T07:34:00+01:00",
+"artist": "Balu Brigada",
+"title": "But I Do"
+},
+{
+"id": "2026-12-31T07:31|Rex Orange County|2008",
+"t": "2026-12-31T07:31:00+01:00",
+"artist": "Rex Orange County",
+"title": "2008"
+},
+{
+"id": "2026-12-31T07:25|GusGus feat. VÖK|Higher",
+"t": "2026-12-31T07:25:00+01:00",
+"artist": "GusGus feat. VÖK",
+"title": "Higher"
+},
 {
 "id": "2026-12-31T07:15|Tame Impala|Patience",
 "t": "2026-12-31T07:15:00+01:00",
@@ -7922,18 +7950,6 @@
 "t": "2026-12-24T07:45:00+01:00",
 "artist": "Hard-Fi",
 "title": "Can't Get Along (Without You)"
-},
-{
-"id": "2026-12-24T07:37|Ayele|Fractured (Radio Edit)",
-"t": "2026-12-24T07:37:00+01:00",
-"artist": "Ayele",
-"title": "Fractured (Radio Edit)"
-},
-{
-"id": "2026-12-24T07:31|Working Men's Club|Circumference (Radio Edit)",
-"t": "2026-12-24T07:31:00+01:00",
-"artist": "Working Men's Club",
-"title": "Circumference (Radio Edit)"
 }
 ]
 }
