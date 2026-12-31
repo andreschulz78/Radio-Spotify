@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:11:47.882184+01:00",
+"updated": "2026-12-31T16:23:47.882516+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8066,24 +8066,6 @@
 "t": "2026-12-24T16:31:00+01:00",
 "artist": "Leon Bridges",
 "title": "Talk it over"
-},
-{
-"id": "2026-12-24T16:22|The Hives & Cyndi Lauper|A Christmas Duel",
-"t": "2026-12-24T16:22:00+01:00",
-"artist": "The Hives & Cyndi Lauper",
-"title": "A Christmas Duel"
-},
-{
-"id": "2026-12-24T16:18|Macy Gray & Vonda Shepard|Winter Wonderland",
-"t": "2026-12-24T16:18:00+01:00",
-"artist": "Macy Gray & Vonda Shepard",
-"title": "Winter Wonderland"
-},
-{
-"id": "2026-12-24T16:12|Ibeyi|Hurry Hurry",
-"t": "2026-12-24T16:12:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
 }
 ]
 }
