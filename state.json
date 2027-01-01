@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T07:44:59.457830+01:00",
+"updated": "2027-01-01T07:56:59.458169+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T07:40:59.457714+01:00",
+"synced": "2027-01-01T07:56:59.458169+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 26
+"2027-01-01": 28
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs2+eTW6yRioZn6vLNXzgTSU3kywh7",
+"snapshot": "AAAs3Fgua2K4Uoi0ZrhLYOj81EKQp+3/",
 "playlist": [
+[
+"2027-01-01T07:51|Dope Lemon|Rose Pink Cadillac",
+"spotify:track:2R0Vunf0O9ylUQtL6yTaOK"
+],
+[
+"2027-01-01T07:45|America|A Horse With No Name",
+"spotify:track:54eZmuggBFJbV7k248bTTt"
+],
+[
+"2027-01-01T07:42|Laura Lee & the Jettes|Glutamat",
+"spotify:track:3FA7Ar7sZpSRpS0hHoicHD"
+],
 [
 "2027-01-01T07:32|Erykah Badu|Appletree",
 "spotify:track:00ceVqQBhF9Angv9jSkNtW"
@@ -3113,6 +3125,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T07:51|Dope Lemon|Rose Pink Cadillac",
+"t": "2027-01-01T07:51:00+01:00",
+"artist": "Dope Lemon",
+"title": "Rose Pink Cadillac"
+},
+{
+"id": "2027-01-01T07:45|America|A Horse With No Name",
+"t": "2027-01-01T07:45:00+01:00",
+"artist": "America",
+"title": "A Horse With No Name"
+},
+{
+"id": "2027-01-01T07:42|Laura Lee & the Jettes|Glutamat",
+"t": "2027-01-01T07:42:00+01:00",
+"artist": "Laura Lee & the Jettes",
+"title": "Glutamat"
+},
 {
 "id": "2027-01-01T07:32|Erykah Badu|Appletree",
 "t": "2027-01-01T07:32:00+01:00",
@@ -7768,24 +7798,6 @@
 "t": "2026-12-25T07:57:00+01:00",
 "artist": "Donkey Kid",
 "title": "Goldmine"
-},
-{
-"id": "2026-12-25T07:54|Grinderman|Palaces Of Montezuma",
-"t": "2026-12-25T07:54:00+01:00",
-"artist": "Grinderman",
-"title": "Palaces Of Montezuma"
-},
-{
-"id": "2026-12-25T07:52|MiA.|Linker Haken",
-"t": "2026-12-25T07:52:00+01:00",
-"artist": "MiA.",
-"title": "Linker Haken"
-},
-{
-"id": "2026-12-25T07:48|Yael Naim|Let It Transform You",
-"t": "2026-12-25T07:48:00+01:00",
-"artist": "Yael Naim",
-"title": "Let It Transform You"
 }
 ]
 }
