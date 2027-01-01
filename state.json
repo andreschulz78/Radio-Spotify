@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T07:08:59.456895+01:00",
+"updated": "2027-01-01T07:20:59.457165+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 19
+"2027-01-01": 20
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3085,6 +3085,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T07:15|Elfi|A2",
+"t": "2027-01-01T07:15:00+01:00",
+"artist": "Elfi",
+"title": "A2"
+},
+{
+"id": "2027-01-01T07:11|The Cure|A Fragile Thing (Mark Saunders Heartbroken Remix)",
+"t": "2027-01-01T07:11:00+01:00",
+"artist": "The Cure",
+"title": "A Fragile Thing (Mark Saunders Heartbroken Remix)"
+},
+{
+"id": "2027-01-01T07:05|Django Django|Swimming At Night",
+"t": "2027-01-01T07:05:00+01:00",
+"artist": "Django Django",
+"title": "Swimming At Night"
+},
 {
 "id": "2027-01-01T06:59|Carole King|I Feel The Earth Move",
 "t": "2027-01-01T06:59:00+01:00",
@@ -7752,24 +7770,6 @@
 "t": "2026-12-25T07:23:00+01:00",
 "artist": "Tomberlin",
 "title": "Wasted"
-},
-{
-"id": "2026-12-25T07:19|Travis|Re-offender",
-"t": "2026-12-25T07:19:00+01:00",
-"artist": "Travis",
-"title": "Re-offender"
-},
-{
-"id": "2026-12-25T07:15|Joy Crookes|When You Were Mine",
-"t": "2026-12-25T07:15:00+01:00",
-"artist": "Joy Crookes",
-"title": "When You Were Mine"
-},
-{
-"id": "2026-12-25T07:10|Sons Of Sevilla|Midnight Glow",
-"t": "2026-12-25T07:10:00+01:00",
-"artist": "Sons Of Sevilla",
-"title": "Midnight Glow"
 }
 ]
 }
