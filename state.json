@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T11:44:59.464514+01:00",
+"updated": "2027-01-01T13:35:13.150213+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T11:40:59.464384+01:00",
+"synced": "2027-01-01T13:35:13.150213+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,76 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 61
+"2027-01-01": 66
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs7v80OAby5m0XJmV+8LJM9kgbqy3R",
+"snapshot": "AAAs8D6f9dFy8Wn3KN68M6V5ByosXeYa",
 "playlist": [
+[
+"2027-01-01T13:32|Mine|Dunkel",
+"spotify:track:2UCO6MiyQaUz0ZNAmFppnO"
+],
+[
+"2027-01-01T13:24|Angine de Poitrine|Fabienk",
+"spotify:track:4UXwfhy8RTOcH0QWJF8SMg"
+],
+[
+"2027-01-01T13:18|Apparat|Little Feet (Radio Edit)",
+"spotify:track:4urSQgCa5bJxrncJj6V68e"
+],
+[
+"2027-01-01T13:08|New German Cinema|Water Drops",
+"spotify:track:65SwobxDwUigYvd91PIAuF"
+],
+[
+"2027-01-01T13:05|Jungle|Someday, Somewhere",
+"spotify:track:20FqWsyuUaQTU5tk4nP6eN"
+],
+[
+"2027-01-01T12:57|The Avalanches feat. Karen O|Blue Shadows",
+"spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
+],
+[
+"2027-01-01T12:53|Tyler Ballgame|For The First Time, Again",
+"spotify:track:3U6hRsB4wRDjsg2pEsJWhA"
+],
+[
+"2027-01-01T12:43|TOMORA|The Thing (Edit)",
+"spotify:track:43EE1xyVwIskJP13cJZJ6j"
+],
+[
+"2027-01-01T12:35|Innenräume|Im Gegenlicht",
+"spotify:track:2ubG5Lo2I8hs3GzaVf7vdD"
+],
+[
+"2027-01-01T12:31|Farin Urlaub|Happy 2bD",
+"spotify:track:5j7aMQjpqt5DpqqbxE0S7O"
+],
+[
+"2027-01-01T12:26|Benjamin Clementine|In Fact You Know You Gotto Go",
+"spotify:track:4cWEdRTQ8sg4QaTBIGn06j"
+],
+[
+"2027-01-01T12:20|Peter Fox & 2nd Movement|Tilt !",
+"spotify:track:2MG43BjnZcOxPGmMq2W58C"
+],
+[
+"2027-01-01T12:15|MINE|Ohne dich",
+"spotify:track:51jcg2CLpbZ4N41meJTpS8"
+],
+[
+"2027-01-01T12:10|Antony Szmierek|Chalk (Radio Edit)",
+"spotify:track:5HdeMdzAlNKwCM4L9cjehN"
+],
+[
+"2027-01-01T12:05|Hot Chip|Random Violence (Radio Edit)",
+"spotify:track:0T3vTM8KUAwGMukdAhNVj2"
+],
+[
+"2027-01-01T11:57|Mumford & Sons|Alleycat",
+"spotify:track:3MtVQlX0ZSPqs7d1Tn0g4m"
+],
 [
 "2027-01-01T11:37|Kings Of Leon|My Whole World",
 "spotify:track:2tfc81XZfVReM0kYQqv7o3"
@@ -1558,6 +1622,10 @@
 [
 "2026-12-29T11:21|Hot Chip feat. Beth Ditto|Me In Your Head (Radio Edit)",
 "spotify:track:7vQXPJFTVl9co8Fxqeb4yq"
+],
+[
+"2026-12-29T11:10|Kosmo Koslowski|Lied der Seeräuber-Jenny",
+"spotify:track:4ZX9hjKfSr5UGMJPM7YPGA"
 ],
 [
 "2026-12-29T11:05|Andrew Collberg|Hi Hopes (Edit)",
@@ -3273,6 +3341,114 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T13:32|Mine|Dunkel",
+"t": "2027-01-01T13:32:00+01:00",
+"artist": "Mine",
+"title": "Dunkel"
+},
+{
+"id": "2027-01-01T13:24|Angine de Poitrine|Fabienk",
+"t": "2027-01-01T13:24:00+01:00",
+"artist": "Angine de Poitrine",
+"title": "Fabienk"
+},
+{
+"id": "2027-01-01T13:18|Apparat|Little Feet (Radio Edit)",
+"t": "2027-01-01T13:18:00+01:00",
+"artist": "Apparat",
+"title": "Little Feet (Radio Edit)"
+},
+{
+"id": "2027-01-01T13:08|New German Cinema|Water Drops",
+"t": "2027-01-01T13:08:00+01:00",
+"artist": "New German Cinema",
+"title": "Water Drops"
+},
+{
+"id": "2027-01-01T13:05|Jungle|Someday, Somewhere",
+"t": "2027-01-01T13:05:00+01:00",
+"artist": "Jungle",
+"title": "Someday, Somewhere"
+},
+{
+"id": "2027-01-01T12:57|The Avalanches feat. Karen O|Blue Shadows",
+"t": "2027-01-01T12:57:00+01:00",
+"artist": "The Avalanches feat. Karen O",
+"title": "Blue Shadows"
+},
+{
+"id": "2027-01-01T12:53|Tyler Ballgame|For The First Time, Again",
+"t": "2027-01-01T12:53:00+01:00",
+"artist": "Tyler Ballgame",
+"title": "For The First Time, Again"
+},
+{
+"id": "2027-01-01T12:43|TOMORA|The Thing (Edit)",
+"t": "2027-01-01T12:43:00+01:00",
+"artist": "TOMORA",
+"title": "The Thing (Edit)"
+},
+{
+"id": "2027-01-01T12:35|Innenräume|Im Gegenlicht",
+"t": "2027-01-01T12:35:00+01:00",
+"artist": "Innenräume",
+"title": "Im Gegenlicht"
+},
+{
+"id": "2027-01-01T12:31|Farin Urlaub|Happy 2bD",
+"t": "2027-01-01T12:31:00+01:00",
+"artist": "Farin Urlaub",
+"title": "Happy 2bD"
+},
+{
+"id": "2027-01-01T12:26|Benjamin Clementine|In Fact You Know You Gotto Go",
+"t": "2027-01-01T12:26:00+01:00",
+"artist": "Benjamin Clementine",
+"title": "In Fact You Know You Gotto Go"
+},
+{
+"id": "2027-01-01T12:20|Peter Fox & 2nd Movement|Tilt !",
+"t": "2027-01-01T12:20:00+01:00",
+"artist": "Peter Fox & 2nd Movement",
+"title": "Tilt !"
+},
+{
+"id": "2027-01-01T12:15|MINE|Ohne dich",
+"t": "2027-01-01T12:15:00+01:00",
+"artist": "MINE",
+"title": "Ohne dich"
+},
+{
+"id": "2027-01-01T12:10|Antony Szmierek|Chalk (Radio Edit)",
+"t": "2027-01-01T12:10:00+01:00",
+"artist": "Antony Szmierek",
+"title": "Chalk (Radio Edit)"
+},
+{
+"id": "2027-01-01T12:05|Hot Chip|Random Violence (Radio Edit)",
+"t": "2027-01-01T12:05:00+01:00",
+"artist": "Hot Chip",
+"title": "Random Violence (Radio Edit)"
+},
+{
+"id": "2027-01-01T11:57|Mumford & Sons|Alleycat",
+"t": "2027-01-01T11:57:00+01:00",
+"artist": "Mumford & Sons",
+"title": "Alleycat"
+},
+{
+"id": "2027-01-01T11:49|Danger Dan|Wenn man Nazis so behandelte wie Frauen",
+"t": "2027-01-01T11:49:00+01:00",
+"artist": "Danger Dan",
+"title": "Wenn man Nazis so behandelte wie Frauen"
+},
+{
+"id": "2027-01-01T11:43|Yael Naim|Wow",
+"t": "2027-01-01T11:43:00+01:00",
+"artist": "Yael Naim",
+"title": "Wow"
+},
 {
 "id": "2027-01-01T11:37|Kings Of Leon|My Whole World",
 "t": "2027-01-01T11:37:00+01:00",
@@ -7868,108 +8044,6 @@
 "t": "2026-12-25T13:36:00+01:00",
 "artist": "Frank Sinatra",
 "title": "Jingle bells"
-},
-{
-"id": "2026-12-25T13:27|Dresdner Kreuzchor|Stille Nacht, heilige Nacht",
-"t": "2026-12-25T13:27:00+01:00",
-"artist": "Dresdner Kreuzchor",
-"title": "Stille Nacht, heilige Nacht"
-},
-{
-"id": "2026-12-25T13:22|John Williams & Chorus|Carol Of The Bells (Home Alone Soundtrack)",
-"t": "2026-12-25T13:22:00+01:00",
-"artist": "John Williams & Chorus",
-"title": "Carol Of The Bells (Home Alone Soundtrack)"
-},
-{
-"id": "2026-12-25T13:19|Chuck Berry|Run Rudolph run",
-"t": "2026-12-25T13:19:00+01:00",
-"artist": "Chuck Berry",
-"title": "Run Rudolph run"
-},
-{
-"id": "2026-12-25T13:09|The Jackson Five|Santa Claus is coming to town",
-"t": "2026-12-25T13:09:00+01:00",
-"artist": "The Jackson Five",
-"title": "Santa Claus is coming to town"
-},
-{
-"id": "2026-12-25T13:05|AC/DC|Mistress for Christmas",
-"t": "2026-12-25T13:05:00+01:00",
-"artist": "AC/DC",
-"title": "Mistress for Christmas"
-},
-{
-"id": "2026-12-25T12:55|Knorkator|Weihnachtsschimpfe",
-"t": "2026-12-25T12:55:00+01:00",
-"artist": "Knorkator",
-"title": "Weihnachtsschimpfe"
-},
-{
-"id": "2026-12-25T12:50|Frank Sinatra|Have yourself a merry little Christmas",
-"t": "2026-12-25T12:50:00+01:00",
-"artist": "Frank Sinatra",
-"title": "Have yourself a merry little Christmas"
-},
-{
-"id": "2026-12-25T12:42|The Kinks|Father Christmas",
-"t": "2026-12-25T12:42:00+01:00",
-"artist": "The Kinks",
-"title": "Father Christmas"
-},
-{
-"id": "2026-12-25T12:39|The Yobs|Rub a Dum Dum",
-"t": "2026-12-25T12:39:00+01:00",
-"artist": "The Yobs",
-"title": "Rub a Dum Dum"
-},
-{
-"id": "2026-12-25T12:35|Bob Dylan|Must be Santa",
-"t": "2026-12-25T12:35:00+01:00",
-"artist": "Bob Dylan",
-"title": "Must be Santa"
-},
-{
-"id": "2026-12-25T12:29|Enno Bunger|O je, Tannenbaum!",
-"t": "2026-12-25T12:29:00+01:00",
-"artist": "Enno Bunger",
-"title": "O je, Tannenbaum!"
-},
-{
-"id": "2026-12-25T12:21|Elton John|Step into Christmas",
-"t": "2026-12-25T12:21:00+01:00",
-"artist": "Elton John",
-"title": "Step into Christmas"
-},
-{
-"id": "2026-12-25T12:10|Karel Svoboda|Drei Haselnüsse für Aschenbrödel (Titelthema)",
-"t": "2026-12-25T12:10:00+01:00",
-"artist": "Karel Svoboda",
-"title": "Drei Haselnüsse für Aschenbrödel (Titelthema)"
-},
-{
-"id": "2026-12-25T12:05|Beatsteaks|Merry Xmas everybody",
-"t": "2026-12-25T12:05:00+01:00",
-"artist": "Beatsteaks",
-"title": "Merry Xmas everybody"
-},
-{
-"id": "2026-12-25T11:56|Sinéad O'Connor|Silent Night",
-"t": "2026-12-25T11:56:00+01:00",
-"artist": "Sinéad O'Connor",
-"title": "Silent Night"
-},
-{
-"id": "2026-12-25T11:51|Erdmöbel|Weihnachten",
-"t": "2026-12-25T11:51:00+01:00",
-"artist": "Erdmöbel",
-"title": "Weihnachten"
-},
-{
-"id": "2026-12-25T11:47|Scott Matthew feat. Sia|Silent nights",
-"t": "2026-12-25T11:47:00+01:00",
-"artist": "Scott Matthew feat. Sia",
-"title": "Silent nights"
 }
 ]
 }
