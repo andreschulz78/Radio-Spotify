@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T18:47:13.159287+01:00",
+"updated": "2027-01-01T18:59:13.159630+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T18:39:13.159052+01:00",
+"synced": "2027-01-01T18:55:13.159513+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,28 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 109
+"2027-01-01": 112
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtBE5rE6PUtThd7jaKzFBHW8gNmURu",
+"snapshot": "AAAtBdHfQoT6jIKsghDM7Gwc4XTd7rtu",
 "playlist": [
+[
+"2027-01-01T18:48|Danger Dan|Keine Angst",
+"spotify:track:3JZQu2KQwQ0mwtzZEaKB0W"
+],
+[
+"2027-01-01T18:40|Nichtseattle|Ich mit Brille",
+"spotify:track:1C0Lpji3kKe7rZie1LC4bx"
+],
+[
+"2027-01-01T18:35|Fontaines D.C. & ROSALIA|Where Is Gone?",
+"spotify:track:6ZH1yeWUf3Xp2XO0EZk91i"
+],
+[
+"2027-01-01T18:30|Sophia Kennedy|Schenke mir ein",
+"spotify:track:1nh7tFgkfO0Q7B6EAdUaJ2"
+],
 [
 "2027-01-01T18:26|Danger Dan|Dass es hier so schön ist",
 "spotify:track:1HGb9YabpkJHq6i8A1HY6n"
@@ -3545,6 +3561,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T18:48|Danger Dan|Keine Angst",
+"t": "2027-01-01T18:48:00+01:00",
+"artist": "Danger Dan",
+"title": "Keine Angst"
+},
 {
 "id": "2027-01-01T18:40|Nichtseattle|Ich mit Brille",
 "t": "2027-01-01T18:40:00+01:00",
@@ -8248,12 +8270,6 @@
 "t": "2026-12-26T06:03:00+01:00",
 "artist": "Ruti",
 "title": "Luh Luh Love"
-},
-{
-"id": "2026-12-25T18:50|John Lennon|Happy Xmas (War Is Over)",
-"t": "2026-12-25T18:50:00+01:00",
-"artist": "John Lennon",
-"title": "Happy Xmas (War Is Over)"
 }
 ]
 }
