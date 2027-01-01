@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T08:56:59.459882+01:00",
+"updated": "2027-01-01T09:08:59.460190+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T08:44:59.459548+01:00",
+"synced": "2027-01-01T09:00:59.459998+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,28 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 38
+"2027-01-01": 39
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs4u88vizjNyLnJ6Q33Ydb8jtDf/jX",
+"snapshot": "AAAs40/lZW9TSuikIYz85tIbUhyjw7ho",
 "playlist": [
+[
+"2027-01-01T08:55|Damien Jurado|Lon Bella",
+"spotify:track:1FYaR4XJKg3NHAc8v4UUzd"
+],
+[
+"2027-01-01T08:47|Automatic|Shadowplay",
+"spotify:track:0pT1m2UpNBliUb6W7S7YzA"
+],
+[
+"2027-01-01T08:42|A Tribe Called Quest|Can I Kick It?",
+"spotify:track:1gSDTZHemEViEBiXysrlo0"
+],
+[
+"2027-01-01T08:38|DJ Koze feat. Arnim Teutoburg-Weiß & The Düsseldorf Düsterboys|Wie schön du bist",
+"spotify:track:1MOcTFQKehOrYWF6rZ9Sxx"
+],
 [
 "2027-01-01T08:32|Louis Ottley|Jeffrey's Son",
 "spotify:track:0uWDR6hzMrPWhgBiT6J9Zs"
@@ -3149,6 +3165,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T08:59|Air|Cherry Blossom Girl",
+"t": "2027-01-01T08:59:00+01:00",
+"artist": "Air",
+"title": "Cherry Blossom Girl"
+},
+{
+"id": "2027-01-01T08:55|Damien Jurado|Lon Bella",
+"t": "2027-01-01T08:55:00+01:00",
+"artist": "Damien Jurado",
+"title": "Lon Bella"
+},
 {
 "id": "2027-01-01T08:47|Automatic|Shadowplay",
 "t": "2027-01-01T08:47:00+01:00",
@@ -7816,18 +7844,6 @@
 "t": "2026-12-25T09:10:00+01:00",
 "artist": "Ella Fitzgerald",
 "title": "Sleigh Ride"
-},
-{
-"id": "2026-12-25T09:05|Bing Crosby|Mele Kalikimaka",
-"t": "2026-12-25T09:05:00+01:00",
-"artist": "Bing Crosby",
-"title": "Mele Kalikimaka"
-},
-{
-"id": "2026-12-25T08:58|Jungle|Carry On",
-"t": "2026-12-25T08:58:00+01:00",
-"artist": "Jungle",
-"title": "Carry On"
 }
 ]
 }
