@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T10:08:59.461797+01:00",
+"updated": "2027-01-01T10:20:59.462118+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T10:04:59.461689+01:00",
+"synced": "2027-01-01T10:20:59.462118+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 50
+"2027-01-01": 53
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs5+4GBc1nlgupgRb65Tn4vZ9lJIrz",
+"snapshot": "AAAs6DYOyTKjsbkaMzYP14TOl53x6FIN",
 "playlist": [
+[
+"2027-01-01T10:12|Father John Misty|The Payoff (Radio Edit)",
+"spotify:track:2WIcSjSoGt78KKBnzViTdC"
+],
+[
+"2027-01-01T10:07|Boards Of Canada|Prophecy At 1420 MHz",
+"spotify:track:4gYaI1S9Qug6B96E2HwxeN"
+],
 [
 "2027-01-01T09:57|Bonaparte|KiOSKO",
 "spotify:track:5seYGZRYuD3oPMxryJdvOk"
@@ -3209,6 +3217,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T10:12|Father John Misty|The Payoff (Radio Edit)",
+"t": "2027-01-01T10:12:00+01:00",
+"artist": "Father John Misty",
+"title": "The Payoff (Radio Edit)"
+},
+{
+"id": "2027-01-01T10:07|Boards Of Canada|Prophecy At 1420 MHz",
+"t": "2027-01-01T10:07:00+01:00",
+"artist": "Boards Of Canada",
+"title": "Prophecy At 1420 MHz"
+},
 {
 "id": "2027-01-01T09:57|Bonaparte|KiOSKO",
 "t": "2027-01-01T09:57:00+01:00",
@@ -7882,18 +7902,6 @@
 "t": "2026-12-25T10:30:00+01:00",
 "artist": "Tracey Thorn",
 "title": "Joy"
-},
-{
-"id": "2026-12-25T10:15|Girl In Red|Two Queens In A king Sized Bed",
-"t": "2026-12-25T10:15:00+01:00",
-"artist": "Girl In Red",
-"title": "Two Queens In A king Sized Bed"
-},
-{
-"id": "2026-12-25T10:09|Smith & Burrows|As The Snowflakes Fall",
-"t": "2026-12-25T10:09:00+01:00",
-"artist": "Smith & Burrows",
-"title": "As The Snowflakes Fall"
 }
 ]
 }
