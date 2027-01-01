@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T09:20:59.460529+01:00",
+"updated": "2027-01-01T09:32:59.460835+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T09:16:59.460420+01:00",
+"synced": "2027-01-01T09:32:59.460835+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 43
+"2027-01-01": 45
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs5MbX2CxgG2SfnzcZhL/vTtBXY/jr",
+"snapshot": "AAAs5Y7yk18IzzZm6m04eopgFLmQUQYC",
 "playlist": [
+[
+"2027-01-01T09:23|Farin Urlaub|999",
+"spotify:track:3gjUQ6BbmtinvqF2PUnzqz"
+],
+[
+"2027-01-01T09:16|Raye feat. Hans Zimmer|Click clack symphony.",
+"spotify:track:5PspYmmQ8nKESNTcBY2LlX"
+],
 [
 "2027-01-01T09:11|Muse|Cryogen",
 "spotify:track:5ITICFtTKxzcbR43ehRvsI"
@@ -3177,6 +3185,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T09:23|Farin Urlaub|999",
+"t": "2027-01-01T09:23:00+01:00",
+"artist": "Farin Urlaub",
+"title": "999"
+},
 {
 "id": "2027-01-01T09:16|Raye feat. Hans Zimmer|Click clack symphony.",
 "t": "2027-01-01T09:16:00+01:00",
@@ -7844,18 +7858,6 @@
 "t": "2026-12-25T09:46:00+01:00",
 "artist": "The Greedies",
 "title": "A Merry Jingle"
-},
-{
-"id": "2026-12-25T09:31|Kurtis Blow|Christmas Rappin' (Maxi)",
-"t": "2026-12-25T09:31:00+01:00",
-"artist": "Kurtis Blow",
-"title": "Christmas Rappin' (Maxi)"
-},
-{
-"id": "2026-12-25T09:26|Broilers|Grauer Schnee",
-"t": "2026-12-25T09:26:00+01:00",
-"artist": "Broilers",
-"title": "Grauer Schnee"
 }
 ]
 }
