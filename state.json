@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T15:47:13.154055+01:00",
+"updated": "2027-01-01T15:59:13.154404+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T15:43:13.153943+01:00",
+"synced": "2027-01-01T15:59:13.154404+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,28 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 89
+"2027-01-01": 90
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs+QbMXUhOlHyfqH1ndYlwd0Pr6liT",
+"snapshot": "AAAs+hLnJc4yhOiMGfFI/aTPJTyRWmC5",
 "playlist": [
+[
+"2027-01-01T15:52|Wanda|Salbei (Single Edit)",
+"spotify:track:1KTt6NGF0ZvnBtNBWTEBiU"
+],
+[
+"2027-01-01T15:48|Interpol|Iron City",
+"spotify:track:7o9gwmscHBXh6sUEYkWQ4e"
+],
+[
+"2027-01-01T15:44|Bilderbuch|Push Reality",
+"spotify:track:7sNLEBqGGmDu6WOJQZagcD"
+],
+[
+"2027-01-01T15:38|Die Toten Hosen mit Farin Urlaub|Hier sind die Hosen",
+"spotify:track:18wnsLqIbBs2Ejf4IEjBbx"
+],
 [
 "2027-01-01T15:32|Phoebe Bridgers|Lost Boys (Radio Edit)",
 "spotify:track:2Rbkkd9pKlLtBOhsp5NmSI"
@@ -3429,6 +3445,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T15:52|Wanda|Salbei (Single Edit)",
+"t": "2027-01-01T15:52:00+01:00",
+"artist": "Wanda",
+"title": "Salbei (Single Edit)"
+},
+{
+"id": "2027-01-01T15:48|Interpol|Iron City",
+"t": "2027-01-01T15:48:00+01:00",
+"artist": "Interpol",
+"title": "Iron City"
+},
+{
+"id": "2027-01-01T15:44|Bilderbuch|Push Reality",
+"t": "2027-01-01T15:44:00+01:00",
+"artist": "Bilderbuch",
+"title": "Push Reality"
+},
 {
 "id": "2027-01-01T15:38|Die Toten Hosen mit Farin Urlaub|Hier sind die Hosen",
 "t": "2027-01-01T15:38:00+01:00",
@@ -8108,24 +8142,6 @@
 "t": "2026-12-25T16:05:00+01:00",
 "artist": "Die Roten Rosen",
 "title": "Weihnachtsmann vom Dach"
-},
-{
-"id": "2026-12-25T15:58|Aurora Lacasa, Frank Schöbel, Odette, Dominique|Wir haben einen Weihnachtsbaum",
-"t": "2026-12-25T15:58:00+01:00",
-"artist": "Aurora Lacasa, Frank Schöbel, Odette, Dominique",
-"title": "Wir haben einen Weihnachtsbaum"
-},
-{
-"id": "2026-12-25T15:55|Aurora Lacasa, Frank Schöbel, Odette, Dominique|Weihnachten in Familie",
-"t": "2026-12-25T15:55:00+01:00",
-"artist": "Aurora Lacasa, Frank Schöbel, Odette, Dominique",
-"title": "Weihnachten in Familie"
-},
-{
-"id": "2026-12-25T15:50|Sufjan Stevens|That Was The Worst Christmas Ever!",
-"t": "2026-12-25T15:50:00+01:00",
-"artist": "Sufjan Stevens",
-"title": "That Was The Worst Christmas Ever!"
 }
 ]
 }
