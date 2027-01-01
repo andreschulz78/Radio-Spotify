@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T15:11:13.152987+01:00",
+"updated": "2027-01-01T15:23:13.153350+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -8098,18 +8098,6 @@
 "t": "2026-12-25T15:33:00+01:00",
 "artist": "Basement 5",
 "title": "Last White Christmas"
-},
-{
-"id": "2026-12-25T15:22|Thüringisches Kammerorchester Weimar; Rundfunk-Jugendchor Wernigerode|Weihnachtsoratorium BWV 248: Jauchzet, frohlocket (Kantate 1)",
-"t": "2026-12-25T15:22:00+01:00",
-"artist": "Thüringisches Kammerorchester Weimar; Rundfunk-Jugendchor Wernigerode",
-"title": "Weihnachtsoratorium BWV 248: Jauchzet, frohlocket (Kantate 1)"
-},
-{
-"id": "2026-12-25T15:18|The Smashing Pumpkins|Christmastime",
-"t": "2026-12-25T15:18:00+01:00",
-"artist": "The Smashing Pumpkins",
-"title": "Christmastime"
 }
 ]
 }
