@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T06:44:59.456271+01:00",
+"updated": "2027-01-01T06:56:59.456605+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T06:36:59.456032+01:00",
+"synced": "2027-01-01T06:52:59.456491+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,16 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 9
+"2027-01-01": 15
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs1FP62L/rhC932vthluEjaMuMitC/",
+"snapshot": "AAAs2Jk181F6yo3i4+j2x8ISaJMBvk+O",
 "playlist": [
+[
+"2027-01-01T06:45|Soap&Skin|Italy",
+"spotify:track:5vSo0CY7D6DjfUNXaws16Y"
+],
 [
 "2027-01-01T06:33|Lemonheads|It's A Shame About Ray",
 "spotify:track:7q6Af0HbiQmg4WN3LPWSu7"
@@ -3036,10 +3040,6 @@
 "spotify:track:0x0OjST3CNulTlhzLybBc9"
 ],
 [
-"2026-12-25T06:52|CECI feat. Lords of Lounge|Honey Honey",
-"spotify:track:1I3D3G5pwYFKNYGIYTLRCq"
-],
-[
 "2026-12-25T06:50|Kim Gordon|Play Me",
 "spotify:track:3r8jMGukBwtwapk6C8QrA3"
 ],
@@ -3069,6 +3069,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T06:51|Mother Soki|Thicken",
+"t": "2027-01-01T06:51:00+01:00",
+"artist": "Mother Soki",
+"title": "Thicken"
+},
+{
+"id": "2027-01-01T06:49|Kollektiv Turmstrasse feat. Joel Stewart|When The Lights Go Lower",
+"t": "2027-01-01T06:49:00+01:00",
+"artist": "Kollektiv Turmstrasse feat. Joel Stewart",
+"title": "When The Lights Go Lower"
+},
+{
+"id": "2027-01-01T06:45|Soap&Skin|Italy",
+"t": "2027-01-01T06:45:00+01:00",
+"artist": "Soap&Skin",
+"title": "Italy"
+},
+{
+"id": "2027-01-01T06:41|Echt|Junimond",
+"t": "2027-01-01T06:41:00+01:00",
+"artist": "Echt",
+"title": "Junimond"
+},
 {
 "id": "2027-01-01T06:33|Lemonheads|It's A Shame About Ray",
 "t": "2027-01-01T06:33:00+01:00",
@@ -7736,18 +7760,6 @@
 "t": "2026-12-25T06:57:00+01:00",
 "artist": "Whitney",
 "title": "Kansas"
-},
-{
-"id": "2026-12-25T06:52|CECI feat. Lords of Lounge|Honey Honey",
-"t": "2026-12-25T06:52:00+01:00",
-"artist": "CECI feat. Lords of Lounge",
-"title": "Honey Honey"
-},
-{
-"id": "2026-12-25T06:50|Kim Gordon|Play Me",
-"t": "2026-12-25T06:50:00+01:00",
-"artist": "Kim Gordon",
-"title": "Play Me"
 }
 ]
 }
