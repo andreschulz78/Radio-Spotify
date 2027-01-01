@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T18:11:13.158235+01:00",
+"updated": "2027-01-01T18:23:13.158587+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T18:07:13.158122+01:00",
+"synced": "2027-01-01T18:23:13.158587+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 107
+"2027-01-01": 108
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtAgtJs/3uDSCa2m/IlCNrY2MUFAQ4",
+"snapshot": "AAAtA9oKAg+JJ9XR0i+39rb/DZYKsHwd",
 "playlist": [
+[
+"2027-01-01T18:17|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
+"spotify:track:5l4Gq3UC0dHKSExIf5xD9N"
+],
+[
+"2027-01-01T18:11|Nichtseattle|Meine Ladies",
+"spotify:track:2KzhbaZMPr8G4oOAS1jnvu"
+],
+[
+"2027-01-01T18:05|Vince Staples|Cotton",
+"spotify:track:2Dh62ulfuwM2lOWPy4TLEb"
+],
 [
 "2027-01-01T17:55|Harry Styles|Aperture",
 "spotify:track:45Z3m6yazmAi4jZuW0tzW0"
@@ -3525,6 +3537,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T18:17|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
+"t": "2027-01-01T18:17:00+01:00",
+"artist": "Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar",
+"title": "Orange County"
+},
+{
+"id": "2027-01-01T18:11|Nichtseattle|Meine Ladies",
+"t": "2027-01-01T18:11:00+01:00",
+"artist": "Nichtseattle",
+"title": "Meine Ladies"
+},
 {
 "id": "2027-01-01T18:05|Vince Staples|Cotton",
 "t": "2027-01-01T18:05:00+01:00",
@@ -8222,18 +8246,6 @@
 "t": "2026-12-25T18:26:00+01:00",
 "artist": "Joni Mitchell",
 "title": "River"
-},
-{
-"id": "2026-12-25T18:18|Slade|Merry X-mas Everybody",
-"t": "2026-12-25T18:18:00+01:00",
-"artist": "Slade",
-"title": "Merry X-mas Everybody"
-},
-{
-"id": "2026-12-25T18:14|Queen|Thank God it's Christmas",
-"t": "2026-12-25T18:14:00+01:00",
-"artist": "Queen",
-"title": "Thank God it's Christmas"
 }
 ]
 }
