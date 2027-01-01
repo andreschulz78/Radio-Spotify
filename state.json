@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T15:35:13.153664+01:00",
+"updated": "2027-01-01T15:47:13.154055+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T15:27:13.153466+01:00",
+"synced": "2027-01-01T15:43:13.153943+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 86
+"2027-01-01": 89
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs+CjCt/7Phnn+S2u4rOLDIh63hlTg",
+"snapshot": "AAAs+QbMXUhOlHyfqH1ndYlwd0Pr6liT",
 "playlist": [
+[
+"2027-01-01T15:32|Phoebe Bridgers|Lost Boys (Radio Edit)",
+"spotify:track:2Rbkkd9pKlLtBOhsp5NmSI"
+],
+[
+"2027-01-01T15:28|James Blake|I Had a Dream She Took My Hand",
+"spotify:track:2hUOnJj6B7938kFBcPO6l5"
+],
 [
 "2027-01-01T15:23|Kevin Morby|Javelin",
 "spotify:track:66GKPLUMYSsSWirLHvEr0q"
@@ -3421,6 +3429,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T15:38|Die Toten Hosen mit Farin Urlaub|Hier sind die Hosen",
+"t": "2027-01-01T15:38:00+01:00",
+"artist": "Die Toten Hosen mit Farin Urlaub",
+"title": "Hier sind die Hosen"
+},
+{
+"id": "2027-01-01T15:32|Phoebe Bridgers|Lost Boys (Radio Edit)",
+"t": "2027-01-01T15:32:00+01:00",
+"artist": "Phoebe Bridgers",
+"title": "Lost Boys (Radio Edit)"
+},
+{
+"id": "2027-01-01T15:28|James Blake|I Had a Dream She Took My Hand",
+"t": "2027-01-01T15:28:00+01:00",
+"artist": "James Blake",
+"title": "I Had a Dream She Took My Hand"
+},
 {
 "id": "2027-01-01T15:23|Kevin Morby|Javelin",
 "t": "2027-01-01T15:23:00+01:00",
@@ -8100,18 +8126,6 @@
 "t": "2026-12-25T15:50:00+01:00",
 "artist": "Sufjan Stevens",
 "title": "That Was The Worst Christmas Ever!"
-},
-{
-"id": "2026-12-25T15:42|Element Of Crime|Weihnachten",
-"t": "2026-12-25T15:42:00+01:00",
-"artist": "Element Of Crime",
-"title": "Weihnachten"
-},
-{
-"id": "2026-12-25T15:38|The Ronettes|Sleigh Ride",
-"t": "2026-12-25T15:38:00+01:00",
-"artist": "The Ronettes",
-"title": "Sleigh Ride"
 }
 ]
 }
