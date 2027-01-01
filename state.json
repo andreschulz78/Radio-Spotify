@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T17:59:13.157888+01:00",
+"updated": "2027-01-01T18:11:13.158235+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T17:51:13.157665+01:00",
+"synced": "2027-01-01T18:07:13.158122+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 106
+"2027-01-01": 107
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtAReSnC1Hh9IY/tgMU0LRAUq/3Uye",
+"snapshot": "AAAtAgtJs/3uDSCa2m/IlCNrY2MUFAQ4",
 "playlist": [
+[
+"2027-01-01T17:55|Harry Styles|Aperture",
+"spotify:track:45Z3m6yazmAi4jZuW0tzW0"
+],
+[
+"2027-01-01T17:51|Bleachers|the van",
+"spotify:track:4C2o68XUoLpjvncsNsgwjA"
+],
 [
 "2027-01-01T17:46|Austra & Patrick Holland|Siren Reprise",
 "spotify:track:678wI419HyRL4qSTbXdyLu"
@@ -3517,6 +3525,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T18:05|Vince Staples|Cotton",
+"t": "2027-01-01T18:05:00+01:00",
+"artist": "Vince Staples",
+"title": "Cotton"
+},
+{
+"id": "2027-01-01T17:55|Harry Styles|Aperture",
+"t": "2027-01-01T17:55:00+01:00",
+"artist": "Harry Styles",
+"title": "Aperture"
+},
 {
 "id": "2027-01-01T17:51|Bleachers|the van",
 "t": "2027-01-01T17:51:00+01:00",
@@ -8214,12 +8234,6 @@
 "t": "2026-12-25T18:14:00+01:00",
 "artist": "Queen",
 "title": "Thank God it's Christmas"
-},
-{
-"id": "2026-12-25T18:06|Band Aid|Do they know it's Christmas?",
-"t": "2026-12-25T18:06:00+01:00",
-"artist": "Band Aid",
-"title": "Do they know it's Christmas?"
 }
 ]
 }
