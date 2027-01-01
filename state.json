@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:08:59.463451+01:00",
+"updated": "2027-01-01T11:20:59.463813+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3245,6 +3245,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T11:15|Aurora|All My Demons Greeting Me As A Friend",
+"t": "2027-01-01T11:15:00+01:00",
+"artist": "Aurora",
+"title": "All My Demons Greeting Me As A Friend"
+},
+{
+"id": "2027-01-01T11:10|Ex:Re|Radio Station",
+"t": "2027-01-01T11:10:00+01:00",
+"artist": "Ex:Re",
+"title": "Radio Station"
+},
+{
+"id": "2027-01-01T11:06|Leon Bridges|Light The Way",
+"t": "2027-01-01T11:06:00+01:00",
+"artist": "Leon Bridges",
+"title": "Light The Way"
+},
 {
 "id": "2027-01-01T10:57|Genesis Owusu|Human Again",
 "t": "2027-01-01T10:57:00+01:00",
@@ -7918,18 +7936,6 @@
 "t": "2026-12-25T11:23:00+01:00",
 "artist": "Rundfunk-Kinderchor Berlin",
 "title": "Sind die Lichter angezündet"
-},
-{
-"id": "2026-12-25T11:17|Sara Bareilles & Ingrid Michaelson|Winter Song",
-"t": "2026-12-25T11:17:00+01:00",
-"artist": "Sara Bareilles & Ingrid Michaelson",
-"title": "Winter Song"
-},
-{
-"id": "2026-12-25T11:14|The Free Design|Close your mouth (It's Christmas)",
-"t": "2026-12-25T11:14:00+01:00",
-"artist": "The Free Design",
-"title": "Close your mouth (It's Christmas)"
 }
 ]
 }
