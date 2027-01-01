@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T17:23:13.156796+01:00",
+"updated": "2027-01-01T17:35:13.157175+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T17:19:13.156677+01:00",
+"synced": "2027-01-01T17:35:13.157175+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 101
+"2027-01-01": 104
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs//CPRtarTDmZ54SRQwpPEuAS2Sco",
+"snapshot": "AAAtAN04OAUQ9DlKq46kvBJ9FETGKhPT",
 "playlist": [
+[
+"2027-01-01T17:30|Danger Dan|Die meisten meiner Freunde (Radio Edit)",
+"spotify:track:25a49Fx2wvM3qOn86vSdP9"
+],
+[
+"2027-01-01T17:24|Nichtseattle|Dallas",
+"spotify:track:7EO6lbfPQWgc4p9Fgy0Y0Q"
+],
+[
+"2027-01-01T17:19|Alewya|Cairo FM",
+"spotify:track:6v7hCIRoJkuYShT0wls1gD"
+],
 [
 "2027-01-01T17:10|Lykke Li|Lucky Again",
 "spotify:track:0n63xAny4NjxRNgKnboEp8"
@@ -3493,6 +3505,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T17:30|Danger Dan|Die meisten meiner Freunde (Radio Edit)",
+"t": "2027-01-01T17:30:00+01:00",
+"artist": "Danger Dan",
+"title": "Die meisten meiner Freunde (Radio Edit)"
+},
+{
+"id": "2027-01-01T17:24|Nichtseattle|Dallas",
+"t": "2027-01-01T17:24:00+01:00",
+"artist": "Nichtseattle",
+"title": "Dallas"
+},
+{
+"id": "2027-01-01T17:19|Alewya|Cairo FM",
+"t": "2027-01-01T17:19:00+01:00",
+"artist": "Alewya",
+"title": "Cairo FM"
+},
 {
 "id": "2027-01-01T17:10|Lykke Li|Lucky Again",
 "t": "2027-01-01T17:10:00+01:00",
@@ -8184,12 +8214,6 @@
 "t": "2026-12-25T17:37:00+01:00",
 "artist": "Nat \"King\" Cole Trio",
 "title": "The Christmas Song (Merry Christmas to you)"
-},
-{
-"id": "2026-12-25T17:31|Rolf und seine Freunde|In der Weihnachtsbäckerei",
-"t": "2026-12-25T17:31:00+01:00",
-"artist": "Rolf und seine Freunde",
-"title": "In der Weihnachtsbäckerei"
 }
 ]
 }
