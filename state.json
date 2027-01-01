@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T18:35:13.158934+01:00",
+"updated": "2027-01-01T18:47:13.159287+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T18:23:13.158587+01:00",
+"synced": "2027-01-01T18:39:13.159052+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 108
+"2027-01-01": 109
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtA9oKAg+JJ9XR0i+39rb/DZYKsHwd",
+"snapshot": "AAAtBE5rE6PUtThd7jaKzFBHW8gNmURu",
 "playlist": [
+[
+"2027-01-01T18:26|Danger Dan|Dass es hier so schön ist",
+"spotify:track:1HGb9YabpkJHq6i8A1HY6n"
+],
+[
+"2027-01-01T18:21|Fontaines D.C.|Marianne",
+"spotify:track:69rHKcrQpYGfToPThOV1UB"
+],
 [
 "2027-01-01T18:17|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
 "spotify:track:5l4Gq3UC0dHKSExIf5xD9N"
@@ -3537,6 +3545,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T18:40|Nichtseattle|Ich mit Brille",
+"t": "2027-01-01T18:40:00+01:00",
+"artist": "Nichtseattle",
+"title": "Ich mit Brille"
+},
+{
+"id": "2027-01-01T18:35|Fontaines D.C. & ROSALIA|Where Is Gone?",
+"t": "2027-01-01T18:35:00+01:00",
+"artist": "Fontaines D.C. & ROSALIA",
+"title": "Where Is Gone?"
+},
+{
+"id": "2027-01-01T18:30|Sophia Kennedy|Schenke mir ein",
+"t": "2027-01-01T18:30:00+01:00",
+"artist": "Sophia Kennedy",
+"title": "Schenke mir ein"
+},
 {
 "id": "2027-01-01T18:26|Danger Dan|Dass es hier so schön ist",
 "t": "2027-01-01T18:26:00+01:00",
@@ -8228,24 +8254,6 @@
 "t": "2026-12-25T18:50:00+01:00",
 "artist": "John Lennon",
 "title": "Happy Xmas (War Is Over)"
-},
-{
-"id": "2026-12-25T18:45|Wham!|Last Christmas",
-"t": "2026-12-25T18:45:00+01:00",
-"artist": "Wham!",
-"title": "Last Christmas"
-},
-{
-"id": "2026-12-25T18:41|Chris Rea|Driving home for Christmas",
-"t": "2026-12-25T18:41:00+01:00",
-"artist": "Chris Rea",
-"title": "Driving home for Christmas"
-},
-{
-"id": "2026-12-25T18:38|Ramones|Merry Christmas (I don't want to fight tonight)",
-"t": "2026-12-25T18:38:00+01:00",
-"artist": "Ramones",
-"title": "Merry Christmas (I don't want to fight tonight)"
 }
 ]
 }
