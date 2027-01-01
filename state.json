@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T11:32:59.464159+01:00",
+"updated": "2027-01-01T11:44:59.464514+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T11:24:59.463923+01:00",
+"synced": "2027-01-01T11:40:59.464384+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 59
+"2027-01-01": 61
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs7YiKZYxrjCnuk7QX/8KxAnlQ3RPf",
+"snapshot": "AAAs7v80OAby5m0XJmV+8LJM9kgbqy3R",
 "playlist": [
+[
+"2027-01-01T11:37|Kings Of Leon|My Whole World",
+"spotify:track:2tfc81XZfVReM0kYQqv7o3"
+],
+[
+"2027-01-01T11:31|The War On Drugs|Who's That",
+"spotify:track:2YPP52aPZiFUxTmbQTUiR6"
+],
+[
+"2027-01-01T11:25|Get Well Soon|Siri, What Ruined The West ?",
+"spotify:track:3XY1xxFHeGHDDt33V6GoE2"
+],
 [
 "2027-01-01T11:19|Die Sterne|Fan von Irgendwas",
 "spotify:track:4UrbsIJ4cuIGvxSHq10jT5"
@@ -3261,6 +3273,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T11:37|Kings Of Leon|My Whole World",
+"t": "2027-01-01T11:37:00+01:00",
+"artist": "Kings Of Leon",
+"title": "My Whole World"
+},
+{
+"id": "2027-01-01T11:31|The War On Drugs|Who's That",
+"t": "2027-01-01T11:31:00+01:00",
+"artist": "The War On Drugs",
+"title": "Who's That"
+},
 {
 "id": "2027-01-01T11:25|Get Well Soon|Siri, What Ruined The West ?",
 "t": "2027-01-01T11:25:00+01:00",
@@ -7946,12 +7970,6 @@
 "t": "2026-12-25T11:47:00+01:00",
 "artist": "Scott Matthew feat. Sia",
 "title": "Silent nights"
-},
-{
-"id": "2026-12-25T11:36|NOFX|Xmas Has Been X'ed",
-"t": "2026-12-25T11:36:00+01:00",
-"artist": "NOFX",
-"title": "Xmas Has Been X'ed"
 }
 ]
 }
