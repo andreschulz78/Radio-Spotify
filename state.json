@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T14:47:13.152291+01:00",
+"updated": "2027-01-01T14:59:13.152642+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T14:39:13.152105+01:00",
+"synced": "2027-01-01T14:55:13.152528+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 82
+"2027-01-01": 84
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs9a/G5js12/Sc+WRF+nN82XL9iERq",
+"snapshot": "AAAs9surIXt8x3hpak7QUzK2t9E2ABx0",
 "playlist": [
+[
+"2027-01-01T14:52|Ásgeir|Against The Current",
+"spotify:track:5udQbIlHLaD6QRDJmv0bjX"
+],
+[
+"2027-01-01T14:45|The Rolling Stones|In The Stars",
+"spotify:track:6PkObLfJ4c0BfXQXuJmu91"
+],
+[
+"2027-01-01T14:37|Tristan Brusch & Fatoni|Nie wieder alleine",
+"spotify:track:0MP4IXKeOLeV8VDx7VKrik"
+],
 [
 "2027-01-01T14:33|Fontaines D.C.|Japan",
 "spotify:track:29USgREdEXy48zHm3OnhAZ"
@@ -3393,6 +3405,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T14:52|Ásgeir|Against The Current",
+"t": "2027-01-01T14:52:00+01:00",
+"artist": "Ásgeir",
+"title": "Against The Current"
+},
+{
+"id": "2027-01-01T14:45|The Rolling Stones|In The Stars",
+"t": "2027-01-01T14:45:00+01:00",
+"artist": "The Rolling Stones",
+"title": "In The Stars"
+},
 {
 "id": "2027-01-01T14:37|Tristan Brusch & Fatoni|Nie wieder alleine",
 "t": "2027-01-01T14:37:00+01:00",
@@ -8078,18 +8102,6 @@
 "t": "2026-12-25T15:05:00+01:00",
 "artist": "Eartha Kitt",
 "title": "Santa Baby"
-},
-{
-"id": "2026-12-25T14:56|Marika Hackman|Driving Under Stars",
-"t": "2026-12-25T14:56:00+01:00",
-"artist": "Marika Hackman",
-"title": "Driving Under Stars"
-},
-{
-"id": "2026-12-25T14:50|Michael Bublé|It's beginning to look a lot like Christmas",
-"t": "2026-12-25T14:50:00+01:00",
-"artist": "Michael Bublé",
-"title": "It's beginning to look a lot like Christmas"
 }
 ]
 }
