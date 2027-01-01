@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T06:08:59.455248+01:00",
+"updated": "2027-01-01T06:20:59.455565+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T06:04:51.781281+01:00",
+"synced": "2027-01-01T06:20:59.455565+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 5
+"2027-01-01": 8
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs0Xi2tqDQ+Y1RsjFSb3FMXu04gddx",
+"snapshot": "AAAs0znyg4bGEnsGh3776CMBCJBEGOki",
 "playlist": [
+[
+"2027-01-01T06:13|Electric Guest|Stand Back For You",
+"spotify:track:6eJ8C0GftRIGq98zLaxrAz"
+],
+[
+"2027-01-01T06:07|Trettmann & KitschKrieg|Stolpersteine",
+"spotify:track:4MjXiu7GZIGm4C2kHZvTgv"
+],
+[
+"2027-01-01T06:04|Hannah Jadagu|My Love",
+"spotify:track:4XM4c3zMS0orMhblnrZwnS"
+],
 [
 "2026-12-31T18:39|Aphex Twin|180db_[130]",
 "spotify:track:5oKbtirX6EbMMOgD2fMJ6E"
@@ -3024,10 +3036,6 @@
 "spotify:track:4UA9BY8JQInSZIn8I1XztA"
 ],
 [
-"2026-12-25T06:20|Sneaker Pimps|6 Underground",
-"spotify:track:5SJ7mZ4HZWbhFcHpBvHU55"
-],
-[
 "2026-12-25T06:16|The Human League|Being Boiled",
 "spotify:track:2xN8RYKg69sdfoqtvYnwwM"
 ],
@@ -3041,6 +3049,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T06:13|Electric Guest|Stand Back For You",
+"t": "2027-01-01T06:13:00+01:00",
+"artist": "Electric Guest",
+"title": "Stand Back For You"
+},
+{
+"id": "2027-01-01T06:07|Trettmann & KitschKrieg|Stolpersteine",
+"t": "2027-01-01T06:07:00+01:00",
+"artist": "Trettmann & KitschKrieg",
+"title": "Stolpersteine"
+},
+{
+"id": "2027-01-01T06:04|Hannah Jadagu|My Love",
+"t": "2027-01-01T06:04:00+01:00",
+"artist": "Hannah Jadagu",
+"title": "My Love"
+},
 {
 "id": "2026-12-31T18:39|Aphex Twin|180db_[130]",
 "t": "2026-12-31T18:39:00+01:00",
@@ -7690,24 +7716,6 @@
 "t": "2026-12-25T06:28:00+01:00",
 "artist": "Rio Kosta",
 "title": "One With You"
-},
-{
-"id": "2026-12-25T06:20|Sneaker Pimps|6 Underground",
-"t": "2026-12-25T06:20:00+01:00",
-"artist": "Sneaker Pimps",
-"title": "6 Underground"
-},
-{
-"id": "2026-12-25T06:16|The Human League|Being Boiled",
-"t": "2026-12-25T06:16:00+01:00",
-"artist": "The Human League",
-"title": "Being Boiled"
-},
-{
-"id": "2026-12-25T06:13|Allah-Las|Catamaran",
-"t": "2026-12-25T06:13:00+01:00",
-"artist": "Allah-Las",
-"title": "Catamaran"
 }
 ]
 }
