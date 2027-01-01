@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T06:56:59.456605+01:00",
+"updated": "2027-01-01T07:08:59.456895+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T06:52:59.456491+01:00",
+"synced": "2027-01-01T07:08:59.456895+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,28 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 15
+"2027-01-01": 19
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs2Jk181F6yo3i4+j2x8ISaJMBvk+O",
+"snapshot": "AAAs2apJKn94+PKhkUC43HDNRJOfL6Wl",
 "playlist": [
+[
+"2027-01-01T06:59|Carole King|I Feel The Earth Move",
+"spotify:track:1BWsOxeMx83OrKGCV4gxly"
+],
+[
+"2027-01-01T06:56|El Michels Affair|Lavender Buds",
+"spotify:track:3755f0ihUO09qh3dg7AH5A"
+],
+[
+"2027-01-01T06:51|Mother Soki|Thicken",
+"spotify:track:1uQYHgPrjPBYG1d0D4RoTD"
+],
+[
+"2027-01-01T06:49|Kollektiv Turmstrasse feat. Joel Stewart|When The Lights Go Lower",
+"spotify:track:0KuVHr9kyw0Z2gBv5gwNH1"
+],
 [
 "2027-01-01T06:45|Soap&Skin|Italy",
 "spotify:track:5vSo0CY7D6DjfUNXaws16Y"
@@ -3069,6 +3085,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T06:59|Carole King|I Feel The Earth Move",
+"t": "2027-01-01T06:59:00+01:00",
+"artist": "Carole King",
+"title": "I Feel The Earth Move"
+},
+{
+"id": "2027-01-01T06:56|El Michels Affair|Lavender Buds",
+"t": "2027-01-01T06:56:00+01:00",
+"artist": "El Michels Affair",
+"title": "Lavender Buds"
+},
 {
 "id": "2027-01-01T06:51|Mother Soki|Thicken",
 "t": "2027-01-01T06:51:00+01:00",
@@ -7742,24 +7770,6 @@
 "t": "2026-12-25T07:10:00+01:00",
 "artist": "Sons Of Sevilla",
 "title": "Midnight Glow"
-},
-{
-"id": "2026-12-25T07:06|Kevin Morby|PBJ (Edit)",
-"t": "2026-12-25T07:06:00+01:00",
-"artist": "Kevin Morby",
-"title": "PBJ (Edit)"
-},
-{
-"id": "2026-12-25T07:04|Samantha Crain|Dragonfly",
-"t": "2026-12-25T07:04:00+01:00",
-"artist": "Samantha Crain",
-"title": "Dragonfly"
-},
-{
-"id": "2026-12-25T06:57|Whitney|Kansas",
-"t": "2026-12-25T06:57:00+01:00",
-"artist": "Whitney",
-"title": "Kansas"
 }
 ]
 }
