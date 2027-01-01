@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T06:32:59.455920+01:00",
+"updated": "2027-01-01T06:44:59.456271+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T06:20:59.455565+01:00",
+"synced": "2027-01-01T06:36:59.456032+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,32 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 8
+"2027-01-01": 9
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs0znyg4bGEnsGh3776CMBCJBEGOki",
+"snapshot": "AAAs1FP62L/rhC932vthluEjaMuMitC/",
 "playlist": [
+[
+"2027-01-01T06:33|Lemonheads|It's A Shame About Ray",
+"spotify:track:7q6Af0HbiQmg4WN3LPWSu7"
+],
+[
+"2027-01-01T06:29|The Big Moon|F.O.R.E.V.E.R",
+"spotify:track:0UaPOdi1O83vr1oTXaGqgx"
+],
+[
+"2027-01-01T06:26|Télépopmusik|Breathe",
+"spotify:track:7rHmT1Ks5CPA2xEWpGQ19T"
+],
+[
+"2027-01-01T06:22|Bonobo feat. Joy Crookes|Always on Your Side",
+"spotify:track:6jJTpzMquQLVuUkM2vVEIF"
+],
+[
+"2027-01-01T06:16|A.G. Sully|Psyche",
+"spotify:track:58EdbjtDOhgX3T1IoHGt5N"
+],
 [
 "2027-01-01T06:13|Electric Guest|Stand Back For You",
 "spotify:track:6eJ8C0GftRIGq98zLaxrAz"
@@ -3049,6 +3069,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T06:33|Lemonheads|It's A Shame About Ray",
+"t": "2027-01-01T06:33:00+01:00",
+"artist": "Lemonheads",
+"title": "It's A Shame About Ray"
+},
+{
+"id": "2027-01-01T06:29|The Big Moon|F.O.R.E.V.E.R",
+"t": "2027-01-01T06:29:00+01:00",
+"artist": "The Big Moon",
+"title": "F.O.R.E.V.E.R"
+},
 {
 "id": "2027-01-01T06:26|Télépopmusik|Breathe",
 "t": "2027-01-01T06:26:00+01:00",
@@ -7716,18 +7748,6 @@
 "t": "2026-12-25T06:50:00+01:00",
 "artist": "Kim Gordon",
 "title": "Play Me"
-},
-{
-"id": "2026-12-25T06:41|Dave Matthews Band|Crash Into Me",
-"t": "2026-12-25T06:41:00+01:00",
-"artist": "Dave Matthews Band",
-"title": "Crash Into Me"
-},
-{
-"id": "2026-12-25T06:35|Bonaparte|Château Lafite",
-"t": "2026-12-25T06:35:00+01:00",
-"artist": "Bonaparte",
-"title": "Château Lafite"
 }
 ]
 }
