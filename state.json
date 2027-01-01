@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T08:20:59.458846+01:00",
+"updated": "2027-01-01T08:32:59.459211+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T08:12:59.458627+01:00",
+"synced": "2027-01-01T08:28:59.459099+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 31
+"2027-01-01": 36
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs3ccapU/tel741BiyJx6+vd2HaxCQ",
+"snapshot": "AAAs4Y6oiVmAtFSVDGGRR3iyhv3SMbmR",
 "playlist": [
+[
+"2027-01-01T08:18|Sio|Twilight",
+"spotify:track:3QCrMKfBozmS6fjxpztX6d"
+],
+[
+"2027-01-01T08:11|Sons Of Sevilla|Midnight Glow",
+"spotify:track:1dEbGqZ0AzCdRPhXPsVVyw"
+],
+[
+"2027-01-01T08:08|Rocko Schamoni & Mirage|Was kostet die Welt",
+"spotify:track:3tBjvznM1CNJ78Wt6ntfkD"
+],
 [
 "2027-01-01T08:04|Wet Leg|pokemon",
 "spotify:track:0XMO3PiZ4gtXRvIJCgHsLl"
@@ -3020,10 +3032,6 @@
 "spotify:track:069gBwkQwmu1lpCtVIGEcc"
 ],
 [
-"2026-12-25T08:28|Classic Trucks feat. Getdown Services|One Foot In The Bardo",
-"spotify:track:6Uyz3YUWDLYq1pT01xdOiu"
-],
-[
 "2026-12-25T08:25|Fleetwood Mac|Dreams",
 "spotify:track:5TDZyWDfbQFQJabbPwImVY"
 ],
@@ -3133,6 +3141,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T08:18|Sio|Twilight",
+"t": "2027-01-01T08:18:00+01:00",
+"artist": "Sio",
+"title": "Twilight"
+},
 {
 "id": "2027-01-01T08:11|Sons Of Sevilla|Midnight Glow",
 "t": "2027-01-01T08:11:00+01:00",
@@ -7794,24 +7808,6 @@
 "t": "2026-12-25T08:39:00+01:00",
 "artist": "Raketenumschau",
 "title": "Kreativität"
-},
-{
-"id": "2026-12-25T08:30|Goldfrapp|Fly Me Away",
-"t": "2026-12-25T08:30:00+01:00",
-"artist": "Goldfrapp",
-"title": "Fly Me Away"
-},
-{
-"id": "2026-12-25T08:28|Classic Trucks feat. Getdown Services|One Foot In The Bardo",
-"t": "2026-12-25T08:28:00+01:00",
-"artist": "Classic Trucks feat. Getdown Services",
-"title": "One Foot In The Bardo"
-},
-{
-"id": "2026-12-25T08:25|Fleetwood Mac|Dreams",
-"t": "2026-12-25T08:25:00+01:00",
-"artist": "Fleetwood Mac",
-"title": "Dreams"
 }
 ]
 }
