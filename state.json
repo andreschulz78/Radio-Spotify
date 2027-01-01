@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T09:44:59.461154+01:00",
+"updated": "2027-01-01T09:56:59.461463+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T09:32:59.460835+01:00",
+"synced": "2027-01-01T09:48:59.461232+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 46
+"2027-01-01": 48
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs5Y7yk18IzzZm6m04eopgFLmQUQYC",
+"snapshot": "AAAs5t5eFdf2FweTYIxenr5aMbTrxrgT",
 "playlist": [
+[
+"2027-01-01T09:41|Olivia Rodrigo|drop dead",
+"spotify:track:7Hc6qcJG4NtyZgbNvQyd8U"
+],
+[
+"2027-01-01T09:33|Peter Doherty feat. Aime Simone|Serenity",
+"spotify:track:4decmcY0GV0fStkm5REcRE"
+],
+[
+"2027-01-01T09:28|BossMan Dlow|Motion Party",
+"spotify:track:6i33LrYcqEjfhDudr0PRy9"
+],
 [
 "2027-01-01T09:23|Farin Urlaub|999",
 "spotify:track:3gjUQ6BbmtinvqF2PUnzqz"
@@ -3185,6 +3197,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T09:48|U2|The Greatest Show On Earth",
+"t": "2027-01-01T09:48:00+01:00",
+"artist": "U2",
+"title": "The Greatest Show On Earth"
+},
+{
+"id": "2027-01-01T09:41|Olivia Rodrigo|drop dead",
+"t": "2027-01-01T09:41:00+01:00",
+"artist": "Olivia Rodrigo",
+"title": "drop dead"
+},
 {
 "id": "2027-01-01T09:33|Peter Doherty feat. Aime Simone|Serenity",
 "t": "2027-01-01T09:33:00+01:00",
@@ -7852,24 +7876,6 @@
 "t": "2026-12-25T10:06:00+01:00",
 "artist": "Faber",
 "title": "Heiligabig ich bin bsoffe"
-},
-{
-"id": "2026-12-25T09:55|Low|Long Way Around the Sea",
-"t": "2026-12-25T09:55:00+01:00",
-"artist": "Low",
-"title": "Long Way Around the Sea"
-},
-{
-"id": "2026-12-25T09:50|The Darkness|Christmas time (Don't let the bells end)",
-"t": "2026-12-25T09:50:00+01:00",
-"artist": "The Darkness",
-"title": "Christmas time (Don't let the bells end)"
-},
-{
-"id": "2026-12-25T09:46|The Greedies|A Merry Jingle",
-"t": "2026-12-25T09:46:00+01:00",
-"artist": "The Greedies",
-"title": "A Merry Jingle"
 }
 ]
 }
