@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T17:11:13.156427+01:00",
+"updated": "2027-01-01T17:23:13.156796+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T17:03:13.156207+01:00",
+"synced": "2027-01-01T17:19:13.156677+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 99
+"2027-01-01": 101
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs/ury4wJ0j5vVBaOsqsT7dQRvSJpw",
+"snapshot": "AAAs//CPRtarTDmZ54SRQwpPEuAS2Sco",
 "playlist": [
+[
+"2027-01-01T17:10|Lykke Li|Lucky Again",
+"spotify:track:0n63xAny4NjxRNgKnboEp8"
+],
+[
+"2027-01-01T17:05|Fuffifufzich|New Era",
+"spotify:track:0sF1TJMDGYxKvu9pp1JQkQ"
+],
 [
 "2027-01-01T16:57|Pamela.|Better than Before",
 "spotify:track:30ewsn0jSF9Jme7Altrz9X"
@@ -3485,6 +3493,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T17:10|Lykke Li|Lucky Again",
+"t": "2027-01-01T17:10:00+01:00",
+"artist": "Lykke Li",
+"title": "Lucky Again"
+},
 {
 "id": "2027-01-01T17:05|Fuffifufzich|New Era",
 "t": "2027-01-01T17:05:00+01:00",
@@ -8176,18 +8190,6 @@
 "t": "2026-12-25T17:31:00+01:00",
 "artist": "Rolf und seine Freunde",
 "title": "In der Weihnachtsbäckerei"
-},
-{
-"id": "2026-12-25T17:20|Die Fantastischen Vier|Frohes Fest",
-"t": "2026-12-25T17:20:00+01:00",
-"artist": "Die Fantastischen Vier",
-"title": "Frohes Fest"
-},
-{
-"id": "2026-12-25T17:14|Paul McCartney|Wonderful Christmas Time",
-"t": "2026-12-25T17:14:00+01:00",
-"artist": "Paul McCartney",
-"title": "Wonderful Christmas Time"
 }
 ]
 }
