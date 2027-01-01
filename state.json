@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T11:20:59.463813+01:00",
+"updated": "2027-01-01T11:32:59.464159+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T11:08:59.463451+01:00",
+"synced": "2027-01-01T11:24:59.463923+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,28 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 57
+"2027-01-01": 59
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs7G1+hADPhsKGLcHvY3zC3SBuvXq1",
+"snapshot": "AAAs7YiKZYxrjCnuk7QX/8KxAnlQ3RPf",
 "playlist": [
+[
+"2027-01-01T11:19|Die Sterne|Fan von Irgendwas",
+"spotify:track:4UrbsIJ4cuIGvxSHq10jT5"
+],
+[
+"2027-01-01T11:15|Aurora|All My Demons Greeting Me As A Friend",
+"spotify:track:5O1tikYb6HKrP5cxSQv0iV"
+],
+[
+"2027-01-01T11:10|Ex:Re|Radio Station",
+"spotify:track:2ixKxWKW6ejtIVr5gm00K7"
+],
+[
+"2027-01-01T11:06|Leon Bridges|Light The Way",
+"spotify:track:3G1hTUddM2diIyYA0yy9kS"
+],
 [
 "2027-01-01T10:57|Genesis Owusu|Human Again",
 "spotify:track:3uP7jqdt4haiuL4acLhrDY"
@@ -3245,6 +3261,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T11:25|Get Well Soon|Siri, What Ruined The West ?",
+"t": "2027-01-01T11:25:00+01:00",
+"artist": "Get Well Soon",
+"title": "Siri, What Ruined The West ?"
+},
+{
+"id": "2027-01-01T11:19|Die Sterne|Fan von Irgendwas",
+"t": "2027-01-01T11:19:00+01:00",
+"artist": "Die Sterne",
+"title": "Fan von Irgendwas"
+},
 {
 "id": "2027-01-01T11:15|Aurora|All My Demons Greeting Me As A Friend",
 "t": "2027-01-01T11:15:00+01:00",
@@ -7924,18 +7952,6 @@
 "t": "2026-12-25T11:36:00+01:00",
 "artist": "NOFX",
 "title": "Xmas Has Been X'ed"
-},
-{
-"id": "2026-12-25T11:29|Ryuichi Sakamoto|Merry Christmas, Mr. Lawrence (Piano)",
-"t": "2026-12-25T11:29:00+01:00",
-"artist": "Ryuichi Sakamoto",
-"title": "Merry Christmas, Mr. Lawrence (Piano)"
-},
-{
-"id": "2026-12-25T11:23|Rundfunk-Kinderchor Berlin|Sind die Lichter angezündet",
-"t": "2026-12-25T11:23:00+01:00",
-"artist": "Rundfunk-Kinderchor Berlin",
-"title": "Sind die Lichter angezündet"
 }
 ]
 }
