@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T10:32:59.462466+01:00",
+"updated": "2027-01-01T10:44:59.462771+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T10:20:59.462118+01:00",
+"synced": "2027-01-01T10:36:59.462552+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,28 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 53
+"2027-01-01": 55
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs6DYOyTKjsbkaMzYP14TOl53x6FIN",
+"snapshot": "AAAs6j1iN++7edi9HIM8IIRh0BhoXYJE",
 "playlist": [
+[
+"2027-01-01T10:32|Jungle|Carry On",
+"spotify:track:5qx7XFScCKSzEaxzlubxa2"
+],
+[
+"2027-01-01T10:26|A$AP Rocky|Punk Rocky",
+"spotify:track:5FSvy2wYKnurBi0Nq3wR9F"
+],
+[
+"2027-01-01T10:21|Steve Lacy|The Feeling",
+"spotify:track:3SoarlzPEiF7NgSeGsh44S"
+],
+[
+"2027-01-01T10:18|Ibibio Sound Machine|Love",
+"spotify:track:0JGa4KrhqriWUuPcni3I8D"
+],
 [
 "2027-01-01T10:12|Father John Misty|The Payoff (Radio Edit)",
 "spotify:track:2WIcSjSoGt78KKBnzViTdC"
@@ -3036,10 +3052,6 @@
 "spotify:track:79HjzWum0xKMnUSZvytgmM"
 ],
 [
-"2026-12-25T10:36|Die Toten Hosen|Willi's weiße Weihnacht",
-"spotify:track:4XxSDYmPYmeV4qWcvTUE4T"
-],
-[
 "2026-12-25T10:30|Tracey Thorn|Joy",
 "spotify:track:23v83HjCAt9PlwQ8A2lEHT"
 ],
@@ -3217,6 +3229,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T10:36|Raye feat. Al Green|Goodbye Henry",
+"t": "2027-01-01T10:36:00+01:00",
+"artist": "Raye feat. Al Green",
+"title": "Goodbye Henry"
+},
+{
+"id": "2027-01-01T10:32|Jungle|Carry On",
+"t": "2027-01-01T10:32:00+01:00",
+"artist": "Jungle",
+"title": "Carry On"
+},
 {
 "id": "2027-01-01T10:26|A$AP Rocky|Punk Rocky",
 "t": "2027-01-01T10:26:00+01:00",
@@ -7902,18 +7926,6 @@
 "t": "2026-12-25T10:45:00+01:00",
 "artist": "Miles Davis",
 "title": "Blue Xmas (Blue Christmas)"
-},
-{
-"id": "2026-12-25T10:42|El Vez|Feliz Navidad",
-"t": "2026-12-25T10:42:00+01:00",
-"artist": "El Vez",
-"title": "Feliz Navidad"
-},
-{
-"id": "2026-12-25T10:36|Die Toten Hosen|Willi's weiße Weihnacht",
-"t": "2026-12-25T10:36:00+01:00",
-"artist": "Die Toten Hosen",
-"title": "Willi's weiße Weihnacht"
 }
 ]
 }
