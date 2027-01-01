@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T15:23:13.153350+01:00",
+"updated": "2027-01-01T15:35:13.153664+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T15:11:13.152987+01:00",
+"synced": "2027-01-01T15:27:13.153466+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 85
+"2027-01-01": 86
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs97w7Fgn7y4xR37pR9dG7Zf6AqFeY",
+"snapshot": "AAAs+CjCt/7Phnn+S2u4rOLDIh63hlTg",
 "playlist": [
+[
+"2027-01-01T15:23|Kevin Morby|Javelin",
+"spotify:track:66GKPLUMYSsSWirLHvEr0q"
+],
+[
+"2027-01-01T15:18|Madonna|Danceteria",
+"spotify:track:6oFNBxTVpYNpNCRehH05Ly"
+],
 [
 "2027-01-01T15:05|Olivia Rodrigo|The Cure",
 "spotify:track:4EoJ151oQ5jY48z4RhSE96"
@@ -3413,6 +3421,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T15:23|Kevin Morby|Javelin",
+"t": "2027-01-01T15:23:00+01:00",
+"artist": "Kevin Morby",
+"title": "Javelin"
+},
+{
+"id": "2027-01-01T15:18|Madonna|Danceteria",
+"t": "2027-01-01T15:18:00+01:00",
+"artist": "Madonna",
+"title": "Danceteria"
+},
 {
 "id": "2027-01-01T15:05|Olivia Rodrigo|The Cure",
 "t": "2027-01-01T15:05:00+01:00",
@@ -8092,12 +8112,6 @@
 "t": "2026-12-25T15:38:00+01:00",
 "artist": "The Ronettes",
 "title": "Sleigh Ride"
-},
-{
-"id": "2026-12-25T15:33|Basement 5|Last White Christmas",
-"t": "2026-12-25T15:33:00+01:00",
-"artist": "Basement 5",
-"title": "Last White Christmas"
 }
 ]
 }
