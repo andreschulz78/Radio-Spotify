@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T17:47:13.157524+01:00",
+"updated": "2027-01-01T17:59:13.157888+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T17:35:13.157175+01:00",
+"synced": "2027-01-01T17:51:13.157665+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 104
+"2027-01-01": 106
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtAN04OAUQ9DlKq46kvBJ9FETGKhPT",
+"snapshot": "AAAtAReSnC1Hh9IY/tgMU0LRAUq/3Uye",
 "playlist": [
+[
+"2027-01-01T17:46|Austra & Patrick Holland|Siren Reprise",
+"spotify:track:678wI419HyRL4qSTbXdyLu"
+],
+[
+"2027-01-01T17:41|Agnes Obel|Laymelli (Edit)",
+"spotify:track:0VzMHjWcs2P24LHLekZ8Qa"
+],
+[
+"2027-01-01T17:36|Arctic Monkeys|Opening Night",
+"spotify:track:7HXzuAd8UNJj2yCAS0NWbB"
+],
 [
 "2027-01-01T17:30|Danger Dan|Die meisten meiner Freunde (Radio Edit)",
 "spotify:track:25a49Fx2wvM3qOn86vSdP9"
@@ -3505,6 +3517,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T17:51|Bleachers|the van",
+"t": "2027-01-01T17:51:00+01:00",
+"artist": "Bleachers",
+"title": "the van"
+},
+{
+"id": "2027-01-01T17:46|Austra & Patrick Holland|Siren Reprise",
+"t": "2027-01-01T17:46:00+01:00",
+"artist": "Austra & Patrick Holland",
+"title": "Siren Reprise"
+},
 {
 "id": "2027-01-01T17:41|Agnes Obel|Laymelli (Edit)",
 "t": "2027-01-01T17:41:00+01:00",
@@ -8196,18 +8220,6 @@
 "t": "2026-12-25T18:06:00+01:00",
 "artist": "Band Aid",
 "title": "Do they know it's Christmas?"
-},
-{
-"id": "2026-12-25T17:57|low|Just like christmas",
-"t": "2026-12-25T17:57:00+01:00",
-"artist": "low",
-"title": "Just like christmas"
-},
-{
-"id": "2026-12-25T17:52|RUN-D.M.C.|Christmas in Hollis",
-"t": "2026-12-25T17:52:00+01:00",
-"artist": "RUN-D.M.C.",
-"title": "Christmas in Hollis"
 }
 ]
 }
