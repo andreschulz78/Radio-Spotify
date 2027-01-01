@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T16:23:13.155093+01:00",
+"updated": "2027-01-01T16:35:13.155418+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T16:15:13.154861+01:00",
+"synced": "2027-01-01T16:31:13.155303+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,16 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 91
+"2027-01-01": 95
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs+8OIer8C/7MVv3K/1TWx7lJKfuwg",
+"snapshot": "AAAs/EeJIBEEDP2mvhV3huIk2DKaZru2",
 "playlist": [
+[
+"2027-01-01T16:23|Westside Cowboy|Kick Stones (The Boys)",
+"spotify:track:6qIdkfxjme3OEkdgsA8ANp"
+],
 [
 "2027-01-01T16:10|Die Toten Hosen mit Vicky Leandros|Ich liebe das Leben",
 "spotify:track:64CfepZg5obiuxnRfDCkAd"
@@ -3457,6 +3461,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T16:33|Massive Attack feat. Tom Waits|Boots on the Ground",
+"t": "2027-01-01T16:33:00+01:00",
+"artist": "Massive Attack feat. Tom Waits",
+"title": "Boots on the Ground"
+},
+{
+"id": "2027-01-01T16:27|Farin Urlaub|Kein Pardon",
+"t": "2027-01-01T16:27:00+01:00",
+"artist": "Farin Urlaub",
+"title": "Kein Pardon"
+},
+{
+"id": "2027-01-01T16:23|Westside Cowboy|Kick Stones (The Boys)",
+"t": "2027-01-01T16:23:00+01:00",
+"artist": "Westside Cowboy",
+"title": "Kick Stones (The Boys)"
+},
 {
 "id": "2027-01-01T16:10|Die Toten Hosen mit Vicky Leandros|Ich liebe das Leben",
 "t": "2027-01-01T16:10:00+01:00",
@@ -8136,18 +8158,6 @@
 "t": "2026-12-25T16:45:00+01:00",
 "artist": "Sia",
 "title": "Snowman"
-},
-{
-"id": "2026-12-25T16:33|Bing Crosby|White Christmas",
-"t": "2026-12-25T16:33:00+01:00",
-"artist": "Bing Crosby",
-"title": "White Christmas"
-},
-{
-"id": "2026-12-25T16:27|LCD Soundsystem|Christmas Will Break Your Heart",
-"t": "2026-12-25T16:27:00+01:00",
-"artist": "LCD Soundsystem",
-"title": "Christmas Will Break Your Heart"
 }
 ]
 }
