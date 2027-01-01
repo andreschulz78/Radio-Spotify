@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T14:59:13.152642+01:00",
+"updated": "2027-01-01T15:11:13.152987+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T14:55:13.152528+01:00",
+"synced": "2027-01-01T15:11:13.152987+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 84
+"2027-01-01": 85
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs9surIXt8x3hpak7QUzK2t9E2ABx0",
+"snapshot": "AAAs97w7Fgn7y4xR37pR9dG7Zf6AqFeY",
 "playlist": [
+[
+"2027-01-01T15:05|Olivia Rodrigo|The Cure",
+"spotify:track:4EoJ151oQ5jY48z4RhSE96"
+],
+[
+"2027-01-01T14:57|Queens Of The Stone Age feat. Nikki Lane|Easy Street",
+"spotify:track:415xhtL862VVvSiKWuS2SW"
+],
 [
 "2027-01-01T14:52|Ásgeir|Against The Current",
 "spotify:track:5udQbIlHLaD6QRDJmv0bjX"
@@ -3405,6 +3413,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T15:05|Olivia Rodrigo|The Cure",
+"t": "2027-01-01T15:05:00+01:00",
+"artist": "Olivia Rodrigo",
+"title": "The Cure"
+},
+{
+"id": "2027-01-01T14:57|Queens Of The Stone Age feat. Nikki Lane|Easy Street",
+"t": "2027-01-01T14:57:00+01:00",
+"artist": "Queens Of The Stone Age feat. Nikki Lane",
+"title": "Easy Street"
+},
 {
 "id": "2027-01-01T14:52|Ásgeir|Against The Current",
 "t": "2027-01-01T14:52:00+01:00",
@@ -8090,18 +8110,6 @@
 "t": "2026-12-25T15:18:00+01:00",
 "artist": "The Smashing Pumpkins",
 "title": "Christmastime"
-},
-{
-"id": "2026-12-25T15:10|Lemmy Kilmister feat. Billy Gibbons & Dave Grohl|Run Rudolph Run",
-"t": "2026-12-25T15:10:00+01:00",
-"artist": "Lemmy Kilmister feat. Billy Gibbons & Dave Grohl",
-"title": "Run Rudolph Run"
-},
-{
-"id": "2026-12-25T15:05|Eartha Kitt|Santa Baby",
-"t": "2026-12-25T15:05:00+01:00",
-"artist": "Eartha Kitt",
-"title": "Santa Baby"
 }
 ]
 }
