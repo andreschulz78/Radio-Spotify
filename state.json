@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T08:32:59.459211+01:00",
+"updated": "2027-01-01T08:44:59.459548+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T08:28:59.459099+01:00",
+"synced": "2027-01-01T08:44:59.459548+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 36
+"2027-01-01": 38
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs4Y6oiVmAtFSVDGGRR3iyhv3SMbmR",
+"snapshot": "AAAs4u88vizjNyLnJ6Q33Ydb8jtDf/jX",
 "playlist": [
+[
+"2027-01-01T08:32|Louis Ottley|Jeffrey's Son",
+"spotify:track:0uWDR6hzMrPWhgBiT6J9Zs"
+],
+[
+"2027-01-01T08:27|Pearl Jam|Jeremy",
+"spotify:track:62nQ8UZVqR2RMvkJHkcO2o"
+],
 [
 "2027-01-01T08:18|Sio|Twilight",
 "spotify:track:3QCrMKfBozmS6fjxpztX6d"
@@ -3141,6 +3149,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T08:32|Louis Ottley|Jeffrey's Son",
+"t": "2027-01-01T08:32:00+01:00",
+"artist": "Louis Ottley",
+"title": "Jeffrey's Son"
+},
+{
+"id": "2027-01-01T08:27|Pearl Jam|Jeremy",
+"t": "2027-01-01T08:27:00+01:00",
+"artist": "Pearl Jam",
+"title": "Jeremy"
+},
 {
 "id": "2027-01-01T08:18|Sio|Twilight",
 "t": "2027-01-01T08:18:00+01:00",
@@ -7796,18 +7816,6 @@
 "t": "2026-12-25T08:54:00+01:00",
 "artist": "John Maus",
 "title": "No Title (Molly)"
-},
-{
-"id": "2026-12-25T08:42|Blur|Tender (Radio Edit)",
-"t": "2026-12-25T08:42:00+01:00",
-"artist": "Blur",
-"title": "Tender (Radio Edit)"
-},
-{
-"id": "2026-12-25T08:39|Raketenumschau|Kreativität",
-"t": "2026-12-25T08:39:00+01:00",
-"artist": "Raketenumschau",
-"title": "Kreativität"
 }
 ]
 }
