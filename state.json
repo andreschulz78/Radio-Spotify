@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T14:23:13.151639+01:00",
+"updated": "2027-01-01T14:35:13.151987+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 77
+"2027-01-01": 80
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3381,6 +3381,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T14:33|Fontaines D.C.|Japan",
+"t": "2027-01-01T14:33:00+01:00",
+"artist": "Fontaines D.C.",
+"title": "Japan"
+},
+{
+"id": "2027-01-01T14:28|Die Toten Hosen|Was ist mit uns los",
+"t": "2027-01-01T14:28:00+01:00",
+"artist": "Die Toten Hosen",
+"title": "Was ist mit uns los"
+},
+{
+"id": "2027-01-01T14:22|Bruce Springsteen|Streets of Minneapolis",
+"t": "2027-01-01T14:22:00+01:00",
+"artist": "Bruce Springsteen",
+"title": "Streets of Minneapolis"
+},
 {
 "id": "2027-01-01T14:17|Odd Beholder|Internet Famous",
 "t": "2027-01-01T14:17:00+01:00",
@@ -8072,18 +8090,6 @@
 "t": "2026-12-25T14:36:00+01:00",
 "artist": "The Killers",
 "title": "Don't shoot me Santa"
-},
-{
-"id": "2026-12-25T14:33|Bobby Helms|Jingle Bell Rock",
-"t": "2026-12-25T14:33:00+01:00",
-"artist": "Bobby Helms",
-"title": "Jingle Bell Rock"
-},
-{
-"id": "2026-12-25T14:24|The Yobs|C-H-R-I-S-T-M-A-S / Gloria (ab 01:10)",
-"t": "2026-12-25T14:24:00+01:00",
-"artist": "The Yobs",
-"title": "C-H-R-I-S-T-M-A-S / Gloria (ab 01:10)"
 }
 ]
 }
