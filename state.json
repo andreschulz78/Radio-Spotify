@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T18:23:13.158587+01:00",
+"updated": "2027-01-01T18:35:13.158934+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3537,6 +3537,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T18:26|Danger Dan|Dass es hier so schön ist",
+"t": "2027-01-01T18:26:00+01:00",
+"artist": "Danger Dan",
+"title": "Dass es hier so schön ist"
+},
+{
+"id": "2027-01-01T18:21|Fontaines D.C.|Marianne",
+"t": "2027-01-01T18:21:00+01:00",
+"artist": "Fontaines D.C.",
+"title": "Marianne"
+},
 {
 "id": "2027-01-01T18:17|Gorillaz feat. Bizarrap, Kara Jackson and Anoushka Shankar|Orange County",
 "t": "2027-01-01T18:17:00+01:00",
@@ -8234,18 +8246,6 @@
 "t": "2026-12-25T18:38:00+01:00",
 "artist": "Ramones",
 "title": "Merry Christmas (I don't want to fight tonight)"
-},
-{
-"id": "2026-12-25T18:31|Mariah Carey|All I want for Christmas is you",
-"t": "2026-12-25T18:31:00+01:00",
-"artist": "Mariah Carey",
-"title": "All I want for Christmas is you"
-},
-{
-"id": "2026-12-25T18:26|Joni Mitchell|River",
-"t": "2026-12-25T18:26:00+01:00",
-"artist": "Joni Mitchell",
-"title": "River"
 }
 ]
 }
