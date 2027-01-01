@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T13:47:13.150565+01:00",
+"updated": "2027-01-01T13:59:13.150946+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T13:35:13.150213+01:00",
+"synced": "2027-01-01T13:51:13.150678+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,24 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 72
+"2027-01-01": 74
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs8D6f9dFy8Wn3KN68M6V5ByosXeYa",
+"snapshot": "AAAs8i5viduJXDUf42vBbDgZOOISIfcE",
 "playlist": [
+[
+"2027-01-01T13:45|Bulgarian Cartrader|In My Zone (Radio Edit)",
+"spotify:track:5eRnR1gok6Btb2kYJICbsX"
+],
+[
+"2027-01-01T13:41|Apsilon|Sommermärchen",
+"spotify:track:4YQ9ruzYt6MIw3Y4yN36Fp"
+],
+[
+"2027-01-01T13:35|Bilderbuch|Irgendwo",
+"spotify:track:6OBhQE3nBDEck8uYxJ032O"
+],
 [
 "2027-01-01T13:32|Mine|Dunkel",
 "spotify:track:2UCO6MiyQaUz0ZNAmFppnO"
@@ -82,6 +94,14 @@
 [
 "2027-01-01T11:57|Mumford & Sons|Alleycat",
 "spotify:track:3MtVQlX0ZSPqs7d1Tn0g4m"
+],
+[
+"2027-01-01T11:49|Danger Dan|Wenn man Nazis so behandelte wie Frauen",
+"spotify:track:1288BvP8PZy54lBOrgmaJq"
+],
+[
+"2027-01-01T11:43|Yael Naim|Wow",
+"spotify:track:7L3xehGcrv1N9z0cyOWPKC"
 ],
 [
 "2027-01-01T11:37|Kings Of Leon|My Whole World",
@@ -3341,6 +3361,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T13:50|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
+"t": "2027-01-01T13:50:00+01:00",
+"artist": "Ane Brun feat. Röyksopp",
+"title": "Eat The Fruit (Radio Edit)"
+},
+{
+"id": "2027-01-01T13:45|Bulgarian Cartrader|In My Zone (Radio Edit)",
+"t": "2027-01-01T13:45:00+01:00",
+"artist": "Bulgarian Cartrader",
+"title": "In My Zone (Radio Edit)"
+},
 {
 "id": "2027-01-01T13:41|Apsilon|Sommermärchen",
 "t": "2027-01-01T13:41:00+01:00",
@@ -8026,18 +8058,6 @@
 "t": "2026-12-25T14:05:00+01:00",
 "artist": "Tracey Thorn",
 "title": "Tinsel and lights"
-},
-{
-"id": "2026-12-25T13:57|Flake Lorenz|Happy Xmas (War Is Over)",
-"t": "2026-12-25T13:57:00+01:00",
-"artist": "Flake Lorenz",
-"title": "Happy Xmas (War Is Over)"
-},
-{
-"id": "2026-12-25T13:54|Sido|Weihnachtssong",
-"t": "2026-12-25T13:54:00+01:00",
-"artist": "Sido",
-"title": "Weihnachtssong"
 }
 ]
 }
