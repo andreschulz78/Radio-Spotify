@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T10:56:59.463118+01:00",
+"updated": "2027-01-01T11:08:59.463451+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-01T10:52:59.463005+01:00",
+"synced": "2027-01-01T11:08:59.463451+01:00",
 "pruned": "2027-01-01",
 "calls": {
 "2026-12-25": 197,
@@ -13,12 +13,20 @@
 "2026-12-29": 123,
 "2026-12-30": 150,
 "2026-12-31": 127,
-"2027-01-01": 56
+"2027-01-01": 57
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAs61JLDlal/baPqbNo3hcOFNyaZw2E",
+"snapshot": "AAAs7G1+hADPhsKGLcHvY3zC3SBuvXq1",
 "playlist": [
+[
+"2027-01-01T10:57|Genesis Owusu|Human Again",
+"spotify:track:3uP7jqdt4haiuL4acLhrDY"
+],
+[
+"2027-01-01T10:54|Farin Urlaub|Sie",
+"spotify:track:00Kf2FQT0amEQ5GgK0oCbT"
+],
 [
 "2027-01-01T10:43|Sofie Royer|Cowboy Mouth",
 "spotify:track:7qgYR8fHsHyyS5WKvA9srS"
@@ -3237,6 +3245,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-01T10:57|Genesis Owusu|Human Again",
+"t": "2027-01-01T10:57:00+01:00",
+"artist": "Genesis Owusu",
+"title": "Human Again"
+},
+{
+"id": "2027-01-01T10:54|Farin Urlaub|Sie",
+"t": "2027-01-01T10:54:00+01:00",
+"artist": "Farin Urlaub",
+"title": "Sie"
+},
 {
 "id": "2027-01-01T10:43|Sofie Royer|Cowboy Mouth",
 "t": "2027-01-01T10:43:00+01:00",
@@ -7910,18 +7930,6 @@
 "t": "2026-12-25T11:14:00+01:00",
 "artist": "The Free Design",
 "title": "Close your mouth (It's Christmas)"
-},
-{
-"id": "2026-12-25T11:04|Coldplay|Christmas Lights",
-"t": "2026-12-25T11:04:00+01:00",
-"artist": "Coldplay",
-"title": "Christmas Lights"
-},
-{
-"id": "2026-12-25T10:57|Darlene Love|Christmas (Baby Please Come Home)",
-"t": "2026-12-25T10:57:00+01:00",
-"artist": "Darlene Love",
-"title": "Christmas (Baby Please Come Home)"
 }
 ]
 }
