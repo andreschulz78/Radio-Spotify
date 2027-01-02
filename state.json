@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T11:23:27.013768+01:00",
+"updated": "2027-01-02T11:35:27.014114+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T11:15:27.013513+01:00",
+"synced": "2027-01-02T11:31:27.013993+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,24 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 38
+"2027-01-02": 40
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtIMkavu5mddxe21s9+XfyP653ucMP",
+"snapshot": "AAAtIVxL9kxE/sWmn3rKeDemJGqfCMML",
 "playlist": [
+[
+"2027-01-02T11:26|Smidley feat. Lucy Dacus|Capstone",
+"spotify:track:0YosJMrYxYQP7mLXfFo0p1"
+],
+[
+"2027-01-02T11:23|Carrtoons feat. Hailé Supreme|Labor Of Love",
+"spotify:track:0Vh4cYw0m2xqUzihLHpK61"
+],
+[
+"2027-01-02T11:20|Kraftwerk|Boing Boom Tschak",
+"spotify:track:3KhfoZaQXkN6BomWRMinc8"
+],
 [
 "2027-01-02T11:09|Róisín Murphy|Ten Miles High",
 "spotify:track:4G7vdJ9HaOtH7Ahab1to0S"
@@ -3301,6 +3313,30 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T11:32|Interpol|Iron City",
+"t": "2027-01-02T11:32:00+01:00",
+"artist": "Interpol",
+"title": "Iron City"
+},
+{
+"id": "2027-01-02T11:26|Smidley feat. Lucy Dacus|Capstone",
+"t": "2027-01-02T11:26:00+01:00",
+"artist": "Smidley feat. Lucy Dacus",
+"title": "Capstone"
+},
+{
+"id": "2027-01-02T11:23|Carrtoons feat. Hailé Supreme|Labor Of Love",
+"t": "2027-01-02T11:23:00+01:00",
+"artist": "Carrtoons feat. Hailé Supreme",
+"title": "Labor Of Love"
+},
+{
+"id": "2027-01-02T11:20|Kraftwerk|Boing Boom Tschak",
+"t": "2027-01-02T11:20:00+01:00",
+"artist": "Kraftwerk",
+"title": "Boing Boom Tschak"
+},
 {
 "id": "2027-01-02T11:09|Róisín Murphy|Ten Miles High",
 "t": "2027-01-02T11:09:00+01:00",
