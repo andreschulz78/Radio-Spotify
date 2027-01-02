@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T12:23:27.015468+01:00",
+"updated": "2027-01-02T12:35:27.015822+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T12:19:27.015384+01:00",
+"synced": "2027-01-02T12:35:27.015822+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,20 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 44
+"2027-01-02": 46
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtJOcGEjwoDp9HAKyj8BBQsBp3GyRH",
+"snapshot": "AAAtJfH6otMv5PavZjkGAqx2cYYFVuu1",
 "playlist": [
+[
+"2027-01-02T12:26|Peter Fox & 2nd Movement|Tilt !",
+"spotify:track:2MG43BjnZcOxPGmMq2W58C"
+],
+[
+"2027-01-02T12:17|Kelela|the bridge (feat. PinkPantheress)",
+"spotify:track:4Og22Djtd18AVqNgijpLsX"
+],
 [
 "2027-01-02T12:06|Marlon Magnee|La fureur d'Annie",
 "spotify:track:1inQ3cOt2oyXPOLqZHacuv"
@@ -3337,6 +3345,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T12:26|Peter Fox & 2nd Movement|Tilt !",
+"t": "2027-01-02T12:26:00+01:00",
+"artist": "Peter Fox & 2nd Movement",
+"title": "Tilt !"
+},
 {
 "id": "2027-01-02T12:17|Kelela|the bridge (feat. PinkPantheress)",
 "t": "2027-01-02T12:17:00+01:00",
