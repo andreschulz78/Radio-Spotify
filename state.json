@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T12:11:27.015145+01:00",
+"updated": "2027-01-02T12:23:27.015468+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T12:03:27.014930+01:00",
+"synced": "2027-01-02T12:19:27.015384+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,16 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 43
+"2027-01-02": 44
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtI4eoL2rhDT7cb1MTNcyRImurG9jx",
+"snapshot": "AAAtJOcGEjwoDp9HAKyj8BBQsBp3GyRH",
 "playlist": [
+[
+"2027-01-02T12:06|Marlon Magnee|La fureur d'Annie",
+"spotify:track:1inQ3cOt2oyXPOLqZHacuv"
+],
 [
 "2027-01-02T11:56|Blancmange|Blind Vision",
 "spotify:track:740LQjQ7JWr3err9SxpbQO"
@@ -3333,6 +3337,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T12:17|Kelela|the bridge (feat. PinkPantheress)",
+"t": "2027-01-02T12:17:00+01:00",
+"artist": "Kelela",
+"title": "the bridge (feat. PinkPantheress)"
+},
 {
 "id": "2027-01-02T12:06|Marlon Magnee|La fureur d'Annie",
 "t": "2027-01-02T12:06:00+01:00",
