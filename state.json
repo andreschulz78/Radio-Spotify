@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T07:18:15.281683+01:00",
+"updated": "2027-01-02T07:30:15.282033+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T07:14:15.281510+01:00",
+"synced": "2027-01-02T07:30:15.282033+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,32 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 12
+"2027-01-02": 14
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtEkei2Oj62Cgh4WsLdDf2Ny8JT/ae",
+"snapshot": "AAAtFJZ7nW4volXFAcEwX0PQY9lvK3qn",
 "playlist": [
+[
+"2027-01-02T07:26|Sana Sana Musica|Hay Que Volver",
+"spotify:track:28mufThIo9s1UELlx8Todx"
+],
+[
+"2027-01-02T07:22|Scissor Sisters|Comfortably Numb",
+"spotify:track:4ovdnyMuA52yj3wdVJj1pN"
+],
+[
+"2027-01-02T07:20|Classic Trucks feat. Getdown Services|One Foot In The Bardo",
+"spotify:track:6Uyz3YUWDLYq1pT01xdOiu"
+],
+[
+"2027-01-02T07:13|Al Green|Let's Stay Together",
+"spotify:track:474iAHLvDbXAQnEI82i4RW"
+],
+[
+"2027-01-02T07:10|Anderson .Paak & Cordae|A Good Day",
+"spotify:track:4CrnExkcZkg6Aek113hAWl"
+],
 [
 "2027-01-02T07:04|Deki Alem|Shadowman",
 "spotify:track:0cytkUZkllEce2mqaMRvlZ"
@@ -3064,10 +3084,6 @@
 "spotify:track:5sbCqST9M4Q1sRSJM6L6oT"
 ],
 [
-"2026-12-26T07:30|Eels|Fresh Feeling",
-"spotify:track:7iNjxpUUFTG3TvssgrgKwZ"
-],
-[
 "2026-12-26T07:25|Turntablerocker|Love Supreme",
 "spotify:track:2ecJEGOg14X6SBRFVHh0qt"
 ],
@@ -3157,6 +3173,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T07:26|Sana Sana Musica|Hay Que Volver",
+"t": "2027-01-02T07:26:00+01:00",
+"artist": "Sana Sana Musica",
+"title": "Hay Que Volver"
+},
+{
+"id": "2027-01-02T07:22|Scissor Sisters|Comfortably Numb",
+"t": "2027-01-02T07:22:00+01:00",
+"artist": "Scissor Sisters",
+"title": "Comfortably Numb"
+},
+{
+"id": "2027-01-02T07:20|Classic Trucks feat. Getdown Services|One Foot In The Bardo",
+"t": "2027-01-02T07:20:00+01:00",
+"artist": "Classic Trucks feat. Getdown Services",
+"title": "One Foot In The Bardo"
+},
 {
 "id": "2027-01-02T07:13|Al Green|Let's Stay Together",
 "t": "2027-01-02T07:13:00+01:00",
@@ -7818,36 +7852,6 @@
 "t": "2026-12-26T07:34:00+01:00",
 "artist": "Meshell Ndegeocello feat. Cat Power",
 "title": "Don’t You Want Me"
-},
-{
-"id": "2026-12-26T07:30|Eels|Fresh Feeling",
-"t": "2026-12-26T07:30:00+01:00",
-"artist": "Eels",
-"title": "Fresh Feeling"
-},
-{
-"id": "2026-12-26T07:25|Turntablerocker|Love Supreme",
-"t": "2026-12-26T07:25:00+01:00",
-"artist": "Turntablerocker",
-"title": "Love Supreme"
-},
-{
-"id": "2026-12-26T07:23|Junior Varsity|Bass Drum",
-"t": "2026-12-26T07:23:00+01:00",
-"artist": "Junior Varsity",
-"title": "Bass Drum"
-},
-{
-"id": "2026-12-26T07:20|Alewya|Cairo FM",
-"t": "2026-12-26T07:20:00+01:00",
-"artist": "Alewya",
-"title": "Cairo FM"
-},
-{
-"id": "2026-12-26T07:19|Sofi O|Breezin 4ever",
-"t": "2026-12-26T07:19:00+01:00",
-"artist": "Sofi O",
-"title": "Breezin 4ever"
 }
 ]
 }
