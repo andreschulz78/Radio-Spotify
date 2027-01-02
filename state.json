@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T08:06:15.283152+01:00",
+"updated": "2027-01-02T08:18:15.283472+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T08:02:15.283050+01:00",
+"synced": "2027-01-02T08:18:15.283472+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,20 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 17
+"2027-01-02": 19
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtFs0dQp7QJ2li2z6W8xVyQqAlPdKV",
+"snapshot": "AAAtF17CT2szDXoWBgepOf/fqbs1jfBz",
 "playlist": [
+[
+"2027-01-02T08:11|Emma-Jean Thackray|Save Me",
+"spotify:track:6cyceLjnnc8JzkhhqGTbGz"
+],
+[
+"2027-01-02T08:04|Cassia|Don't Make a Scene",
+"spotify:track:2lUw2tFnaRdH8DXymrkE8m"
+],
 [
 "2027-01-02T07:56|Simen Mitlid|It's Okay",
 "spotify:track:549pALoY8HiYnE3QFpRw43"
@@ -3193,6 +3201,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T08:11|Emma-Jean Thackray|Save Me",
+"t": "2027-01-02T08:11:00+01:00",
+"artist": "Emma-Jean Thackray",
+"title": "Save Me"
+},
+{
+"id": "2027-01-02T08:04|Cassia|Don't Make a Scene",
+"t": "2027-01-02T08:04:00+01:00",
+"artist": "Cassia",
+"title": "Don't Make a Scene"
+},
 {
 "id": "2027-01-02T07:56|Simen Mitlid|It's Okay",
 "t": "2027-01-02T07:56:00+01:00",
@@ -7854,18 +7874,6 @@
 "t": "2026-12-26T08:23:00+01:00",
 "artist": "Simen Mitlid",
 "title": "It's Okay"
-},
-{
-"id": "2026-12-26T08:16|Ibeyi|Hurry Hurry",
-"t": "2026-12-26T08:16:00+01:00",
-"artist": "Ibeyi",
-"title": "Hurry Hurry"
-},
-{
-"id": "2026-12-26T08:11|Todd Terje|Strandbar (Sambs Radio Edit)",
-"t": "2026-12-26T08:11:00+01:00",
-"artist": "Todd Terje",
-"title": "Strandbar (Sambs Radio Edit)"
 }
 ]
 }
