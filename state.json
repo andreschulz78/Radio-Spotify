@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T06:30:15.280126+01:00",
+"updated": "2027-01-02T06:42:15.280515+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T06:26:15.279979+01:00",
+"synced": "2027-01-02T06:42:15.280515+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,24 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 7
+"2027-01-02": 9
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtD9La50eQ3md0wXMm371yn8u06npE",
+"snapshot": "AAAtEB64U2cV6FBG3VlWFuFSDcvdiL/h",
 "playlist": [
+[
+"2027-01-02T06:34|Blood Orange|Augustine",
+"spotify:track:4sln3hvqGxLEUCcAmTO4pR"
+],
+[
+"2027-01-02T06:32|Jungle|Someday, Somewhere",
+"spotify:track:20FqWsyuUaQTU5tk4nP6eN"
+],
+[
+"2027-01-02T06:26|JJerome87|Brush Me Like A Horse",
+"spotify:track:1Qx7aZ34LHzx9Dl8IEqm6J"
+],
 [
 "2027-01-02T06:23|Mike D|I Don't Care",
 "spotify:track:6ZnBdUwirE7UhqMlAlV35G"
@@ -3125,6 +3137,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T06:34|Blood Orange|Augustine",
+"t": "2027-01-02T06:34:00+01:00",
+"artist": "Blood Orange",
+"title": "Augustine"
+},
+{
+"id": "2027-01-02T06:32|Jungle|Someday, Somewhere",
+"t": "2027-01-02T06:32:00+01:00",
+"artist": "Jungle",
+"title": "Someday, Somewhere"
+},
 {
 "id": "2027-01-02T06:26|JJerome87|Brush Me Like A Horse",
 "t": "2027-01-02T06:26:00+01:00",
@@ -7804,24 +7828,6 @@
 "t": "2026-12-26T06:47:00+01:00",
 "artist": "Nourished by Time",
 "title": "When The War Is Over"
-},
-{
-"id": "2026-12-26T06:41|Keshavara|Moondram Sevi",
-"t": "2026-12-26T06:41:00+01:00",
-"artist": "Keshavara",
-"title": "Moondram Sevi"
-},
-{
-"id": "2026-12-26T06:37|Robyn|Ever Again",
-"t": "2026-12-26T06:37:00+01:00",
-"artist": "Robyn",
-"title": "Ever Again"
-},
-{
-"id": "2026-12-26T06:33|El Michels Affair|Lavender Buds",
-"t": "2026-12-26T06:33:00+01:00",
-"artist": "El Michels Affair",
-"title": "Lavender Buds"
 }
 ]
 }
