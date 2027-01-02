@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T07:06:15.281274+01:00",
+"updated": "2027-01-02T07:18:15.281683+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T06:58:15.281031+01:00",
+"synced": "2027-01-02T07:14:15.281510+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,24 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 11
+"2027-01-02": 12
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtETULhmSZpWClMiyvgDsQ1y+lr++L",
+"snapshot": "AAAtEkei2Oj62Cgh4WsLdDf2Ny8JT/ae",
 "playlist": [
+[
+"2027-01-02T07:04|Deki Alem|Shadowman",
+"spotify:track:0cytkUZkllEce2mqaMRvlZ"
+],
+[
+"2027-01-02T06:56|Aurora|All My Demons Greeting Me As A Friend",
+"spotify:track:5O1tikYb6HKrP5cxSQv0iV"
+],
+[
+"2027-01-02T06:54|Still Blank|Ain't Quite Right (Edit)",
+"spotify:track:5nWOtBZtVpDEhPBhDZzudd"
+],
 [
 "2027-01-02T06:47|Dekker|Pick It Up, Put It Back",
 "spotify:track:0LhuToBNSlvYc4IwVJpYWH"
@@ -3145,6 +3157,24 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T07:13|Al Green|Let's Stay Together",
+"t": "2027-01-02T07:13:00+01:00",
+"artist": "Al Green",
+"title": "Let's Stay Together"
+},
+{
+"id": "2027-01-02T07:10|Anderson .Paak & Cordae|A Good Day",
+"t": "2027-01-02T07:10:00+01:00",
+"artist": "Anderson .Paak & Cordae",
+"title": "A Good Day"
+},
+{
+"id": "2027-01-02T07:04|Deki Alem|Shadowman",
+"t": "2027-01-02T07:04:00+01:00",
+"artist": "Deki Alem",
+"title": "Shadowman"
+},
 {
 "id": "2027-01-02T06:56|Aurora|All My Demons Greeting Me As A Friend",
 "t": "2027-01-02T06:56:00+01:00",
@@ -7818,18 +7848,6 @@
 "t": "2026-12-26T07:19:00+01:00",
 "artist": "Sofi O",
 "title": "Breezin 4ever"
-},
-{
-"id": "2026-12-26T07:12|Neil Young feat. Linda Ronstadt|Harvest Moon",
-"t": "2026-12-26T07:12:00+01:00",
-"artist": "Neil Young feat. Linda Ronstadt",
-"title": "Harvest Moon"
-},
-{
-"id": "2026-12-26T07:07|Sepalot Quartet|Ride In Joy",
-"t": "2026-12-26T07:07:00+01:00",
-"artist": "Sepalot Quartet",
-"title": "Ride In Joy"
 }
 ]
 }
