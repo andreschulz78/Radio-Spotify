@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T11:47:27.014479+01:00",
+"updated": "2027-01-02T11:59:27.014811+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -3321,6 +3321,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T11:49|Yalta Club|Slow Souls",
+"t": "2027-01-02T11:49:00+01:00",
+"artist": "Yalta Club",
+"title": "Slow Souls"
+},
+{
+"id": "2027-01-02T11:44|Hubbabubbaklubb|Mopedbart",
+"t": "2027-01-02T11:44:00+01:00",
+"artist": "Hubbabubbaklubb",
+"title": "Mopedbart"
+},
 {
 "id": "2027-01-02T11:36|Eilis Frawley|Taken, Never Erased",
 "t": "2027-01-02T11:36:00+01:00",
