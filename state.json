@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T08:42:15.284188+01:00",
+"updated": "2027-01-02T09:23:27.010208+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T08:34:15.283919+01:00",
+"synced": "2027-01-02T09:23:27.010208+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,36 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 21
+"2027-01-02": 26
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtGCpj/wJh6pteJOhvWrtLQLsodTNd",
+"snapshot": "AAAtGZpKcO7T8pBDPgiP5rdp7hM5ZCoM",
 "playlist": [
+[
+"2027-01-02T09:07|Alice Phoebe Lou|Dusk",
+"spotify:track:3R2ohJBvc8FUotCz4GRM16"
+],
+[
+"2027-01-02T09:04|Leon Bridges|Talk it over",
+"spotify:track:5Bdn8RyTqz4dV7F07EFBP5"
+],
+[
+"2027-01-02T08:57|Vince Staples|Tulsa, OK",
+"spotify:track:4lyK8sT0dLpxSBv14wtVet"
+],
+[
+"2027-01-02T08:49|The Drums feat. Mareux|It Didn't Matter",
+"spotify:track:10kxTiNUTo4nlEbH1EzoX1"
+],
+[
+"2027-01-02T08:41|Lola Young|From Down Here (Radio Edit)",
+"spotify:track:7Hg7l5aOygIHuaNDVFp3ox"
+],
+[
+"2027-01-02T08:32|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
+"spotify:track:6QTVocXJIT6QomBx2QuBBm"
+],
 [
 "2027-01-02T08:25|Flora Hibberd|Bowling Ball",
 "spotify:track:2Bqy2DIYw0DXkZj8gHTg2p"
@@ -3213,6 +3237,54 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T09:11|Spiller|Cry Baby (Remix)",
+"t": "2027-01-02T09:11:00+01:00",
+"artist": "Spiller",
+"title": "Cry Baby (Remix)"
+},
+{
+"id": "2027-01-02T09:07|Alice Phoebe Lou|Dusk",
+"t": "2027-01-02T09:07:00+01:00",
+"artist": "Alice Phoebe Lou",
+"title": "Dusk"
+},
+{
+"id": "2027-01-02T09:04|Leon Bridges|Talk it over",
+"t": "2027-01-02T09:04:00+01:00",
+"artist": "Leon Bridges",
+"title": "Talk it over"
+},
+{
+"id": "2027-01-02T08:57|Vince Staples|Tulsa, OK",
+"t": "2027-01-02T08:57:00+01:00",
+"artist": "Vince Staples",
+"title": "Tulsa, OK"
+},
+{
+"id": "2027-01-02T08:52|Pink|Get The Party Started",
+"t": "2027-01-02T08:52:00+01:00",
+"artist": "Pink",
+"title": "Get The Party Started"
+},
+{
+"id": "2027-01-02T08:49|The Drums feat. Mareux|It Didn't Matter",
+"t": "2027-01-02T08:49:00+01:00",
+"artist": "The Drums feat. Mareux",
+"title": "It Didn't Matter"
+},
+{
+"id": "2027-01-02T08:45|John Legend|Who Did That to You",
+"t": "2027-01-02T08:45:00+01:00",
+"artist": "John Legend",
+"title": "Who Did That to You"
+},
+{
+"id": "2027-01-02T08:41|Lola Young|From Down Here (Radio Edit)",
+"t": "2027-01-02T08:41:00+01:00",
+"artist": "Lola Young",
+"title": "From Down Here (Radio Edit)"
+},
 {
 "id": "2027-01-02T08:32|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
 "t": "2027-01-02T08:32:00+01:00",
@@ -7856,30 +7928,6 @@
 "t": "2026-12-27T06:03:00+01:00",
 "artist": "Ayo.",
 "title": "Fire"
-},
-{
-"id": "2026-12-26T08:56|Kings Of Convenience|I Don't Know What I Can Save You From",
-"t": "2026-12-26T08:56:00+01:00",
-"artist": "Kings Of Convenience",
-"title": "I Don't Know What I Can Save You From"
-},
-{
-"id": "2026-12-26T08:52|Mykki Blanco feat. ANOHNI & Kelsey Lu|French Lessons",
-"t": "2026-12-26T08:52:00+01:00",
-"artist": "Mykki Blanco feat. ANOHNI & Kelsey Lu",
-"title": "French Lessons"
-},
-{
-"id": "2026-12-26T08:50|Bel Cobain|Am I Dumb",
-"t": "2026-12-26T08:50:00+01:00",
-"artist": "Bel Cobain",
-"title": "Am I Dumb"
-},
-{
-"id": "2026-12-26T08:46|Bonobo feat. Joy Crookes|Always on Your Side",
-"t": "2026-12-26T08:46:00+01:00",
-"artist": "Bonobo feat. Joy Crookes",
-"title": "Always on Your Side"
 }
 ]
 }
