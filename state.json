@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T06:42:15.280515+01:00",
+"updated": "2027-01-02T06:54:15.280904+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
@@ -13,7 +13,7 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 9
+"2027-01-02": 10
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
@@ -3137,6 +3137,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T06:47|Dekker|Pick It Up, Put It Back",
+"t": "2027-01-02T06:47:00+01:00",
+"artist": "Dekker",
+"title": "Pick It Up, Put It Back"
+},
+{
+"id": "2027-01-02T06:44|Chic|I Want Your Love",
+"t": "2027-01-02T06:44:00+01:00",
+"artist": "Chic",
+"title": "I Want Your Love"
+},
 {
 "id": "2027-01-02T06:34|Blood Orange|Augustine",
 "t": "2027-01-02T06:34:00+01:00",
@@ -7810,24 +7822,6 @@
 "t": "2026-12-26T06:57:00+01:00",
 "artist": "Tessa Rose Jackson",
 "title": "Built To Collide"
-},
-{
-"id": "2026-12-26T06:53|Chinese American Bear|Dance Dance Dance (Edit)",
-"t": "2026-12-26T06:53:00+01:00",
-"artist": "Chinese American Bear",
-"title": "Dance Dance Dance (Edit)"
-},
-{
-"id": "2026-12-26T06:50|low|Just like christmas",
-"t": "2026-12-26T06:50:00+01:00",
-"artist": "low",
-"title": "Just like christmas"
-},
-{
-"id": "2026-12-26T06:47|Nourished by Time|When The War Is Over",
-"t": "2026-12-26T06:47:00+01:00",
-"artist": "Nourished by Time",
-"title": "When The War Is Over"
 }
 ]
 }
