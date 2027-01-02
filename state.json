@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T08:30:15.283799+01:00",
+"updated": "2027-01-02T08:42:15.284188+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T08:18:15.283472+01:00",
+"synced": "2027-01-02T08:34:15.283919+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,24 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 20
+"2027-01-02": 21
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtF17CT2szDXoWBgepOf/fqbs1jfBz",
+"snapshot": "AAAtGCpj/wJh6pteJOhvWrtLQLsodTNd",
 "playlist": [
+[
+"2027-01-02T08:25|Flora Hibberd|Bowling Ball",
+"spotify:track:2Bqy2DIYw0DXkZj8gHTg2p"
+],
+[
+"2027-01-02T08:21|Deichkind|In der Natur",
+"spotify:track:2Drr6y3iawFnlZ6brImt7U"
+],
+[
+"2027-01-02T08:17|Zoot Woman|It's Automatic",
+"spotify:track:7vyL34w03EZkvkD2JC6lxz"
+],
 [
 "2027-01-02T08:11|Emma-Jean Thackray|Save Me",
 "spotify:track:6cyceLjnnc8JzkhhqGTbGz"
@@ -3201,6 +3213,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T08:32|Ane Brun feat. Röyksopp|Eat The Fruit (Radio Edit)",
+"t": "2027-01-02T08:32:00+01:00",
+"artist": "Ane Brun feat. Röyksopp",
+"title": "Eat The Fruit (Radio Edit)"
+},
 {
 "id": "2027-01-02T08:25|Flora Hibberd|Bowling Ball",
 "t": "2027-01-02T08:25:00+01:00",
@@ -7862,18 +7880,6 @@
 "t": "2026-12-26T08:46:00+01:00",
 "artist": "Bonobo feat. Joy Crookes",
 "title": "Always on Your Side"
-},
-{
-"id": "2026-12-26T08:41|The Pogues & Kirsty MacCall|Fairytale Of New York",
-"t": "2026-12-26T08:41:00+01:00",
-"artist": "The Pogues & Kirsty MacCall",
-"title": "Fairytale Of New York"
-},
-{
-"id": "2026-12-26T08:33|Bonaparte|KiOSKO",
-"t": "2026-12-26T08:33:00+01:00",
-"artist": "Bonaparte",
-"title": "KiOSKO"
 }
 ]
 }
