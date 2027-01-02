@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T09:59:27.011287+01:00",
+"updated": "2027-01-02T10:11:27.011601+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T09:55:27.011176+01:00",
+"synced": "2027-01-02T10:11:27.011601+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,20 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 30
+"2027-01-02": 31
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtG2L2F16rKO+GGkpr/dL/H2OWLVTh",
+"snapshot": "AAAtHFfbdLXr+Iyxa1p1s1ZVgDq1H7AT",
 "playlist": [
+[
+"2027-01-02T10:05|Little Dragon|Ritual Union",
+"spotify:track:5uTjNzGKCQ50synrf9dWmT"
+],
+[
+"2027-01-02T09:56|Planningtorock feat. Romy|The One",
+"spotify:track:5MkC4l5EgOeLTd0CNb7IJz"
+],
 [
 "2027-01-02T09:49|Jamie T|Tallahassee",
 "spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
@@ -3253,6 +3261,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T10:05|Little Dragon|Ritual Union",
+"t": "2027-01-02T10:05:00+01:00",
+"artist": "Little Dragon",
+"title": "Ritual Union"
+},
+{
+"id": "2027-01-02T09:56|Planningtorock feat. Romy|The One",
+"t": "2027-01-02T09:56:00+01:00",
+"artist": "Planningtorock feat. Romy",
+"title": "The One"
+},
 {
 "id": "2027-01-02T09:49|Jamie T|Tallahassee",
 "t": "2027-01-02T09:49:00+01:00",
