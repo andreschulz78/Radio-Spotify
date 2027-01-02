@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T10:47:27.012713+01:00",
+"updated": "2027-01-02T10:59:27.013043+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T10:43:27.012603+01:00",
+"synced": "2027-01-02T10:59:27.013043+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,20 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 36
+"2027-01-02": 37
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtHl8Eg8D/UjCJEvGYWrjZ4nt7s4KQ",
+"snapshot": "AAAtH8ZeM2oi2HKEBQUr3ZQQ1m2zf3rY",
 "playlist": [
+[
+"2027-01-02T10:51|Eric B. & Rakim|Paid In Full (Cold Cut Mix)",
+"spotify:track:65FZnTQnTLz2x99LdslyAf"
+],
+[
+"2027-01-02T10:39|Ayele|Fractured (Radio Edit)",
+"spotify:track:5EGnOBL2qoUNard3Oaq5Hc"
+],
 [
 "2027-01-02T10:35|UFOs|UFO (Radio Edit)",
 "spotify:track:7pA7CZIJUpcD5X0QpLlESx"
@@ -3281,6 +3289,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T10:51|Eric B. & Rakim|Paid In Full (Cold Cut Mix)",
+"t": "2027-01-02T10:51:00+01:00",
+"artist": "Eric B. & Rakim",
+"title": "Paid In Full (Cold Cut Mix)"
+},
 {
 "id": "2027-01-02T10:39|Ayele|Fractured (Radio Edit)",
 "t": "2027-01-02T10:39:00+01:00",
