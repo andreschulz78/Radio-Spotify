@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T06:06:15.279410+01:00",
+"updated": "2027-01-02T06:18:15.279741+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T04:02:15.275425+01:00",
+"synced": "2027-01-02T06:10:15.279506+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,16 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 3
+"2027-01-02": 5
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtDWkq29AfGL/CNXeZNiZ1RN62OfPj",
+"snapshot": "AAAtDm6LNcd0hXNl2+XkCk8PhfEYdKMS",
 "playlist": [
+[
+"2027-01-02T06:04|Yard Act|You're Gonna Need A Little Music",
+"spotify:track:43KS2LpjMVkvJdprLaoQxQ"
+],
 [
 "2027-01-01T18:48|Danger Dan|Keine Angst",
 "spotify:track:3JZQu2KQwQ0mwtzZEaKB0W"
@@ -3105,6 +3109,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T06:09|Buffy Sainte-Marie|No no keshagesh",
+"t": "2027-01-02T06:09:00+01:00",
+"artist": "Buffy Sainte-Marie",
+"title": "No no keshagesh"
+},
+{
+"id": "2027-01-02T06:04|Yard Act|You're Gonna Need A Little Music",
+"t": "2027-01-02T06:04:00+01:00",
+"artist": "Yard Act",
+"title": "You're Gonna Need A Little Music"
+},
 {
 "id": "2027-01-01T18:48|Danger Dan|Keine Angst",
 "t": "2027-01-01T18:48:00+01:00",
@@ -7784,30 +7800,6 @@
 "t": "2026-12-26T06:20:00+01:00",
 "artist": "Dillinger",
 "title": "Cocaine In My Brain"
-},
-{
-"id": "2026-12-26T06:17|Yalta Club|Slow Souls",
-"t": "2026-12-26T06:17:00+01:00",
-"artist": "Yalta Club",
-"title": "Slow Souls"
-},
-{
-"id": "2026-12-26T06:13|Phoenix feat. Bill Murray|Alone On Christmas Day",
-"t": "2026-12-26T06:13:00+01:00",
-"artist": "Phoenix feat. Bill Murray",
-"title": "Alone On Christmas Day"
-},
-{
-"id": "2026-12-26T06:09|The Avalanches feat. Karen O|Blue Shadows",
-"t": "2026-12-26T06:09:00+01:00",
-"artist": "The Avalanches feat. Karen O",
-"title": "Blue Shadows"
-},
-{
-"id": "2026-12-26T06:07|Phil Collins|I'm Not Moving",
-"t": "2026-12-26T06:07:00+01:00",
-"artist": "Phil Collins",
-"title": "I'm Not Moving"
 }
 ]
 }
