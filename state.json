@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T06:54:15.280904+01:00",
+"updated": "2027-01-02T07:06:15.281274+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T06:42:15.280515+01:00",
+"synced": "2027-01-02T06:58:15.281031+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,20 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 10
+"2027-01-02": 11
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtEB64U2cV6FBG3VlWFuFSDcvdiL/h",
+"snapshot": "AAAtETULhmSZpWClMiyvgDsQ1y+lr++L",
 "playlist": [
+[
+"2027-01-02T06:47|Dekker|Pick It Up, Put It Back",
+"spotify:track:0LhuToBNSlvYc4IwVJpYWH"
+],
+[
+"2027-01-02T06:44|Chic|I Want Your Love",
+"spotify:track:7ooheiWgbyNtGOBTPbjNoq"
+],
 [
 "2027-01-02T06:34|Blood Orange|Augustine",
 "spotify:track:4sln3hvqGxLEUCcAmTO4pR"
@@ -3137,6 +3145,18 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T06:56|Aurora|All My Demons Greeting Me As A Friend",
+"t": "2027-01-02T06:56:00+01:00",
+"artist": "Aurora",
+"title": "All My Demons Greeting Me As A Friend"
+},
+{
+"id": "2027-01-02T06:54|Still Blank|Ain't Quite Right (Edit)",
+"t": "2027-01-02T06:54:00+01:00",
+"artist": "Still Blank",
+"title": "Ain't Quite Right (Edit)"
+},
 {
 "id": "2027-01-02T06:47|Dekker|Pick It Up, Put It Back",
 "t": "2027-01-02T06:47:00+01:00",
@@ -7810,18 +7830,6 @@
 "t": "2026-12-26T07:07:00+01:00",
 "artist": "Sepalot Quartet",
 "title": "Ride In Joy"
-},
-{
-"id": "2026-12-26T07:04|Amilli|Warning Signs",
-"t": "2026-12-26T07:04:00+01:00",
-"artist": "Amilli",
-"title": "Warning Signs"
-},
-{
-"id": "2026-12-26T06:57|Tessa Rose Jackson|Built To Collide",
-"t": "2026-12-26T06:57:00+01:00",
-"artist": "Tessa Rose Jackson",
-"title": "Built To Collide"
 }
 ]
 }
