@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-02T09:47:27.010928+01:00",
+"updated": "2027-01-02T09:59:27.011287+01:00",
 "matcher": 4,
 "blocked_until": "2026-10-29T05:18:14.296159+01:00",
 "details": "51e4e36c2ea1",
-"synced": "2027-01-02T09:39:27.010701+01:00",
+"synced": "2027-01-02T09:55:27.011176+01:00",
 "pruned": "2027-01-02",
 "calls": {
 "2026-12-26": 68,
@@ -13,12 +13,20 @@
 "2026-12-30": 150,
 "2026-12-31": 127,
 "2027-01-01": 122,
-"2027-01-02": 29
+"2027-01-02": 30
 },
 "fresh": "2026-10-15T12:35:00+02:00",
 "start": "2026-10-15T12:35:52.074302+02:00",
-"snapshot": "AAAtGgoKYCeABYBsOMwD0dciJi/yl+C+",
+"snapshot": "AAAtG2L2F16rKO+GGkpr/dL/H2OWLVTh",
 "playlist": [
+[
+"2027-01-02T09:49|Jamie T|Tallahassee",
+"spotify:track:3Kwdvrz5PTUpAObYKNPlz0"
+],
+[
+"2027-01-02T09:35|Daft Punk|Veridis quo",
+"spotify:track:2LD2gT7gwAurzdQDQtILds"
+],
 [
 "2027-01-02T09:32|The Avalanches feat. Karen O|Blue Shadows",
 "spotify:track:5bN5To0VLbNBKQDzJ1Lk6c"
@@ -3245,6 +3253,12 @@
 ]
 ],
 "entries": [
+{
+"id": "2027-01-02T09:49|Jamie T|Tallahassee",
+"t": "2027-01-02T09:49:00+01:00",
+"artist": "Jamie T",
+"title": "Tallahassee"
+},
 {
 "id": "2027-01-02T09:35|Daft Punk|Veridis quo",
 "t": "2027-01-02T09:35:00+01:00",
